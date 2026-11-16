@@ -168,10 +168,10 @@ export function V2Hero() {
                     fill
                     // Account for the image height under object-fit: cover, not just the narrow panel width.
                     sizes="(max-width:640px) 360px, (max-width:1023px) 480px, 640px"
-                    quality={90}
+                    quality={on ? 90 : 75}
                     style={{ objectFit: 'cover', objectPosition: p.focal }}
                     priority={i === 0}
-                    fetchPriority={i === 0 ? 'high' : undefined}
+                    fetchPriority={on ? 'high' : 'low'}
                   />
                 </div>
                 <span className="v2-hp-bar" aria-hidden="true">
@@ -187,7 +187,7 @@ export function V2Hero() {
                     <b>{m.name}</b>
                     <span>{m.role}</span>
                   </div>
-                  <Link href={p.href} aria-label={m.aria} tabIndex={on ? 0 : -1} onClick={(e) => e.stopPropagation()}>
+                  <Link href={p.href} prefetch={false} aria-label={m.aria} tabIndex={on ? 0 : -1} onClick={(e) => e.stopPropagation()}>
                     <V2Icon name="i-arrow" />
                   </Link>
                 </div>
@@ -212,10 +212,10 @@ export function V2Hero() {
           </h1>
           <p className="v2-lede v2-hfade">{t('lede')}</p>
           <div className="v2-ctas v2-hfade">
-            <Link className="v2-btn v2-btn-ink" href="#visit">
+            <a className="v2-btn v2-btn-ink" href="#visit">
               <span>{t('book')}</span>
               <V2Icon name="i-arrow" />
-            </Link>
+            </a>
             <a className="v2-btn v2-btn-line" href={SITE.whatsapp} target="_blank" rel="noopener">
               <V2Icon name="i-chat" />
               {t('wa')}

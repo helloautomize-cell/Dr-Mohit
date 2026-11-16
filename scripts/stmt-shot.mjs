@@ -28,7 +28,7 @@ async function shoot(width, height, locale, motion = 'no-preference') {
     window.scrollTo(0, scrollY + el.getBoundingClientRect().top - innerHeight * 0.55);
   });
   await page.waitForTimeout(1200);
-  const entry = await stmt.locator('.v2-stmt-col').screenshot({ path: `${OUT}/${name}-reveal.png` });
+  await stmt.locator('.v2-stmt-col').screenshot({ path: `${OUT}/${name}-reveal.png` });
 
   // 2. Scroll well past the statement end (bottom ~20% viewport): all words lit, signature in.
   const p = page.locator('.v2-stmt-p');
@@ -42,7 +42,6 @@ async function shoot(width, height, locale, motion = 'no-preference') {
     const eb = document.querySelector('.v2-stmt-eb').getBoundingClientRect();
     const p = document.querySelector('.v2-stmt-p').getBoundingClientRect();
     const col = document.querySelector('.v2-stmt-col').getBoundingClientRect();
-    const av = document.querySelector('.v2-sig-av').getBoundingClientRect();
     const circle = document.querySelector('.v2-sig-av circle');
     const ph = document.querySelector('.v2-sig-ph');
     const words = [...document.querySelectorAll('.v2-sw')];

@@ -47,7 +47,7 @@ export default function ActionBar() {
     <>
       {/* mobile bar */}
       <div className={`mbar2${hidden ? '' : ' show'}`} role="toolbar" aria-label={t('quickActions')}>
-        <Link href="/contact/" className="b">
+        <Link href="/contact/" prefetch={false} className="b">
           {t('bookNow')}
         </Link>
         <button type="button" onClick={() => setSheet(true)}>

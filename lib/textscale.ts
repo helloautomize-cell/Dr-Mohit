@@ -22,7 +22,10 @@ function hydrate() {
 
 function apply() {
   if (typeof document !== 'undefined') {
-    document.documentElement.style.fontSize = `${(scale * 100).toFixed(0)}%`;
+    const next = scale === 1 ? '' : `${(scale * 100).toFixed(0)}%`;
+    if (document.documentElement.style.fontSize !== next) {
+      document.documentElement.style.fontSize = next;
+    }
   }
 }
 

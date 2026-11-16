@@ -88,7 +88,7 @@ export function BodyMapFigure({
                 fill
                 sizes="(max-width: 900px) 70vw, 440px"
                 style={{ objectFit: 'cover' }}
-                {...(v === 'front' ? { loading: 'eager' as const } : {})}
+                loading="lazy"
               />
             </div>
           ))}

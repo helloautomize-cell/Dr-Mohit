@@ -1,13 +1,15 @@
-import gsap from 'gsap';
-import { useGSAP as useGSAPContext } from '@gsap/react';
+import { useEffect, useRef } from 'react';
+import type GSAP from 'gsap';
+import type { useGSAP as useGSAPContext } from '@gsap/react';
 
-gsap.registerPlugin(useGSAPContext);
+let gsap: typeof GSAP;
 let ScrollTrigger: typeof import('gsap/ScrollTrigger').ScrollTrigger;
 let scrollTriggerReady: Promise<void> | undefined;
 
 function loadScrollTrigger() {
-  return scrollTriggerReady ??= import('gsap/ScrollTrigger').then((module) => {
-    ScrollTrigger = module.ScrollTrigger;
+  return scrollTriggerReady ??= Promise.all([import('gsap'), import('gsap/ScrollTrigger')]).then(([core, plugin]) => {
+    gsap = core.gsap;
+    ScrollTrigger = plugin.ScrollTrigger;
     gsap.registerPlugin(ScrollTrigger);
   });
 }
@@ -21,7 +23,13 @@ export const ANIM_OK = '(prefers-reduced-motion: no-preference)';
 type ScrollConfig = Exclude<Parameters<typeof useGSAPContext>[1], unknown[] | undefined> & { mobileTrigger?: string };
 
 export function useGSAP(setup: () => void | (() => void), config?: ScrollConfig) {
-  return useGSAPContext((context) => {
+  const setupRef = useRef(setup);
+  const configRef = useRef(config);
+  setupRef.current = setup;
+  configRef.current = config;
+  useEffect(() => {
+    const currentConfig = configRef.current;
+    let context: ReturnType<typeof GSAP.context> | undefined;
     let cancelled = false;
     let started = false;
     let frame = 0;
@@ -29,7 +37,7 @@ export function useGSAP(setup: () => void | (() => void), config?: ScrollConfig)
     const compact = window.matchMedia('(max-width:1023px)');
     const channel = new MessageChannel();
     channel.port1.onmessage = () => {
-      if (!cancelled) context.add(setup);
+      if (!cancelled) context = gsap.context(() => setupRef.current(), currentConfig?.scope);
       channel.port1.close();
       channel.port2.close();
     };
@@ -45,7 +53,7 @@ export function useGSAP(setup: () => void | (() => void), config?: ScrollConfig)
       });
     };
     const onLayoutChange = () => { if (!compact.matches) begin(); };
-    const scope = config?.mobileTrigger ?? config?.scope;
+    const scope = currentConfig?.mobileTrigger ?? currentConfig?.scope;
     const target = typeof scope === 'string' ? document.querySelector(scope) : scope instanceof Element ? scope : scope?.current;
     // Phones have no JS pins to reserve. Keep scroll-only code out of their
     // initial render until its section is actually approaching visibility.
@@ -63,8 +71,11 @@ export function useGSAP(setup: () => void | (() => void), config?: ScrollConfig)
       cancelAnimationFrame(frame);
       channel.port1.close();
       channel.port2.close();
+      context?.revert();
     };
-  }, config);
+    // Match GSAP's declared dependencies rather than the render-time callback.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, config?.dependencies ?? []);
 }
 
 export const useDeferredGSAP = useGSAP;
@@ -73,7 +84,7 @@ export const useDeferredGSAP = useGSAP;
 // its section approaches the viewport. The child context also cleans up on
 // route, breakpoint and reduced-motion changes.
 export function whenSectionNear(element: Element, setup: () => void) {
-  let context: gsap.Context | undefined;
+  let context: ReturnType<typeof GSAP.context> | undefined;
   let active = true;
   const run = () => {
     if (!active) return;

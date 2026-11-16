@@ -10,12 +10,13 @@ export default function LocaleSwitch() {
 
   return (
     <div className="lang" role="group" aria-label="Language">
-      <Link href={pathname} locale="en" aria-current={locale === 'en' ? 'true' : undefined}>
+      <Link href={pathname} locale="en" prefetch={false} aria-current={locale === 'en' ? 'true' : undefined}>
         EN
       </Link>
       <Link
         href={pathname}
         locale="pa"
+        prefetch={false}
         className="pa"
         aria-current={locale === 'pa' ? 'true' : undefined}
       >
