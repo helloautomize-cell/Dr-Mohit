@@ -45,10 +45,16 @@ export function FirstVisitFx() {
       } else set(best);
     };
 
-    check();
+    const observer = new IntersectionObserver((entries) => {
+      if (!entries.some((entry) => entry.isIntersecting)) return;
+      observer.disconnect();
+      check();
+    }, { rootMargin: '400px 0px' });
+    observer.observe(root);
     window.addEventListener('scroll', check, { passive: true });
     window.addEventListener('resize', check);
     return () => {
+      observer.disconnect();
       window.removeEventListener('scroll', check);
       window.removeEventListener('resize', check);
     };

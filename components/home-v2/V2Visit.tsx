@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { useTranslations } from 'next-intl';
-import { gsap, useGSAP, ANIM_OK } from './v2gsap';
+import { gsap, useGSAP, ANIM_OK, whenSectionNear } from './v2gsap';
 import { V2Icon } from './icons';
 import { SITE } from '@/lib/site-config';
 
@@ -28,7 +28,7 @@ export function V2Visit() {
   }, []);
 
   useGSAP(
-    () => {
+    () => whenSectionNear(scope.current!, () => {
       const mm = gsap.matchMedia();
       mm.add(ANIM_OK, () => {
         const rows = gsap.utils.toArray<HTMLElement>('.v2-hr', scope.current);
@@ -38,7 +38,7 @@ export function V2Visit() {
           .from(rows, { x: -30, opacity: 0, stagger: 0.07, duration: 0.7, ease: 'expo.out' })
           .from(segs, { scaleX: 0, stagger: 0.06, duration: 1, ease: 'expo.out' }, 0.2);
       });
-    },
+    }),
     { scope },
   );
 

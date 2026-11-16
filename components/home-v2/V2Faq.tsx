@@ -2,7 +2,7 @@
 
 import { useRef, useState } from 'react';
 import { useTranslations } from 'next-intl';
-import { gsap, useGSAP, ANIM_OK } from './v2gsap';
+import { gsap, useGSAP, ANIM_OK, whenSectionNear } from './v2gsap';
 import { V2Icon } from './icons';
 
 // 10. "Families often ask" — accordion with real buttons + aria-expanded.
@@ -13,7 +13,7 @@ export function V2Faq() {
   const [open, setOpen] = useState<number>(0);
 
   useGSAP(
-    () => {
+    () => whenSectionNear(scope.current!, () => {
       const mm = gsap.matchMedia();
       mm.add(ANIM_OK, () => {
         gsap.from('.v2-qa', {
@@ -25,7 +25,7 @@ export function V2Faq() {
           scrollTrigger: { trigger: scope.current!.querySelector('.v2-qas'), start: 'top 85%' },
         });
       });
-    },
+    }),
     { scope },
   );
 

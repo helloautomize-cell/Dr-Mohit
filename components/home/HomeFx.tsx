@@ -59,6 +59,7 @@ export default function HomeFx() {
     let wroteW = -1;
 
     const frame = () => {
+      raf = 0;
       const y = window.scrollY;
       vel = vel * 0.9 + Math.abs(y - lastY) * 0.1;
       lastY = y;
@@ -69,21 +70,24 @@ export default function HomeFx() {
       });
       // Skip DOM writes/layout reads while idle — a per-frame transform write
       // forces style+layout churn even when nothing changed.
-      if (y === wroteY && window.innerWidth === wroteW) {
-        raf = requestAnimationFrame(frame);
-        return;
+      if (heroImg && (y !== wroteY || window.innerWidth !== wroteW) && y < window.innerHeight * 1.2) {
+        heroImg.style.transform = `translateY(${y * 0.07}px) scale(${1.04 - Math.min(y / window.innerHeight, 1) * 0.04})`;
       }
       wroteY = y;
       wroteW = window.innerWidth;
-      if (heroImg && y < window.innerHeight * 1.2) {
-        heroImg.style.transform = `translateY(${y * 0.07}px) scale(${1.04 - Math.min(y / window.innerHeight, 1) * 0.04})`;
-      }
-      raf = requestAnimationFrame(frame);
+      if (vel > 0.1) raf = requestAnimationFrame(frame);
+      else wa.forEach((a) => { a.playbackRate = 1; });
     };
-    raf = requestAnimationFrame(frame);
+    const onScroll = () => {
+      if (!raf) raf = requestAnimationFrame(frame);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
 
     return () => {
       cancelAnimationFrame(raf);
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
       disposers.forEach((d) => d());
     };
   }, []);
