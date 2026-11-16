@@ -523,14 +523,15 @@
       "legendNow": "Right now",
       "h2a": "Power House Road,",
       "h2b": "Bathinda."
+    },
+    "statement": {
+      "eyebrow": "Who we are",
+      "p": "For four decades, families from Punjab, Haryana and Rajasthan have come to one address for their bones, their eyes and their peace of mind. Today the second generation of the Gupta family runs three departments under one roof.",
+      "sigName": "Founded by Dr. Amrit Gupta",
+      "sigYear": "Since 1980"
     }
   },
   "homeV2": {
-    "stmt": {
-      "eyebrow": "Who we are",
-      "p": "For four decades, families from Punjab, Haryana and Rajasthan have come to one address for their bones, their eyes and their peace of mind. Today the second generation of the Gupta family runs three departments under one roof.",
-      "sig": "Founded by Dr. Amrit Gupta in 1980"
-    },
     "depts": {
       "h2": "Three departments. <acc>Each led by a Gupta.</acc>",
       "lede": "Choose a department to see what is treated and who you will meet.",
