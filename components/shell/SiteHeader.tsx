@@ -52,7 +52,7 @@ export default function SiteHeader({ onMenu }: { onMenu: () => void }) {
 
       <header id="hdr" className={sc ? 'sc' : ''}>
         <div className="wrap hdr-in">
-          <Link href="/" className="logo" aria-label={t('home')}>
+          <Link href="/" prefetch={false} className="logo" aria-label={t('home')}>
             <Logo locale={l} height={sc ? 34 : 42} />
           </Link>
 

@@ -10,6 +10,7 @@ export function Logo({ locale, height = 42 }: { locale: Locale; height?: number 
       alt={alt}
       width={1600}
       height={580}
+      sizes={`${Math.ceil(height * 1600 / 580)}px`}
       style={{ height, width: 'auto', display: 'block' }}
     />
   );

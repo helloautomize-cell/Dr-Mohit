@@ -1,4 +1,7 @@
-@import "tailwindcss";
+@import "tailwindcss" source(none);
+@source "../app";
+@source "../components";
+@source "../lib";
 
 /* Design tokens (design-development-plan section 1). Legacy preview names are
    aliases so the ported preview CSS keeps working unchanged. */
