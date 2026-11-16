@@ -16,17 +16,21 @@ export function V2Fx() {
     const root = document.getElementById('p-home');
     if (!root) return;
     const mm = gsap.matchMedia();
-    mm.add(ANIM_OK, () => {
-      const lenis = new Lenis({ lerp: 0.09 });
+    mm.add({ motion: ANIM_OK, desktop: '(min-width:1024px)' }, (context) => {
+      if (!context.conditions?.motion) return;
+      // Native touch/anchor scrolling must not compete with Lenis resizing.
+      const lenis = context.conditions.desktop ? new Lenis({ lerp: 0.09 }) : undefined;
       const onScroll = () => ScrollTrigger.update();
-      lenis.on('scroll', onScroll);
-      const raf = (t: number) => lenis.raf(t * 1000);
-      gsap.ticker.add(raf);
+      lenis?.on('scroll', onScroll);
+      const raf = (t: number) => lenis?.raf(t * 1000);
+      if (lenis) gsap.ticker.add(raf);
       gsap.ticker.lagSmoothing(0);
 
-      // In-page anchors (#departments/#doctors/#story) scroll through Lenis.
+      // Only desktop intercepts anchors. Native phone jumps cannot be
+      // interrupted midway by a newly initialized ScrollTrigger refresh.
       const anchors = [...root.querySelectorAll<HTMLAnchorElement>('a[href^="#"]')];
       const onClick = (e: Event) => {
+        if (!lenis) return;
         const a = e.currentTarget as HTMLAnchorElement;
         const href = a.getAttribute('href')!;
         if (href.length < 2) return;
@@ -53,8 +57,8 @@ export function V2Fx() {
         stopHeadings.forEach((stop) => stop());
         anchors.forEach((a) => a.removeEventListener('click', onClick));
         gsap.ticker.remove(raf);
-        lenis.off('scroll', onScroll);
-        lenis.destroy();
+        lenis?.off('scroll', onScroll);
+        lenis?.destroy();
       };
     });
   }, { mobileTrigger: '#treatments' });
