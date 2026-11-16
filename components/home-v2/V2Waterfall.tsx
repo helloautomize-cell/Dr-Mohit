@@ -3,7 +3,7 @@
 import { useRef } from 'react';
 import Image from 'next/image';
 import { useTranslations } from 'next-intl';
-import { gsap, ScrollTrigger, useGSAP, ANIM_OK } from './v2gsap';
+import { gsap, ScrollTrigger, useGSAP, ANIM_OK, whenSectionNear } from './v2gsap';
 import { V2Icon, type V2IconName } from './icons';
 import { slot, type SlotId } from '@/lib/image-slots';
 import type { Locale } from '@/i18n/routing';
@@ -49,7 +49,7 @@ export function V2Waterfall({ locale }: { locale: Locale }) {
   const fac = t.raw('fac') as string[];
 
   useGSAP(
-    () => {
+    () => whenSectionNear(scope.current!, () => {
       const mm = gsap.matchMedia();
       mm.add(ANIM_OK, () => {
         const tracks = gsap.utils.toArray<HTMLElement>('.v2-wf-track', scope.current);
@@ -58,7 +58,7 @@ export function V2Waterfall({ locale }: { locale: Locale }) {
           return gsap.fromTo(
             tr,
             { yPercent: down ? -50 : 0 },
-            { yPercent: down ? 0 : -50, duration: 46 + i * 8, ease: 'none', repeat: -1 },
+            { yPercent: down ? 0 : -50, duration: 46 + i * 8, ease: 'none', repeat: -1, paused: true },
           );
         });
         const boost = { v: 1 };
@@ -94,7 +94,7 @@ export function V2Waterfall({ locale }: { locale: Locale }) {
           scrollTrigger: { trigger: '.v2-fac', start: 'top 85%' },
         });
       });
-    },
+    }),
     { scope },
   );
 

@@ -4,7 +4,7 @@ import { useRef } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useTranslations } from 'next-intl';
-import { gsap, ScrollTrigger, useGSAP, ANIM_OK } from './v2gsap';
+import { gsap, ScrollTrigger, useGSAP, ANIM_OK, whenSectionNear } from './v2gsap';
 import { V2Icon } from './icons';
 import { slot } from '@/lib/image-slots';
 import { SITE } from '@/lib/site-config';
@@ -30,7 +30,7 @@ export function V2Bento({ locale }: { locale: Locale }) {
   const plan = slot('robotic.plan');
 
   useGSAP(
-    () => {
+    () => whenSectionNear(scope.current!, () => {
       const mm = gsap.matchMedia();
       mm.add(`(min-width:900px) and ${ANIM_OK}`, () => {
         gsap.utils.toArray<HTMLElement>('.v2-bx', scope.current).forEach((b, i) => {
@@ -84,7 +84,7 @@ export function V2Bento({ locale }: { locale: Locale }) {
           },
         });
       });
-    },
+    }),
     { scope },
   );
 

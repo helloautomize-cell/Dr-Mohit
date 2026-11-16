@@ -1,15 +1,17 @@
 'use client';
 
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import { usePathname } from 'next/navigation';
 import Lenis from 'lenis';
-import { gsap, ScrollTrigger, useGSAP, ANIM_OK } from './v2gsap';
+import { gsap, ScrollTrigger, useDeferredGSAP as useGSAP, ANIM_OK, whenSectionNear } from './v2gsap';
 
 // Page-level effects for the merged home page: one Lenis smooth-scroll
 // instance connected to ScrollTrigger, v2 button fill origin, in-page anchor
-// scrolling, the shared v2 heading rise, and the post-load refresh. Scoped to
+// scrolling and the shared v2 heading rise. Scoped to
 // #p-home since the v2 sections now sit interleaved with the kept originals.
 export function V2Fx() {
+  const pathname = usePathname();
+  const previousPath = useRef(pathname);
   useGSAP(() => {
     const root = document.getElementById('p-home');
     if (!root) return;
@@ -37,29 +39,25 @@ export function V2Fx() {
       anchors.forEach((a) => a.addEventListener('click', onClick));
 
       // Shared heading rise (rb-intro + cta h2 have their own tweens).
-      root.querySelectorAll<HTMLElement>('.v2-h2').forEach((h) => {
-        if (h.closest('.v2-rb-intro')) return;
-        gsap.from(h, {
+      const stopHeadings = [...root.querySelectorAll<HTMLElement>('.v2-h2')].filter((h) => !h.closest('.v2-rb-intro')).map((h) =>
+        whenSectionNear(h, () => { gsap.from(h, {
           y: 60,
           opacity: 0,
           duration: 1.1,
           ease: 'expo.out',
           scrollTrigger: { trigger: h, start: 'top 88%' },
-        });
-      });
-
-      const onLoad = () => ScrollTrigger.refresh();
-      window.addEventListener('load', onLoad);
+        }); }),
+      );
 
       return () => {
-        window.removeEventListener('load', onLoad);
+        stopHeadings.forEach((stop) => stop());
         anchors.forEach((a) => a.removeEventListener('click', onClick));
         gsap.ticker.remove(raf);
         lenis.off('scroll', onScroll);
         lenis.destroy();
       };
     });
-  });
+  }, { mobileTrigger: '#treatments' });
 
   // Button fill origin — pure hover micro-interaction, motion-safe by nature.
   useEffect(() => {
@@ -77,11 +75,12 @@ export function V2Fx() {
     return () => btns.forEach((b) => b.removeEventListener('pointerenter', set));
   }, []);
 
-  // Locale switches remount the page and shift section heights: recalc pins.
-  const pathname = usePathname();
+  // Initial pins already trigger GSAP's batched refresh; only a retained
+  // component on client-side navigation needs an explicit recalculation.
   useEffect(() => {
-    const id = requestAnimationFrame(() => ScrollTrigger.refresh());
-    return () => cancelAnimationFrame(id);
+    if (previousPath.current === pathname) return;
+    previousPath.current = pathname;
+    ScrollTrigger?.refresh(true);
   }, [pathname]);
 
   return null;

@@ -4,7 +4,7 @@ import { useRef } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useTranslations } from 'next-intl';
-import { gsap, useGSAP, ANIM_OK } from './v2gsap';
+import { gsap, useDeferredGSAP as useGSAP, ANIM_OK, whenSectionNear } from './v2gsap';
 import { V2Icon } from './icons';
 import { slot } from '@/lib/image-slots';
 import type { Locale } from '@/i18n/routing';
@@ -36,6 +36,7 @@ export function V2Robotic({ locale }: { locale: Locale }) {
             onUpdate: (s) => gsap.set(progRef.current, { scaleX: s.progress }),
           },
         });
+        return whenSectionNear(scope.current!, () => {
         const stOf = (p: Element) => p.closest('.v2-rb-p') as Element;
         gsap.utils.toArray<SVGGeometryElement>('.v2-ill .draw', scope.current).forEach((p) => {
           const L = p.getTotalLength ? p.getTotalLength() : 400;
@@ -77,8 +78,10 @@ export function V2Robotic({ locale }: { locale: Locale }) {
             scrollTrigger: { trigger: stOf(g2), containerAnimation: tw, start: 'left 70%', end: 'left 25%', scrub: true },
           },
         );
+        });
       });
       mm.add(`(max-width:1023px) and ${ANIM_OK}`, () => {
+        return whenSectionNear(scope.current!, () => {
         gsap.utils.toArray<SVGGeometryElement>('.v2-ill .draw', scope.current).forEach((p) => {
           const L = p.getTotalLength ? p.getTotalLength() : 400;
           gsap.fromTo(
@@ -101,6 +104,7 @@ export function V2Robotic({ locale }: { locale: Locale }) {
             scrollTrigger: { trigger: p, start: 'top 90%' },
           }),
         );
+        });
       });
     },
     { scope },

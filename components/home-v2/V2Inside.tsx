@@ -3,7 +3,7 @@
 import { useRef } from 'react';
 import Image from 'next/image';
 import { useTranslations } from 'next-intl';
-import { gsap, useGSAP, ANIM_OK } from './v2gsap';
+import { gsap, useDeferredGSAP as useGSAP, ANIM_OK, whenSectionNear } from './v2gsap';
 import { V2Icon } from './icons';
 
 // Inside the hospital — theatre photo starts full-screen on desktop and
@@ -28,9 +28,11 @@ export function V2Inside() {
       const mm = gsap.matchMedia();
       mm.add(`(min-width:1024px) and ${ANIM_OK}`, () => {
         const c = centreRef.current!;
+        let geometry: { s: number; dx: number; dy: number } | undefined;
         // Scale/offsets that make the centre tile cover the viewport; computed
         // on refresh so resizes and pin spacing stay correct.
         const geo = () => {
+          if (geometry) return geometry;
           const prev = c.style.transform;
           c.style.transform = 'none';
           const r = c.getBoundingClientRect();
@@ -41,10 +43,14 @@ export function V2Inside() {
           const s = Math.max(vw / r.width, vh / r.height);
           const cx = r.left + r.width / 2;
           const cy = r.top - stage.top + r.height / 2;
-          return { s, dx: vw / 2 - cx, dy: vh / 2 - cy };
+          geometry = { s, dx: vw / 2 - cx, dy: vh / 2 - cy };
+          return geometry;
         };
         const tl = gsap.timeline({
-          scrollTrigger: { trigger: scope.current, start: 'top top', end: '+=130%', pin: stageRef.current, scrub: 1, invalidateOnRefresh: true },
+          scrollTrigger: {
+            trigger: scope.current, start: 'top top', end: '+=130%', pin: stageRef.current, scrub: 1, invalidateOnRefresh: true,
+            onRefreshInit: () => { geometry = undefined; },
+          },
         });
         tl.fromTo(
           c,
@@ -58,9 +64,11 @@ export function V2Inside() {
           .to({}, { duration: 0.25 });
       });
       mm.add(`(max-width:1023px) and ${ANIM_OK}`, () => {
+        return whenSectionNear(scope.current!, () => {
         gsap.utils.toArray<HTMLElement>('.v2-it', scope.current).forEach((f) =>
           gsap.from(f, { y: 50, scale: 0.94, opacity: 0, duration: 1, ease: 'expo.out', scrollTrigger: { trigger: f, start: 'top 90%' } }),
         );
+        });
       });
     },
     { scope },

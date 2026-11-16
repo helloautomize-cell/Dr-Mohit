@@ -3,7 +3,7 @@
 import { useRef } from 'react';
 import Image from 'next/image';
 import { useTranslations } from 'next-intl';
-import { gsap, ScrollTrigger, useGSAP, ANIM_OK } from './v2gsap';
+import { gsap, ScrollTrigger, useGSAP, ANIM_OK, whenSectionNear } from './v2gsap';
 import { slot } from '@/lib/image-slots';
 import type { Locale } from '@/i18n/routing';
 
@@ -15,7 +15,7 @@ export function V2Story({ locale }: { locale: Locale }) {
   const legacy = slot('about.legacy');
 
   useGSAP(
-    () => {
+    () => whenSectionNear(scope.current!, () => {
       const mm = gsap.matchMedia();
       mm.add(ANIM_OK, () => {
         gsap.to('.v2-tl-fill', {
@@ -48,7 +48,7 @@ export function V2Story({ locale }: { locale: Locale }) {
           },
         );
       });
-    },
+    }),
     { scope },
   );
 
