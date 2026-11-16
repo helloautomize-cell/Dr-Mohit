@@ -95,9 +95,9 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
           <SecHead
             label={c('Find the right doctor')}
             h2={c('Where is the <span class="em">trouble?</span>')}
-            lede={c('Tap a part of the body. We will show you which Gupta Hospital doctor')}
+            lede={c('Tap a point on the body. We will show you which Gupta Hospital doctor')}
           />
-          <DoctorFinder locale={l} />
+          <DoctorFinder />
         </div>
       </section>
       <WaveDivider from="sky" to="navy" />

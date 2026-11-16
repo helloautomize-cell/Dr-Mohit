@@ -4,7 +4,6 @@ import { Fragment, useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useTranslations } from 'next-intl';
-import { gsap, ScrollTrigger, useGSAP, ANIM_OK } from './v2gsap';
 import { V2Icon, type V2IconName } from './icons';
 import { SITE } from '@/lib/site-config';
 
@@ -42,59 +41,73 @@ export function V2Hero() {
     setPaused(v);
   };
 
-  // Auto-advance only when motion is allowed (reduced motion: no cycling).
+  // The above-fold hero uses native browser effects; it does not wait for
+  // the below-fold scroll animation library to download or initialize.
   useEffect(() => {
-    const mm = gsap.matchMedia();
-    mm.add(ANIM_OK, () => {
+    const media = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let stop = () => {};
+    const sync = () => {
+      stop();
+      if (media.matches) return;
+      const section = scope.current!;
+      const year = yrRef.current!;
+      const images = [...section.querySelectorAll<HTMLImageElement>('.v2-hp img')];
+      let countFrame = 0;
+      let driftFrame = 0;
+      let counting = false;
+      const count = () => {
+        if (counting) return;
+        counting = true;
+        const start = performance.now();
+        const tick = (time: number) => {
+          const progress = Math.min(1, (time - start) / 1600);
+          const text = String(Math.round(YEARS * (1 - Math.pow(1 - progress, 3))));
+          if (year.textContent !== text) year.textContent = text;
+          if (progress < 1) countFrame = requestAnimationFrame(tick);
+        };
+        countFrame = requestAnimationFrame(tick);
+      };
+      const observer = new IntersectionObserver((entries) => {
+        if (!entries.some((entry) => entry.isIntersecting)) return;
+        observer.disconnect();
+        count();
+      });
+      observer.observe(factsRef.current!);
+      const onScroll = () => {
+        if (driftFrame) return;
+        driftFrame = requestAnimationFrame(() => {
+          driftFrame = 0;
+          const rect = section.getBoundingClientRect();
+          if (rect.bottom < 0 || rect.top > window.innerHeight) return;
+          const progress = Math.max(0, Math.min(1, -rect.top / rect.height));
+          images.forEach((image) => { image.style.transform = `translateY(${-6 * progress}%)`; });
+        });
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      if (window.scrollY) onScroll();
       const id = setInterval(() => {
         if (!pausedRef.current) {
           setCur((c) => (c + 1) % PANELS.length);
           setCycle((c) => c + 1);
         }
       }, AUTO_MS);
-      return () => clearInterval(id);
-    });
-    return () => mm.revert();
+      stop = () => {
+        clearInterval(id);
+        observer.disconnect();
+        cancelAnimationFrame(countFrame);
+        cancelAnimationFrame(driftFrame);
+        window.removeEventListener('scroll', onScroll);
+        images.forEach((image) => { image.style.transform = ''; });
+        year.textContent = String(YEARS);
+      };
+    };
+    sync();
+    media.addEventListener('change', sync);
+    return () => {
+      media.removeEventListener('change', sync);
+      stop();
+    };
   }, []);
-
-  useGSAP(
-    () => {
-      const mm = gsap.matchMedia();
-      mm.add(ANIM_OK, () => {
-        gsap.from('.v2-hxw .v2-w', { yPercent: 115, rotate: 5, opacity: 0, duration: 1.2, ease: 'expo.out', stagger: 0.06, delay: 0.1 });
-        gsap.from('.v2-hfade', { y: 36, opacity: 0, duration: 1.1, ease: 'expo.out', stagger: 0.08, delay: 0.45 });
-        gsap.fromTo(
-          '.v2-hp',
-          { clipPath: 'inset(100% 0% 0% 0% round 28px)' },
-          { clipPath: 'inset(0% 0% 0% 0% round 28px)', duration: 1.4, ease: 'expo.inOut', stagger: 0.14, delay: 0.2, clearProps: 'clipPath' },
-        );
-        gsap.to('.v2-hp img', {
-          yPercent: -6,
-          ease: 'none',
-          scrollTrigger: { trigger: scope.current, start: 'top top', end: 'bottom top', scrub: true },
-        });
-        const el = yrRef.current!;
-        ScrollTrigger.create({
-          trigger: factsRef.current,
-          start: 'top 95%',
-          once: true,
-          onEnter: () => {
-            const end = +el.textContent!;
-            const o = { v: 0 };
-            gsap.to(o, {
-              v: end,
-              duration: 1.6,
-              ease: 'power3.out',
-              onUpdate: () => {
-                el.textContent = String(Math.round(o.v));
-              },
-            });
-          },
-        });
-      });
-    },
-    { scope },
-  );
 
   const onKey = (i: number) => (e: React.KeyboardEvent) => {
     if (e.key === 'Enter' || e.key === ' ') {
@@ -158,6 +171,7 @@ export function V2Hero() {
                     quality={90}
                     style={{ objectFit: 'cover', objectPosition: p.focal }}
                     priority={i === 0}
+                    fetchPriority={i === 0 ? 'high' : undefined}
                   />
                 </div>
                 <span className="v2-hp-bar" aria-hidden="true">
@@ -190,7 +204,7 @@ export function V2Hero() {
                   .split(' ')
                   .map((w, wi) => (
                     <Fragment key={wi}>
-                      <span className={li === 2 ? 'v2-w v2-acc' : 'v2-w'}>{w}</span>{' '}
+                      <span className={li === 2 ? 'v2-w v2-acc' : 'v2-w'} style={{ animationDelay: `${0.1 + (li * 4 + wi) * 0.06}s` }}>{w}</span>{' '}
                     </Fragment>
                   ))}
               </span>

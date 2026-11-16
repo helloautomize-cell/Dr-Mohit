@@ -12,17 +12,18 @@ import { CONSENT_DEFAULT_SNIPPET } from '@/lib/analytics';
 import { hospitalLd, ldGraph } from '@/lib/seo';
 import '../globals.css';
 
-// Self-hosted via next/font; only Geist (the body face) is preloaded.
+// All three faces appear above the fold, including the Punjabi locale switch.
+// Discover them together rather than relaying out the page after late swaps.
 const geist = Geist({ subsets: ['latin'], variable: '--font-geist' });
 const geistMono = Geist_Mono({
   subsets: ['latin'],
   variable: '--font-geist-mono',
-  preload: false,
+  preload: true,
 });
 const gurmukhi = Noto_Sans_Gurmukhi({
-  subsets: ['gurmukhi', 'latin'],
+  subsets: ['gurmukhi'],
   variable: '--font-pa',
-  preload: false,
+  preload: true,
 });
 
 export function generateStaticParams() {

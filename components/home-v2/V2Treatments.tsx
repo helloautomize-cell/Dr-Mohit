@@ -4,7 +4,7 @@ import { useRef } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useTranslations } from 'next-intl';
-import { gsap, useGSAP, ANIM_OK } from './v2gsap';
+import { gsap, useDeferredGSAP as useGSAP, ANIM_OK, whenSectionNear } from './v2gsap';
 import { V2Icon, type V2IconName } from './icons';
 
 // Horizontal on roomy, motion-enabled screens; otherwise keep every card in normal flow.
@@ -66,7 +66,7 @@ export function V2Treatments() {
             onUpdate: (s) => gsap.set(progRef.current, { scaleX: s.progress }),
           },
         });
-        cardElements.forEach((c, i) => {
+        const stopAnimations = whenSectionNear(section, () => cardElements.forEach((c, i) => {
           if (i > 0)
             gsap.fromTo(
               c,
@@ -83,15 +83,18 @@ export function V2Treatments() {
             { y: 24, opacity: 0 },
             { y: 0, opacity: 1, stagger: 0.05, ease: 'none', scrollTrigger: { trigger: c, containerAnimation: tw, start: 'left 80%', end: 'left 40%', scrub: true } },
           );
-        });
+        }));
         return () => {
+          stopAnimations();
           delete section.dataset.pinned;
         };
       });
       mm.add(`(max-width:1023px) and ${ANIM_OK}`, () => {
+        return whenSectionNear(scope.current!, () => {
         gsap.utils.toArray<HTMLElement>('.v2-tc', scope.current).forEach((c) =>
           gsap.from(c, { y: 70, scale: 0.95, opacity: 0, duration: 1, ease: 'expo.out', scrollTrigger: { trigger: c, start: 'top 88%' } }),
         );
+        });
       });
     },
     { scope },

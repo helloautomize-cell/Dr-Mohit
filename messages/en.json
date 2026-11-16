@@ -234,6 +234,92 @@
       "amit": "Depression, anxiety, sleep, de-addiction, family counselling",
       "profile": "Profile and booking"
     },
+    "bodyMap": {
+      "selected": "Selected",
+      "viewAria": "Body view",
+      "front": "Front",
+      "back": "Back",
+      "figFrontAlt": "Illustration of the human skeleton, front view",
+      "figBackAlt": "Illustration of the human skeleton, back view",
+      "figAria": "Body areas",
+      "regsAria": "Choose a body area",
+      "legend": { "ortho": "Bones and joints", "eye": "Eyes", "mind": "Mind" },
+      "hint": "Tap a point",
+      "youSee": "You would see",
+      "book": "Book with {name}",
+      "aboutDept": "About this department",
+      "note": "Trouble in more than one place? Book one visit and the doctor looks at all of it.",
+      "areas": {
+        "knee": {
+          "name": "Knee",
+          "desc": "Pain on stairs, swelling after sport, or a knee that gives way.",
+          "conditions": ["Knee arthritis", "Ligament (ACL) tears", "Meniscus injury", "Robotic knee replacement"]
+        },
+        "hip": {
+          "name": "Hip",
+          "desc": "Groin or hip pain that makes walking, sitting cross-legged or sleeping hard.",
+          "conditions": ["Hip arthritis", "Fracture after a fall", "Hip replacement"]
+        },
+        "back": {
+          "name": "Back & spine",
+          "desc": "Back or neck pain, and pain that travels down the leg.",
+          "conditions": ["Low back pain", "Sciatica", "Slip disc", "Neck pain"]
+        },
+        "shoulder": {
+          "name": "Shoulder",
+          "desc": "A shoulder that is stiff, painful at night, or slips out.",
+          "conditions": ["Frozen shoulder", "Rotator cuff tear", "Dislocation"]
+        },
+        "hand": {
+          "name": "Elbow, wrist & hand",
+          "desc": "Breaks, numb fingers, or pain when you grip.",
+          "conditions": ["Wrist fracture", "Carpal tunnel", "Tennis elbow"]
+        },
+        "foot": {
+          "name": "Ankle & foot",
+          "desc": "A twisted ankle that will not settle, or heel pain in the morning.",
+          "conditions": ["Ankle sprain", "Ankle fracture", "Heel pain"]
+        },
+        "eye": {
+          "name": "Eyes",
+          "desc": "Blurred or cloudy vision, eye checks with diabetes, and children’s eyes.",
+          "conditions": ["Cataract", "Glaucoma", "Diabetic eye checks", "Children’s eyes"]
+        },
+        "mind": {
+          "name": "Mind",
+          "desc": "Worry, low mood, poor sleep, or help to stop drinking or drugs. Talks are private.",
+          "conditions": ["Stress & anxiety", "Low mood", "Sleep problems", "Addiction"]
+        }
+      },
+      "docs": {
+        "mohit": { "name": "Dr. Mohit Gupta", "short": "Dr. Mohit", "dept": "Orthopaedics & joint replacement" },
+        "parul": { "name": "Dr. Parul Gupta", "short": "Dr. Parul", "dept": "Eye care" },
+        "amit": { "name": "Dr. Amit Gupta", "short": "Dr. Amit", "dept": "Mental health & de-addiction" }
+      },
+      "spots": {
+        "head": "Head",
+        "eyes": "Eyes",
+        "leftShoulder": "Left shoulder",
+        "rightShoulder": "Right shoulder",
+        "leftShoulderBlade": "Left shoulder blade",
+        "rightShoulderBlade": "Right shoulder blade",
+        "neck": "Neck",
+        "spine": "Spine",
+        "upperBack": "Upper back",
+        "lowerBack": "Lower back",
+        "tailbone": "Tailbone",
+        "leftElbow": "Left elbow",
+        "rightElbow": "Right elbow",
+        "leftWrist": "Left wrist",
+        "rightWrist": "Right wrist",
+        "leftHip": "Left hip",
+        "rightHip": "Right hip",
+        "leftKnee": "Left knee",
+        "rightKnee": "Right knee",
+        "leftAnkle": "Left ankle",
+        "rightAnkle": "Right ankle"
+      }
+    },
     "newsAria": "Newspapers that covered Gupta Hospital",
     "fac": {
       "label": "Under one roof",

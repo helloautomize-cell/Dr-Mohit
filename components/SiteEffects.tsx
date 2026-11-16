@@ -68,30 +68,28 @@ export default function SiteEffects() {
           (es) =>
             es.forEach((e) => {
               if (e.isIntersecting) {
+                const wasHidden = e.target.classList.contains('pre');
                 e.target.classList.remove('pre');
                 io!.unobserve(e.target);
+                if (!wasHidden) return;
                 const c = e.target.querySelector('[data-count]');
                 if (c) count(c as HTMLElement);
                 if ((e.target as HTMLElement).dataset.count) count(e.target as HTMLElement);
+              } else if (e.boundingClientRect.top > window.innerHeight * 0.92) {
+                e.target.classList.add('pre');
               }
             }),
           { rootMargin: '0px 0px -8% 0px' },
         );
-      // Read every rect first, then mutate — interleaving reads and writes
-      // would force a sync layout per element on mount.
-      const below: Element[] = [];
-      scope.querySelectorAll('.rv,.im,[data-count]').forEach((el) => {
-        if (el.getBoundingClientRect().top > window.innerHeight * 0.92) below.push(el);
-      });
-      below.forEach((el) => {
-        el.classList.add('pre');
-        io!.observe(el);
-      });
+      // The observer supplies batched geometry without forcing a page-wide
+      // layout from React's startup effects.
+      scope.querySelectorAll('.rv,.im,[data-count]').forEach((el) => io!.observe(el));
     };
 
     const heads = (scope: ParentNode) => {
       if (RM) return;
       const hs = scope.querySelectorAll('h1,h2');
+      const deferred = new WeakSet<Element>();
       if (!hio)
         hio = new IntersectionObserver(
           (es) =>
@@ -99,27 +97,21 @@ export default function SiteEffects() {
               if (e.isIntersecting) {
                 // Split just-in-time so the mount pass never pays for it; the
                 // forced reflow lets the 108% -> 0 mask transition still run.
-                split(e.target);
-                void (e.target as HTMLElement).offsetHeight;
-                e.target.classList.add('sh');
+                if (deferred.has(e.target)) {
+                  split(e.target);
+                  void (e.target as HTMLElement).offsetHeight;
+                  e.target.classList.add('sh');
+                }
                 hio!.unobserve(e.target);
+              } else {
+                deferred.add(e.target);
               }
             }),
           { rootMargin: '0px 0px -6% 0px' },
         );
-      // Same batching: read all tops, then touch classes.
       // home-v2 headings are animated by GSAP — splitting them here would
       // double-animate.
-      const list = [...hs]
-        .filter((h) => !h.closest('.v2'))
-        .map((h) => ({ h, top: h.getBoundingClientRect().top }));
-      list.forEach(({ h, top }) => {
-        h.classList.remove('sh');
-        // Already in view on load: leave the text painted as-is. The h1's
-        // load-in is a CSS fade (globals.css pgIn) — no post-hydration repaint.
-        if (top < window.innerHeight * 0.95) return;
-        hio!.observe(h);
-      });
+      [...hs].filter((h) => !h.closest('.v2')).forEach((h) => hio!.observe(h));
     };
 
     const prog = document.getElementById('prog');
@@ -194,8 +186,10 @@ export default function SiteEffects() {
 
     prepReveal(document);
     heads(document);
-    onScroll();
-    jcheck();
+    if (RM || window.scrollY > 0) {
+      onScroll();
+      jcheck();
+    }
     window.addEventListener('scroll', onScrollEvent, { passive: true });
     window.addEventListener('resize', onScrollEvent);
     return () => {
