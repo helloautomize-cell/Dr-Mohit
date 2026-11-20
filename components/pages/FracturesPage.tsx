@@ -10,6 +10,7 @@ import { ImageSlot } from '../ImageSlot';
 import { Callout, StepsTrail } from '../sections/bands';
 import type { IconName } from '../icons';
 import { SecHead, UrgentBox, FitBoxes, CgGrid, FaqSec, OrthoSubTail } from './ortho-shared';
+import { PatientAnswersBand } from '../answers/PatientAnswers';
 
 const PAGE = ORTHO_SUBPAGES.fractures;
 
@@ -136,6 +137,7 @@ export function FracturesPage({ locale }: { locale: Locale }) {
       <FaqSec page={PAGE} locale={locale} items={FAQS.map(([q, a]) => ({ q: c(q), a: c(a) }))} />
       <WaveDivider from="mint" to="white" />
 
+      <PatientAnswersBand route="/orthopaedics/fractures-and-trauma/" />
       <OrthoSubTail page={PAGE} locale={locale} exclude="fractures" />
       <WaveDivider from="white" to="sky" />
       <Callout page="orthopaedics" locale={locale} />

@@ -13,6 +13,7 @@ import { Swipe } from '../Swipe';
 import { Callout, StepsTrail } from '../sections/bands';
 import { Icon, type IconName } from '../icons';
 import { SecHead, FitBoxes, TickList, FaqSec, OrthoSubTail } from './ortho-shared';
+import { PatientAnswersBand } from '../answers/PatientAnswers';
 
 const PAGE = ORTHO_SUBPAGES.kneeHip;
 
@@ -169,6 +170,7 @@ export function KneeHipPage({ locale }: { locale: Locale }) {
       />
       <WaveDivider from="mint" to="white" />
 
+      <PatientAnswersBand route="/orthopaedics/knee-and-hip-replacement/" />
       <OrthoSubTail page={PAGE} locale={locale} exclude="kneeHip" />
       <WaveDivider from="white" to="sky" />
       <Callout page="orthopaedics" locale={locale} />

@@ -63,10 +63,19 @@ const ORTHO_MENU = [
   'Back pain clinic',
 ];
 const LITERALS = ['Book appointment', 'Robotic knee', 'Plan your visit'];
+// Chrome labels that have no entry in the content JSONs.
+const EXTRA = {
+  'Patient answers': { en: 'Patient answers', pa: 'ਮਰੀਜ਼ਾਂ ਦੇ ਸਵਾਲ-ਜਵਾਬ' },
+};
 
 const keys = [...new Set([...NAV_MAIN, ...ORTHO_MENU, ...LITERALS])];
 const out = { en: {}, pa: {} };
 const misses = [];
+
+for (const [key, v] of Object.entries(EXTRA)) {
+  out.en[key] = v.en;
+  out.pa[key] = v.pa;
+}
 
 for (const key of keys) {
   const hit = fromGlobal(key) ?? fromOrtho(key);
@@ -84,4 +93,4 @@ if (misses.length) {
 }
 
 writeFileSync('lib/nav-labels.json', JSON.stringify(out, null, 2) + '\n');
-console.log(`gen-nav-labels: wrote ${keys.length} labels (en+pa)`);
+console.log(`gen-nav-labels: wrote ${keys.length + Object.keys(EXTRA).length} labels (en+pa)`);
