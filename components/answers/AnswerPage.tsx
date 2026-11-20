@@ -122,7 +122,7 @@ export function AnswerPage({ a }: { a: Answer }) {
 
   return (
     <article className="ans" lang="en">
-      <header className="ph ph-c ans-hero">
+      <section className="ph ph-c ans-hero">
         <div className="wrap">
           <span className="label">
             <Link href="/answers/" prefetch={false}>
@@ -154,7 +154,7 @@ export function AnswerPage({ a }: { a: Answer }) {
             </a>
           </div>
         </div>
-      </header>
+      </section>
 
       <div className="wrap ans-grid">
         <aside className="ans-rail">

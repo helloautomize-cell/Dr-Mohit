@@ -11,7 +11,7 @@ export function AnswersHub() {
   const book = bookingHref({ dept: 'Orthopaedics', doctor: 'mohit' });
   return (
     <div className="ans" lang="en">
-      <header className="ph ph-c ans-hero">
+      <section className="ph ph-c ans-hero">
         <div className="wrap">
           <span className="label">Patient answers</span>
           <h1>Questions patients ask about bones, joints and back pain</h1>
@@ -38,7 +38,7 @@ export function AnswersHub() {
             ))}
           </nav>
         </div>
-      </header>
+      </section>
 
       <div className="wrap ans-hub">
         {CLUSTERS.map((c) => {
