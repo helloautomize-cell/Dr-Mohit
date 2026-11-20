@@ -1,4 +1,4 @@
-// Legal document renderer (phase-06): left sticky TOC, sectioned body,
+// Legal document renderer: left sticky TOC, sectioned body,
 // last-updated line, print-friendly. Content comes from lib/legal-docs.ts
 // (wording + Punjabi translation reviewed by the hospital's legal contact).
 import type { Locale } from '@/i18n/routing';

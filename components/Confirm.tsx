@@ -1,5 +1,4 @@
 // Yellow [CONFIRM] chip: visible in development, hidden in production builds
-// (phase-03 item 2).
 import { CONFIRMS } from '@/lib/confirms';
 
 /** Gate: true in dev or when NEXT_PUBLIC_SHOW_CONFIRM=1 is set explicitly. */
@@ -43,7 +42,7 @@ export function ConfirmNote({ id }: { id: string }) {
   return <span className="confirm-chip">[CONFIRM: {item?.note ?? id}]</span>;
 }
 
-/** Medical reviewer box (phase-03 item 5). */
+/** Medical reviewer box. */
 export function ReviewerBox({ doctor }: { doctor: string }) {
   return (
     <p className="reviewer">

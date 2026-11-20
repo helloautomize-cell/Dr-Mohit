@@ -1,6 +1,6 @@
 'use client';
 
-// Full-screen mobile menu sheet (phase-02 item 3): white sheet, accordion
+// Full-screen mobile menu sheet: white sheet, accordion
 // groups collapsed, 48px rows, fixed footer with Book + Call + hours line,
 // language switch. Esc / close button to dismiss.
 import { useEffect } from 'react';

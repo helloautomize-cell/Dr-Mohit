@@ -1,4 +1,4 @@
-// Legal document content model (phase-06). resources/content/legal/*.md was
+// Legal document content model. resources/content/legal/*.md was
 // referenced by the plan but does not exist, so the documents live here in a
 // typed structure. English wording and Punjabi translation have both been
 // reviewed and approved by the hospital's legal contact.

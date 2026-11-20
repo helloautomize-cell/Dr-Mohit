@@ -2,7 +2,7 @@
 
 // Left half of the body-map panel: the night card with the crossfading
 // skeleton figure, SVG hotspot overlay, 44px tap targets, scan light,
-// hint and the Front/Back toggle. Ported from resources/reference.
+// hint and the Front/Back toggle.
 import { useEffect, useRef, useState } from 'react';
 import type { CSSProperties } from 'react';
 import Image from 'next/image';

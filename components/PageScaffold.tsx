@@ -1,5 +1,5 @@
 // PageScaffold: hero (page h1 + lede + eyebrow + image slot) + ordered
-// content stream + optional medical reviewer box (phase-03 items 4-5).
+// content stream + optional medical reviewer box.
 import { useTranslations } from 'next-intl';
 import type { Locale } from '@/i18n/routing';
 import { copy, section } from '@/lib/copy';

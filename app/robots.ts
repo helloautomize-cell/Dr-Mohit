@@ -1,24 +1,40 @@
 import type { MetadataRoute } from 'next';
 
-// Indexing is gated on SITE_INDEXABLE (Phase 10 flips it on the production deploy).
-// When live, AI crawlers are explicitly allowed so the site is retrievable by
-// answer engines (ChatGPT, Perplexity, Claude, Gemini, Apple Intelligence) —
-// the content is patient-facing public health information meant to be cited.
+// Indexing is gated on SITE_INDEXABLE. When live, search engines, AI
+// assistants and link-preview crawlers are all explicitly welcome.
 const AI_BOTS = [
-  'GPTBot',
-  'OAI-SearchBot',
-  'ChatGPT-User',
-  'ClaudeBot',
-  'Claude-User',
-  'Claude-SearchBot',
-  'PerplexityBot',
-  'Perplexity-User',
-  'Google-Extended',
-  'Applebot-Extended',
-  'Amazonbot',
-  'Meta-ExternalAgent',
-  'cohere-ai',
-  'AI2Bot',
+  "Googlebot",
+  "Googlebot-Image",
+  "Googlebot-Video",
+  "Google-Extended",
+  "Bingbot",
+  "Applebot",
+  "Applebot-Extended",
+  "DuckDuckBot",
+  "DuckAssistBot",
+  "YandexBot",
+  "GPTBot",
+  "OAI-SearchBot",
+  "ChatGPT-User",
+  "ClaudeBot",
+  "Claude-SearchBot",
+  "Claude-User",
+  "anthropic-ai",
+  "PerplexityBot",
+  "Perplexity-User",
+  "Meta-ExternalAgent",
+  "Meta-ExternalFetcher",
+  "Amazonbot",
+  "MistralAI-User",
+  "cohere-ai",
+  "YouBot",
+  "CCBot",
+  "DiffBot",
+  "Bytespider",
+  "facebookexternalhit",
+  "WhatsApp",
+  "LinkedInBot",
+  "Twitterbot",
 ];
 
 export default function robots(): MetadataRoute.Robots {
@@ -29,8 +45,8 @@ export default function robots(): MetadataRoute.Robots {
   }
   return {
     rules: [
-      { userAgent: '*', allow: '/', disallow: ['/styleguide', '/api/'] },
-      { userAgent: AI_BOTS, allow: '/', disallow: ['/styleguide', '/api/'] },
+      { userAgent: '*', allow: '/', disallow: ['/api/'] },
+      { userAgent: AI_BOTS, allow: '/', disallow: ['/api/'] },
     ],
     sitemap: `${base}/sitemap.xml`,
   };

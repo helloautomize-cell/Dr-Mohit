@@ -2,7 +2,7 @@
 // source of truth) and emits grouped sections — h2 opens a new section,
 // h3+following text becomes cards, li runs become check lists, span/text
 // clusters become chips, dt/dd become definition rows. All copy lands in
-// initial HTML (phase-03 item 4).
+// initial HTML.
 import Link from 'next/link';
 import type { Locale } from '@/i18n/routing';
 import { section, type CopyEntry } from '@/lib/copy';

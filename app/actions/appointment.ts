@@ -1,6 +1,6 @@
 'use server';
 
-// Appointment request pipeline (phase-07 item 2): validate → anti-spam →
+// Appointment request pipeline: validate → anti-spam →
 // email the clinic via Resend → redirect to /thank-you/?type=appointment.
 // No database; the email carries a field table, tel:/wa.me reply links, the
 // source page, the exact consent text and IST timestamps.

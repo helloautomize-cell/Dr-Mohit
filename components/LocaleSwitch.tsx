@@ -1,6 +1,6 @@
 'use client';
 
-// Language switch that keeps the current path (/styleguide <-> /pa/styleguide).
+// Language switch that keeps the current path (/about <-> /pa/about).
 import { Link, usePathname } from '@/i18n/navigation';
 import { useLocale } from 'next-intl';
 

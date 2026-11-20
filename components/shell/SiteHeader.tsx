@@ -1,6 +1,6 @@
 'use client';
 
-// Global shell header (phase-02 items 1-2): desktop utility bar + sticky
+// Global shell header: desktop utility bar + sticky
 // header 88→68px on scroll (mobile 60px), Radix NavigationMenu Orthopaedics
 // dropdown with explicit grid + Dr. Mohit card, EN/ਪੰਜਾਬੀ, BookButton.
 import { useEffect, useState } from 'react';

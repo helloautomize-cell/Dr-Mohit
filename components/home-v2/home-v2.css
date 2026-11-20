@@ -1,4 +1,4 @@
-/* ===== home-v2 review sections — port of resources/reference/new-home.css =====
+/* ===== home-v2 review sections — home page sections =====
    Everything is scoped under .v2 and class-prefixed v2- so it cannot collide
    with the existing stylesheet (.clip, .mq, .fac, .dcard, .bento, .docs all
    exist). Token map from the reference :root:

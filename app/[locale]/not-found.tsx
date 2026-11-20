@@ -1,6 +1,6 @@
 'use client';
 
-// Branded 404 linking to the three departments (phase-02 item 7).
+// Branded 404 linking to the three departments.
 import Link from 'next/link';
 import { useLocale, useTranslations } from 'next-intl';
 import type { Locale } from '@/i18n/routing';

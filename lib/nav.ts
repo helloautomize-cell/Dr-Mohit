@@ -21,7 +21,7 @@ export const NAV_MAIN: NavItem[] = [
   { key: 'Media', href: '/media/' },
 ];
 
-// Orthopaedics dropdown entries (compact grid, spec phase-02 item 2).
+// Orthopaedics dropdown entries (compact grid).
 export const ORTHO_MENU: NavItem[] = [
   { key: 'Orthopaedics overview', href: '/orthopaedics/' },
   { key: 'Robotic knee replacement', href: '/orthopaedics/robotic-knee-replacement/' },

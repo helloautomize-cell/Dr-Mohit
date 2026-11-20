@@ -1,5 +1,5 @@
 // Body-map finder data, ported from the approved body-map reference
-// (resources/reference/body-map.js). Text strings live in messages/*.json
+// . Text strings live in messages/*.json
 // under home.bodyMap; this file carries structure, routes and hotspot
 // coordinates in the 1600 x 2400 image space.
 export type DocKey = 'mohit' | 'parul' | 'amit';

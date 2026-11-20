@@ -9,7 +9,7 @@ import { SITE } from '@/lib/site-config';
 
 // Home hero — three doctor panels (tablist) that auto-advance every 6s, pause
 // on hover, and open on hover (mouse), click/tap or arrow keys. Ported from
-// resources/reference/hero-sections.html + .js.
+// the hero design.
 const PANELS: { key: 'mohit' | 'parul' | 'amit'; icon: V2IconName; img: string; focal: string; href: string }[] = [
   { key: 'mohit', icon: 'i-bone', img: '/images/hero/doctor-mohit-portrait.jpg', focal: '50% 30%', href: '/orthopaedics/' },
   { key: 'parul', icon: 'i-eye', img: '/images/hero/doctor-parul-portrait.jpg', focal: '50% 30%', href: '/eye-care/' },

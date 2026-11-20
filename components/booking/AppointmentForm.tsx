@@ -1,6 +1,6 @@
 'use client';
 
-// Appointment request form (master 9.1 / phase-07 item 1). Progressive-
+// Appointment request form. Progressive-
 // enhancement form: native inputs (dept radios, optgrouped reasons) post to
 // the server action without JS; the hydrated layer filters reasons by
 // department, manages inline errors with focus, reveals the guardian block,

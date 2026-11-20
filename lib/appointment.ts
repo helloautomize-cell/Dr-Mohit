@@ -1,4 +1,4 @@
-// Appointment form (master 9.1): field model, normalisation and validation
+// Appointment form: field model, normalisation and validation
 // shared verbatim by the client component and the server action so both
 // enforce identical rules. Pure module — no React, no env access.
 

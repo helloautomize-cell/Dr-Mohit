@@ -43,7 +43,7 @@ const nextConfig: NextConfig = {
     };
   },
   // Old-site 301s live in middleware.ts (true 301 status; redirects() here
-  // would emit 308). Map: resources/reference/old-site/_page-sitemap.xml.
+  // would emit 308).
   async headers() {
     // Baseline hardening on every deploy, previews included.
     const headers = [

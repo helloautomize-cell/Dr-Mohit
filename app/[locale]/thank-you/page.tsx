@@ -1,4 +1,4 @@
-// Thank-you landing after a successful appointment request (phase-07 item 3):
+// Thank-you landing after a successful appointment request:
 // noindex, shows the IST confirmation time and the emergency line.
 import type { Metadata } from 'next';
 import Link from 'next/link';
