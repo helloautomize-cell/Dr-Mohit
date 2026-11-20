@@ -19,6 +19,7 @@ import {
   FaqSec,
   OrthoSubTail,
 } from './ortho-shared';
+import { PatientAnswersBand } from '../answers/PatientAnswers';
 
 const PAGE = ORTHO_SUBPAGES.sports;
 
@@ -159,6 +160,7 @@ export function SportsInjuriesPage({ locale }: { locale: Locale }) {
       <FaqSec page={PAGE} locale={locale} items={FAQS.map(([q, a]) => ({ q: c(q), a: c(a) }))} />
       <WaveDivider from="mint" to="white" />
 
+      <PatientAnswersBand route="/orthopaedics/arthroscopy-and-sports-injuries/" />
       <OrthoSubTail page={PAGE} locale={locale} exclude="sports" />
       <WaveDivider from="white" to="sky" />
       <Callout page="orthopaedics" locale={locale} />

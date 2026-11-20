@@ -17,6 +17,7 @@ import { CmpSlider } from '../tools/CmpSlider';
 import { SymptomCheck } from '../tools/SymptomCheck';
 import { JTabs, JPhysio } from '../tools/JTabs';
 import { ReviewerBox } from '../Confirm';
+import { PatientAnswersBand } from '../answers/PatientAnswers';
 
 const BODY_AREAS: { q: string; a: string }[] = [
   { q: 'Knee', a: 'Knee arthritis, ligament (ACL) tears, meniscus injuries, knee pain in older adults, knee replacement and revision.' },
@@ -272,6 +273,7 @@ export function OrthopaedicsPage({ locale }: { locale: Locale }) {
       </section>
       <WaveDivider from="mint" to="white" />
 
+      <PatientAnswersBand route="/orthopaedics/" />
       <Callout locale={locale} />
       <div className="wrap" style={{ maxWidth: 1320, margin: '0 auto', padding: '0 18px 64px' }}>
         <ReviewerBox doctor="Dr. Mohit Gupta" />

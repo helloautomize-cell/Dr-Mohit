@@ -7,6 +7,7 @@ import { DoctorProfile, type DoctorFacts } from '@/components/DoctorProfile';
 import { alternates, breadcrumbLd, ldGraph, physicianLd, profilePageLd, SITE_BASE } from '@/lib/seo';
 import { crumbTrail } from '@/lib/crumbs';
 import { JsonLd } from '@/components/JsonLd';
+import { ReviewedAnswers } from '@/components/answers/PatientAnswers';
 import { slot } from '@/lib/image-slots';
 import { SITE } from '@/lib/site-config';
 
@@ -82,6 +83,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
   return (
     <>
       <DoctorProfile d={D} locale={locale as Locale} />
+      <ReviewedAnswers />
       <JsonLd
         data={ldGraph(
           breadcrumbLd(crumbTrail(ROUTE, locale as Locale), locale as Locale),

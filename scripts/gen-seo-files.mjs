@@ -9,6 +9,26 @@ import { fileURLToPath } from 'node:url';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const site = JSON.parse(readFileSync(join(ROOT, 'resources/content/site-content.en-pa.json'), 'utf8'));
 const ortho = JSON.parse(readFileSync(join(ROOT, 'resources/content/ortho-subpages.en-pa.json'), 'utf8'));
+// Patient answers (/answers/): doctor-approved question pages, English only.
+const answers = JSON.parse(readFileSync(join(ROOT, 'resources/content/answers.en.json'), 'utf8'));
+const mdPlain = (s) => s.replace(/\*\*(.+?)\*\*/g, '$1').replace(/\[(.+?)\]\((.+?)\)/g, '$1');
+const ANSWER_GROUPS = [...new Set(answers.map((a) => a.cluster))];
+function answerText(a) {
+  const out = [`# ${a.h1}`, '', `Short answer: ${mdPlain(a.quick)}`, '', 'Key points:', ...a.keyPoints.map((k) => `- ${mdPlain(k)}`)];
+  for (const s of a.body) {
+    out.push('', `## ${s.h}`);
+    for (const b of s.blocks) {
+      if (b.t === 'p') out.push(mdPlain(b.x));
+      else if (b.t === 'ul') out.push(...b.items.map((i) => `- ${mdPlain(i)}`));
+      else if (b.t === 'ol') out.push(...b.items.map((i, n) => `${n + 1}. ${mdPlain(i)}`));
+      else out.push(...[b.head, ...b.rows].map((r) => r.map(mdPlain).join(' | ')));
+    }
+  }
+  out.push('', '## Frequently asked questions');
+  for (const f of a.faqs) out.push('', `Q: ${f.q}`, `A: ${mdPlain(f.a)}`);
+  out.push('', `Medically reviewed by Dr. Mohit Gupta, last reviewed ${a.reviewed}.`, `Sources: ${a.refs.join(' / ')}`);
+  return out.join('\n');
+}
 
 const BASE = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://guptahospitalbathinda.com').replace(/\/$/, '');
 
@@ -232,6 +252,15 @@ const llmsLines = [
   `- Will I need psychiatric medicines for life, is de-addiction treatment confidential: ${BASE}/mental-health/`,
   `- Coming from outside Bathinda, what to bring, OPD timings: ${BASE}/plan-your-visit/`,
   '',
+  '## Patient answers: each question and the page that answers it',
+  '',
+  `All answers, grouped by topic: ${BASE}/answers/ (prepared by the Gupta Hospital team, medically reviewed by Dr. Mohit Gupta)`,
+  ...ANSWER_GROUPS.flatMap((g) => [
+    '',
+    `### ${g}`,
+    ...answers.filter((a) => a.cluster === g).map((a) => `- ${a.h1}: ${BASE}/answers/${a.slug}/`),
+  ]),
+  '',
   '## Words patients use (English, Punjabi, Hindi)',
   '',
   '- Knee pain: goda dard (Punjabi), ghutne ka dard (Hindi)',
@@ -311,6 +340,13 @@ for (const lang of ['en', 'pa']) {
     full.push(`\n${'#'.repeat(72)}\n# ${p.title}\n# ${url}\n${'#'.repeat(72)}\n`);
     full.push(p.doctor ? doctorToMd(doctorFacts(p.doctor), lang) : stringsToMd(pageEntries(p), lang));
     full.push('');
+  }
+  if (lang === 'en') {
+    for (const a of answers) {
+      full.push(`\n${'#'.repeat(72)}\n# Patient answer: ${a.h1}\n# ${BASE}/answers/${a.slug}/\n${'#'.repeat(72)}\n`);
+      full.push(answerText(a));
+      full.push('');
+    }
   }
 }
 writeFileSync(join(ROOT, 'public/llms-full.txt'), full.join('\n'));

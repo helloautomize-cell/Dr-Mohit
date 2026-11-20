@@ -10,7 +10,7 @@ import { Link, usePathname } from '@/i18n/navigation';
 import { useLocale, useTranslations } from 'next-intl';
 import type { Locale } from '@/i18n/routing';
 import { SITE } from '@/lib/site-config';
-import { NAV_MAIN, ORTHO_MENU, navLabel } from '@/lib/nav';
+import { NAV_MAIN, ORTHO_MENU, ANSWERS_ITEM, navLabel } from '@/lib/nav';
 import LocaleSwitch from '@/components/LocaleSwitch';
 import { BookButton } from '@/components/Buttons';
 
@@ -81,6 +81,14 @@ export default function SiteHeader({ onMenu }: { onMenu: () => void }) {
                             </Link>
                           </Nav.Link>
                         ))}
+                        <Nav.Link asChild>
+                          <Link href={ANSWERS_ITEM.href} className="ddlink ddwide">
+                            <span className="ddic" aria-hidden="true">
+                              <OrthoMenuIcon k={ANSWERS_ITEM.key} />
+                            </span>
+                            {navLabel(ANSWERS_ITEM.key, l)}
+                          </Link>
+                        </Nav.Link>
                         <Nav.Link asChild>
                           <Link href="/doctors/" className="dddoc">
                             <Image
