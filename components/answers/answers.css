@@ -27,6 +27,8 @@
 .ans-body p{margin:0 0 14px}
 .ans-body ul,.ans-body ol{margin:0 0 16px;padding-left:22px}
 .ans-body li{margin-bottom:6px}
+.ans-body>section ul:not([class]){list-style:disc}
+.ans-body>section ol:not([class]){list-style:decimal}
 .ans-body li::marker{color:var(--brand)}
 .ans-body b{font-weight:500;color:var(--ink)}
 .ans-body h2{font-size:clamp(1.3rem,2.2vw,1.65rem);font-weight:400;letter-spacing:-.02em;line-height:1.25;margin:0 0 16px}
