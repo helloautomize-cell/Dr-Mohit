@@ -77,6 +77,9 @@ export function pageMeta(
   };
 }
 
+/** Date shown in the visible "Last reviewed November 2026" lines. */
+export const LAST_REVIEWED = '2026-11-20';
+
 const address = {
   '@type': 'PostalAddress' as const,
   streetAddress: 'Power House Road',
@@ -85,6 +88,12 @@ const address = {
   postalCode: '151001',
   addressCountry: 'IN',
 };
+
+const DOCTOR_IDS = ['dr-mohit-gupta', 'dr-parul-gupta', 'dr-amit-gupta'] as const;
+
+/** Stable @id for a doctor by display name ("Dr. Mohit Gupta" -> #dr-mohit-gupta). */
+export const doctorId = (name: string) =>
+  `${SITE_BASE}/#${name.toLowerCase().replace(/\./g, '').trim().replace(/\s+/g, '-')}`;
 
 /** Sitewide Hospital entity — emitted once in the root layout. No
     aggregateRating (hospital review schema is intentionally omitted
@@ -101,7 +110,7 @@ export function hospitalLd() {
     logo: `${SITE_BASE}/images/brand/logo-2x.png`,
     image: `${SITE_BASE}/images/brand/logo-2x.png`,
     description: stripTags(
-      `${SITE.tagline} One family of doctors on Power House Road since ${SITE.founded}.`,
+      `${SITE.tagline} One family of doctors on Power House Road since ${SITE.founded}: orthopaedics and joint replacement (Dr. Mohit Gupta), eye care (Dr. Parul Gupta), and psychiatry with a licensed de-addiction centre (Dr. Amit Gupta). Open 24 hours. Empanelled under Ayushman Bharat PM-JAY since ${SITE.pmjaySince}.`,
     ),
     telephone: SITE.phoneMain,
     email: SITE.email,
@@ -111,9 +120,9 @@ export function hospitalLd() {
       latitude: SITE.geo.latitude,
       longitude: SITE.geo.longitude,
     },
-    hasMap: SITE.mapsUrl,
+    hasMap: SITE.googleBusiness,
     foundingDate: String(SITE.founded),
-    founder: { '@type': 'Person', name: 'Dr. Amrit Gupta' },
+    founder: { '@type': 'Person', name: 'Dr. Amrit Gupta', honorificPrefix: 'Dr.', jobTitle: 'Orthopaedic surgeon' },
     identifier: {
       '@type': 'PropertyValue',
       propertyID: 'HFR ID',
@@ -133,6 +142,33 @@ export function hospitalLd() {
       opens: '00:00',
       closes: '23:59',
     },
+    slogan: SITE.tagline,
+    isAcceptingNewPatients: true,
+    award: SITE.award,
+    // Doctors are linked by @id; their full Physician nodes live on their
+    // profile pages.
+    employee: DOCTOR_IDS.map((id) => ({ '@id': `${SITE_BASE}/#${id}` })),
+    knowsAbout: [
+      'Robotic-assisted knee replacement',
+      'Knee replacement',
+      'Hip replacement',
+      'Fracture care',
+      'Arthroscopy',
+      'Sports injuries',
+      'Back pain',
+      'Cataract surgery',
+      'Glaucoma',
+      'Retina',
+      "Children's eye care",
+      'Depression',
+      'Anxiety',
+      'Sleep problems',
+      'De-addiction',
+      'Alcohol and drug addiction',
+    ],
+    knowsLanguage: ['en-IN', 'pa-IN', 'hi-IN'],
+    // Ayushman Bharat PM-JAY empanelment, as published on the site.
+    healthPlanNetworkId: 'Ayushman Bharat PM-JAY',
     medicalSpecialty: ['Orthopedic', 'Ophthalmologic', 'Psychiatric'],
     availableService: [
       { '@type': 'MedicalProcedure', name: 'Robotic-assisted knee replacement' },
@@ -194,6 +230,11 @@ export function physicianLd({
   image,
   credentials,
   award,
+  jobTitle,
+  description,
+  knowsAbout = [],
+  identifier,
+  alumniOf = [],
 }: {
   /** stable entity slug, e.g. 'dr-mohit-gupta' -> SITE_BASE/#dr-mohit-gupta */
   id: string;
@@ -203,22 +244,76 @@ export function physicianLd({
   image: string;
   credentials: string[];
   award?: string;
+  jobTitle?: string;
+  description?: string;
+  knowsAbout?: string[];
+  /** Medical council registration, only when confirmed. */
+  identifier?: { council: string; number: string };
+  /** Institutions where the doctor trained (fellowships). */
+  alumniOf?: { name: string; country: string }[];
 }) {
-  return {
-    '@context': 'https://schema.org',
+  const physician = {
     '@type': 'Physician',
     '@id': `${SITE_BASE}/#${id}`,
     name,
+    honorificPrefix: 'Dr.',
+    ...(jobTitle ? { jobTitle } : {}),
+    ...(description ? { description } : {}),
     medicalSpecialty: dept,
     url: `${SITE_BASE}${route}`,
     image,
+    mainEntityOfPage: { '@id': `${SITE_BASE}${route}#profile` },
     worksFor: { '@id': `${SITE_BASE}/#hospital` },
+    hospitalAffiliation: { '@id': `${SITE_BASE}/#hospital` },
+    // Physician is a local business type: it carries the hospital's address,
+    // phone and hours so profile results never show as incomplete.
+    address,
+    telephone: SITE.phoneMain,
+    geo: { '@type': 'GeoCoordinates', latitude: SITE.geo.latitude, longitude: SITE.geo.longitude },
+    hasMap: SITE.googleBusiness,
+    isAcceptingNewPatients: true,
     availableLanguage: ['English', 'Hindi', 'Punjabi'],
+    knowsLanguage: ['en-IN', 'hi-IN', 'pa-IN'],
+    ...(knowsAbout.length ? { knowsAbout } : {}),
+    ...(identifier
+      ? {
+          identifier: {
+            '@type': 'PropertyValue',
+            propertyID: `${identifier.council} registration number`,
+            value: identifier.number,
+          },
+        }
+      : {}),
+    ...(alumniOf.length
+      ? {
+          alumniOf: alumniOf.map((o) => ({
+            '@type': 'Hospital',
+            name: o.name,
+            address: { '@type': 'PostalAddress', addressCountry: o.country },
+          })),
+        }
+      : {}),
     hasCredential: credentials.map((c) => ({
       '@type': 'EducationalOccupationalCredential',
+      credentialCategory: 'degree or certification',
       name: c,
     })),
     ...(award ? { award } : {}),
+  };
+  return physician;
+}
+
+/** ProfilePage wrapper for a doctor page (Google's profile-page format). */
+export function profilePageLd({ id, route, name, locale }: { id: string; route: string; name: string; locale: Locale }) {
+  return {
+    '@type': 'ProfilePage',
+    '@id': `${SITE_BASE}${route}#profile`,
+    url: `${SITE_BASE}${locale === 'pa' ? '/pa' : ''}${route}`,
+    name,
+    inLanguage: locale === 'pa' ? 'pa-IN' : 'en-IN',
+    isPartOf: { '@id': `${SITE_BASE}/#website` },
+    mainEntity: { '@id': `${SITE_BASE}/#${id}` },
+    dateModified: LAST_REVIEWED,
   };
 }
 
@@ -251,8 +346,15 @@ export function medicalWebPageLd({
     inLanguage: locale === 'pa' ? 'pa-IN' : 'en-IN',
     isPartOf: { '@id': `${SITE_BASE}/#website` },
     about: { '@id': `${SITE_BASE}/#hospital` },
+    lastReviewed: LAST_REVIEWED,
+    dateModified: LAST_REVIEWED,
+    specialty: reviewer.specialty,
+    audience: { '@type': 'Patient' },
+    publisher: { '@id': `${SITE_BASE}/#hospital` },
+    author: { '@type': 'Physician', '@id': doctorId(reviewer.name), name: reviewer.name },
     reviewedBy: {
       '@type': 'Physician',
+      '@id': doctorId(reviewer.name),
       name: reviewer.name,
       medicalSpecialty: reviewer.specialty,
       worksFor: { '@id': `${SITE_BASE}/#hospital` },
