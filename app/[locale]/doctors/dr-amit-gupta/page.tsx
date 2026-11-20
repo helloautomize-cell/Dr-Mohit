@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { routing, type Locale } from '@/i18n/routing';
 import { DoctorProfile, type DoctorFacts } from '@/components/DoctorProfile';
-import { alternates, breadcrumbLd, ldGraph, physicianLd, SITE_BASE } from '@/lib/seo';
+import { alternates, breadcrumbLd, ldGraph, physicianLd, profilePageLd, SITE_BASE } from '@/lib/seo';
 import { crumbTrail } from '@/lib/crumbs';
 import { JsonLd } from '@/components/JsonLd';
 import { slot } from '@/lib/image-slots';
@@ -85,6 +85,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
       <JsonLd
         data={ldGraph(
           breadcrumbLd(crumbTrail(ROUTE, locale as Locale), locale as Locale),
+          profilePageLd({ id: 'dr-amit-gupta', route: ROUTE, name: D.name, locale: locale as Locale }),
           physicianLd({
             id: 'dr-amit-gupta',
             name: D.name,
@@ -92,6 +93,9 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
             route: ROUTE,
             image: `${SITE_BASE}${slot('doctors.amit').src}`,
             credentials: D.qualifications.filter((q) => !q.confirmId).map((q) => q.text),
+            jobTitle: 'Psychiatrist and de-addiction specialist',
+            description: 'Psychiatrist and de-addiction specialist at Gupta Hospital, Bathinda, since 2000. Heads the mental health department and the licensed de-addiction centre.',
+            knowsAbout: ['Depression', 'Anxiety', 'Sleep problems', 'Alcohol addiction', 'Drug addiction', 'De-addiction', 'OCD', 'Schizophrenia'],
           }),
         )}
       />

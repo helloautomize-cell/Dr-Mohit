@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { routing, type Locale } from '@/i18n/routing';
 import { DoctorProfile, type DoctorFacts } from '@/components/DoctorProfile';
-import { alternates, breadcrumbLd, ldGraph, physicianLd, SITE_BASE } from '@/lib/seo';
+import { alternates, breadcrumbLd, ldGraph, physicianLd, profilePageLd, SITE_BASE } from '@/lib/seo';
 import { crumbTrail } from '@/lib/crumbs';
 import { JsonLd } from '@/components/JsonLd';
 import { slot } from '@/lib/image-slots';
@@ -80,6 +80,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
       <JsonLd
         data={ldGraph(
           breadcrumbLd(crumbTrail(ROUTE, locale as Locale), locale as Locale),
+          profilePageLd({ id: 'dr-parul-gupta', route: ROUTE, name: D.name, locale: locale as Locale }),
           physicianLd({
             id: 'dr-parul-gupta',
             name: D.name,
@@ -87,6 +88,9 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
             route: ROUTE,
             image: `${SITE_BASE}${slot('doctors.parul').src}`,
             credentials: D.qualifications.filter((q) => !q.confirmId).map((q) => q.text),
+            jobTitle: 'Eye surgeon (ophthalmologist)',
+            description: 'Eye surgeon who leads the eye department at Gupta Hospital, Bathinda, with its own modular operation theatre. Specially trained in phacoemulsification cataract surgery.',
+            knowsAbout: ['Cataract surgery', 'Phacoemulsification', 'Glaucoma', 'Retina', 'Cornea', "Children's eye problems", 'Refraction'],
           }),
         )}
       />

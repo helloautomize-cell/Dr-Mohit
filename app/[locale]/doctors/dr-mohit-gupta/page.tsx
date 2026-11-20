@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { routing, type Locale } from '@/i18n/routing';
 import { DoctorProfile, type DoctorFacts } from '@/components/DoctorProfile';
-import { alternates, breadcrumbLd, ldGraph, physicianLd, SITE_BASE } from '@/lib/seo';
+import { alternates, breadcrumbLd, ldGraph, physicianLd, profilePageLd, SITE_BASE } from '@/lib/seo';
 import { crumbTrail } from '@/lib/crumbs';
 import { JsonLd } from '@/components/JsonLd';
 import { slot } from '@/lib/image-slots';
@@ -85,6 +85,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
       <JsonLd
         data={ldGraph(
           breadcrumbLd(crumbTrail(ROUTE, locale as Locale), locale as Locale),
+          profilePageLd({ id: 'dr-mohit-gupta', route: ROUTE, name: D.name, locale: locale as Locale }),
           physicianLd({
             id: 'dr-mohit-gupta',
             name: D.name,
@@ -92,6 +93,14 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
             route: ROUTE,
             image: `${SITE_BASE}${slot('doctors.mohit').src}`,
             credentials: D.qualifications.filter((q) => !q.confirmId).map((q) => q.text),
+            jobTitle: 'Orthopaedic and joint replacement surgeon',
+            description: 'Orthopaedic and joint replacement surgeon who leads the orthopaedics department at Gupta Hospital, Bathinda, including robotic-assisted knee replacement with the J&J VELYS system.',
+            knowsAbout: ['Robotic-assisted knee replacement', 'Knee replacement', 'Hip replacement', 'Fractures and trauma', 'Arthroscopy', 'ACL reconstruction', 'Sports injuries', 'Back pain'],
+            identifier: { council: 'Punjab Medical Council', number: '43354' },
+            alumniOf: [
+              { name: 'Asklepios Klinik Lindenlohe', country: 'DE' },
+              { name: 'Fribourg cantonal hospital (HFR Fribourg)', country: 'CH' },
+            ],
             award: SITE.award,
           }),
         )}
