@@ -210,7 +210,7 @@ export function AnswerPage({ a }: { a: Answer }) {
 
           <section className="ans-keys" id="key-points" aria-labelledby="key-points-h">
             <h2 id="key-points-h">Key points</h2>
-            <ul>
+            <ul className="ans-klist">
               {a.keyPoints.map((k, i) => (
                 <li key={i}>
                   <Inline text={k} />
