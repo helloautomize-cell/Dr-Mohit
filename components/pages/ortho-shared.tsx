@@ -75,7 +75,7 @@ export function ExploreLinks({ locale }: { locale: L }) {
 export function RevBlock({ page, locale }: { page: string; locale: L }) {
   return (
     <div className="rev rv">
-      <span>{c(page, 'Medically reviewed by Dr. Mohit Gupta', locale)}</span>
+      <span>{c(page, 'Written and medically reviewed by Dr. Mohit Gupta', locale)}</span>
       <small>{c(page, 'This page explains common treatments.', locale)}</small>
     </div>
   );

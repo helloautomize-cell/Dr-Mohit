@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from 'react';
 import { usePathname } from 'next/navigation';
-import Lenis from 'lenis';
+import type Lenis from 'lenis';
 import { gsap, ScrollTrigger, useDeferredGSAP as useGSAP, ANIM_OK, whenSectionNear } from './v2gsap';
 
 // Page-level effects for the merged home page: one Lenis smooth-scroll
@@ -19,11 +19,20 @@ export function V2Fx() {
     mm.add({ motion: ANIM_OK, desktop: '(min-width:1024px)' }, (context) => {
       if (!context.conditions?.motion) return;
       // Native touch/anchor scrolling must not compete with Lenis resizing.
-      const lenis = context.conditions.desktop ? new Lenis({ lerp: 0.09 }) : undefined;
+      // Smooth scrolling is desktop-only, so its code is fetched only there
+      // and never adds to the phone bundle.
+      let lenis: Lenis | undefined;
+      let disposed = false;
       const onScroll = () => ScrollTrigger.update();
-      lenis?.on('scroll', onScroll);
       const raf = (t: number) => lenis?.raf(t * 1000);
-      if (lenis) gsap.ticker.add(raf);
+      if (context.conditions.desktop) {
+        void import('lenis').then(({ default: LenisCtor }) => {
+          if (disposed) return;
+          lenis = new LenisCtor({ lerp: 0.09 });
+          lenis.on('scroll', onScroll);
+          gsap.ticker.add(raf);
+        });
+      }
       gsap.ticker.lagSmoothing(0);
 
       // Only desktop intercepts anchors. Native phone jumps cannot be
@@ -56,6 +65,7 @@ export function V2Fx() {
       return () => {
         stopHeadings.forEach((stop) => stop());
         anchors.forEach((a) => a.removeEventListener('click', onClick));
+        disposed = true;
         gsap.ticker.remove(raf);
         lenis?.off('scroll', onScroll);
         lenis?.destroy();

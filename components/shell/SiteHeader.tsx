@@ -53,7 +53,7 @@ export default function SiteHeader({ onMenu }: { onMenu: () => void }) {
       <header id="hdr" className={sc ? 'sc' : ''}>
         <div className="wrap hdr-in">
           <Link href="/" prefetch={false} className="logo" aria-label={t('home')}>
-            <Logo locale={l} height={sc ? 34 : 42} />
+            <Logo locale={l} height={sc ? 34 : 42} eager />
           </Link>
 
           <Nav.Root className="navroot" delayDuration={150}>

@@ -24,7 +24,7 @@ const OPTIONS: { icon: IconName; h3: string; p: string; link?: boolean }[] = [
 ];
 
 const JOURNEY: { icon: IconName; h3: string; p: string }[] = [
-  { icon: 'assess', h3: 'Consultation and X-rays', p: 'Dr. Mohit examines the joint' },
+  { icon: 'assess', h3: 'Consultation and X-rays', p: 'I examine the joint' },
   { icon: 'lab', h3: 'Checks before surgery', p: 'Blood tests, heart and sugar checks' },
   { icon: 'ot', h3: 'The operation', p: 'Done in the modular operation theatre' },
   { icon: 'physio', h3: 'First steps in hospital', p: 'Physiotherapy starts in hospital' },

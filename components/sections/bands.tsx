@@ -184,7 +184,7 @@ export function StepsTrail({
 
 export function RoboticSteps({ locale }: { locale: L }) {
   const items: { icon: IconName; h3: string; p: string }[] = [
-    { icon: 'assess', h3: c('robotic-knee', 'Assessment', locale), p: c('robotic-knee', 'Dr. Mohit examines your knee', locale) },
+    { icon: 'assess', h3: c('robotic-knee', 'Assessment', locale), p: c('robotic-knee', 'I examine your knee', locale) },
     { icon: 'xray', h3: c('robotic-knee', 'Mapping your knee', locale), p: c('robotic-knee', 'During surgery the system records', locale) },
     { icon: 'balance', h3: c('robotic-knee', 'Balancing the ligaments', locale), p: c('robotic-knee', 'A camera tracks the knee', locale) },
     { icon: 'ot', h3: c('robotic-knee', 'Preparing to plan', locale), p: c('robotic-knee', 'A robotic handpiece holds the saw', locale) },

@@ -30,20 +30,20 @@ const D: DoctorFacts = {
   "languages": "English, Hindi, Punjabi",
   "languagesPa": "ਅੰਗਰੇਜ਼ੀ, ਹਿੰਦੀ, ਪੰਜਾਬੀ",
   "about": [
-    "Dr. Amit Gupta has worked with families across Malwa since 2000 on stress, anxiety, low mood, sleep and addiction. He heads the mental health department and the licensed de-addiction centre at Gupta Hospital."
+    "I am Dr. Amit Gupta. Since 2000 I have worked with families across Malwa on stress, anxiety, low mood, sleep and addiction. I head the mental health department and the licensed de-addiction centre at Gupta Hospital."
   ],
   "aboutPa": [
-    "ਡਾ. ਅਮਿਤ ਗੁਪਤਾ 2000 ਤੋਂ ਮਾਲਵਾ ਦੇ ਪਰਿਵਾਰਾਂ ਨਾਲ ਤਣਾਅ, ਚਿੰਤਾ, ਉਦਾਸੀ, ਨੀਂਦ ਅਤੇ ਨਸ਼ੇ ਬਾਰੇ ਕੰਮ ਕਰਦੇ ਹਨ। ਉਹ ਮਾਨਸਿਕ ਸਿਹਤ ਵਿਭਾਗ ਅਤੇ ਗੁਪਤਾ ਹਸਪਤਾਲ ਦੇ ਲਾਇਸੈਂਸਸ਼ੁਦਾ ਨਸ਼ਾ-ਛੁਡ਼ਾਉ ਕੇਂਦ ਦੀ ਅਗਵਾਈ ਕਰਦੇ ਹਨ।"
+    "ਮੈਂ ਡਾ. ਅਮਿਤ ਗੁਪਤਾ ਹਾਂ। 2000 ਤੋਂ ਮੈਂ ਮਾਲਵਾ ਦੇ ਪਰਿਵਾਰਾਂ ਨਾਲ ਤਣਾਅ, ਚਿੰਤਾ, ਉਦਾਸੀ, ਨੀਂਦ ਅਤੇ ਨਸ਼ੇ ਬਾਰੇ ਕੰਮ ਕਰ ਰਿਹਾ ਹਾਂ। ਮੈਂ ਮਾਨਸਿਕ ਸਿਹਤ ਵਿਭਾਗ ਅਤੇ ਗੁਪਤਾ ਹਸਪਤਾਲ ਦੇ ਲਾਇਸੈਂਸਸ਼ੁਦਾ ਨਸ਼ਾ-ਛੁਡਾਊ ਕੇਂਦਰ ਦੀ ਅਗਵਾਈ ਕਰਦਾ ਹਾਂ।"
   ],
   "howWorks": [
-    "Private, unhurried conversations; families welcome when helpful.",
-    "Treatment plans combine medicines, therapy and follow-up visits.",
-    "De-addiction care with licensed protocols at the centre."
+    "I talk with you privately and without hurry; your family is welcome when it helps.",
+    "My treatment plans combine medicines, therapy and follow-up visits.",
+    "I run de-addiction care at the centre with licensed protocols."
   ],
   "howWorksPa": [
-    "ਨਿੱਜੀ, ਬਿਨਾਂ ਜਲਦਬਾਜ਼ੀ ਗੱਲਬਾਤ; ਲੋੜ ਪਏ ਤਾਂ ਪਰਿਵਾਰ ਨਾਲ।",
-    "ਇਲਾਜ ਦੀਆਂ ਯੋਜਨਾਵਾਂ ਵਿੱਚ ਦਵਾਈਆਂ, ਥੈਰੇਪੀ ਤੇ ਫਾਲੋ-ਅੱਪ ਮੁਲਾਕਾਤਾਂ ਮਿਲ ਕੇ।",
-    "ਕੇਂਦਰ ਵਿੱਚ ਲਾਇਸੈਂਸਸ਼ੁਦਾ ਪ੍ਰੋਟੋਕੌਲ ਨਾਲ ਨਸ਼ਾ-ਛੁਡ਼ਾਉ ਦੇਖਭਾਲ।"
+    "ਮੈਂ ਤੁਹਾਡੇ ਨਾਲ ਨਿੱਜੀ ਤੌਰ ਤੇ, ਬਿਨਾਂ ਜਲਦਬਾਜ਼ੀ ਗੱਲ ਕਰਦਾ ਹਾਂ; ਲੋੜ ਪਏ ਤਾਂ ਪਰਿਵਾਰ ਵੀ ਨਾਲ ਆ ਸਕਦਾ ਹੈ।",
+    "ਮੇਰੀ ਇਲਾਜ ਯੋਜਨਾ ਵਿੱਚ ਦਵਾਈਆਂ, ਥੈਰੇਪੀ ਤੇ ਫਾਲੋ-ਅੱਪ ਮੁਲਾਕਾਤਾਂ ਮਿਲ ਕੇ ਚੱਲਦੀਆਂ ਹਨ।",
+    "ਕੇਂਦਰ ਵਿੱਚ ਨਸ਼ਾ-ਛੁਡਾਊ ਇਲਾਜ ਮੈਂ ਲਾਇਸੈਂਸਸ਼ੁਦਾ ਪ੍ਰੋਟੋਕੌਲ ਨਾਲ ਕਰਦਾ ਹਾਂ।"
   ],
   "chips": [
     "Stress & anxiety",

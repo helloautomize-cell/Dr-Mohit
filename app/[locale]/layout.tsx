@@ -12,18 +12,27 @@ import { CONSENT_DEFAULT_SNIPPET } from '@/lib/analytics';
 import { hospitalLd, ldGraph } from '@/lib/seo';
 import '../globals.css';
 
-// All three faces appear above the fold, including the Punjabi locale switch.
-// Discover them together rather than relaying out the page after late swaps.
 const geist = Geist({ subsets: ['latin'], variable: '--font-geist' });
 const geistMono = Geist_Mono({
   subsets: ['latin'],
   variable: '--font-geist-mono',
   preload: true,
 });
+// Gurmukhi is preloaded only on Punjabi pages. On English pages it appears in
+// one short locale-switch label, so it loads on demand there instead of
+// competing with the hero image for early bandwidth.
 const gurmukhi = Noto_Sans_Gurmukhi({
   subsets: ['gurmukhi'],
   variable: '--font-pa',
   preload: true,
+});
+const gurmukhiLazy = Noto_Sans_Gurmukhi({
+  subsets: ['gurmukhi'],
+  variable: '--font-pa',
+  preload: false,
+  // 'optional' never swaps after first paint, so the switch label cannot
+  // shift the header; once cached, later pages use the real face.
+  display: 'optional',
 });
 
 export function generateStaticParams() {
@@ -70,7 +79,7 @@ export default async function LocaleLayout({
   return (
     <html
       lang={localeToHtmlLang[locale as Locale]}
-      className={`${geist.variable} ${geistMono.variable} ${gurmukhi.variable}`}
+      className={`${geist.variable} ${geistMono.variable} ${locale === 'pa' ? gurmukhi.variable : gurmukhiLazy.variable}`}
     >
       <body>
         {/* GA4 Consent Mode v2 defaults: all storage denied until the cookie

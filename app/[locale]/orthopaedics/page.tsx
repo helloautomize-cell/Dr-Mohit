@@ -12,7 +12,7 @@ const ROUTE = '/orthopaedics/';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  return pageMeta('orthopaedics', ROUTE, 'Bones, joints', 'The department that began as an orthopaedic clinic', locale as Locale);
+  return pageMeta('orthopaedics', ROUTE, 'Bones, joints', 'I am Dr. Mohit Gupta, fellowship-trained', locale as Locale);
 }
 
 export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
@@ -30,7 +30,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
             page: 'orthopaedics',
             route: ROUTE,
             h1Key: 'Bones, joints',
-            ledeKey: 'The department that began as an orthopaedic clinic',
+            ledeKey: 'I am Dr. Mohit Gupta, fellowship-trained',
             locale: l,
             reviewer: { name: 'Dr. Mohit Gupta', specialty: 'Orthopedic' },
           }),

@@ -27,20 +27,20 @@ const D: DoctorFacts = {
   "languages": "English, Hindi, Punjabi",
   "languagesPa": "ਅੰਗਰੇਜ਼ੀ, ਹਿੰਦੀ, ਪੰਜਾਬੀ",
   "about": [
-    "Dr. Parul Gupta leads the eye department at Gupta Hospital with its own operation theatre. She is specially trained in phacoemulsification cataract surgery, with several years of dedicated eye-care practice."
+    "I am Dr. Parul Gupta, and I lead the eye department at Gupta Hospital, which has its own operation theatre. I am specially trained in phacoemulsification cataract surgery and have several years of dedicated eye-care practice."
   ],
   "aboutPa": [
-    "ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ ਗੁਪਤਾ ਹਸਪਤਾਲ ਦੇ ਅੱਖਾਂ ਵਿਭਾਗ ਦੀ ਅਗਵਾਈ ਕਰਦੀ ਹੈ, ਜਿਸ ਦਾ ਆਪਣਾ ਆਪਰੇਸ਼ਨ ਥੀਏਟਰ ਹੈ। ਉਹ ਫੇਕੋਇਮਲਸਿਫਿਕੇਸ਼ਨ ਮੋਤੀਆਬਿੰਦ ਸਰਜਰੀ ਵਿੱਚ ਖ਼ਾਸ ਸਿਖਲਾਈ ਪ੍ਰਾਪਤ ਹੈ ਅਤੇ ਕਈ ਸਾਲਾਂ ਤੋਂ ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ ਕਰ ਰਹੀ ਹੈ।"
+    "ਮੈਂ ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ ਹਾਂ ਅਤੇ ਗੁਪਤਾ ਹਸਪਤਾਲ ਦੇ ਅੱਖਾਂ ਵਿਭਾਗ ਦੀ ਅਗਵਾਈ ਕਰਦੀ ਹਾਂ, ਜਿਸ ਦਾ ਆਪਣਾ ਆਪਰੇਸ਼ਨ ਥੀਏਟਰ ਹੈ। ਮੈਂ ਫੇਕੋਇਮਲਸਿਫਿਕੇਸ਼ਨ ਮੋਤੀਆਬਿੰਦ ਸਰਜਰੀ ਵਿੱਚ ਖ਼ਾਸ ਸਿਖਲਾਈ ਪ੍ਰਾਪਤ ਹਾਂ ਅਤੇ ਕਈ ਸਾਲਾਂ ਤੋਂ ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ ਕਰ ਰਹੀ ਹਾਂ।"
   ],
   "howWorks": [
-    "Checks vision and eye health in one visit where possible.",
-    "Explains lens options for cataract surgery in plain words.",
-    "Same-day phaco surgery with a next-day check-up."
+    "Where possible, I check your vision and eye health in one visit.",
+    "I explain the lens options for cataract surgery in plain words.",
+    "I do phaco surgery the same day and see you again the next day."
   ],
   "howWorksPa": [
-    "ਜਿੱਥੇ ਸੰਭਵ ਹੋਵੇ, ਇੱਕ ਹੀ ਮੁਲਾਕਾਤ ਵਿੱਚ ਨਜ਼ਰ ਤੇ ਅੱਖਾਂ ਦੀ ਸਿਹਤ ਦੀ ਜਾਂਚ।",
-    "ਮੋਤੀਆਬਿੰਦ ਸਰਜਰੀ ਲਈ ਲੈਂਜ਼ ਦੇ ਵਿਕਲਪ ਸਾਦੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਸਮਝਾਉਂਦੀ ਹੈ।",
-    "ਉਸੇ ਦਿਨ ਫੇਕੋ ਸਰਜਰੀ, ਅਗਲੇ ਦਿਨ ਚੈੱਕ-ਅੱਪ।"
+    "ਜਿੱਥੇ ਸੰਭਵ ਹੋਵੇ, ਮੈਂ ਇੱਕ ਹੀ ਮੁਲਾਕਾਤ ਵਿੱਚ ਤੁਹਾਡੀ ਨਜ਼ਰ ਤੇ ਅੱਖਾਂ ਦੀ ਸਿਹਤ ਜਾਂਚਦੀ ਹਾਂ।",
+    "ਮੋਤੀਆਬਿੰਦ ਸਰਜਰੀ ਲਈ ਲੈਂਜ਼ ਦੇ ਵਿਕਲਪ ਸਾਦੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਸਮਝਾਉਂਦੀ ਹਾਂ।",
+    "ਫੇਕੋ ਸਰਜਰੀ ਉਸੇ ਦਿਨ ਕਰਦੀ ਹਾਂ ਅਤੇ ਅਗਲੇ ਦਿਨ ਤੁਹਾਨੂੰ ਦੁਬਾਰਾ ਦੇਖਦੀ ਹਾਂ।"
   ],
   "chips": [
     "Phaco cataract surgery",
