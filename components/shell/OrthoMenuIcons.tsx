@@ -56,6 +56,14 @@ export function OrthoMenuIcon({ k }: { k: string }) {
           <path d="M12 4v4M12 16v4M4 12h4M16 12h4M7.5 7.5l2.5 2.5M14 14l2.5 2.5" {...S} />
         </Ico>
       );
+    case 'Patient answers':
+      return (
+        <Ico>
+          <path d="M4 5h16v11H10l-4 3.5V16H4z" {...S} />
+          <path d="M9.8 8.6a2.3 2.3 0 1 1 3 2.2c-.6.2-.8.6-.8 1.2" {...S} />
+          <circle cx="12" cy="14" r=".9" fill="currentColor" />
+        </Ico>
+      );
     case 'Back pain clinic':
       return (
         <Ico>

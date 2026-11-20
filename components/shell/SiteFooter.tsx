@@ -7,7 +7,7 @@ import Image from 'next/image';
 import { useLocale, useTranslations } from 'next-intl';
 import type { Locale } from '@/i18n/routing';
 import { SITE } from '@/lib/site-config';
-import { NAV_MAIN, LEGAL_PAGES, navLabel } from '@/lib/nav';
+import { NAV_MAIN, LEGAL_PAGES, ANSWERS_ITEM, navLabel } from '@/lib/nav';
 import { copy } from '@/lib/copy';
 import { Logo } from '@/components/Logo';
 import { LIcon } from '@/components/icons';
@@ -38,6 +38,7 @@ export default function SiteFooter() {
       h: copy('global', 'Hospital', l),
       links: [
         ...NAV_MAIN.slice(4).map((n) => ({ href: n.href, label: navLabel(n.key, l) })),
+        { href: ANSWERS_ITEM.href, label: navLabel(ANSWERS_ITEM.key, l) },
         { href: '/contact/', label: t('contact') },
       ],
     },
