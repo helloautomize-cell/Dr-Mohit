@@ -18,20 +18,20 @@ const geistMono = Geist_Mono({
   variable: '--font-geist-mono',
   preload: true,
 });
-// Gurmukhi is preloaded only on Punjabi pages. On English pages it appears in
-// one short locale-switch label, so it loads on demand there instead of
-// competing with the hero image for early bandwidth.
+// next/font preloads every face declared with preload: true in this module,
+// on every locale, so Gurmukhi is never preloaded. Punjabi pages request it as
+// soon as the stylesheet is parsed and swap it in; English pages show it in
+// one short locale-switch label only, so they use 'optional' (no swap, no
+// header shift; later pages use the cached face).
 const gurmukhi = Noto_Sans_Gurmukhi({
   subsets: ['gurmukhi'],
   variable: '--font-pa',
-  preload: true,
+  preload: false,
 });
 const gurmukhiLazy = Noto_Sans_Gurmukhi({
   subsets: ['gurmukhi'],
   variable: '--font-pa',
   preload: false,
-  // 'optional' never swaps after first paint, so the switch label cannot
-  // shift the header; once cached, later pages use the real face.
   display: 'optional',
 });
 
