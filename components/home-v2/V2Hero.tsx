@@ -168,7 +168,9 @@ export function V2Hero() {
                     fill
                     // Account for the image height under object-fit: cover, not just the narrow panel width.
                     sizes="(max-width:640px) 360px, (max-width:1023px) 480px, 640px"
-                    quality={on ? 90 : 75}
+                    // One quality for every panel: the active panel changing must not
+                    // download the same portrait again at a different quality.
+                    quality={75}
                     style={{ objectFit: 'cover', objectPosition: p.focal }}
                     priority={i === 0}
                     fetchPriority={on ? 'high' : 'low'}

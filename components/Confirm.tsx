@@ -46,7 +46,7 @@ export function ConfirmNote({ id }: { id: string }) {
 export function ReviewerBox({ doctor }: { doctor: string }) {
   return (
     <p className="reviewer">
-      Medically reviewed by {doctor} · Last reviewed November 2026
+      Written and medically reviewed by {doctor} · Last reviewed November 2026
     </p>
   );
 }

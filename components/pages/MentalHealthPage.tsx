@@ -71,7 +71,7 @@ export function MentalHealthPage({ locale }: { locale: Locale }) {
         page="mental-health"
         locale={locale}
         h1Key="Mental health and de-addiction."
-        ledeKey="Since 2000, Dr. Amit Gupta"
+        ledeKey="I am Dr. Amit Gupta. Since 2000"
         image="mind.hero"
         fitViewport
         ctas={

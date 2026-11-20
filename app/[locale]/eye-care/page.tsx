@@ -12,7 +12,7 @@ const ROUTE = '/eye-care/';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  return pageMeta('eye-care', ROUTE, 'Complete eye care.', 'Led by Dr. Parul Gupta', locale as Locale);
+  return pageMeta('eye-care', ROUTE, 'Complete eye care.', 'I am Dr. Parul Gupta, specially trained', locale as Locale);
 }
 
 export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
@@ -30,7 +30,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
             page: 'eye-care',
             route: ROUTE,
             h1Key: 'Complete eye care.',
-            ledeKey: 'Led by Dr. Parul Gupta',
+            ledeKey: 'I am Dr. Parul Gupta, specially trained',
             locale: l,
             reviewer: { name: 'Dr. Parul Gupta', specialty: 'Ophthalmologic' },
           }),

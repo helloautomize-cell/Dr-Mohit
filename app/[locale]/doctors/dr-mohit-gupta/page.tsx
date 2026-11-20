@@ -30,20 +30,20 @@ const D: DoctorFacts = {
   "languages": "English, Hindi, Punjabi",
   "languagesPa": "ਅੰਗਰੇਜ਼ੀ, ਹਿੰਦੀ, ਪੰਜਾਬੀ",
   "about": [
-    "Dr. Mohit Gupta leads the orthopaedics department at Gupta Hospital, Bathinda. The department began as an orthopaedic clinic in 1980 and now offers joint replacement, fracture care, sports injuries and the back pain clinic, including robotic-assisted knee replacement with the Johnson & Johnson VELYS system."
+    "I am Dr. Mohit Gupta, and I lead the orthopaedics department at Gupta Hospital, Bathinda. The department began as an orthopaedic clinic in 1980. Today I offer joint replacement, fracture care, sports injury treatment and a back pain clinic, including robotic-assisted knee replacement with the Johnson & Johnson VELYS system."
   ],
   "aboutPa": [
-    "ਡਾ. ਮੋਹਿਤ ਗੁਪਤਾ ਗੁਪਤਾ ਹਸਪਤਾਲ, ਬਠਿੰਡਾ ਦਾ ਹੱਡੀਆਂ ਦਾ ਵਿਭਾਗ ਚਲਾਉਂਦੇ ਹਨ। ਇਹ ਵਿਭਾਗ 1980 ਵਿੱਚ ਹੱਡੀਆਂ ਦੇ ਕਲੀਨਿਕ ਵਜੋਂ ਸ਼ੁਰੂ ਹੋਇਆ ਸੀ ਅਤੇ ਹੁਣ ਜੋੜ ਬਦਲੀ, ਫਰੈਕਚਰ ਦੇਖਭਾਲ, ਸਪੋਰਟਸ ਸੱਟਾਂ ਅਤੇ ਬੈਕ ਪੇਨ ਕਲੀਨਿਕ ਦੀ ਸੇਵਾ ਦਿੰਦਾ ਹੈ, ਜਿਸ ਵਿੱਚ Johnson & Johnson VELYS ਸਿਸਟਮ ਨਾਲ ਰੋਬੋਟਿਕ-ਅਸਿਸਟਿਡ ਗੋਡਾ ਬਦਲੀ ਵੀ ਸ਼ਾਮਲ ਹੈ।"
+    "ਮੈਂ ਡਾ. ਮੋਹਿਤ ਗੁਪਤਾ ਹਾਂ ਅਤੇ ਗੁਪਤਾ ਹਸਪਤਾਲ, ਬਠਿੰਡਾ ਦਾ ਹੱਡੀਆਂ ਦਾ ਵਿਭਾਗ ਚਲਾਉਂਦਾ ਹਾਂ। ਇਹ ਵਿਭਾਗ 1980 ਵਿੱਚ ਹੱਡੀਆਂ ਦੇ ਕਲੀਨਿਕ ਵਜੋਂ ਸ਼ੁਰੂ ਹੋਇਆ ਸੀ। ਅੱਜ ਮੈਂ ਜੋੜ ਬਦਲੀ, ਫਰੈਕਚਰ ਦੇਖਭਾਲ, ਸਪੋਰਟਸ ਸੱਟਾਂ ਅਤੇ ਬੈਕ ਪੇਨ ਕਲੀਨਿਕ ਦੀ ਸੇਵਾ ਦਿੰਦਾ ਹਾਂ, ਜਿਸ ਵਿੱਚ Johnson & Johnson VELYS ਸਿਸਟਮ ਨਾਲ ਰੋਬੋਟਿਕ-ਅਸਿਸਟਿਡ ਗੋਡਾ ਬਦਲੀ ਵੀ ਸ਼ਾਮਲ ਹੈ।"
   ],
   "howWorks": [
-    "Listens first, then examines the joint and reads the imaging himself.",
-    "Explains options from exercise and medicines to surgery in plain words.",
-    "Performs the surgery himself and follows the same patient through recovery."
+    "I listen first, then examine the joint and read the imaging myself.",
+    "I explain every option, from exercise and medicines to surgery, in plain words.",
+    "I perform the surgery myself and follow you through recovery."
   ],
   "howWorksPa": [
-    "ਪਹਿਲਾਂ ਸੁਣਦੇ ਹਨ, ਫਿਰ ਜੋੜ ਦੀ ਜਾਂਚ ਕਰਦੇ ਹਨ ਅਤੇ ਇਮੇਜਿੰਗ ਖ਼ੁਦ ਪੜ੍ਹਦੇ ਹਨ।",
-    "ਕਸਰਤ ਤੋਂ ਦਵਾਈਆਂ ਤੱਕ ਸਰਜਰੀ ਤੱਕ ਦੇ ਵਿਕਲਪ ਸਾਦੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਸਮਝਾਉਂਦੇ ਹਨ।",
-    "ਸਰਜਰੀ ਖ਼ੁਦ ਕਰਦੇ ਹਨ ਅਤੇ ਉਸੇ ਮਰੀਜ਼਼ ਨੂੰ ਰਿਕਵਰੀ ਤੱਕ ਦੇਖਦੇ ਹਨ।"
+    "ਮੈਂ ਪਹਿਲਾਂ ਸੁਣਦਾ ਹਾਂ, ਫਿਰ ਜੋੜ ਦੀ ਜਾਂਚ ਕਰਦਾ ਹਾਂ ਅਤੇ ਇਮੇਜਿੰਗ ਖ਼ੁਦ ਪੜ੍ਹਦਾ ਹਾਂ।",
+    "ਕਸਰਤ ਅਤੇ ਦਵਾਈਆਂ ਤੋਂ ਲੈ ਕੇ ਸਰਜਰੀ ਤੱਕ, ਹਰ ਵਿਕਲਪ ਸਾਦੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਸਮਝਾਉਂਦਾ ਹਾਂ।",
+    "ਸਰਜਰੀ ਮੈਂ ਖ਼ੁਦ ਕਰਦਾ ਹਾਂ ਅਤੇ ਠੀਕ ਹੋਣ ਤੱਕ ਤੁਹਾਨੂੰ ਆਪ ਦੇਖਦਾ ਹਾਂ।"
   ],
   "chips": [
     "Robotic knee replacement",

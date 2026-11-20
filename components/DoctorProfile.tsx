@@ -74,7 +74,7 @@ export function DoctorProfile({ d, locale: l }: { d: DoctorFacts; locale: Locale
             <Lede key={i} text={p} />
           ))}
           <h2 className="h2" style={{ marginTop: 36 }}>
-            {pa ? `${name} ਕਿਵੇਂ ਕੰਮ ਕਰਦੇ ਹਨ` : `How ${name} works`}
+            {pa ? 'ਮੇਰਾ ਕੰਮ ਕਰਨ ਦਾ ਤਰੀਕਾ' : 'How I work'}
           </h2>
           <ul className="cklist">
             {howWorks.map((p, i) => (

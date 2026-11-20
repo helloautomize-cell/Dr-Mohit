@@ -43,7 +43,7 @@ export function OrthopaedicsPage({ locale }: { locale: Locale }) {
         page="orthopaedics"
         locale={locale}
         h1Key="Bones, joints"
-        ledeKey="The department that began"
+        ledeKey="I am Dr. Mohit Gupta, fellowship-trained"
         image="ortho.hero"
         fitViewport
         align="center"

@@ -1,5 +1,5 @@
 {
- "_note": "All strings for the four Orthopaedics sub-pages in page order, English and Punjabi. Section structure and components: see resources/reference/prototype.html (#knee-hip, #fractures, #sports, #back-pain). Punjabi to be checked by the hospital.",
+ "_note": "All strings for the four Orthopaedics sub-pages in page order, English and Punjabi.",
  "/orthopaedics/knee-and-hip-replacement/": [
   {
    "en": "Home",
@@ -18,8 +18,8 @@
    "pa": "ਜੋੜਾਂ ਦੇ ਦਰਦ ਤੋਂ ਬਿਨਾਂ <span class=\"em\">ਤੁਰੋ, ਬੈਠੋ ਅਤੇ ਸੌਂਵੋ।</span>"
   },
   {
-   "en": "When arthritis has worn a knee or hip down and medicines, exercise and injections no longer help, a new joint surface can bring back everyday movement. Dr. Mohit Gupta, fellowship-trained in joint replacement in Germany and Switzerland, leads the joint replacement service.",
-   "pa": "ਜਦੋਂ ਗਠੀਏ ਨਾਲ ਗੋਡਾ ਜਾਂ ਚੂਲਾ ਘਿਸ ਜਾਵੇ ਅਤੇ ਦਵਾਈਆਂ, ਕਸਰਤ ਤੇ ਟੀਕੇ ਮਦਦ ਨਾ ਕਰਨ, ਤਾਂ ਨਵੀਂ ਜੋੜ ਸਤ੍ਹਾ ਰੋਜ਼ਾਨਾ ਚੱਲਣ-ਫਿਰਨ ਨੂੰ ਵਾਪਸ ਲਿਆ ਸਕਦੀ ਹੈ। ਜਰਮਨੀ ਅਤੇ ਸਵਿਟਜ਼ਰਲੈਂਡ ਤੋਂ ਜੋੜ ਬਦਲਣ ਦੀ ਫੈਲੋਸ਼ਿਪ ਪ੍ਰਾਪਤ ਡਾ. ਮੋਹਿਤ ਗੁਪਤਾ ਇਸ ਸੇਵਾ ਦੀ ਅਗਵਾਈ ਕਰਦੇ ਹਨ।"
+   "en": "When arthritis has worn a knee or hip down and medicines, exercise and injections no longer help, a new joint surface can bring back everyday movement. I am Dr. Mohit Gupta, fellowship-trained in joint replacement in Germany and Switzerland, and I lead the joint replacement service.",
+   "pa": "ਜਦੋਂ ਗਠੀਏ ਨਾਲ ਗੋਡਾ ਜਾਂ ਚੂਲਾ ਘਿਸ ਜਾਵੇ ਅਤੇ ਦਵਾਈਆਂ, ਕਸਰਤ ਤੇ ਟੀਕੇ ਮਦਦ ਨਾ ਕਰਨ, ਤਾਂ ਨਵੀਂ ਜੋੜ ਸਤ੍ਹਾ ਰੋਜ਼ਾਨਾ ਚੱਲਣ-ਫਿਰਨ ਨੂੰ ਵਾਪਸ ਲਿਆ ਸਕਦੀ ਹੈ। ਮੈਂ ਡਾ. ਮੋਹਿਤ ਗੁਪਤਾ ਹਾਂ, ਜਰਮਨੀ ਅਤੇ ਸਵਿਟਜ਼ਰਲੈਂਡ ਤੋਂ ਜੋੜ ਬਦਲਣ ਦੀ ਫੈਲੋਸ਼ਿਪ ਪ੍ਰਾਪਤ, ਅਤੇ ਇਸ ਸੇਵਾ ਦੀ ਅਗਵਾਈ ਕਰਦਾ ਹਾਂ।"
   },
   {
    "en": "Book with Dr. Mohit",
@@ -38,8 +38,8 @@
    "pa": "ਘਿਸੇ ਜੋੜ ਨੂੰ ਬਦਲਣ ਦੇ <span class=\"em\">ਚਾਰ ਤਰੀਕੇ।</span>"
   },
   {
-   "en": "Which one suits you depends on how much of the joint is worn, your age, your bones and your daily life. Dr. Mohit explains the options after examining you.",
-   "pa": "ਕਿਹੜਾ ਤੁਹਾਡੇ ਲਈ ਠੀਕ ਹੈ, ਇਹ ਜੋੜ ਦੇ ਘਿਸਣ, ਉਮਰ, ਹੱਡੀਆਂ ਅਤੇ ਰੋਜ਼ਾਨਾ ਜੀਵਨ ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। ਡਾ. ਮੋਹਿਤ ਜਾਂਚ ਤੋਂ ਬਾਅਦ ਵਿਕਲਪ ਸਮਝਾਉਂਦੇ ਹਨ।"
+   "en": "Which one suits you depends on how much of the joint is worn, your age, your bones and your daily life. I explain the options after examining you.",
+   "pa": "ਕਿਹੜਾ ਤੁਹਾਡੇ ਲਈ ਠੀਕ ਹੈ, ਇਹ ਜੋੜ ਦੇ ਘਿਸਣ, ਉਮਰ, ਹੱਡੀਆਂ ਅਤੇ ਰੋਜ਼ਾਨਾ ਜੀਵਨ ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। ਮੈਂ ਜਾਂਚ ਤੋਂ ਬਾਅਦ ਵਿਕਲਪ ਸਮਝਾਉਂਦਾ ਹਾਂ।"
   },
   {
    "en": "Total knee replacement",
@@ -138,8 +138,8 @@
    "pa": "ਸਲਾਹ ਅਤੇ ਐਕਸ-ਰੇ"
   },
   {
-   "en": "Dr. Mohit examines the joint, reads standing X-rays and explains whether surgery is needed now, later or not at all.",
-   "pa": "ਡਾ. ਮੋਹਿਤ ਜੋੜ ਦੀ ਜਾਂਚ ਕਰਦੇ ਹਨ, ਐਕਸ-ਰੇ ਦੇਖਦੇ ਹਨ ਅਤੇ ਦੱਸਦੇ ਹਨ ਕਿ ਸਰਜਰੀ ਹੁਣ, ਬਾਅਦ ਵਿੱਚ ਜਾਂ ਬਿਲਕੁਲ ਨਹੀਂ ਚਾਹੀਦੀ।"
+   "en": "I examine the joint, read standing X-rays and explain whether surgery is needed now, later or not at all.",
+   "pa": "ਮੈਂ ਜੋੜ ਦੀ ਜਾਂਚ ਕਰਦਾ ਹਾਂ, ਐਕਸ-ਰੇ ਦੇਖਦਾ ਹਾਂ ਅਤੇ ਦੱਸਦਾ ਹਾਂ ਕਿ ਸਰਜਰੀ ਹੁਣ, ਬਾਅਦ ਵਿੱਚ ਜਾਂ ਬਿਲਕੁਲ ਨਹੀਂ ਚਾਹੀਦੀ।"
   },
   {
    "en": "Checks before surgery",
@@ -218,8 +218,8 @@
    "pa": "ਨਵਾਂ ਗੋਡਾ ਜਾਂ ਚੂਲਾ ਕਿੰਨਾ ਚਿਰ ਚੱਲਦਾ ਹੈ?"
   },
   {
-   "en": "Most modern joints last many years. How long yours lasts depends on your weight, activity and bone health. Dr. Mohit will talk this through with you.",
-   "pa": "ਜ਼ਿਆਦਾਤਰ ਆਧੁਨਿਕ ਜੋੜ ਕਈ ਸਾਲ ਚੱਲਦੇ ਹਨ। ਤੁਹਾਡਾ ਕਿੰਨਾ ਚੱਲੇਗਾ, ਇਹ ਭਾਰ, ਸਰਗਰਮੀ ਅਤੇ ਹੱਡੀਆਂ ਦੀ ਸਿਹਤ ਤੇ ਨਿਰਭਰ ਹੈ। ਡਾ. ਮੋਹਿਤ ਤੁਹਾਡੇ ਨਾਲ ਇਸ ਬਾਰੇ ਗੱਲ ਕਰਨਗੇ।"
+   "en": "Most modern joints last many years. How long yours lasts depends on your weight, activity and bone health. I will talk this through with you.",
+   "pa": "ਜ਼ਿਆਦਾਤਰ ਆਧੁਨਿਕ ਜੋੜ ਕਈ ਸਾਲ ਚੱਲਦੇ ਹਨ। ਤੁਹਾਡਾ ਕਿੰਨਾ ਚੱਲੇਗਾ, ਇਹ ਭਾਰ, ਸਰਗਰਮੀ ਅਤੇ ਹੱਡੀਆਂ ਦੀ ਸਿਹਤ ਤੇ ਨਿਰਭਰ ਹੈ। ਮੈਂ ਤੁਹਾਡੇ ਨਾਲ ਇਸ ਬਾਰੇ ਗੱਲ ਕਰਾਂਗਾ।"
   },
   {
    "en": "Can both knees be done together?",
@@ -254,8 +254,8 @@
    "pa": "ਇਹ ਤੁਹਾਡੀ ਸਿਹਤ ਅਤੇ ਅਪਰੇਸ਼ਨ ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। ਸਲਾਹ ਵੇਲੇ ਤੁਹਾਨੂੰ ਦੱਸ ਦਿੱਤਾ ਜਾਵੇਗਾ।"
   },
   {
-   "en": "Medically reviewed by Dr. Mohit Gupta, MS (Ortho), joint replacement surgeon. Last reviewed November 2026.",
-   "pa": "ਡਾਕਟਰੀ ਸਮੀਖਿਆ: ਡਾ. ਮੋਹਿਤ ਗੁਪਤਾ, ਐਮ.ਐਸ. (ਆਰਥੋ), ਜੋੜ ਬਦਲਣ ਦੇ ਸਰਜਨ। ਆਖਰੀ ਸਮੀਖਿਆ ਨਵੰਬਰ 2026।"
+   "en": "Written and medically reviewed by Dr. Mohit Gupta, MS (Ortho), joint replacement surgeon. Last reviewed November 2026.",
+   "pa": "ਲਿਖਤ ਅਤੇ ਡਾਕਟਰੀ ਸਮੀਖਿਆ: ਡਾ. ਮੋਹਿਤ ਗੁਪਤਾ, ਐਮ.ਐਸ. (ਆਰਥੋ), ਜੋੜ ਬਦਲਣ ਦੇ ਸਰਜਨ। ਆਖਰੀ ਸਮੀਖਿਆ ਨਵੰਬਰ 2026।"
   },
   {
    "en": "This page explains common treatments. It is not a diagnosis; please see a doctor about your own symptoms.",
@@ -596,8 +596,8 @@
    "pa": "ਬੱਚਿਆਂ ਦੀਆਂ ਹੱਡੀਆਂ ਆਮ ਤੌਰ ਤੇ ਜਲਦੀ ਜੁੜਦੀਆਂ ਹਨ, ਪਰ ਵਧਣ ਵਾਲੀਆਂ ਪਲੇਟਾਂ ਨੇੜੇ ਸੱਟਾਂ ਦੀ ਧਿਆਨ ਨਾਲ ਜਾਂਚ ਜ਼ਰੂਰੀ ਹੈ।"
   },
   {
-   "en": "Medically reviewed by Dr. Mohit Gupta, MS (Ortho), joint replacement surgeon. Last reviewed November 2026.",
-   "pa": "ਡਾਕਟਰੀ ਸਮੀਖਿਆ: ਡਾ. ਮੋਹਿਤ ਗੁਪਤਾ, ਐਮ.ਐਸ. (ਆਰਥੋ), ਜੋੜ ਬਦਲਣ ਦੇ ਸਰਜਨ। ਆਖਰੀ ਸਮੀਖਿਆ ਨਵੰਬਰ 2026।"
+   "en": "Written and medically reviewed by Dr. Mohit Gupta, MS (Ortho), joint replacement surgeon. Last reviewed November 2026.",
+   "pa": "ਲਿਖਤ ਅਤੇ ਡਾਕਟਰੀ ਸਮੀਖਿਆ: ਡਾ. ਮੋਹਿਤ ਗੁਪਤਾ, ਐਮ.ਐਸ. (ਆਰਥੋ), ਜੋੜ ਬਦਲਣ ਦੇ ਸਰਜਨ। ਆਖਰੀ ਸਮੀਖਿਆ ਨਵੰਬਰ 2026।"
   },
   {
    "en": "This page explains common treatments. It is not a diagnosis; please see a doctor about your own symptoms.",
@@ -922,8 +922,8 @@
    "pa": "ਗੋਡੇ ਦੀ ਆਰਥਰੋਸਕੋਪੀ ਅਕਸਰ ਰੀੜ੍ਹ ਦੀ ਬੇਹੋਸ਼ੀ ਨਾਲ ਅਤੇ ਮੋਢੇ ਦੀ ਪੂਰੀ ਬੇਹੋਸ਼ੀ ਨਾਲ ਹੁੰਦੀ ਹੈ। ਬੇਹੋਸ਼ੀ ਦੇ ਡਾਕਟਰ ਤੁਹਾਨੂੰ ਸਮਝਾਉਣਗੇ।"
   },
   {
-   "en": "Medically reviewed by Dr. Mohit Gupta, MS (Ortho), joint replacement surgeon. Last reviewed November 2026.",
-   "pa": "ਡਾਕਟਰੀ ਸਮੀਖਿਆ: ਡਾ. ਮੋਹਿਤ ਗੁਪਤਾ, ਐਮ.ਐਸ. (ਆਰਥੋ), ਜੋੜ ਬਦਲਣ ਦੇ ਸਰਜਨ। ਆਖਰੀ ਸਮੀਖਿਆ ਨਵੰਬਰ 2026।"
+   "en": "Written and medically reviewed by Dr. Mohit Gupta, MS (Ortho), joint replacement surgeon. Last reviewed November 2026.",
+   "pa": "ਲਿਖਤ ਅਤੇ ਡਾਕਟਰੀ ਸਮੀਖਿਆ: ਡਾ. ਮੋਹਿਤ ਗੁਪਤਾ, ਐਮ.ਐਸ. (ਆਰਥੋ), ਜੋੜ ਬਦਲਣ ਦੇ ਸਰਜਨ। ਆਖਰੀ ਸਮੀਖਿਆ ਨਵੰਬਰ 2026।"
   },
   {
    "en": "This page explains common treatments. It is not a diagnosis; please see a doctor about your own symptoms.",
@@ -1264,8 +1264,8 @@
    "pa": "ਬਹੁਤ ਦਰਦ ਵੇਲੇ ਥੋੜ੍ਹੇ ਸਮੇਂ ਲਈ ਬੈਲਟ ਮਦਦ ਕਰ ਸਕਦੀ ਹੈ, ਪਰ ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਪਹਿਨਣ ਨਾਲ ਪੱਠੇ ਕਮਜ਼ੋਰ ਹੋ ਸਕਦੇ ਹਨ। ਰੋਜ਼ ਵਰਤਣ ਤੋਂ ਪਹਿਲਾਂ ਪੁੱਛੋ।"
   },
   {
-   "en": "Medically reviewed by Dr. Mohit Gupta, MS (Ortho), joint replacement surgeon. Last reviewed November 2026.",
-   "pa": "ਡਾਕਟਰੀ ਸਮੀਖਿਆ: ਡਾ. ਮੋਹਿਤ ਗੁਪਤਾ, ਐਮ.ਐਸ. (ਆਰਥੋ), ਜੋੜ ਬਦਲਣ ਦੇ ਸਰਜਨ। ਆਖਰੀ ਸਮੀਖਿਆ ਨਵੰਬਰ 2026।"
+   "en": "Written and medically reviewed by Dr. Mohit Gupta, MS (Ortho), joint replacement surgeon. Last reviewed November 2026.",
+   "pa": "ਲਿਖਤ ਅਤੇ ਡਾਕਟਰੀ ਸਮੀਖਿਆ: ਡਾ. ਮੋਹਿਤ ਗੁਪਤਾ, ਐਮ.ਐਸ. (ਆਰਥੋ), ਜੋੜ ਬਦਲਣ ਦੇ ਸਰਜਨ। ਆਖਰੀ ਸਮੀਖਿਆ ਨਵੰਬਰ 2026।"
   },
   {
    "en": "This page explains common treatments. It is not a diagnosis; please see a doctor about your own symptoms.",

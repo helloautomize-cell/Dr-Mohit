@@ -31,13 +31,13 @@ const MYTHS_EN: { q: string; a: string }[] = [
   },
   {
     q: '“How long will I stay in hospital?”',
-    a: 'It depends on your health and the operation. Dr. Mohit will tell you what to expect at your consultation.',
+    a: 'It depends on your health and the operation. I will tell you what to expect at your consultation.',
   },
 ];
 
 const MYTHS_BI: [string, string][] = [
   ['“Do I need a CT scan before robotic surgery?”', 'No separate CT scan is needed'],
-  ['“Is robotic surgery right for everyone?”', 'Not always. Dr. Mohit will look'],
+  ['“Is robotic surgery right for everyone?”', 'Not always. I look at your knee'],
   ['“Will I have less pain afterwards?”', 'Any knee replacement involves some pain'],
 ];
 

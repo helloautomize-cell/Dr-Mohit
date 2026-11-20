@@ -12,7 +12,7 @@ const ROUTE = '/mental-health/';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  return pageMeta('mental-health', ROUTE, 'Mental health and de-addiction.', 'Since 2000, Dr. Amit Gupta', locale as Locale);
+  return pageMeta('mental-health', ROUTE, 'Mental health and de-addiction.', 'I am Dr. Amit Gupta. Since 2000', locale as Locale);
 }
 
 export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
@@ -30,7 +30,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
             page: 'mental-health',
             route: ROUTE,
             h1Key: 'Mental health and de-addiction.',
-            ledeKey: 'Since 2000, Dr. Amit Gupta',
+            ledeKey: 'I am Dr. Amit Gupta. Since 2000',
             locale: l,
             reviewer: { name: 'Dr. Amit Gupta', specialty: 'Psychiatric' },
           }),

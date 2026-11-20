@@ -47,7 +47,7 @@ export function EyeCarePage({ locale }: { locale: Locale }) {
         page="eye-care"
         locale={locale}
         h1Key="Complete eye care."
-        ledeKey="Led by Dr. Parul Gupta"
+        ledeKey="I am Dr. Parul Gupta, specially trained"
         image="eye.hero"
         fitViewport
         ctas={
@@ -172,7 +172,7 @@ export function EyeCarePage({ locale }: { locale: Locale }) {
                 <RichText text={c('The new lens')} />
               </h2>
             </div>
-            <p className="lede s-8">{c('Before surgery Dr. Parul measures')}</p>
+            <p className="lede s-8">{c('Before surgery I measure')}</p>
           </div>
           <div className="duo" style={{ ['--n' as string]: 3 }}>
             {LENSES.map((ln) => (
