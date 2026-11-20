@@ -1,4 +1,4 @@
-// Consent-gated analytics (phase-07 item 4). GA4 loads ONLY after the user
+// Consent-gated analytics. GA4 loads ONLY after the user
 // accepts analytics in the cookie banner; Consent Mode v2 defaults to denied
 // for every storage type (ad signals stay denied even after opt-in).
 // No PII or health data ever leaves: event params are whitelisted keys and

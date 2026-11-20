@@ -51,7 +51,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       alternateLocale: pa ? 'en_IN' : 'pa_IN',
     },
     twitter: { card: 'summary_large_image' },
-    // Until launch approval every host is noindex (phase-02 item 9).
+    // Until launch approval every host is noindex.
     ...(SITE_INDEXABLE ? {} : { robots: { index: false, follow: false } }),
   };
 }

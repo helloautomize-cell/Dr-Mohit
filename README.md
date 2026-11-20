@@ -19,12 +19,6 @@ resources/
   prompts/phase-01 ... phase-11     one prompt per phase
 ```
 
-## How to use with Devin
-
-1. Put this folder at the root of an empty repo and push. Keep `resources/` untouched; the app is created next to it.
-2. Send `resources/prompts/phase-01-foundation.md`. Each phase works on its own branch, deploys a Vercel preview, reports, and STOPS.
-3. Review the preview, then send the next phase. Phase 8 (design polish) needs your review notes pasted into it.
-4. Phase 11 (image mapping) is for later, once the new doctor and section photos are ready in `resources/images/new/`.
 
 ## Phases
 

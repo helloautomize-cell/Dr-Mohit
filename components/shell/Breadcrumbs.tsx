@@ -1,6 +1,6 @@
 'use client';
 
-// Breadcrumbs on inner pages (phase-02 item 7). The trail is shared with the
+// Breadcrumbs on inner pages. The trail is shared with the
 // BreadcrumbList JSON-LD each page emits server-side (lib/crumbTrail +
 // lib/seo breadcrumbLd), so labels can never drift between UI and schema.
 import Link from 'next/link';

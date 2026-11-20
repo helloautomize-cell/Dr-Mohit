@@ -10,7 +10,6 @@
     "format": "prettier --write .",
     "process-images": "node scripts/process-images.mjs",
     "test:e2e": "playwright test",
-    "launch-check": "node scripts/launch-check.mjs",
     "mobile-check": "node scripts/mobile-check.mjs",
     "seo-check": "node scripts/seo-check.mjs",
     "indexnow": "node scripts/indexnow.mjs",

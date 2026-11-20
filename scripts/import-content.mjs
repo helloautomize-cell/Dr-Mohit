@@ -1,4 +1,4 @@
-// scripts/import-content.mjs (phase-03 item 1)
+// scripts/import-content.mjs
 // Validates site-content.en-pa.json: every entry non-empty en AND pa, same
 // count per page; generates lib/content-index.json with stable readable keys
 // (page.slug.n) for tooling/lookups. copy() in lib/copy.ts is the typed

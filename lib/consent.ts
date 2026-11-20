@@ -1,4 +1,4 @@
-// Cookie consent store (phase-02 item 6): Essential always on, Analytics
+// Cookie consent store: Essential always on, Analytics
 // opt-in. Backed by localStorage; useSyncExternalStore requires getSnapshot
 // to return a CACHED reference (stable identity between emits).
 'use client';

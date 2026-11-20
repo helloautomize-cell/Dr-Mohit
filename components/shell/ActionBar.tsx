@@ -1,6 +1,6 @@
 'use client';
 
-// Mobile action bar (phase-02 item 4): Book Now / Call Now (number sheet) /
+// Mobile action bar: Book Now / Call Now (number sheet) /
 // WhatsApp below 1024px; gradient surface at 92% under glass; hidden while
 // typing in a form and on the thank-you page; shows after 360px scroll.
 // Desktop: floating WhatsApp circle.

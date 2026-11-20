@@ -1,7 +1,6 @@
-// Master doctor profile template (phase-03 item 4): split hero with key
+// Master doctor profile template: split hero with key
 // facts (qualifications, registration where known, languages), About,
 // "How Dr. X works", non-clickable condition/service chips, Book CTA.
-// Facts only from resources/docs/facts-and-compliance.md.
 import type { Locale } from '@/i18n/routing';
 import { copy } from '@/lib/copy';
 import { RichText } from '@/components/RichText';

@@ -1,4 +1,4 @@
-// Site footer (phase-02 item 5): preview fgrid + hours stacked rows with
+// Site footer: preview fgrid + hours stacked rows with
 // icons, obfuscated email, Get directions, Legal column (7 pages), "Cookie
 // settings" link, © line with education disclaimer. Server component — the
 // interactive bits (CookieSettings, ObfuscatedEmail) are client islands.
@@ -100,6 +100,12 @@ export default function SiteFooter() {
             {copy('global', 'NABH Entry Level Certified', l)}
           </span>
           <span>{copy('global', 'General information only', l)}</span>
+          <span>
+            Powered by{' '}
+            <a href="https://www.automizemedialabs.com/" target="_blank" rel="noopener nofollow">
+              Automize Media Labs
+            </a>
+          </span>
         </div>
       </div>
     </footer>

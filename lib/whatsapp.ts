@@ -2,7 +2,7 @@ import type { Locale } from '@/i18n/routing';
 import { SITE } from '@/lib/site-config';
 
 // WhatsApp deep-link builder. The mobile action bar sends a page-based
-// message in the page language (phase-02 item 4).
+// message in the page language.
 export function whatsappUrl(pageTitle: string, locale: Locale): string {
   const msg =
     locale === 'pa'

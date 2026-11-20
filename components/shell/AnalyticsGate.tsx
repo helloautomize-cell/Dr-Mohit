@@ -1,6 +1,6 @@
 'use client';
 
-// Consent-gated analytics mount (phase-07 item 4). Nothing loads until the
+// Consent-gated analytics mount. Nothing loads until the
 // user accepts analytics in the cookie banner; a delegated click listener
 // maps tel:/wa.me//contact/maps links + [data-track] elements to the spec'd
 // GA4 events. Renders nothing.

@@ -1,4 +1,4 @@
-// Verified hospital facts (resources/docs/facts-and-compliance.md). Nothing here
+// Verified hospital facts. Nothing here
 // may be edited to marketing language; unconfirmed items stay in TODO_CONFIRM.
 export const SITE = {
   name: 'Gupta Hospital',
@@ -42,7 +42,7 @@ export const SITE = {
   emergencyLine: 'Medical emergency? Call 108 or 112',
 } as const;
 
-// Until launch approval, every host must noindex (phase-02 item 9).
+// Until launch approval, every host must noindex.
 export const SITE_INDEXABLE = false;
 
 // Every unresolved confirmation from facts-and-compliance. Anything rendered

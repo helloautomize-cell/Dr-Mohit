@@ -1,4 +1,4 @@
-// A- / A+ text-size switch (phase-02 item 1): scales html font-size between
+// A- / A+ text-size switch: scales html font-size between
 // 0.9x and 1.2x, persisted in localStorage.
 'use client';
 

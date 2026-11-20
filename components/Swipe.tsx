@@ -1,6 +1,6 @@
 'use client';
 
-// Mobile swipe carousel (phase-08 / master 4.8): wraps a card/list container;
+// Mobile swipe carousel: wraps a card/list container;
 // below 768px it becomes a snap carousel (84% cards, peeking next), auto-
 // advancing every 4.5s with loop. Pauses on touch, hover, focus and hidden
 // tabs; resumes 6s after interaction; pause/play button; progress bar when

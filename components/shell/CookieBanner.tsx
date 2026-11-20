@@ -1,6 +1,6 @@
 'use client';
 
-// Cookie banner (phase-02 item 6): glass card bottom-left above the mobile
+// Cookie banner: glass card bottom-left above the mobile
 // action bar; Essential vs Analytics; Accept / Decline / Settings.
 import { useState } from 'react';
 import { useConsent, setConsent } from '@/lib/consent';

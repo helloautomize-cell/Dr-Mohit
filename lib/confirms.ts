@@ -1,6 +1,5 @@
-// [CONFIRM] system (phase-03 item 2): values the hospital must confirm.
-// Development shows a yellow chip; production hides it. launch-check fails
-// while any open items remain.
+// [CONFIRM] system: values the hospital must confirm.
+// Development shows a yellow chip; production hides it.
 import type { Locale } from '@/i18n/routing';
 
 export interface ConfirmItem {
@@ -8,7 +7,6 @@ export interface ConfirmItem {
   note: string;
 }
 
-// Seeded from resources/docs/facts-and-compliance.md "Still to confirm".
 export const CONFIRMS: ConfirmItem[] = [
 
   { id: 'parul-degrees', note: 'Dr. Parul Gupta degree list (MBBS, MS unconfirmed)' },
