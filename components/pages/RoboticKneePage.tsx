@@ -10,6 +10,7 @@ import { RoboticSteps, Callout } from '../sections/bands';
 import { VelysAttuneDuo, FitCheck } from '../sections/cards';
 import { BalanceDemo } from '../tools/BalanceDemo';
 import { ReviewerBox } from '../Confirm';
+import { PatientAnswersBand } from '../answers/PatientAnswers';
 
 // The first five worries stay English on both locales in the approved preview.
 const MYTHS_EN: { q: string; a: string }[] = [
@@ -145,6 +146,7 @@ export function RoboticKneePage({ locale }: { locale: Locale }) {
       </section>
       <WaveDivider from="sky" to="white" />
 
+      <PatientAnswersBand route="/orthopaedics/robotic-knee-replacement/" />
       <Callout page="robotic-knee" locale={locale} />
       <div className="wrap" style={{ maxWidth: 1320, margin: '0 auto', padding: '0 18px 64px' }}>
         <ReviewerBox doctor="Dr. Mohit Gupta" />

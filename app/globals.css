@@ -1322,3 +1322,7 @@ header.sc .wrap{height:68px}
  .ph.dept-hero-fit .im{height:clamp(260px,calc(100svh - 248px),580px);max-height:none}}
 @media (max-width:900px){
  .ph.dept-hero-fit .im{height:clamp(240px,38svh,360px);max-height:none}}
+/* Patient answers entry in the Orthopaedics dropdown */
+.ddgrid .ddwide{grid-column:1/-1;background:var(--sky);color:var(--brand);font-weight:500}
+.ddgrid .ddwide .ddic{color:var(--brand)}
+.mrow.sub.mans{color:var(--brand)}

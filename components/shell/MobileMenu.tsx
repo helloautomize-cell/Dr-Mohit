@@ -8,7 +8,7 @@ import { Link } from '@/i18n/navigation';
 import { useLocale, useTranslations } from 'next-intl';
 import type { Locale } from '@/i18n/routing';
 import { SITE } from '@/lib/site-config';
-import { NAV_MAIN, ORTHO_MENU, navLabel } from '@/lib/nav';
+import { NAV_MAIN, ORTHO_MENU, ANSWERS_ITEM, navLabel } from '@/lib/nav';
 import LocaleSwitch from '@/components/LocaleSwitch';
 import { OrthoMenuIcon } from '@/components/shell/OrthoMenuIcons';
 
@@ -64,6 +64,12 @@ export default function MobileMenu({
                 {navLabel(s.key, l)}
               </Link>
             ))}
+            <Link href={ANSWERS_ITEM.href} onClick={onClose} className="mrow sub mans">
+              <span className="ddic" aria-hidden="true">
+                <OrthoMenuIcon k={ANSWERS_ITEM.key} />
+              </span>
+              {navLabel(ANSWERS_ITEM.key, l)}
+            </Link>
           </div>
         </details>
         {NAV_MAIN.slice(1).map((item) => (

@@ -1,4 +1,5 @@
 import type { MetadataRoute } from 'next';
+import { ANSWERS, ANSWERS_PUBLISHED, answerRoute } from '@/lib/answers';
 
 // Styleguide, thank-you and legal pages are intentionally excluded (legal
 // pages carry noindex). Every entry ships xhtml:link hreflang alternates for
@@ -45,6 +46,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority,
       alternates: { languages: { en, pa, 'x-default': en } },
+    });
+  }
+  // Patient answers: English only (the /pa/ copies are noindex).
+  for (const path of ['/answers/', ...ANSWERS.map((a) => answerRoute(a.slug))]) {
+    const url = `${base}${path}`;
+    out.push({
+      url,
+      lastModified: new Date(`${ANSWERS_PUBLISHED}T00:00:00Z`),
+      changeFrequency: 'monthly',
+      priority: path === '/answers/' ? 0.7 : 0.6,
     });
   }
   return out;

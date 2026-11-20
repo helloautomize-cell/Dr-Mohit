@@ -31,6 +31,10 @@ export const ORTHO_MENU: NavItem[] = [
   { key: 'Back pain clinic', href: '/orthopaedics/back-pain-clinic/' },
 ];
 
+// Patient answers hub: shown as a highlighted full-width row in the
+// Orthopaedics dropdown, in the mobile Orthopaedics group and in the footer.
+export const ANSWERS_ITEM: NavItem = { key: 'Patient answers', href: '/answers/' };
+
 export const LEGAL_PAGES: NavItem[] = [
   { key: 'Privacy policy', href: '/privacy-policy/' },
   { key: 'Terms of use', href: '/terms-of-use/' },

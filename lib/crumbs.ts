@@ -7,6 +7,7 @@ import type { Locale } from '@/i18n/routing';
 import { navLabel } from './nav';
 import en from '../messages/en.json';
 import pa from '../messages/pa.json';
+import ANSWER_CRUMBS from './answers-crumbs.json';
 
 // segment -> copy key in `global` (content pages)
 const SEG_LABEL: Record<string, string> = {
@@ -24,7 +25,11 @@ const SEG_LABEL: Record<string, string> = {
   'arthroscopy-and-sports-injuries': 'Arthroscopy and sports injuries',
   'back-pain-clinic': 'Back pain clinic',
   'plan-your-visit': 'Plan your visit',
+  answers: 'Patient answers',
 };
+
+// /answers/<slug>/ leaf labels (short forms of the approved page titles).
+const SEG_ANSWER = ANSWER_CRUMBS as Record<string, string>;
 
 // doctor leaf segments -> display names (locale-aware)
 const SEG_DOCTOR: Record<string, { en: string; pa: string }> = {
@@ -67,7 +72,9 @@ export function crumbTrail(pathname: string, l: Locale): Crumb[] {
     ...segs.map((s, i) => ({
       name: SEG_DOCTOR[s]
         ? SEG_DOCTOR[s][l === 'pa' ? 'pa' : 'en']
-        : SEG_LP[s]
+        : SEG_ANSWER[s] && segs[0] === 'answers'
+          ? SEG_ANSWER[s]
+          : SEG_LP[s]
           ? msg(l, `shell.lp.${SEG_LP[s]}`)
           : SEG_LABEL[s]
             ? navLabel(SEG_LABEL[s], l)

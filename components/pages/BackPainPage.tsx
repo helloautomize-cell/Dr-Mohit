@@ -11,6 +11,7 @@ import { ImageSlot } from '../ImageSlot';
 import { Callout, StepsTrail } from '../sections/bands';
 import type { IconName } from '../icons';
 import { SecHead, SignsGrid, CgGrid, BringGrid, FaqSec, OrthoSubTail } from './ortho-shared';
+import { PatientAnswersBand } from '../answers/PatientAnswers';
 
 const PAGE = ORTHO_SUBPAGES.backPain;
 
@@ -143,6 +144,7 @@ export function BackPainPage({ locale }: { locale: Locale }) {
       <FaqSec page={PAGE} locale={locale} items={FAQS.map(([q, a]) => ({ q: c(q), a: c(a) }))} mint={false} />
       <WaveDivider from="sky" to="white" />
 
+      <PatientAnswersBand route="/orthopaedics/back-pain-clinic/" />
       <OrthoSubTail page={PAGE} locale={locale} exclude="backPain" />
       <WaveDivider from="white" to="sky" />
       <Callout page="orthopaedics" locale={locale} />
