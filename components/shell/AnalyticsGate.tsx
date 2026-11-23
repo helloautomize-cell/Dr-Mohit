@@ -34,12 +34,4 @@ export function AnalyticsGate() {
   return null;
 }
 
-/** Fires generate_lead once on mount (thank-you?type=appointment). */
-export function LeadBeacon({ formType }: { formType: string }) {
-  useEffect(() => {
-    trackEvent('generate_lead', { form_type: formType });
-  }, [formType]);
-  return null;
-}
-
 export { GA_ID };

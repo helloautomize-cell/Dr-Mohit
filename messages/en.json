@@ -147,9 +147,14 @@
     "guardianName": "Guardian name",
     "guardianNote": "A parent or guardian must book for patients under 18.",
     "consent": "I agree that Gupta Hospital may contact me about this appointment request.",
-    "submit": "Request appointment",
-    "whatsappPrep": "Prepare WhatsApp message",
-    "sending": "Sending…",
+    "submit": "Send on WhatsApp",
+    "submitNote": "WhatsApp opens with your details written for you. Press Send in WhatsApp to finish.",
+    "sentTitle": "Your message is ready in WhatsApp",
+    "sentBody": "Press Send in WhatsApp to request your appointment. {name}'s team will confirm your time by WhatsApp or phone.",
+    "sentOpen": "Open WhatsApp again",
+    "sentEdit": "Edit details",
+    "sentCall": "No WhatsApp? Call {phone}",
+    "waGreeting": "Hello Gupta Hospital, I would like to request an appointment.",
     "errors": {
       "summary": "Please fix the fields marked below.",
       "dept": "Choose a department",
@@ -165,9 +170,6 @@
       "guardian": "Enter the guardian name",
       "consent": "Please tick the consent box to continue"
     },
-    "unavailable": "We could not send this online right now. Your details are kept below. Please call or send them on WhatsApp instead.",
-    "callCta": "Call {phone}",
-    "whatsappCta": "Send on WhatsApp",
     "messageLabel": "What's the problem? (optional)"
   },
   "ui": {

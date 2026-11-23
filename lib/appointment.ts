@@ -5,6 +5,15 @@
 export const DEPTS = ['Orthopaedics', 'Robotic knee', 'Eye care', 'Mental health', 'Not sure'] as const;
 export type Dept = (typeof DEPTS)[number];
 
+/** Dept → its reasons group inside messages/*.json form.reasons. */
+export const DEPT_MSG: Record<Dept, string> = {
+  Orthopaedics: 'orthopaedics',
+  'Robotic knee': 'robotic',
+  'Eye care': 'eye',
+  'Mental health': 'mind',
+  'Not sure': 'notsure',
+};
+
 export const DOCTORS = ['mohit', 'parul', 'amit', 'notsure'] as const;
 export type DoctorId = (typeof DOCTORS)[number];
 
@@ -178,9 +187,3 @@ export function readForm(fd: FormData): AppointmentInput {
     startedAt: s('startedAt'),
   };
 }
-
-/** Consent wording recorded in the email + shown beside the checkbox. */
-export const CONSENT_TEXT = {
-  en: 'I agree that Gupta Hospital may contact me about this appointment request.',
-  pa: 'ਮੈਂ ਸਹਿਮਤ ਹਾਂ ਕਿ ਗੁਪਤਾ ਹਸਪਤਾਲ ਇਸ ਅਪੌਇੰਟਮੈਂਟ ਬਾਰੇ ਮੇਰੇ ਨਾਲ ਸੰਪਰਕ ਕਰ ਸਕਦਾ ਹੈ।',
-} as const;

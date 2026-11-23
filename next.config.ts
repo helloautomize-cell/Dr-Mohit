@@ -57,18 +57,18 @@ const nextConfig: NextConfig = {
       headers.push({ key: 'X-Robots-Tag', value: 'noindex, nofollow' });
     } else {
       // Production-only CSP. script-src keeps 'unsafe-inline' — Next's inline
-      // bootstrap, the consent-default snippet and dynamic gtag/turnstile
-      // loaders can't carry a nonce without custom plumbing.
+      // bootstrap, the consent-default snippet and the dynamic gtag loader
+      // can't carry a nonce without custom plumbing.
       headers.push({
         key: 'Content-Security-Policy',
         value: [
           "default-src 'self'",
-          "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://challenges.cloudflare.com",
+          "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com",
           "style-src 'self' 'unsafe-inline'",
           "img-src 'self' data:",
           "font-src 'self'",
-          "connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://www.googletagmanager.com https://challenges.cloudflare.com",
-          "frame-src https://www.google.com https://maps.google.com https://challenges.cloudflare.com",
+          "connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://www.googletagmanager.com",
+          "frame-src https://www.google.com https://maps.google.com",
           "worker-src 'self' blob:",
           "form-action 'self'",
           "base-uri 'self'",
