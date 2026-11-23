@@ -4,32 +4,26 @@
 // enhancement form: native inputs (dept radios, optgrouped reasons) post to
 // the server action without JS; the hydrated layer filters reasons by
 // department, manages inline errors with focus, reveals the guardian block,
-// prefills ?doctor=&dept=&reason= (booking-context) and builds the WhatsApp
-// prefill fallback.
+// prefills ?doctor=&dept=&reason= (booking-context) and opens the prefilled
+// WhatsApp message on submit.
 //
 // SSR structure: <BookingForm> renders <AppointmentForm> (defaults) as the
 // Suspense fallback, so the complete no-JS form ships in the initial HTML.
 // The suspended child re-renders the same form with ?dept/?reason/?doctor
 // applied — React swaps fallback→child on hydration.
 import { Suspense, useActionState, useEffect, useRef, useState } from 'react';
-import { useLocale, useTranslations } from 'next-intl';
+import { useLocale, useMessages, useTranslations } from 'next-intl';
 import { useSearchParams } from 'next/navigation';
 import {
-  DEPTS, DOCTORS, TIME_SLOTS, LANGUAGES, REASON_KEYS, isSunday, ageInYears,
-  resolveReasonParam, type Dept,
+  DEPTS, DEPT_MSG, DOCTORS, TIME_SLOTS, LANGUAGES, REASON_KEYS,
+  isSunday, ageInYears, readForm, resolveReasonParam, validate,
+  type AppointmentErrors, type Dept,
 } from '@/lib/appointment';
+import { bookingWaDict, bookingWhatsappUrl, type BookingWaMsgs } from '@/lib/whatsapp';
 import { submitAppointment, type AppointmentState } from '@/app/actions/appointment';
+import { trackEvent } from '@/lib/analytics';
 import { SITE } from '@/lib/site-config';
-
-const TURNSTILE_SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ?? '';
-
-const DEPT_MSG: Record<Dept, string> = {
-  Orthopaedics: 'orthopaedics',
-  'Robotic knee': 'robotic',
-  'Eye care': 'eye',
-  'Mental health': 'mind',
-  'Not sure': 'notsure',
-};
+import { LIcon } from '@/components/icons';
 
 const ERR_FIELD: Record<string, string> = {
   dept: 'f-dept-0',
@@ -48,19 +42,20 @@ const ERR_FIELD: Record<string, string> = {
 
 type FormProps = {
   depts: string[];
-  source: string;
   initDept?: Dept;
   initReason?: string;
   initDoctor?: string;
 };
 
-function AppointmentForm({ depts, source, initDept = 'Orthopaedics', initReason = '', initDoctor = '' }: FormProps) {
+function AppointmentForm({ depts, initDept = 'Orthopaedics', initReason = '', initDoctor = '' }: FormProps) {
   const t = useTranslations('form');
   const locale = useLocale();
-  const [state, action, pending] = useActionState<AppointmentState, FormData>(submitAppointment, { status: 'idle' });
+  const [state, action] = useActionState<AppointmentState, FormData>(submitAppointment, { status: 'idle' });
   const [startedAt, setStartedAt] = useState('');
+  const [clientErrors, setClientErrors] = useState<AppointmentErrors | null>(null);
+  const [sentUrl, setSentUrl] = useState<string | null>(null);
   const errRef = useRef<HTMLParagraphElement>(null);
-  const formRef = useRef<HTMLFormElement>(null);
+  const sentRef = useRef<HTMLHeadingElement>(null);
 
   const [dept, setDept] = useState<Dept>(initDept);
   const [under18, setUnder18] = useState(false);
@@ -74,7 +69,9 @@ function AppointmentForm({ depts, source, initDept = 'Orthopaedics', initReason 
     setStartedAt(String(Date.now()));
   }, []);
 
-  const errors = state.status === 'error' ? state.errors : null;
+  // Client-side errors win while they exist; server errors only ever arrive
+  // from the no-JS post re-render.
+  const errors = clientErrors ?? (state.status === 'error' ? state.errors : null);
   useEffect(() => {
     if (!errors) return;
     errRef.current?.focus();
@@ -82,6 +79,10 @@ function AppointmentForm({ depts, source, initDept = 'Orthopaedics', initReason 
     const el = first ? document.getElementById(ERR_FIELD[first] ?? '') : null;
     el?.focus();
   }, [errors]);
+
+  useEffect(() => {
+    if (sentUrl) sentRef.current?.focus();
+  }, [sentUrl]);
 
   const years = ageInYears(age, ageUnit);
   const needsGuardian = (years !== null && years < 18) || under18;
@@ -91,49 +92,40 @@ function AppointmentForm({ depts, source, initDept = 'Orthopaedics', initReason 
   useEffect(() => {
     if (years !== null && years < 18) setUnder18(true);
   }, [years]);
-
-  // Turnstile only exists when both keys are configured (see .env.example).
-  useEffect(() => {
-    if (!TURNSTILE_SITE_KEY) return;
-    const id = 'cf-turnstile-script';
-    if (document.getElementById(id)) return;
-    const s = document.createElement('script');
-    s.id = id;
-    s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js';
-    s.async = true;
-    document.head.appendChild(s);
-  }, []);
   const reasons = t.raw('reasons') as Record<string, Record<string, string>>;
-  const deptReasons = reasons[DEPT_MSG[dept]] ?? {};
   const doctors = t.raw('doctors') as Record<string, string>;
   const times = t.raw('times') as Record<string, string>;
   const sunday = isSunday(day);
 
-  // Built lazily on click — formRef is null during render.
-  const buildWaHref = () => {
-    const form = formRef.current;
-    if (!form) return SITE.whatsapp;
-    const fd = new FormData(form);
-    const s = (k: string) => String(fd.get(k) ?? '');
-    const lines = [
-      `${t('department')}: ${depts[DEPTS.indexOf(dept)] ?? dept}`,
-      `${t('patientName')}: ${s('name')}`,
-      `${t('mobile')}: ${s('phone')}`,
-      `${t('age')}: ${s('age')} ${t(s('ageUnit') === 'months' ? 'ageMonths' : 'ageYears')}`,
-      `${t('doctor')}: ${doctors[s('doctor')] ?? '-'}`,
-      `${t('reason')}: ${deptReasons[s('reason')] ?? (s('reason') || '-')}`,
-      `${t('preferredDay')}: ${s('day') || '-'}`,
-      `${t('timeOfDay')}: ${times[s('time')] ?? '-'}`,
-      `${t('language')}: ${s('language')}`,
-      s('city') ? `${t('city')}: ${s('city')}` : '',
-      s('guardian') ? `${t('guardianName')}: ${s('guardian')}` : '',
-      s('message') ? s('message') : '',
-    ].filter(Boolean);
-    return `${SITE.whatsapp}?text=${encodeURIComponent(lines.join('\n'))}`;
-  };
-  const openWa = (e: React.MouseEvent<HTMLAnchorElement>) => {
+  // Message dict: same labels/options the form shows, in the page language.
+  const msgs = useMessages() as { form: BookingWaMsgs };
+  const dict = bookingWaDict(
+    msgs.form,
+    Object.fromEntries(DEPTS.map((d, i) => [d, depts[i] ?? d])) as Record<Dept, string>,
+  );
+
+  // JS submit: validate with the shared rules, then open the prefilled
+  // wa.me link synchronously inside the gesture so popup blockers allow it.
+  // preventDefault keeps React from dispatching the server action — that
+  // path only runs when the form posts natively (no JS).
+  const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    window.open(buildWaHref(), '_blank', 'noopener');
+    const input = readForm(new FormData(e.currentTarget));
+    // Honeypot only — the fill-timer half of isBot would also swallow a real
+    // person's click in the first seconds after load, hiding the error
+    // summary they asked for. The full check still runs server-side.
+    if (input.website.trim() !== '') return;
+    const errs = validate(input);
+    setClientErrors(Object.keys(errs).length ? errs : null);
+    if (Object.keys(errs).length) return;
+    const url = bookingWhatsappUrl(input, dict);
+    trackEvent('whatsapp_click', { placement: 'booking_form', page_path: location.pathname });
+    trackEvent('generate_lead', { form_type: 'booking_whatsapp' });
+    setSentUrl(url);
+    const opened = window.matchMedia('(pointer: coarse)').matches
+      ? null
+      : window.open(url, '_blank', 'noopener,noreferrer');
+    if (!opened) window.location.href = url;
   };
 
   const err = (k: string) => (errors && k in errors ? t(`errors.${k}`) : null);
@@ -142,9 +134,8 @@ function AppointmentForm({ depts, source, initDept = 'Orthopaedics', initReason 
     new Date(Date.now() + 5.5 * 3600e3 + off * 86400e3).toISOString().slice(0, 10);
 
   return (
-    <form className="c-7 form" id="bform" noValidate action={action} ref={formRef}>
+    <form className="c-7 form" id="bform" noValidate action={action} onSubmit={onSubmit}>
       <input type="hidden" name="locale" value={locale} />
-      <input type="hidden" name="source" value={source} />
       <input type="hidden" name="startedAt" value={startedAt} />
       {/* honeypot: invisible to people, named to tempt autofill bots */}
       <div aria-hidden="true" style={{ position: 'absolute', left: '-9999px', top: 0, height: 0, overflow: 'hidden' }}>
@@ -330,12 +321,6 @@ function AppointmentForm({ depts, source, initDept = 'Orthopaedics', initReason 
         {err('consent') ? <span className="ferr">{err('consent')}</span> : null}
       </div>
 
-      {TURNSTILE_SITE_KEY ? (
-        <div className="fl full">
-          <div className="cf-turnstile" data-sitekey={TURNSTILE_SITE_KEY} />
-        </div>
-      ) : null}
-
       {errors ? (
         <p className="err full" id="f-err" role="alert" tabIndex={-1} ref={errRef}>
           {t('errors.summary')}
@@ -344,30 +329,36 @@ function AppointmentForm({ depts, source, initDept = 'Orthopaedics', initReason 
         <p className="err full" id="f-err" hidden />
       )}
 
-      {state.status === 'unavailable' ? (
-        <div className="ok full" role="alert">
-          <p style={{ margin: '0 0 12px' }}>{t('unavailable')}</p>
-          <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
-            <a className="btn btn-brand" href={SITE.phoneMainHref}>
-              {t('callCta', { phone: SITE.phoneMain })}
+      {sentUrl ? (
+        <div className="ok full" role="status" aria-live="polite">
+          <h3 ref={sentRef} tabIndex={-1} style={{ margin: '0 0 6px', fontSize: '1.05rem' }}>
+            {t('sentTitle')}
+          </h3>
+          <p style={{ margin: '0 0 12px' }}>{t('sentBody', { name: SITE.name })}</p>
+          <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', alignItems: 'center' }}>
+            <a className="btn btn-line" href={sentUrl} target="_blank" rel="noopener noreferrer">
+              {t('sentOpen')}
             </a>
-            <a className="btn btn-line" href={SITE.whatsapp} target="_blank" rel="noopener" onClick={openWa}>
-              {t('whatsappCta')}
+            <button className="lnk" type="button" onClick={() => setSentUrl(null)}>
+              {t('sentEdit')}
+            </button>
+            <a className="lnk" href={SITE.phoneMainHref}>
+              {t('sentCall', { phone: SITE.phoneMain })}
             </a>
           </div>
         </div>
-      ) : null}
-
-      <div className="full" style={{ display: 'flex', gap: 14, flexWrap: 'wrap', alignItems: 'center' }}>
-        <button className="btn btn-brand" type="submit" disabled={pending}>
-          <span>{pending ? t('sending') : t('submit')}</span>
-          <span className="ar">→</span>
-        </button>
-        <a className="lnk" href={SITE.whatsapp} target="_blank" rel="noopener" onClick={openWa}>
-          <span>{t('whatsappPrep')}</span>
-          <span className="ar">↗</span>
-        </a>
-      </div>
+      ) : (
+        <div className="full">
+          <div style={{ display: 'flex', gap: 14, flexWrap: 'wrap', alignItems: 'center' }}>
+            <button className="btn btn-brand" type="submit">
+              <LIcon name="wa" className="wa-ic" />
+              <span>{t('submit')}</span>
+              <span className="ar">→</span>
+            </button>
+          </div>
+          <p className="fnote" style={{ margin: '12px 0 0' }}>{t('submitNote')}</p>
+        </div>
+      )}
     </form>
   );
 }

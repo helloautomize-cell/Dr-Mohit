@@ -91,7 +91,6 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
         <div className="wrap g12">
           <BookingForm
             depts={['Orthopaedics', 'Robotic knee', 'Eye care', 'Mental health', 'Not sure'].map((d) => c(d))}
-            source={`${l === 'pa' ? '/pa' : ''}/contact/`}
           />
           <aside className="s-9 rail" style={{ gridColumn: '9/-1' }}>
             <div className="rail-cta">

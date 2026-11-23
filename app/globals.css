@@ -90,6 +90,7 @@ html:lang(pa) .label{font-family:var(--f-pa);letter-spacing:0;text-transform:non
 .btn{display:inline-flex;align-items:center;gap:12px;height:50px;padding:0 24px;border-radius:999px;border:0;cursor:pointer;font-weight:500;font-size:.95rem;white-space:nowrap;transition:background .3s var(--ease),color .3s,box-shadow .3s}
 .btn .ar{display:inline-block;transition:transform .35s var(--ease)}
 .btn:hover .ar{transform:translateX(4px)}
+.btn .wa-ic{width:18px;height:18px;flex:none}
 .btn-brand{background:var(--brand);color:#fff}
 .btn-brand:hover{background:var(--brand-ink)}
 .btn-ink{background:var(--ink);color:#fff}

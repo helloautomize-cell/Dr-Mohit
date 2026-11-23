@@ -56,10 +56,6 @@ export function enableAnalytics() {
   document.head.appendChild(s);
 }
 
-export function analyticsReady(): boolean {
-  return loaded;
-}
-
 type EventName =
   | 'book_click'
   | 'call_click'
@@ -69,7 +65,7 @@ type EventName =
   | 'video_play'
   | 'generate_lead';
 
-const ALLOWED = new Set(['form_type', 'link_text', 'page_path', 'value', 'currency']);
+const ALLOWED = new Set(['form_type', 'link_text', 'page_path', 'placement', 'value', 'currency']);
 
 function cleanParams(p: Record<string, string | number | boolean>) {
   const out: Record<string, string | number | boolean> = {};

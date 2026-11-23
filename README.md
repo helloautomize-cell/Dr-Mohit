@@ -1,6 +1,6 @@
 # Gupta Hospital, Bathinda: website build kit (Next.js)
 
-This kit follows the agency master prompt: Next.js App Router, TypeScript strict, Tailwind v4 with CSS-variable tokens, Radix, Embla, next/font, next/image + sharp, Zod, next-intl, Server Actions + Resend, GA4 with Consent Mode v2, Vercel (bom1).
+This kit follows the agency master prompt: Next.js App Router, TypeScript strict, Tailwind v4 with CSS-variable tokens, Radix, Embla, next/font, next/image + sharp, Zod, next-intl, Server Actions, WhatsApp (wa.me) for the booking form, GA4 with Consent Mode v2, Vercel (bom1).
 
 ## What is inside
 
@@ -28,7 +28,7 @@ resources/
 4. Home
 5. Departments and interactive tools
 6. Doctors, About, Media, Contact, Plan your visit, legal pages, QA
-7. Forms, Resend, analytics, lockdown
+7. Forms (WhatsApp booking), analytics, lockdown
 8. Design polish (review-driven, mobile rules)
 9. SEO, GEO and AEO
 10. Launch

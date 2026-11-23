@@ -1,4 +1,5 @@
-// Thank-you landing after a successful appointment request:
+// Thank-you landing kept for direct/old links — the booking form now sends
+// requests through WhatsApp and no longer redirects here.
 // noindex, shows the IST confirmation time and the emergency line.
 import type { Metadata } from 'next';
 import Link from 'next/link';
@@ -7,7 +8,6 @@ import { hasLocale } from 'next-intl';
 import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
 import { SITE } from '@/lib/site-config';
-import { LeadBeacon } from '@/components/shell/AnalyticsGate';
 
 export const metadata: Metadata = { robots: { index: false, follow: false } };
 
@@ -16,10 +16,10 @@ export default async function ThankYouPage({
   searchParams,
 }: {
   params: Promise<{ locale: string }>;
-  searchParams: Promise<{ type?: string; ts?: string }>;
+  searchParams: Promise<{ ts?: string }>;
 }) {
   const { locale } = await params;
-  const { type, ts } = await searchParams;
+  const { ts } = await searchParams;
   if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: 'shell.ty' });
@@ -39,7 +39,6 @@ export default async function ThankYouPage({
 
   return (
     <div className="nf">
-      {type === 'appointment' ? <LeadBeacon formType="appointment" /> : null}
       <div>
         <h1>{t('title')}</h1>
         {when ? (
