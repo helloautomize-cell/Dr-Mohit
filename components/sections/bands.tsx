@@ -336,7 +336,7 @@ function JFlow({
 export function JourneyPath({ locale }: { locale: L }) {
   const steps = [
     { h3: c('home', 'You reach out', locale), p: c('home', 'Call, WhatsApp or walk in', locale) },
-    { h3: c('home', 'You meet your specialist', locale), p: c('home', 'A doctor from the Gupta family listens', locale) },
+    { h3: c('home', 'You meet your specialist', locale), p: c('home', 'An experienced specialist listens', locale) },
     { h3: c('home', 'Tests and a clear plan', locale), p: c('home', 'Tests if needed, then your options', locale) },
     { h3: c('home', 'Treatment and follow-up', locale), p: c('home', 'Surgery, medicines or therapy', locale) },
   ];

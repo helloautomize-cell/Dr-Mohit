@@ -406,8 +406,8 @@
       },
       {
         "tag": "p",
-        "en": "Three departments, each led by a specialist from the Gupta family.",
-        "pa": "ਤਿੰਨ ਵਿਭਾਗ, ਹਰੇਕ ਦੀ ਅਗਵਾਈ ਗੁਪਤਾ ਪਰਿਵਾਰ ਦਾ ਇੱਕ ਮਾਹਰ ਡਾਕਟਰ ਕਰਦਾ ਹੈ।"
+        "en": "Three departments, each with its own experienced specialist.",
+        "pa": "ਤਿੰਨ ਵਿਭਾਗ, ਹਰ ਵਿਭਾਗ ਵਿੱਚ ਤਜਰਬੇਕਾਰ ਮਾਹਰ ਡਾਕਟਰ।"
       },
       {
         "tag": "span",
@@ -581,8 +581,8 @@
       },
       {
         "tag": "p",
-        "en": "The hospital is empanelled under PM-JAY, so eligible card holders can be treated here.",
-        "pa": "ਹਸਪਤਾਲ PM-JAY ਅਧੀਨ ਸੂਚੀਬੱਧ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਜੋ ਯੋਗ ਕਾਰਡ ਧਾਰਕਾਂ ਦਾ ਇਲਾਜ ਇੱਥੇ ਹੋ ਸਕੇ।"
+        "en": "The hospital is empanelled under PM-JAY, so eligible card holders are being treated here. ECHS beneficiaries are treated here too.",
+        "pa": "ਹਸਪਤਾਲ PM-JAY ਅਧੀਨ ਸੂਚੀਬੱਧ ਹੈ, ਇਸ ਲਈ ਯੋਗ ਕਾਰਡ ਧਾਰਕਾਂ ਦਾ ਇਲਾਜ ਇੱਥੇ ਹੋ ਰਿਹਾ ਹੈ। ECHS ਲਾਭਪਾਤਰੀਆਂ ਦਾ ਇਲਾਜ ਵੀ ਇੱਥੇ ਹੁੰਦਾ ਹੈ।"
       },
       {
         "tag": "h3",
@@ -671,8 +671,8 @@
       },
       {
         "tag": "p",
-        "en": "A doctor from the Gupta family listens and examines you.",
-        "pa": "ਗੁਪਤਾ ਪਰਿਵਾਰ ਦਾ ਡਾਕਟਰ ਤੁਹਾਡੀ ਗੱਲ ਸੁਣਦਾ ਅਤੇ ਜਾਂਚ ਕਰਦਾ ਹੈ।"
+        "en": "An experienced specialist listens and examines you.",
+        "pa": "ਤਜਰਬੇਕਾਰ ਮਾਹਰ ਡਾਕਟਰ ਤੁਹਾਡੀ ਗੱਲ ਸੁਣਦਾ ਅਤੇ ਜਾਂਚ ਕਰਦਾ ਹੈ।"
       },
       {
         "tag": "h3",
@@ -3111,7 +3111,7 @@
       },
       {
         "tag": "p",
-        "en": "Today his children lead the three departments, and each of them still sees patients personally.",
+        "en": "Today his children lead the three departments, and each of them sees patients personally.",
         "pa": "ਅੱਜ ਉਨ੍ਹਾਂ ਦੇ ਬੱਚੇ ਤਿੰਨੇ ਵਿਭਾਗ ਚਲਾਉਂਦੇ ਹਨ, ਅਤੇ ਹਰੇਕ ਆਪ ਮਰੀਜ਼ਾਂ ਨੂੰ ਦੇਖਦਾ ਹੈ।"
       },
       {
@@ -3246,8 +3246,8 @@
       },
       {
         "tag": "p",
-        "en": "Gupta Hospital began in 1980 as a small orthopaedic clinic opened by Dr. Amrit Gupta. It has grown into a tertiary-care orthopaedic surgical centre, with departments for psychiatry and ophthalmology and services including gynaecology, a blood bank and critical care.",
-        "pa": "ਗੁਪਤਾ ਹਸਪਤਾਲ ਦੀ ਸ਼ੁਰੂਆਤ 1980 ਵਿੱਚ ਡਾ. ਅੰਮ੍ਰਿਤ ਗੁਪਤਾ ਵੱਲੋਂ ਖੋਲ੍ਹੇ ਗਏ ਹੱਡੀਆਂ ਦੇ ਛੋਟੇ ਕਲੀਨਿਕ ਨਾਲ ਹੋਈ। ਹੁਣ ਇਹ ਹੱਡੀਆਂ ਦੀ ਸਰਜਰੀ ਦਾ ਤੀਜੇ ਪੱਧਰ ਦਾ ਕੇਂਦਰ ਹੈ, ਜਿਸ ਨਾਲ ਮਨੋਰੋਗ ਤੇ ਅੱਖਾਂ ਦੇ ਵਿਭਾਗ ਅਤੇ ਗਾਇਨੀ, ਬਲੱਡ ਬੈਂਕ ਤੇ ਕਰਿਟੀਕਲ ਕੇਅਰ ਵਰਗੀਆਂ ਸੇਵਾਵਾਂ ਹਨ।"
+        "en": "Gupta Hospital began in 1980 as a small orthopaedic clinic opened by Dr. Amrit Gupta. It has grown into a tertiary-care orthopaedic surgical centre, with departments for psychiatry and ophthalmology, a 24x7 emergency, a High Dependency Unit and a blood bank. X-rays, lab tests and medicines are all done or dispensed inside the building.",
+        "pa": "ਗੁਪਤਾ ਹਸਪਤਾਲ ਦੀ ਸ਼ੁਰੂਆਤ 1980 ਵਿੱਚ ਡਾ. ਅੰਮ੍ਰਿਤ ਗੁਪਤਾ ਵੱਲੋਂ ਖੋਲ੍ਹੇ ਗਏ ਹੱਡੀਆਂ ਦੇ ਛੋਟੇ ਕਲੀਨਿਕ ਨਾਲ ਹੋਈ। ਹੁਣ ਇਹ ਹੱਡੀਆਂ ਦੀ ਸਰਜਰੀ ਦਾ ਤੀਜੇ ਪੱਧਰ ਦਾ ਕੇਂਦਰ ਹੈ, ਜਿਸ ਵਿੱਚ ਮਨੋਰੋਗ ਤੇ ਅੱਖਾਂ ਦੇ ਵਿਭਾਗ, 24x7 ਐਮਰਜੈਂਸੀ, ਹਾਈ ਡਿਪੈਂਡੈਂਸੀ ਯੂਨਿਟ ਅਤੇ ਬਲੱਡ ਬੈਂਕ ਹਨ। ਐਕਸ-ਰੇ, ਲੈਬ ਟੈਸਟ ਅਤੇ ਦਵਾਈਆਂ ਸਭ ਹਸਪਤਾਲ ਦੀ ਇਮਾਰਤ ਵਿੱਚ ਹੀ ਮਿਲਦੀਆਂ ਹਨ।"
       },
       {
         "tag": "p",
@@ -3296,13 +3296,13 @@
       },
       {
         "tag": "h3",
-        "en": "Gynaecology",
-        "pa": "ਗਾਇਨੀ"
+        "en": "24x7 Emergency / Casualty",
+        "pa": "24x7 ਐਮਰਜੈਂਸੀ / ਕੈਜ਼ੁਅਲਟੀ"
       },
       {
         "tag": "p",
-        "en": "Women's health services.",
-        "pa": "ਔਰਤਾਂ ਦੀ ਸਿਹਤ ਸੇਵਾਵਾਂ।"
+        "en": "Emergency and casualty care, day and night.",
+        "pa": "ਦਿਨ-ਰਾਤ ਐਮਰਜੈਂਸੀ ਅਤੇ ਕੈਜ਼ੁਅਲਟੀ ਸੇਵਾ।"
       },
       {
         "tag": "h3",

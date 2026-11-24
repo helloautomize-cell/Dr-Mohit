@@ -33,6 +33,7 @@
     "closeMenu": "Close menu",
     "mobileNav": "Mobile",
     "orthoLead": "Orthopaedics lead",
+    "eyeLead": "Eye department lead",
     "call": "Call",
     "callNow": "Call Now",
     "bookNow": "Book Now",
@@ -177,17 +178,21 @@
     "play": "Play"
   },
   "home": {
+    "usp": {
+      "aria": "Hospital facilities and schemes",
+      "items": ["NABH Entry Level Certified", "Ayushman Bharat", "ECHS", "CAPF", "Cashless TPA / insurance", "In-house pharmacy", "In-house X-ray", "Modular OT", "High Dependency Unit", "Infection control", "24x7 emergency"]
+    },
     "bento": {
       "capK": "Robotic-assisted",
       "capB": "Knee replacement with VELYS™",
       "founded": "Founded by Dr. Amrit Gupta on Power House Road",
       "depts": "Departments under one roof",
-      "pmjayB": "PM-JAY empanelled",
-      "pmjayS": "Ayushman Bharat card holders can be treated here, since 2019",
+      "pmjayB": "PM-JAY and ECHS",
+      "pmjayS": "Ayushman Bharat card holders are being treated here since 2019. ECHS too.",
       "awardB": "Tribune Health Care Award 2025",
       "awardS": "Joint replacement",
       "famB": "One family of doctors",
-      "famS": "Bones, eyes and the mind, each led by a Gupta"
+      "famS": "Bones, eyes and the mind, each with its own experienced specialist"
     },
     "dept": {
       "see": "See the department",
@@ -361,12 +366,15 @@
         "l2": "eyes and the mind.",
         "l3": "From one family."
       },
-      "lede": "Three departments under one roof on Power House Road, each led by a Gupta. Now with robotic-assisted knee replacement.",
+      "lede": "Experienced specialists across three departments, under one roof on Power House Road. Now with robotic-assisted knee replacement.",
       "book": "Book a visit",
       "wa": "WhatsApp",
       "factYears": "years in Bathinda",
       "factPmjay": "Ayushman card accepted",
       "factAward": "Tribune Health Care Award",
+      "factOpd": "OPD patients served",
+      "factIpd": "IPD patients treated",
+      "factNabh": "Entry Level Certified hospital",
       "panelsAria": "Our doctors",
       "panels": {
         "mohit": {
@@ -493,7 +501,6 @@
         "corridor": "OPD corridor at Gupta Hospital",
         "daycare": "Day-care chairs at Gupta Hospital"
       },
-      "note": "Placeholder photos from the current site. To be replaced with fresh photos from the hospital.",
       "h2": "A real hospital, <acc>as it is.</acc>"
     },
     "visit": {
@@ -535,7 +542,7 @@
   },
   "homeV2": {
     "depts": {
-      "h2": "Three departments. <acc>Each led by a Gupta.</acc>",
+      "h2": "Three departments. <acc>Experienced specialists in each.</acc>",
       "lede": "Choose a department to see what is treated and who you will meet.",
       "see": "See the department",
       "ortho": {
@@ -583,8 +590,8 @@
       "b2tag": "Since 2024",
       "b2h3": "Robotic-assisted knee replacement",
       "b2p": "A plan built around your own knee with the J&J VELYS™ system.",
-      "b3h3": "PM-JAY empanelled",
-      "b3p": "Ayushman Bharat card holders can be treated here, since 2019.",
+      "b3h3": "PM-JAY and ECHS",
+      "b3p": "Ayushman Bharat card holders are being treated here since 2019. ECHS beneficiaries are treated here too.",
       "b4h3": "Tribune Health Care Award 2025",
       "b4p": "For joint replacement and ortho robotic surgery.",
       "b5h3": "Families from three states",
@@ -652,7 +659,7 @@
         },
         {
           "h3": "You meet your specialist",
-          "p": "A doctor from the Gupta family listens and examines you."
+          "p": "An experienced specialist listens and examines you."
         },
         {
           "h3": "Tests and a clear plan",
@@ -681,8 +688,8 @@
         },
         {
           "yr": "2019",
-          "h3": "Ayushman Bharat",
-          "p": "The hospital is empanelled under PM-JAY, so eligible card holders can be treated here."
+          "h3": "Ayushman Bharat and ECHS",
+          "p": "The hospital is empanelled under PM-JAY, so eligible card holders are being treated here. The hospital also has ECHS facility for ex-servicemen and their families."
         },
         {
           "yr": "2024",

@@ -1,5 +1,10 @@
 // Verified hospital facts. Nothing here
 // may be edited to marketing language; unconfirmed items stay in TODO_CONFIRM.
+
+/** The one WhatsApp number every website form sends to (country code, no +).
+    Change it here and every form, button and link follows. */
+export const WHATSAPP_NUMBER = '919878752241';
+
 export const SITE = {
   name: 'Gupta Hospital',
   city: 'Bathinda',
@@ -15,7 +20,7 @@ export const SITE = {
   phoneAlt1Href: 'tel:+919988752241',
   phoneAlt2: '+91 84271 22241',
   phoneAlt2Href: 'tel:+918427122241',
-  whatsapp: 'https://wa.me/919878752241',
+  whatsapp: `https://wa.me/${WHATSAPP_NUMBER}`,
   email: 'guptahospitalbathinda@gmail.com',
   hfrId: 'IN0310002794',
   pmjaySince: 2019,
@@ -26,6 +31,13 @@ export const SITE = {
     youtube: 'https://www.youtube.com/channel/UCscbyJ6Em7uBoFuRS8dBn_w',
     instagram: 'https://www.instagram.com/guptahospitalbathinda/',
     facebook: 'https://www.facebook.com/GuptaHospitalBathinda',
+  },
+  // Dr. Mohit Gupta's own profiles (supplied by the hospital, Nov 2026).
+  socialMohit: {
+    facebook: 'https://www.facebook.com/doctormohitgupta/',
+    facebookRobotic: 'https://www.facebook.com/people/Dr-Mohit-Gupta-Ortho-Robotic-Centre/61557345412018/',
+    instagram: 'https://www.instagram.com/drmohitguptaortho/',
+    linkedin: 'https://www.linkedin.com/in/mohit-gupta-ortho-surgeon',
   },
   legalLastUpdated: 'November 2025',
   // Hours — confirmed via Google Business Profile: open 24 hours, all days.
@@ -41,6 +53,13 @@ export const SITE = {
   geo: { latitude: 30.2074949, longitude: 74.9501122 },
   emergencyLine: 'Medical emergency? Call 108 or 112',
 } as const;
+
+/** Hero counters. TODO: the hospital will supply these totals. While a value
+    is null the counter shows a dash. Numbers only, e.g. 250000. */
+export const HOSPITAL_STATS: { opd: number | null; ipd: number | null } = {
+  opd: null, // TODO: total OPD patients served
+  ipd: null, // TODO: total IPD patients treated
+};
 
 // Until launch approval, every host must noindex.
 export const SITE_INDEXABLE = false;

@@ -73,6 +73,38 @@ export function OrthoMenuIcon({ k }: { k: string }) {
           <circle cx="12" cy="17" r="1.3" fill="currentColor" />
         </Ico>
       );
+    // Eye care dropdown: reuse the eye treatment glyphs below where one exists.
+    case 'Cataract':
+      return <TxIcon ic="cataract" />;
+    case 'Diabetic retinopathy':
+      return <TxIcon ic="diabetic" />;
+    case 'Glaucoma':
+      return <TxIcon ic="glaucoma" />;
+    case 'Paediatric ophthalmology':
+      return <TxIcon ic="children" />;
+    case 'Eye care overview':
+      return (
+        <Ico>
+          <path d="M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6z" {...S} />
+          <circle cx="12" cy="12" r="3" {...S} />
+        </Ico>
+      );
+    case 'LASIK surgery':
+      return (
+        <Ico>
+          <path d="M3 14s3.5-5 9-5 9 5 9 5-3.5 5-9 5-9-5-9-5z" {...S} />
+          <circle cx="12" cy="14" r="2.4" {...S} />
+          <path d="M12 2.5v4M9.5 4l1.2 2.4M14.5 4l-1.2 2.4" {...S} />
+        </Ico>
+      );
+    case 'Cornea':
+      return (
+        <Ico>
+          <path d="M14 4a10 10 0 0 0 0 16" {...S} />
+          <path d="M17.5 7.5a6 6 0 0 1 0 9" {...S} />
+          <circle cx="9" cy="12" r="2.2" {...S} />
+        </Ico>
+      );
     default:
       return (
         <Ico>

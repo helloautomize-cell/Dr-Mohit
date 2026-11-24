@@ -1,0 +1,119 @@
+/* Review pages (eye care sub-pages, international patients, TPA, careers,
+   feedback, BMI). Built on the site's tokens and patterns. */
+
+.info-hero .label{display:inline-flex}
+.info-hero h1{max-width:20ch;margin-top:18px}
+.info-hero .g12{align-items:center}
+.info-lede{margin-top:22px;max-width:60ch}
+.info-lede p{margin:0 0 12px;color:var(--ink-2);font-size:clamp(1.05rem,1.4vw,1.2rem);line-height:1.6}
+.info-hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.info-im img{border-radius:24px;box-shadow:0 30px 60px -36px rgba(15,42,85,.45);display:block}
+.info-doc{display:flex;align-items:center;gap:14px;margin-top:26px;padding:12px 16px 12px 12px;background:#fff;border-radius:999px;width:fit-content;max-width:100%;text-decoration:none;color:var(--ink);box-shadow:0 8px 24px -16px rgba(15,42,85,.4)}
+.info-doc img{width:48px;height:48px;border-radius:50%;object-fit:cover}
+.info-doc small{display:block;color:var(--mute);font-size:.8rem}
+.info-doc:hover b{color:var(--brand)}
+
+.info-sec h2{font-size:clamp(1.6rem,3vw,2.4rem);font-weight:300;letter-spacing:-.02em;line-height:1.15;margin:0 0 16px}
+.info-prose p,.info-head p,.info-cards p,.info-steps p,.info-urgent p,.info-note p,.info-formsec p{color:var(--ink-2);line-height:1.7;margin:0 0 14px;font-size:1.02rem}
+.info-prose ul,.info-prose ol,.info-urgent ul,.info-note ul,.info-cards ul{margin:0 0 16px;padding-left:22px}
+.info-prose ul,.info-urgent ul,.info-note ul,.info-cards ul{list-style:disc}
+.info-prose ol{list-style:decimal}
+.info-prose li,.info-urgent li,.info-note li,.info-cards li li{color:var(--ink-2);line-height:1.65;margin-bottom:6px}
+.info-prose li::marker,.info-urgent li::marker,.info-note li::marker{color:var(--brand)}
+.info-prose h3{font-size:1.15rem;font-weight:500;margin:22px 0 8px}
+.info-prose b,.info-cards b,.info-steps b{font-weight:500;color:var(--ink)}
+.info a:not(.btn):not(.info-doc){color:var(--brand);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.info-head{max-width:720px;margin-bottom:28px}
+
+.info-cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.info-cards>li{background:#fff;border-radius:var(--radius-card);padding:24px;box-shadow:0 1px 0 var(--line)}
+.info-cards .sic .di{width:48px;height:48px}
+.info-cards h3,.info-steps h3{font-size:1.1rem;font-weight:500;margin:14px 0 8px;line-height:1.3}
+.info-cards>li p:last-child,.info-steps>li p:last-child{margin-bottom:0}
+
+.info-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
+.info-steps>li{background:#fff;border-radius:var(--radius-card);padding:24px;position:relative;border-top:3px solid var(--brand)}
+.info-n{font-family:var(--mono,ui-monospace);font-size:.8rem;letter-spacing:.1em;color:var(--brand)}
+.info-steps h3{margin-top:10px}
+
+.info-urgent,.info-note{display:flex;gap:18px;align-items:flex-start;border-radius:var(--radius-card);padding:26px 28px 12px}
+.info-urgent{background:#FFF8F8;border:1px solid #F1C9C9;border-left:4px solid var(--emergency)}
+.info-urgent .sic{--c:var(--emergency);--t:#FDE6E6}
+.info-note{background:var(--sky);border-left:4px solid var(--brand)}
+.info-urgent .sic .di,.info-note .sic .di{width:44px;height:44px}
+.info-urgent h2,.info-note h2{font-size:clamp(1.25rem,2vw,1.5rem);font-weight:400;margin-bottom:10px}
+
+.info-faq .acc summary{font-size:1.05rem}
+.info-faq .s-7>p{margin-bottom:8px}
+
+.info-formcard{background:#fff;border-radius:var(--radius-card);padding:clamp(20px,3vw,36px);box-shadow:0 24px 48px -32px rgba(15,42,85,.35)}
+.waf .fl span i{color:var(--emergency);font-style:normal}
+.waf fieldset{border:0;margin:0;padding:0}
+.waf legend{font-size:.85rem;color:var(--mute);margin-bottom:10px}
+.waf-rate .chipset .chip>span{padding:8px 12px;font-size:.86rem}
+.waf .fnote{font-size:.82rem;color:var(--mute)}
+.waf-done{display:flex;flex-direction:column;gap:10px}
+.waf-done b{font-size:1.25rem;font-weight:500}
+.waf-done p{color:var(--ink-2);line-height:1.6;margin:0}
+.waf-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+
+.info-tbl{overflow-x:auto;margin:6px 0 20px;border:1px solid var(--line);border-radius:16px;background:#fff}
+.info-tbl table{width:100%;border-collapse:collapse;font-size:.94rem;min-width:520px}
+.info-tbl th,.info-tbl td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);line-height:1.5;color:var(--ink-2)}
+.info-tbl thead th{background:var(--sky);color:var(--brand-ink);font-weight:500}
+.info-tbl tbody th{font-weight:500;color:var(--ink)}
+.info-tbl tr:last-child>*{border-bottom:0}
+
+.info-cta{flex-wrap:wrap;gap:24px}
+.info-cta h2{color:#fff;font-size:clamp(1.5rem,2.6vw,2rem);font-weight:300;margin:0 0 8px}
+.info-cta p{color:rgba(255,255,255,.88)!important;margin:0;max-width:56ch}
+.info-cta-btns{display:flex;gap:12px;flex-wrap:wrap}
+
+.info-related{padding-block:0 clamp(40px,5vw,72px)}
+.info-related h2{font-size:clamp(1.3rem,2.2vw,1.7rem);font-weight:400;margin:0 0 18px}
+.info-rgrid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+
+/* insurance grid */
+.ins-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(20px,3vw,40px)}
+.ins-group h3{display:flex;align-items:center;gap:12px;font-size:1.1rem;font-weight:500;margin:0 0 16px}
+.ins-group .sic .di{width:40px;height:40px}
+.ins-chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.ins-chips li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:.93rem;color:var(--ink);line-height:1.2}
+.ins-govt li{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:500}
+
+/* BMI */
+.bmi-ftin>div{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.bmi-out:empty{display:none}
+.bmi-num{display:flex;align-items:baseline;gap:10px;margin:4px 0 0!important}
+.bmi-num b{font-size:clamp(2.6rem,6vw,3.6rem);font-weight:300;letter-spacing:-.03em;color:var(--navy,#0F2A55)}
+.bmi-band{display:inline-block;margin:6px 0 14px!important;padding:6px 14px;border-radius:999px;font-weight:500;font-size:.95rem}
+.bmi-under{background:#FFF3CD;color:#7A5C00}
+.bmi-normal{background:#E5F5EC;color:#14653A}
+.bmi-over{background:#FFE8D6;color:#8A4100}
+.bmi-obese{background:#FDE6E6;color:#9B1C1C}
+.bmi-bar{position:relative;height:10px;border-radius:99px;background:linear-gradient(90deg,#F4D35E 0 17%,#58B97B 17% 42%,#F29E4C 42% 62%,#E05A5A 62%)}
+.bmi-bar i{position:absolute;top:-5px;width:4px;height:20px;border-radius:2px;background:var(--ink);transform:translateX(-50%);transition:left .4s var(--ease)}
+.bmi-scale{position:relative;height:18px;font-size:.75rem;color:var(--mute);margin-bottom:10px}
+.bmi-scale span{position:absolute;transform:translateX(-50%)}
+.bmi-scale span:nth-child(1){left:17%}.bmi-scale span:nth-child(2){left:42%}.bmi-scale span:nth-child(3){left:62%}
+
+@media (max-width:1100px){.info-cards,.info-steps,.info-rgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:900px){.ins-grid{grid-template-columns:1fr}.info-im{order:-1}}
+@media (max-width:640px){
+ .info-cards,.info-steps,.info-rgrid{grid-template-columns:1fr}
+ .info-urgent,.info-note{flex-direction:column;padding:20px 18px 6px}
+ .info-hero .ctas .btn{flex:1 1 auto;justify-content:center}
+ .form.waf,.form.bmi{grid-template-columns:1fr}
+}
+
+/* related links + testimonials */
+.info-rcard{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px;background:#fff;border:1px solid var(--line);border-radius:16px;text-decoration:none!important;color:var(--ink)!important;height:100%}
+.info-rcard b{font-weight:500}
+.info-rcard span{color:var(--brand)}
+.info-rcard:hover{border-color:var(--brand)}
+.info-rcard:hover b{color:var(--brand)}
+.testi-grid{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.testi-grid li{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;justify-content:space-between}
+.testi-grid blockquote{margin:0;font-size:1rem;line-height:1.6}
+.testi-who{margin:16px 0 0;font-weight:500;color:var(--mute)}
+@media (max-width:900px){.info-rgrid,.testi-grid{grid-template-columns:1fr}}
