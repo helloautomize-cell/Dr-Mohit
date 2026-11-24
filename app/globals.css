@@ -1356,3 +1356,14 @@ header.sc .wrap{height:68px}
 .fsoc svg{width:18px;height:18px}
 /* Hero: second row of counters */
 .v2-facts.v2-facts2{margin-top:14px;padding-top:14px;grid-template-columns:1fr 1fr 1fr}
+
+/* main nav with 8 items: keep labels on one line, tighten spacing on
+   laptop widths, and hand over to the mobile menu a little earlier */
+.navlink{white-space:nowrap}
+@media (max-width:1440px){.navlist{gap:20px}}
+@media (max-width:1340px){.navlist{gap:14px}.navlink{font-size:.86rem}}
+@media (max-width:1240px){nav.main,.navroot{display:none}.menu-btn{display:grid}.hr .btn{display:none}header .wrap{height:60px}.logo .logo-img,.logo svg{height:38px!important}}
+/* mobile menu: dropdown rows match the plain link rows */
+.mnav>.mgrp>summary.mrow{font-size:clamp(1.15rem,4.6vw,1.5rem);border-bottom:0}
+/* long page titles on the info pages */
+.info-hero h1{font-size:clamp(2.1rem,4.4vw,3.6rem)}

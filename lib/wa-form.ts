@@ -9,7 +9,7 @@ const clean = (s: string, max = 400) => s.replace(/[*_~`]/g, '').replace(/\s+/g,
 export function formWhatsappUrl(heading: string, rows: [string, string][], note?: string): string {
   const lines = rows
     .filter(([, v]) => v && v.trim())
-    .map(([k, v]) => `*${clean(k, 80)}:* ${clean(v)}`);
+    .map(([k, v]) => `*${clean(k, 80).replace(/[?:]+$/, '')}:* ${clean(v)}`);
   const msg = [`*${clean(heading, 80)}*`, lines.join('\n'), ...(note ? [note] : [])].join('\n\n');
   return `${SITE.whatsapp}?text=${encodeURIComponent(msg.slice(0, 1800))}`;
 }
