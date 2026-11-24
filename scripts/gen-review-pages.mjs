@@ -91,7 +91,7 @@ function parseLang(text, file, lang) {
   const flush = () => {
     if (!cur) return;
     const sec = { h: cur.h, kind: cur.kind, blocks: [], items: [], form: {} };
-    if (cur.kind === 'form') {
+    if (cur.kind === 'form' || cur.kind === 'tool') {
       for (const l of cur.lines) {
         const m = l.match(/^- ([a-zA-Z0-9_.]+):\s*(.*)$/);
         if (m) sec.form[m[1]] = m[2].trim();
