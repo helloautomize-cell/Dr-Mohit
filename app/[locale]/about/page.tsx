@@ -16,6 +16,7 @@ import { BookButton } from '@/components/Buttons';
 import { Icon, type IconName } from '@/components/icons';
 import { Lnk, SecHead } from '@/components/home/sections';
 import { Swipe } from '@/components/Swipe';
+import { AboutFacilities } from '@/components/info/AboutFacilities';
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -35,7 +36,7 @@ const FACILITIES: { icon: IconName; h: string; p: string }[] = [
   { icon: 'ot', h: 'Modular operation theatres', p: 'Separate theatres for orthopaedic and eye surgery' },
   { icon: 'icu', h: 'Critical care', p: 'Close monitoring after surgery and in emergencies' },
   { icon: 'blood', h: 'Blood bank', p: 'On-site blood bank' },
-  { icon: 'gyn', h: 'Gynaecology', p: "Women's health services" },
+  { icon: 'heart', h: '24x7 Emergency / Casualty', p: 'Emergency and casualty care, day and night' },
   { icon: 'physio', h: 'Physiotherapy', p: 'Rehabilitation after surgery and injury' },
   { icon: 'shield', h: 'Ayushman Bharat PM-JAY', p: 'Treatment for eligible card holders' },
 ];
@@ -190,6 +191,8 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
         </div>
       </section>
       <WaveDivider from="mint" to="white" />
+      {/* 6b. More facilities (white) — text in content-review/about-facilities.md */}
+      <AboutFacilities locale={l} />
       <WaveDivider from="white" to="sky" />
 
       {/* 7. Values (sky) */}

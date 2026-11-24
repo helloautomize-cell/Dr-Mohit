@@ -26,6 +26,17 @@ const SEG_LABEL: Record<string, string> = {
   'back-pain-clinic': 'Back pain clinic',
   'plan-your-visit': 'Plan your visit',
   answers: 'Patient answers',
+  'international-patients': 'International patients',
+  'insurance-and-tpa': 'Insurance and TPA',
+  careers: 'Careers',
+  'patient-feedback': 'Patient feedback',
+  'bmi-calculator': 'BMI calculator',
+  cataract: 'Cataract',
+  'lasik-surgery': 'LASIK surgery',
+  'diabetic-retinopathy': 'Diabetic retinopathy',
+  glaucoma: 'Glaucoma',
+  cornea: 'Cornea',
+  'paediatric-ophthalmology': 'Paediatric ophthalmology',
 };
 
 // /answers/<slug>/ leaf labels (short forms of the approved page titles).

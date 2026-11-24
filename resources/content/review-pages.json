@@ -1,0 +1,5236 @@
+{
+ "about-facilities": {
+  "id": "about-facilities",
+  "slug": "/about/#inside-the-hospital",
+  "kind": "section",
+  "reviewer": "Gupta Hospital",
+  "approved": "no",
+  "file": "about-facilities.md",
+  "en": {
+   "metaTitle": "",
+   "metaDescription": "",
+   "label": "Inside the hospital",
+   "h1": "Under one roof on Power House Road",
+   "lede": [
+    {
+     "t": "p",
+     "x": "Most of what a patient needs, from the first X-ray to the medicines at discharge, is inside the same building. Families do not have to run between labs and chemists while someone they love is admitted."
+    }
+   ],
+   "sections": [
+    {
+     "h": "Facilities",
+     "kind": "cards",
+     "blocks": [],
+     "items": [
+      {
+       "h": "Deluxe rooms {bed}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Private rooms with an attached bathroom and space for one attendant to stay with the patient. [CONFIRM: room features, for example AC, TV, attendant bed]"
+        }
+       ]
+      },
+      {
+       "h": "Modular operation theatres {ot}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Theatres built for orthopaedic and eye surgery, with clean air handling and sterile workflows."
+        }
+       ]
+      },
+      {
+       "h": "High Dependency Unit {icu}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Close monitoring for patients who need more care than a ward can give, after major surgery or in an emergency."
+        }
+       ]
+      },
+      {
+       "h": "Step-down ward for surgical patients {walk}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "A ward between the HDU and the general ward, where patients recovering from surgery are watched closely as they start moving again."
+        }
+       ]
+      },
+      {
+       "h": "In-house X-ray {xray}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "X-rays are taken in the building, so fractures and joints can be checked quickly and the doctor sees the films the same day."
+        }
+       ]
+      },
+      {
+       "h": "Pathology and laboratory {lab}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Blood and other routine tests are done in the hospital's own laboratory. [CONFIRM: tests sent outside, if any]"
+        }
+       ]
+      },
+      {
+       "h": "In-house pharmacy {pill}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Medicines, implants and surgical supplies are available inside the hospital. [CONFIRM: pharmacy hours, and whether it is open 24x7]"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    }
+   ]
+  },
+  "pa": {
+   "metaTitle": "",
+   "metaDescription": "",
+   "label": "ਹਸਪਤਾਲ ਦੇ ਅੰਦਰ",
+   "h1": "ਪਾਵਰ ਹਾਊਸ ਰੋਡ ਤੇ ਇੱਕੋ ਛੱਤ ਹੇਠ",
+   "lede": [
+    {
+     "t": "p",
+     "x": "ਮਰੀਜ਼ ਨੂੰ ਜੋ ਕੁਝ ਚਾਹੀਦਾ ਹੈ, ਪਹਿਲੇ ਐਕਸ-ਰੇ ਤੋਂ ਲੈ ਕੇ ਛੁੱਟੀ ਵੇਲੇ ਦੀਆਂ ਦਵਾਈਆਂ ਤੱਕ, ਜ਼ਿਆਦਾਤਰ ਇੱਕੋ ਇਮਾਰਤ ਵਿੱਚ ਹੈ। ਜਦੋਂ ਕੋਈ ਆਪਣਾ ਦਾਖ਼ਲ ਹੋਵੇ, ਤਾਂ ਪਰਿਵਾਰ ਨੂੰ ਲੈਬਾਂ ਅਤੇ ਕੈਮਿਸਟਾਂ ਵਿਚਕਾਰ ਭੱਜਣਾ ਨਹੀਂ ਪੈਂਦਾ।"
+    }
+   ],
+   "sections": [
+    {
+     "h": "ਸਹੂਲਤਾਂ",
+     "kind": "cards",
+     "blocks": [],
+     "items": [
+      {
+       "h": "ਡੀਲਕਸ ਕਮਰੇ {bed}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਨਾਲ ਲੱਗਦੇ ਬਾਥਰੂਮ ਵਾਲੇ ਨਿੱਜੀ ਕਮਰੇ, ਜਿੱਥੇ ਇੱਕ ਸਾਥੀ ਮਰੀਜ਼ ਨਾਲ ਰਹਿ ਸਕਦਾ ਹੈ। [CONFIRM: ਕਮਰੇ ਦੀਆਂ ਸਹੂਲਤਾਂ, ਜਿਵੇਂ AC, TV, ਸਾਥੀ ਲਈ ਬਿਸਤਰਾ]"
+        }
+       ]
+      },
+      {
+       "h": "ਮਾਡਿਊਲਰ ਆਪਰੇਸ਼ਨ ਥੀਏਟਰ {ot}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਹੱਡੀਆਂ ਅਤੇ ਅੱਖਾਂ ਦੀ ਸਰਜਰੀ ਲਈ ਬਣੇ ਥੀਏਟਰ, ਸਾਫ਼ ਹਵਾ ਦੇ ਪ੍ਰਬੰਧ ਅਤੇ ਕੀਟਾਣੂ-ਰਹਿਤ ਕੰਮਕਾਜ ਨਾਲ।"
+        }
+       ]
+      },
+      {
+       "h": "ਹਾਈ ਡਿਪੈਂਡੈਂਸੀ ਯੂਨਿਟ {icu}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਵੱਡੀ ਸਰਜਰੀ ਤੋਂ ਬਾਅਦ ਜਾਂ ਐਮਰਜੈਂਸੀ ਵਿੱਚ, ਉਨ੍ਹਾਂ ਮਰੀਜ਼ਾਂ ਦੀ ਨੇੜਿਓਂ ਨਿਗਰਾਨੀ ਜਿਨ੍ਹਾਂ ਨੂੰ ਵਾਰਡ ਤੋਂ ਵੱਧ ਦੇਖਭਾਲ ਚਾਹੀਦੀ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਸਰਜੀਕਲ ਮਰੀਜ਼ਾਂ ਲਈ ਸਟੈੱਪ-ਡਾਊਨ ਵਾਰਡ {walk}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "HDU ਅਤੇ ਆਮ ਵਾਰਡ ਦੇ ਵਿਚਕਾਰ ਦਾ ਵਾਰਡ, ਜਿੱਥੇ ਸਰਜਰੀ ਤੋਂ ਠੀਕ ਹੋ ਰਹੇ ਮਰੀਜ਼ਾਂ ਤੇ ਤੁਰਨਾ-ਫਿਰਨਾ ਸ਼ੁਰੂ ਕਰਦਿਆਂ ਨੇੜਿਓਂ ਨਜ਼ਰ ਰੱਖੀ ਜਾਂਦੀ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਅੰਦਰ ਹੀ ਐਕਸ-ਰੇ {xray}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਐਕਸ-ਰੇ ਇਮਾਰਤ ਵਿੱਚ ਹੀ ਹੁੰਦੇ ਹਨ, ਇਸ ਲਈ ਟੁੱਟੀਆਂ ਹੱਡੀਆਂ ਅਤੇ ਜੋੜਾਂ ਦੀ ਜਲਦੀ ਜਾਂਚ ਹੁੰਦੀ ਹੈ ਅਤੇ ਡਾਕਟਰ ਉਸੇ ਦਿਨ ਫ਼ਿਲਮਾਂ ਵੇਖ ਲੈਂਦੇ ਹਨ।"
+        }
+       ]
+      },
+      {
+       "h": "ਪੈਥੋਲੋਜੀ ਅਤੇ ਲੈਬੋਰੇਟਰੀ {lab}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਖ਼ੂਨ ਅਤੇ ਹੋਰ ਆਮ ਟੈਸਟ ਹਸਪਤਾਲ ਦੀ ਆਪਣੀ ਲੈਬ ਵਿੱਚ ਹੁੰਦੇ ਹਨ। [CONFIRM: ਬਾਹਰ ਭੇਜੇ ਜਾਣ ਵਾਲੇ ਟੈਸਟ, ਜੇ ਕੋਈ ਹਨ]"
+        }
+       ]
+      },
+      {
+       "h": "ਅੰਦਰ ਹੀ ਫਾਰਮੇਸੀ {pill}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਦਵਾਈਆਂ, ਇੰਪਲਾਂਟ ਅਤੇ ਸਰਜਰੀ ਦਾ ਸਾਮਾਨ ਹਸਪਤਾਲ ਦੇ ਅੰਦਰ ਹੀ ਮਿਲਦਾ ਹੈ। [CONFIRM: ਫਾਰਮੇਸੀ ਦਾ ਸਮਾਂ, ਅਤੇ ਕੀ ਇਹ 24x7 ਖੁੱਲ੍ਹੀ ਹੈ]"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    }
+   ]
+  }
+ },
+ "bmi": {
+  "id": "bmi",
+  "slug": "/bmi-calculator/",
+  "kind": "info",
+  "reviewer": "Dr. Mohit Gupta",
+  "reviewerHref": "/doctors/dr-mohit-gupta/",
+  "approved": "no",
+  "file": "bmi-calculator.md",
+  "en": {
+   "metaTitle": "BMI Calculator (cm/kg or feet/lb) | Gupta Hospital, Bathinda",
+   "metaDescription": "Work out your Body Mass Index in centimetres and kilograms or feet, inches and pounds. See your BMI category and what it means for your knees and joints.",
+   "label": "Health tool · BMI",
+   "h1": "BMI calculator",
+   "lede": [
+    {
+     "t": "p",
+     "x": "Body Mass Index (BMI) compares your weight with your height. It is a rough guide, not a diagnosis, but it is a useful number to know, especially if your knees or hips hurt. Every extra kilo you carry puts several times that load on your knees when you climb stairs."
+    }
+   ],
+   "sections": [
+    {
+     "h": "Work out your BMI",
+     "kind": "tool",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "Enter your height and weight. Nothing is stored or sent anywhere; the sum happens on your own phone or computer."
+      },
+      {
+       "t": "ul",
+       "items": [
+        "unit: Units",
+        "unit.metric: cm and kg",
+        "unit.imperial: feet and pounds",
+        "height.cm: Height (cm)",
+        "weight.kg: Weight (kg)",
+        "height.ftin: Height",
+        "feet: Feet",
+        "inches: Inches",
+        "ft: ft",
+        "inch: in",
+        "cm: cm",
+        "kg: kg",
+        "lb: lb",
+        "weight.lb: Weight (lb)",
+        "submit: Calculate BMI",
+        "error: Please enter a height and weight in a sensible range.",
+        "result: is your BMI",
+        "band.under: Underweight (below 18.5)",
+        "band.normal: Healthy weight (18.5 to 24.9)",
+        "band.over: Overweight (25 to 29.9)",
+        "band.obese: Obese (30 or above)",
+        "advice.under: Your weight is below the healthy range. A doctor can check whether there is a cause and whether your bones are strong enough.",
+        "advice.normal: You are in the healthy range. Staying active keeps your muscles and joints strong.",
+        "advice.over: Losing even a few kilos can ease knee and back pain noticeably. Walking, cycling and swimming are kind to the joints.",
+        "advice.obese: Weight at this level adds a lot of strain to the knees and hips and raises other health risks. Talk to a doctor about a safe plan."
+       ]
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "How to read your result",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "The ranges on this page are the standard WHO adult categories. Many doctors in India use slightly lower cut-offs for Asian adults, because health risks can start at a lower BMI. [CONFIRM: whether to also show the Asian Indian cut-offs, 23 and 25]"
+      },
+      {
+       "t": "p",
+       "x": "BMI does not tell muscle from fat, so it can read high in athletes and normal in someone with little muscle. It is not meant for children, pregnant women or the very elderly. Use it as a starting point for a talk with your doctor."
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "Weight and your joints",
+     "kind": "note",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "If you have knee pain and your BMI is above the healthy range, weight loss is one of the few things that helps at every stage, before and after any surgery. See [knee pain answers](/answers/) or book a visit with Dr. Mohit Gupta."
+      }
+     ],
+     "items": [],
+     "form": {}
+    }
+   ]
+  },
+  "pa": {
+   "metaTitle": "BMI ਕੈਲਕੁਲੇਟਰ (ਸੈ.ਮੀ./ਕਿਲੋ ਜਾਂ ਫ਼ੁੱਟ/ਪੌਂਡ) | ਗੁਪਤਾ ਹਸਪਤਾਲ, ਬਠਿੰਡਾ",
+   "metaDescription": "ਸੈਂਟੀਮੀਟਰ ਅਤੇ ਕਿਲੋ ਜਾਂ ਫ਼ੁੱਟ, ਇੰਚ ਅਤੇ ਪੌਂਡ ਵਿੱਚ ਆਪਣਾ ਬਾਡੀ ਮਾਸ ਇੰਡੈਕਸ ਕੱਢੋ। ਆਪਣੀ BMI ਸ਼੍ਰੇਣੀ ਅਤੇ ਗੋਡਿਆਂ ਤੇ ਜੋੜਾਂ ਲਈ ਇਸ ਦਾ ਮਤਲਬ ਵੇਖੋ।",
+   "label": "ਸਿਹਤ ਟੂਲ · BMI",
+   "h1": "BMI ਕੈਲਕੁਲੇਟਰ",
+   "lede": [
+    {
+     "t": "p",
+     "x": "ਬਾਡੀ ਮਾਸ ਇੰਡੈਕਸ (BMI) ਤੁਹਾਡੇ ਭਾਰ ਦੀ ਤੁਲਨਾ ਤੁਹਾਡੇ ਕੱਦ ਨਾਲ ਕਰਦਾ ਹੈ। ਇਹ ਮੋਟਾ ਅੰਦਾਜ਼ਾ ਹੈ, ਬਿਮਾਰੀ ਦੀ ਪਛਾਣ ਨਹੀਂ, ਪਰ ਜਾਣਨ ਲਈ ਲਾਭਦਾਇਕ ਨੰਬਰ ਹੈ, ਖ਼ਾਸ ਕਰਕੇ ਜੇ ਗੋਡੇ ਜਾਂ ਕੂਲ੍ਹੇ ਦੁਖਦੇ ਹਨ। ਪੌੜੀਆਂ ਚੜ੍ਹਦਿਆਂ ਹਰ ਵਾਧੂ ਕਿਲੋ ਗੋਡਿਆਂ ਤੇ ਕਈ ਗੁਣਾ ਭਾਰ ਪਾਉਂਦਾ ਹੈ।"
+    }
+   ],
+   "sections": [
+    {
+     "h": "ਆਪਣਾ BMI ਕੱਢੋ",
+     "kind": "tool",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਆਪਣਾ ਕੱਦ ਅਤੇ ਭਾਰ ਲਿਖੋ। ਕੁਝ ਵੀ ਸਟੋਰ ਨਹੀਂ ਹੁੰਦਾ ਜਾਂ ਕਿਤੇ ਨਹੀਂ ਭੇਜਿਆ ਜਾਂਦਾ; ਹਿਸਾਬ ਤੁਹਾਡੇ ਆਪਣੇ ਫ਼ੋਨ ਜਾਂ ਕੰਪਿਊਟਰ ਤੇ ਹੁੰਦਾ ਹੈ।"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "unit: ਇਕਾਈਆਂ",
+        "unit.metric: ਸੈ.ਮੀ. ਅਤੇ ਕਿਲੋ",
+        "unit.imperial: ਫ਼ੁੱਟ ਅਤੇ ਪੌਂਡ",
+        "height.cm: ਕੱਦ (ਸੈ.ਮੀ.)",
+        "weight.kg: ਭਾਰ (ਕਿਲੋ)",
+        "height.ftin: ਕੱਦ",
+        "feet: ਫ਼ੁੱਟ",
+        "inches: ਇੰਚ",
+        "ft: ਫ਼ੁੱਟ",
+        "inch: ਇੰਚ",
+        "cm: ਸੈ.ਮੀ.",
+        "kg: ਕਿਲੋ",
+        "lb: ਪੌਂਡ",
+        "weight.lb: ਭਾਰ (ਪੌਂਡ)",
+        "submit: BMI ਕੱਢੋ",
+        "error: ਕਿਰਪਾ ਕਰਕੇ ਠੀਕ ਹੱਦ ਵਿੱਚ ਕੱਦ ਅਤੇ ਭਾਰ ਲਿਖੋ।",
+        "result: ਤੁਹਾਡਾ BMI ਹੈ",
+        "band.under: ਘੱਟ ਭਾਰ (18.5 ਤੋਂ ਹੇਠਾਂ)",
+        "band.normal: ਸਿਹਤਮੰਦ ਭਾਰ (18.5 ਤੋਂ 24.9)",
+        "band.over: ਵੱਧ ਭਾਰ (25 ਤੋਂ 29.9)",
+        "band.obese: ਮੋਟਾਪਾ (30 ਜਾਂ ਵੱਧ)",
+        "advice.under: ਤੁਹਾਡਾ ਭਾਰ ਸਿਹਤਮੰਦ ਹੱਦ ਤੋਂ ਘੱਟ ਹੈ। ਡਾਕਟਰ ਜਾਂਚ ਕਰ ਸਕਦੇ ਹਨ ਕਿ ਕੋਈ ਕਾਰਨ ਹੈ ਜਾਂ ਨਹੀਂ ਅਤੇ ਹੱਡੀਆਂ ਕਾਫ਼ੀ ਮਜ਼ਬੂਤ ਹਨ ਜਾਂ ਨਹੀਂ।",
+        "advice.normal: ਤੁਸੀਂ ਸਿਹਤਮੰਦ ਹੱਦ ਵਿੱਚ ਹੋ। ਸਰਗਰਮ ਰਹਿਣ ਨਾਲ ਮਾਸਪੇਸ਼ੀਆਂ ਅਤੇ ਜੋੜ ਮਜ਼ਬੂਤ ਰਹਿੰਦੇ ਹਨ।",
+        "advice.over: ਕੁਝ ਕਿਲੋ ਘਟਾਉਣ ਨਾਲ ਵੀ ਗੋਡਿਆਂ ਅਤੇ ਕਮਰ ਦਾ ਦਰਦ ਕਾਫ਼ੀ ਘਟ ਸਕਦਾ ਹੈ। ਤੁਰਨਾ, ਸਾਈਕਲ ਚਲਾਉਣਾ ਅਤੇ ਤੈਰਨਾ ਜੋੜਾਂ ਲਈ ਨਰਮ ਹਨ।",
+        "advice.obese: ਇੰਨਾ ਭਾਰ ਗੋਡਿਆਂ ਅਤੇ ਕੂਲ੍ਹਿਆਂ ਤੇ ਬਹੁਤ ਜ਼ੋਰ ਪਾਉਂਦਾ ਹੈ ਅਤੇ ਹੋਰ ਸਿਹਤ ਖ਼ਤਰੇ ਵਧਾਉਂਦਾ ਹੈ। ਸੁਰੱਖਿਅਤ ਯੋਜਨਾ ਲਈ ਡਾਕਟਰ ਨਾਲ ਗੱਲ ਕਰੋ।"
+       ]
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਨਤੀਜਾ ਕਿਵੇਂ ਸਮਝੀਏ",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਇਸ ਪੰਨੇ ਦੀਆਂ ਹੱਦਾਂ WHO ਦੀਆਂ ਬਾਲਗਾਂ ਲਈ ਮਿਆਰੀ ਸ਼੍ਰੇਣੀਆਂ ਹਨ। ਭਾਰਤ ਵਿੱਚ ਬਹੁਤ ਡਾਕਟਰ ਏਸ਼ੀਆਈ ਬਾਲਗਾਂ ਲਈ ਥੋੜ੍ਹੀਆਂ ਘੱਟ ਹੱਦਾਂ ਵਰਤਦੇ ਹਨ, ਕਿਉਂਕਿ ਸਿਹਤ ਖ਼ਤਰੇ ਘੱਟ BMI ਤੇ ਹੀ ਸ਼ੁਰੂ ਹੋ ਸਕਦੇ ਹਨ। [CONFIRM: ਕੀ ਏਸ਼ੀਆਈ ਭਾਰਤੀ ਹੱਦਾਂ, 23 ਅਤੇ 25, ਵੀ ਵਿਖਾਉਣੀਆਂ ਹਨ]"
+      },
+      {
+       "t": "p",
+       "x": "BMI ਮਾਸਪੇਸ਼ੀ ਅਤੇ ਚਰਬੀ ਵਿੱਚ ਫ਼ਰਕ ਨਹੀਂ ਕਰਦਾ, ਇਸ ਲਈ ਖਿਡਾਰੀਆਂ ਵਿੱਚ ਵੱਧ ਅਤੇ ਘੱਟ ਮਾਸਪੇਸ਼ੀ ਵਾਲਿਆਂ ਵਿੱਚ ਠੀਕ ਆ ਸਕਦਾ ਹੈ। ਇਹ ਬੱਚਿਆਂ, ਗਰਭਵਤੀ ਔਰਤਾਂ ਜਾਂ ਬਹੁਤ ਬਜ਼ੁਰਗਾਂ ਲਈ ਨਹੀਂ। ਇਸ ਨੂੰ ਡਾਕਟਰ ਨਾਲ ਗੱਲਬਾਤ ਦੀ ਸ਼ੁਰੂਆਤ ਵਜੋਂ ਵਰਤੋ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਭਾਰ ਅਤੇ ਤੁਹਾਡੇ ਜੋੜ",
+     "kind": "note",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਜੇ ਗੋਡਿਆਂ ਵਿੱਚ ਦਰਦ ਹੈ ਅਤੇ BMI ਸਿਹਤਮੰਦ ਹੱਦ ਤੋਂ ਵੱਧ ਹੈ, ਤਾਂ ਭਾਰ ਘਟਾਉਣਾ ਉਨ੍ਹਾਂ ਕੁਝ ਚੀਜ਼ਾਂ ਵਿੱਚੋਂ ਹੈ ਜੋ ਹਰ ਪੜਾਅ ਤੇ ਮਦਦ ਕਰਦੀਆਂ ਹਨ, ਕਿਸੇ ਵੀ ਸਰਜਰੀ ਤੋਂ ਪਹਿਲਾਂ ਅਤੇ ਬਾਅਦ। [ਗੋਡੇ ਦੇ ਦਰਦ ਬਾਰੇ ਜਵਾਬ](/pa/answers/) ਵੇਖੋ ਜਾਂ ਡਾ. ਮੋਹਿਤ ਗੁਪਤਾ ਨਾਲ ਸਮਾਂ ਬੁੱਕ ਕਰੋ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    }
+   ]
+  }
+ },
+ "careers": {
+  "id": "careers",
+  "slug": "/careers/",
+  "kind": "info",
+  "image": "/images/photos/opd-corridor-2026.jpg",
+  "reviewer": "Gupta Hospital",
+  "approved": "no",
+  "form": "careers",
+  "file": "careers.md",
+  "en": {
+   "metaTitle": "Careers at Gupta Hospital, Bathinda | Nursing, OT, Front Office",
+   "metaDescription": "Work at a NABH Entry Level Certified hospital on Power House Road, Bathinda. Send your details and resume for nursing, OT, lab, pharmacy and front office roles.",
+   "label": "Careers",
+   "h1": "Work with us",
+   "lede": [
+    {
+     "t": "p",
+     "x": "Gupta Hospital has served Bathinda from Power House Road for four decades. We look for people who are good at their work and kind to patients: nurses, OT and lab technicians, pharmacists, front office and TPA staff, and doctors. If that sounds like you, send us your details."
+    }
+   ],
+   "sections": [
+    {
+     "h": "Who we usually hire",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "Staff nurses (GNM, B.Sc. Nursing) for wards, OT, HDU and emergency",
+        "OT technicians and assistants",
+        "Radiology (X-ray) and laboratory technicians",
+        "Pharmacists",
+        "Front office, billing and TPA staff",
+        "Resident doctors and consultants"
+       ]
+      },
+      {
+       "t": "p",
+       "x": "You can send your details even when no opening is announced; we keep them for future roles. [TODO: current openings, if the hospital wants to list them]"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "Working here",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "You work inside a NABH Entry Level Certified hospital with modular OTs, a High Dependency Unit and in-house X-ray, laboratory and pharmacy, so you see a wide range of cases. Senior doctors are on the floor every day and teaching happens on the job. [CONFIRM: any training, accommodation or other benefits the hospital wants to mention]"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "Apply",
+     "kind": "form",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "Fill in your details. The form opens WhatsApp with your application filled in. Attach your resume (PDF or a photo) in the same WhatsApp chat before you press send. You can also email it to guptahospitalbathinda@gmail.com."
+      }
+     ],
+     "items": [],
+     "form": {
+      "heading": "Job application",
+      "name": "Full name",
+      "phone": "Mobile number",
+      "email": "Email",
+      "position": "Position you are applying for",
+      "position.hint": "Example: Staff nurse, OT technician",
+      "experience": "Years of experience",
+      "qualification": "Highest qualification",
+      "message": "Anything else we should know",
+      "privacy": "Your details go only to the hospital on WhatsApp. We do not store them on this website.",
+      "submit": "Continue on WhatsApp",
+      "error.required": "Please fill this in.",
+      "error.phone": "Please enter a valid 10-digit mobile number.",
+      "error.email": "Please check the email address.",
+      "success.title": "WhatsApp has opened with your application.",
+      "success.text": "Now attach your resume in the same chat and press send. If WhatsApp did not open, use the button below, or email your resume to guptahospitalbathinda@gmail.com.",
+      "success.again": "Open WhatsApp again",
+      "success.reset": "Fill the form again"
+     }
+    },
+    {
+     "h": "Questions about applying",
+     "kind": "faq",
+     "blocks": [],
+     "items": [
+      {
+       "h": "Why can't I upload my resume on this page?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "The page sends your details straight to the hospital on WhatsApp and does not store files. Attach your resume in the WhatsApp chat that opens, or email it."
+        }
+       ]
+      },
+      {
+       "h": "Will someone reply to me?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "We contact applicants whose profile matches a current opening. Your details are kept for future openings unless you ask us to delete them. [CONFIRM: how long applications are kept]"
+        }
+       ]
+      },
+      {
+       "h": "Can I walk in with my resume?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Please call the hospital first, so the right person is free to meet you. [CONFIRM: walk-in days and timings for job applicants, if any]"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    }
+   ]
+  },
+  "pa": {
+   "metaTitle": "ਗੁਪਤਾ ਹਸਪਤਾਲ, ਬਠਿੰਡਾ ਵਿੱਚ ਨੌਕਰੀਆਂ | ਨਰਸਿੰਗ, OT, ਫ਼ਰੰਟ ਆਫ਼ਿਸ",
+   "metaDescription": "ਪਾਵਰ ਹਾਊਸ ਰੋਡ, ਬਠਿੰਡਾ ਦੇ NABH ਐਂਟਰੀ ਲੈਵਲ ਪ੍ਰਮਾਣਿਤ ਹਸਪਤਾਲ ਵਿੱਚ ਕੰਮ ਕਰੋ। ਨਰਸਿੰਗ, OT, ਲੈਬ, ਫਾਰਮੇਸੀ ਅਤੇ ਫ਼ਰੰਟ ਆਫ਼ਿਸ ਲਈ ਆਪਣੀ ਜਾਣਕਾਰੀ ਅਤੇ ਰਿਜ਼ਿਊਮ ਭੇਜੋ।",
+   "label": "ਨੌਕਰੀਆਂ",
+   "h1": "ਸਾਡੇ ਨਾਲ ਕੰਮ ਕਰੋ",
+   "lede": [
+    {
+     "t": "p",
+     "x": "ਗੁਪਤਾ ਹਸਪਤਾਲ ਚਾਰ ਦਹਾਕਿਆਂ ਤੋਂ ਪਾਵਰ ਹਾਊਸ ਰੋਡ ਤੋਂ ਬਠਿੰਡਾ ਦੀ ਸੇਵਾ ਕਰ ਰਿਹਾ ਹੈ। ਸਾਨੂੰ ਅਜਿਹੇ ਲੋਕ ਚਾਹੀਦੇ ਹਨ ਜੋ ਆਪਣੇ ਕੰਮ ਵਿੱਚ ਚੰਗੇ ਹੋਣ ਅਤੇ ਮਰੀਜ਼ਾਂ ਨਾਲ ਨਰਮੀ ਨਾਲ ਪੇਸ਼ ਆਉਣ: ਨਰਸਾਂ, OT ਅਤੇ ਲੈਬ ਟੈਕਨੀਸ਼ੀਅਨ, ਫਾਰਮਾਸਿਸਟ, ਫ਼ਰੰਟ ਆਫ਼ਿਸ ਅਤੇ TPA ਸਟਾਫ਼, ਅਤੇ ਡਾਕਟਰ। ਜੇ ਤੁਸੀਂ ਅਜਿਹੇ ਹੋ, ਤਾਂ ਆਪਣੀ ਜਾਣਕਾਰੀ ਭੇਜੋ।"
+    }
+   ],
+   "sections": [
+    {
+     "h": "ਅਸੀਂ ਆਮ ਤੌਰ ਤੇ ਕਿਨ੍ਹਾਂ ਨੂੰ ਰੱਖਦੇ ਹਾਂ",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "ਵਾਰਡ, OT, HDU ਅਤੇ ਐਮਰਜੈਂਸੀ ਲਈ ਸਟਾਫ਼ ਨਰਸਾਂ (GNM, B.Sc. ਨਰਸਿੰਗ)",
+        "OT ਟੈਕਨੀਸ਼ੀਅਨ ਅਤੇ ਸਹਾਇਕ",
+        "ਰੇਡੀਓਲੋਜੀ (ਐਕਸ-ਰੇ) ਅਤੇ ਲੈਬੋਰੇਟਰੀ ਟੈਕਨੀਸ਼ੀਅਨ",
+        "ਫਾਰਮਾਸਿਸਟ",
+        "ਫ਼ਰੰਟ ਆਫ਼ਿਸ, ਬਿਲਿੰਗ ਅਤੇ TPA ਸਟਾਫ਼",
+        "ਰੈਜ਼ੀਡੈਂਟ ਡਾਕਟਰ ਅਤੇ ਕੰਸਲਟੈਂਟ"
+       ]
+      },
+      {
+       "t": "p",
+       "x": "ਕੋਈ ਅਸਾਮੀ ਐਲਾਨੀ ਨਾ ਵੀ ਹੋਵੇ ਤਾਂ ਵੀ ਆਪਣੀ ਜਾਣਕਾਰੀ ਭੇਜ ਸਕਦੇ ਹੋ; ਅਸੀਂ ਅਗਲੀਆਂ ਅਸਾਮੀਆਂ ਲਈ ਰੱਖ ਲੈਂਦੇ ਹਾਂ। [TODO: ਮੌਜੂਦਾ ਖ਼ਾਲੀ ਅਸਾਮੀਆਂ, ਜੇ ਹਸਪਤਾਲ ਦਿਖਾਉਣਾ ਚਾਹੇ]"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਇੱਥੇ ਕੰਮ ਕਰਨਾ",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਤੁਸੀਂ ਮਾਡਿਊਲਰ OT, ਹਾਈ ਡਿਪੈਂਡੈਂਸੀ ਯੂਨਿਟ ਅਤੇ ਅੰਦਰ ਹੀ ਐਕਸ-ਰੇ, ਲੈਬੋਰੇਟਰੀ ਅਤੇ ਫਾਰਮੇਸੀ ਵਾਲੇ NABH ਐਂਟਰੀ ਲੈਵਲ ਪ੍ਰਮਾਣਿਤ ਹਸਪਤਾਲ ਵਿੱਚ ਕੰਮ ਕਰਦੇ ਹੋ, ਇਸ ਲਈ ਕਈ ਤਰ੍ਹਾਂ ਦੇ ਕੇਸ ਵੇਖਣ ਨੂੰ ਮਿਲਦੇ ਹਨ। ਸੀਨੀਅਰ ਡਾਕਟਰ ਹਰ ਰੋਜ਼ ਮੌਜੂਦ ਹੁੰਦੇ ਹਨ ਅਤੇ ਕੰਮ ਦੌਰਾਨ ਹੀ ਸਿਖਲਾਈ ਹੁੰਦੀ ਹੈ। [CONFIRM: ਸਿਖਲਾਈ, ਰਿਹਾਇਸ਼ ਜਾਂ ਹੋਰ ਸਹੂਲਤਾਂ ਜੋ ਹਸਪਤਾਲ ਦੱਸਣਾ ਚਾਹੇ]"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਅਰਜ਼ੀ ਦਿਓ",
+     "kind": "form",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਆਪਣੀ ਜਾਣਕਾਰੀ ਭਰੋ। ਫ਼ਾਰਮ ਤੁਹਾਡੀ ਅਰਜ਼ੀ ਨਾਲ WhatsApp ਖੋਲ੍ਹਦਾ ਹੈ। ਭੇਜੋ ਦਬਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਉਸੇ WhatsApp ਚੈਟ ਵਿੱਚ ਆਪਣਾ ਰਿਜ਼ਿਊਮ (PDF ਜਾਂ ਫ਼ੋਟੋ) ਲਾਓ। ਤੁਸੀਂ ਇਸ ਨੂੰ guptahospitalbathinda@gmail.com ਤੇ ਈਮੇਲ ਵੀ ਕਰ ਸਕਦੇ ਹੋ।"
+      }
+     ],
+     "items": [],
+     "form": {
+      "heading": "Job application",
+      "name": "ਪੂਰਾ ਨਾਂ",
+      "phone": "ਮੋਬਾਈਲ ਨੰਬਰ",
+      "email": "ਈਮੇਲ",
+      "position": "ਕਿਸ ਅਸਾਮੀ ਲਈ ਅਰਜ਼ੀ",
+      "position.hint": "ਉਦਾਹਰਨ: ਸਟਾਫ਼ ਨਰਸ, OT ਟੈਕਨੀਸ਼ੀਅਨ",
+      "experience": "ਤਜਰਬੇ ਦੇ ਸਾਲ",
+      "qualification": "ਸਭ ਤੋਂ ਉੱਚੀ ਯੋਗਤਾ",
+      "message": "ਹੋਰ ਕੁਝ ਜੋ ਅਸੀਂ ਜਾਣੀਏ",
+      "privacy": "ਤੁਹਾਡੀ ਜਾਣਕਾਰੀ ਸਿਰਫ਼ WhatsApp ਤੇ ਹਸਪਤਾਲ ਕੋਲ ਜਾਂਦੀ ਹੈ। ਅਸੀਂ ਇਸ ਵੈੱਬਸਾਈਟ ਤੇ ਇਸ ਨੂੰ ਸਟੋਰ ਨਹੀਂ ਕਰਦੇ।",
+      "submit": "WhatsApp ਤੇ ਅੱਗੇ ਵਧੋ",
+      "error.required": "ਕਿਰਪਾ ਕਰਕੇ ਇਹ ਭਰੋ।",
+      "error.phone": "ਕਿਰਪਾ ਕਰਕੇ ਸਹੀ 10 ਅੰਕਾਂ ਦਾ ਮੋਬਾਈਲ ਨੰਬਰ ਲਿਖੋ।",
+      "error.email": "ਕਿਰਪਾ ਕਰਕੇ ਈਮੇਲ ਪਤਾ ਜਾਂਚੋ।",
+      "success.title": "ਤੁਹਾਡੀ ਅਰਜ਼ੀ ਨਾਲ WhatsApp ਖੁੱਲ੍ਹ ਗਿਆ ਹੈ।",
+      "success.text": "ਹੁਣ ਉਸੇ ਚੈਟ ਵਿੱਚ ਆਪਣਾ ਰਿਜ਼ਿਊਮ ਲਾਓ ਅਤੇ ਭੇਜੋ ਦਬਾਓ। ਜੇ WhatsApp ਨਹੀਂ ਖੁੱਲ੍ਹਿਆ, ਤਾਂ ਹੇਠਲਾ ਬਟਨ ਵਰਤੋ, ਜਾਂ ਰਿਜ਼ਿਊਮ guptahospitalbathinda@gmail.com ਤੇ ਈਮੇਲ ਕਰੋ।",
+      "success.again": "WhatsApp ਦੁਬਾਰਾ ਖੋਲ੍ਹੋ",
+      "success.reset": "ਫ਼ਾਰਮ ਦੁਬਾਰਾ ਭਰੋ"
+     }
+    },
+    {
+     "h": "ਅਰਜ਼ੀ ਬਾਰੇ ਸਵਾਲ",
+     "kind": "faq",
+     "blocks": [],
+     "items": [
+      {
+       "h": "ਮੈਂ ਇਸ ਪੰਨੇ ਤੇ ਰਿਜ਼ਿਊਮ ਕਿਉਂ ਨਹੀਂ ਲਾ ਸਕਦਾ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਇਹ ਪੰਨਾ ਤੁਹਾਡੀ ਜਾਣਕਾਰੀ ਸਿੱਧੀ WhatsApp ਤੇ ਹਸਪਤਾਲ ਨੂੰ ਭੇਜਦਾ ਹੈ ਅਤੇ ਫ਼ਾਈਲਾਂ ਸਟੋਰ ਨਹੀਂ ਕਰਦਾ। ਖੁੱਲ੍ਹਣ ਵਾਲੀ WhatsApp ਚੈਟ ਵਿੱਚ ਰਿਜ਼ਿਊਮ ਲਾਓ, ਜਾਂ ਈਮੇਲ ਕਰੋ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੀ ਕੋਈ ਮੈਨੂੰ ਜਵਾਬ ਦੇਵੇਗਾ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਜਿਨ੍ਹਾਂ ਦੀ ਪ੍ਰੋਫ਼ਾਈਲ ਮੌਜੂਦਾ ਅਸਾਮੀ ਨਾਲ ਮੇਲ ਖਾਂਦੀ ਹੈ, ਅਸੀਂ ਉਨ੍ਹਾਂ ਨਾਲ ਸੰਪਰਕ ਕਰਦੇ ਹਾਂ। ਤੁਹਾਡੀ ਜਾਣਕਾਰੀ ਅਗਲੀਆਂ ਅਸਾਮੀਆਂ ਲਈ ਰੱਖੀ ਜਾਂਦੀ ਹੈ, ਜਦੋਂ ਤੱਕ ਤੁਸੀਂ ਮਿਟਾਉਣ ਲਈ ਨਾ ਕਹੋ। [CONFIRM: ਅਰਜ਼ੀਆਂ ਕਿੰਨਾ ਸਮਾਂ ਰੱਖੀਆਂ ਜਾਂਦੀਆਂ ਹਨ]"
+        }
+       ]
+      },
+      {
+       "h": "ਕੀ ਮੈਂ ਰਿਜ਼ਿਊਮ ਲੈ ਕੇ ਸਿੱਧਾ ਆ ਸਕਦਾ ਹਾਂ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਕਿਰਪਾ ਕਰਕੇ ਪਹਿਲਾਂ ਹਸਪਤਾਲ ਨੂੰ ਫ਼ੋਨ ਕਰੋ, ਤਾਂ ਜੋ ਸਹੀ ਵਿਅਕਤੀ ਤੁਹਾਨੂੰ ਮਿਲਣ ਲਈ ਵਿਹਲਾ ਹੋਵੇ। [CONFIRM: ਨੌਕਰੀ ਲਈ ਆਉਣ ਵਾਲਿਆਂ ਲਈ ਵਾਕ-ਇਨ ਦਿਨ ਅਤੇ ਸਮਾਂ, ਜੇ ਕੋਈ ਹੈ]"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    }
+   ]
+  }
+ },
+ "eye-cataract": {
+  "id": "eye-cataract",
+  "slug": "/eye-care/cataract/",
+  "kind": "eye",
+  "image": "/images/photos/eye-lens-iol-banner.jpg",
+  "reviewer": "Dr. Parul Gupta",
+  "reviewerHref": "/doctors/dr-parul-gupta/",
+  "approved": "no",
+  "file": "cataract.md",
+  "en": {
+   "metaTitle": "Cataract Surgery in Bathinda | Gupta Hospital",
+   "metaDescription": "Cloudy or dim vision? Phaco cataract surgery as day care at Gupta Hospital, Bathinda, with Dr. Parul Gupta. Lens choices, the surgery day and recovery.",
+   "label": "Eye care · Cataract",
+   "h1": "Cataract: when the lens of the eye turns cloudy",
+   "lede": [
+    {
+     "t": "p",
+     "x": "A cataract is the slow clouding of the natural lens inside your eye. It is the most common reason older people in Punjab lose clear sight, and it is fully treatable. At Gupta Hospital, Dr. Parul Gupta removes cataracts by phaco surgery as day care, so most patients go home the same day."
+    }
+   ],
+   "sections": [
+    {
+     "h": "What a cataract does to your sight",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "The lens sits behind the coloured part of the eye and focuses light, much like the lens of a camera. With age, diabetes, long use of steroid medicines or an old injury, the proteins in it clump together and the lens turns hazy, then yellow or brown."
+      },
+      {
+       "t": "p",
+       "x": "Nothing hurts. The change is so slow that many people only notice when they fail a driving test or stop recognising faces across the room. Some find their reading improves for a while without glasses. That is the lens changing shape, not the eye healing."
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "Signs to watch for",
+     "kind": "cards",
+     "blocks": [],
+     "items": [
+      {
+       "h": "Dim or cloudy vision {lens}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Like looking through a dirty window, even after you clean your glasses."
+        }
+       ]
+      },
+      {
+       "h": "Glare at night {sunmoon}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Headlights and street lamps spread into rings or streaks, so night driving becomes hard."
+        }
+       ]
+      },
+      {
+       "h": "Faded colours {drop}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Whites look yellowish and colours lose their brightness."
+        }
+       ]
+      },
+      {
+       "h": "Frequent change of glasses {file}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Your number changes every few months and new glasses help only for a short time."
+        }
+       ]
+      },
+      {
+       "h": "Needing more light {bulb}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "You hold the newspaper under the tube light or near the window to read."
+        }
+       ]
+      },
+      {
+       "h": "Double vision in one eye {head}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Seeing two images with one eye closed can be a sign of cataract and needs a check."
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "How the eye is checked",
+     "kind": "steps",
+     "blocks": [],
+     "items": [
+      {
+       "h": "Vision and number",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "We test how well you see with and without glasses and check your current number."
+        }
+       ]
+      },
+      {
+       "h": "Slit-lamp examination",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "A microscope with a fine beam shows how dense the cataract is and the health of the front of the eye."
+        }
+       ]
+      },
+      {
+       "h": "Dilated retina check",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Drops widen the pupil so the doctor can look at the retina and optic nerve behind the lens. If the retina is weak, surgery alone may not bring back full vision, and you should know that before you decide."
+        }
+       ]
+      },
+      {
+       "h": "Lens measurement",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "If you choose surgery, the length and curve of your eye are measured to work out the power of the new lens."
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "Phaco surgery, step by step",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "Phacoemulsification, usually called phaco, is the standard cataract operation today. Through a cut of a few millimetres, the cloudy lens is broken up with ultrasound and gently removed. A folded artificial lens (an intraocular lens, or IOL) is placed in the same spot and opens up inside the eye. In most cases no stitches are needed."
+      },
+      {
+       "t": "p",
+       "x": "The eye is numbed, usually with drops. You stay awake, and you can talk to the surgeon. The operation itself often takes under 30 minutes. The eye department has its own modular operation theatre."
+      },
+      {
+       "t": "p",
+       "x": "There is no need to wait for a cataract to \"ripen\". Waiting until the cataract is very hard can make the surgery more difficult and raise the risk."
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "Choosing your new lens",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "The new lens stays in your eye for life, so the choice matters. Before surgery, Dr. Parul measures your eye and goes through the options with you, along with your daily needs and the cost of each."
+      },
+      {
+       "t": "table",
+       "head": [
+        "Lens type",
+        "What it does",
+        "Good to know"
+       ],
+       "rows": [
+        [
+         "Monofocal",
+         "Clear at one distance, usually far",
+         "Most people still use reading glasses"
+        ],
+        [
+         "Toric",
+         "Corrects astigmatism (a cylindrical number)",
+         "Sharper distance vision for people with cylinder"
+        ],
+        [
+         "Multifocal",
+         "Clear for near and far",
+         "Can reduce dependence on glasses; some people see halos around lights at night"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "x": "Which lenses are stocked and their cost are explained at the consultation. [CONFIRM: lens brands and types offered]"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "After surgery",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "Most people go home about two hours after surgery, with a family member.",
+        "A check-up is fixed for the next day.",
+        "You will use eye drops for a few weeks. The team shows you how and writes down the schedule.",
+        "Wear the eye shield at night for the first days so you do not rub the eye in sleep.",
+        "Keep water and soap out of the eye for the first week. Wash your face with a damp cloth.",
+        "Avoid heavy lifting, bending low and dusty work for the period your doctor advises.",
+        "New glasses, if needed, are usually prescribed once the eye has settled, a few weeks after surgery."
+       ]
+      },
+      {
+       "t": "p",
+       "x": "If both eyes have cataract, the second eye is generally done after the first has healed."
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "Call us the same day if",
+     "kind": "urgent",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "Pain in the operated eye gets worse instead of better",
+        "Your vision drops suddenly after it had improved",
+        "The eye becomes very red, sticky or swollen",
+        "You see a curtain or shadow, or a shower of new floaters or flashes"
+       ]
+      },
+      {
+       "t": "p",
+       "x": "Call the eye department on +91 99886 32241. At night, come to the hospital's 24x7 emergency."
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "Common questions",
+     "kind": "faq",
+     "blocks": [],
+     "items": [
+      {
+       "h": "Can eye drops or medicines dissolve a cataract?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "No. No drop, tablet or home remedy can clear a cataract. Surgery is the only treatment that removes it."
+        }
+       ]
+      },
+      {
+       "h": "Is cataract surgery painful?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "The eye is numbed before surgery, so most people feel only light pressure. Mild grittiness for a day or two afterwards is common."
+        }
+       ]
+      },
+      {
+       "h": "Do I have to wait for the cataract to ripen?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "No. With phaco surgery, the right time is when the cataract starts to affect your daily life: reading, driving, work or moving around safely."
+        }
+       ]
+      },
+      {
+       "h": "Can I have cataract surgery if I have diabetes?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Yes, as long as your sugar is reasonably controlled. A retina check before surgery is especially important with diabetes."
+        }
+       ]
+      },
+      {
+       "h": "Will I need glasses after surgery?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "That depends on the lens. With a monofocal lens most people need reading glasses. A multifocal lens can reduce the need for glasses."
+        }
+       ]
+      },
+      {
+       "h": "Can a cataract come back?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "The cataract itself cannot come back. In some people the thin layer behind the new lens turns hazy months or years later. This is cleared in a few minutes with a laser in the clinic. [CONFIRM: YAG laser available at the hospital]"
+        }
+       ]
+      },
+      {
+       "h": "Is cataract surgery covered by Ayushman Bharat or insurance?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Cataract surgery is commonly covered. Bring your card or policy details and the TPA desk will check what applies to you. See [Insurance and TPA](/insurance-and-tpa/)."
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "Want your eyes checked?",
+     "kind": "cta",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "Book a visit with Dr. Parul Gupta. Bring your current glasses and a list of the medicines you take."
+      }
+     ],
+     "items": [],
+     "form": {}
+    }
+   ]
+  },
+  "pa": {
+   "metaTitle": "ਬਠਿੰਡਾ ਵਿੱਚ ਮੋਤੀਆਬਿੰਦ ਦਾ ਆਪਰੇਸ਼ਨ | ਗੁਪਤਾ ਹਸਪਤਾਲ",
+   "metaDescription": "ਧੁੰਦਲੀ ਨਜ਼ਰ? ਗੁਪਤਾ ਹਸਪਤਾਲ, ਬਠਿੰਡਾ ਵਿੱਚ ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ ਨਾਲ ਫੇਕੋ ਮੋਤੀਆਬਿੰਦ ਆਪਰੇਸ਼ਨ, ਉਸੇ ਦਿਨ ਘਰ। ਲੈਂਜ਼ ਦੀ ਚੋਣ, ਆਪਰੇਸ਼ਨ ਦਾ ਦਿਨ ਅਤੇ ਠੀਕ ਹੋਣਾ।",
+   "label": "ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਮੋਤੀਆਬਿੰਦ",
+   "h1": "ਮੋਤੀਆਬਿੰਦ: ਜਦੋਂ ਅੱਖ ਦਾ ਲੈਂਜ਼ ਧੁੰਦਲਾ ਹੋ ਜਾਵੇ",
+   "lede": [
+    {
+     "t": "p",
+     "x": "ਮੋਤੀਆਬਿੰਦ ਅੱਖ ਦੇ ਅੰਦਰਲੇ ਕੁਦਰਤੀ ਲੈਂਜ਼ ਦਾ ਹੌਲੀ-ਹੌਲੀ ਧੁੰਦਲਾ ਹੋਣਾ ਹੈ। ਪੰਜਾਬ ਵਿੱਚ ਵੱਡੀ ਉਮਰ ਦੇ ਲੋਕਾਂ ਦੀ ਨਜ਼ਰ ਘਟਣ ਦਾ ਇਹ ਸਭ ਤੋਂ ਆਮ ਕਾਰਨ ਹੈ, ਅਤੇ ਇਸ ਦਾ ਪੂਰਾ ਇਲਾਜ ਹੈ। ਗੁਪਤਾ ਹਸਪਤਾਲ ਵਿੱਚ ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ ਫੇਕੋ ਸਰਜਰੀ ਨਾਲ ਮੋਤੀਆਬਿੰਦ ਕੱਢਦੇ ਹਨ, ਡੇ-ਕੇਅਰ ਵਜੋਂ, ਇਸ ਲਈ ਜ਼ਿਆਦਾਤਰ ਮਰੀਜ਼ ਉਸੇ ਦਿਨ ਘਰ ਚਲੇ ਜਾਂਦੇ ਹਨ।"
+    }
+   ],
+   "sections": [
+    {
+     "h": "ਮੋਤੀਆਬਿੰਦ ਨਜ਼ਰ ਨਾਲ ਕੀ ਕਰਦਾ ਹੈ",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਲੈਂਜ਼ ਅੱਖ ਦੇ ਰੰਗਦਾਰ ਹਿੱਸੇ ਦੇ ਪਿੱਛੇ ਹੁੰਦਾ ਹੈ ਅਤੇ ਕੈਮਰੇ ਦੇ ਲੈਂਜ਼ ਵਾਂਗ ਰੌਸ਼ਨੀ ਨੂੰ ਫੋਕਸ ਕਰਦਾ ਹੈ। ਉਮਰ, ਸ਼ੂਗਰ, ਸਟੀਰੌਇਡ ਦਵਾਈਆਂ ਦੀ ਲੰਮੀ ਵਰਤੋਂ ਜਾਂ ਪੁਰਾਣੀ ਸੱਟ ਨਾਲ ਇਸ ਦੇ ਪ੍ਰੋਟੀਨ ਇਕੱਠੇ ਹੋ ਜਾਂਦੇ ਹਨ ਅਤੇ ਲੈਂਜ਼ ਧੁੰਦਲਾ, ਫਿਰ ਪੀਲਾ ਜਾਂ ਭੂਰਾ ਹੋ ਜਾਂਦਾ ਹੈ।"
+      },
+      {
+       "t": "p",
+       "x": "ਦਰਦ ਨਹੀਂ ਹੁੰਦਾ। ਤਬਦੀਲੀ ਇੰਨੀ ਹੌਲੀ ਹੁੰਦੀ ਹੈ ਕਿ ਕਈ ਲੋਕਾਂ ਨੂੰ ਉਦੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ ਜਦੋਂ ਡਰਾਈਵਿੰਗ ਟੈਸਟ ਵਿੱਚ ਫੇਲ੍ਹ ਹੋ ਜਾਂਦੇ ਹਨ ਜਾਂ ਕਮਰੇ ਦੇ ਦੂਜੇ ਪਾਸੇ ਬੈਠੇ ਚਿਹਰੇ ਨਹੀਂ ਪਛਾਣਦੇ। ਕੁਝ ਲੋਕਾਂ ਨੂੰ ਕੁਝ ਸਮੇਂ ਲਈ ਬਿਨਾਂ ਐਨਕ ਪੜ੍ਹਨਾ ਸੌਖਾ ਲੱਗਦਾ ਹੈ। ਇਹ ਲੈਂਜ਼ ਦੀ ਸ਼ਕਲ ਬਦਲਣ ਕਾਰਨ ਹੁੰਦਾ ਹੈ, ਅੱਖ ਠੀਕ ਹੋਣ ਕਾਰਨ ਨਹੀਂ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਕਿਹੜੇ ਲੱਛਣਾਂ ਤੇ ਧਿਆਨ ਦਿਓ",
+     "kind": "cards",
+     "blocks": [],
+     "items": [
+      {
+       "h": "ਧੁੰਦਲੀ ਜਾਂ ਮੱਧਮ ਨਜ਼ਰ {lens}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਜਿਵੇਂ ਗੰਦੇ ਸ਼ੀਸ਼ੇ ਵਿੱਚੋਂ ਵੇਖ ਰਹੇ ਹੋਵੋ, ਐਨਕ ਸਾਫ਼ ਕਰਨ ਤੋਂ ਬਾਅਦ ਵੀ।"
+        }
+       ]
+      },
+      {
+       "h": "ਰਾਤ ਨੂੰ ਚੁੰਧਿਆਹਟ {sunmoon}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਗੱਡੀਆਂ ਦੀਆਂ ਲਾਈਟਾਂ ਅਤੇ ਸਟ੍ਰੀਟ ਲਾਈਟਾਂ ਫੈਲ ਕੇ ਗੋਲੇ ਜਾਂ ਲਕੀਰਾਂ ਬਣ ਜਾਂਦੀਆਂ ਹਨ, ਰਾਤ ਨੂੰ ਗੱਡੀ ਚਲਾਉਣਾ ਔਖਾ ਹੋ ਜਾਂਦਾ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਫਿੱਕੇ ਰੰਗ {drop}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਚਿੱਟਾ ਰੰਗ ਪੀਲਾ ਜਿਹਾ ਲੱਗਦਾ ਹੈ ਅਤੇ ਰੰਗਾਂ ਦੀ ਚਮਕ ਘੱਟ ਜਾਂਦੀ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਐਨਕ ਦਾ ਨੰਬਰ ਵਾਰ-ਵਾਰ ਬਦਲਣਾ {file}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਹਰ ਕੁਝ ਮਹੀਨਿਆਂ ਬਾਅਦ ਨੰਬਰ ਬਦਲਦਾ ਹੈ ਅਤੇ ਨਵੀਂ ਐਨਕ ਥੋੜ੍ਹੇ ਸਮੇਂ ਲਈ ਹੀ ਕੰਮ ਕਰਦੀ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਵੱਧ ਰੌਸ਼ਨੀ ਦੀ ਲੋੜ {bulb}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਅਖ਼ਬਾਰ ਪੜ੍ਹਨ ਲਈ ਟਿਊਬ ਲਾਈਟ ਹੇਠ ਜਾਂ ਖਿੜਕੀ ਕੋਲ ਜਾਣਾ ਪੈਂਦਾ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਇੱਕ ਅੱਖ ਨਾਲ ਦੋ-ਦੋ ਦਿਸਣਾ {head}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਦੂਜੀ ਅੱਖ ਬੰਦ ਕਰਕੇ ਵੀ ਦੋ ਚੀਜ਼ਾਂ ਦਿਸਣਾ ਮੋਤੀਆਬਿੰਦ ਦਾ ਲੱਛਣ ਹੋ ਸਕਦਾ ਹੈ, ਜਾਂਚ ਜ਼ਰੂਰੀ ਹੈ।"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "ਅੱਖ ਦੀ ਜਾਂਚ ਕਿਵੇਂ ਹੁੰਦੀ ਹੈ",
+     "kind": "steps",
+     "blocks": [],
+     "items": [
+      {
+       "h": "ਨਜ਼ਰ ਅਤੇ ਨੰਬਰ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਅਸੀਂ ਵੇਖਦੇ ਹਾਂ ਕਿ ਐਨਕ ਨਾਲ ਅਤੇ ਬਿਨਾਂ ਐਨਕ ਤੁਸੀਂ ਕਿੰਨਾ ਸਾਫ਼ ਵੇਖਦੇ ਹੋ, ਅਤੇ ਤੁਹਾਡਾ ਮੌਜੂਦਾ ਨੰਬਰ ਜਾਂਚਦੇ ਹਾਂ।"
+        }
+       ]
+      },
+      {
+       "h": "ਸਲਿਟ-ਲੈਂਪ ਜਾਂਚ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਬਰੀਕ ਰੌਸ਼ਨੀ ਵਾਲੀ ਮਾਈਕ੍ਰੋਸਕੋਪ ਨਾਲ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਮੋਤੀਆਬਿੰਦ ਕਿੰਨਾ ਸੰਘਣਾ ਹੈ ਅਤੇ ਅੱਖ ਦਾ ਅਗਲਾ ਹਿੱਸਾ ਕਿੰਨਾ ਸਿਹਤਮੰਦ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਪਰਦੇ (ਰੈਟੀਨਾ) ਦੀ ਜਾਂਚ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਬੂੰਦਾਂ ਨਾਲ ਪੁਤਲੀ ਖੋਲ੍ਹ ਕੇ ਡਾਕਟਰ ਲੈਂਜ਼ ਦੇ ਪਿੱਛੇ ਪਰਦਾ ਅਤੇ ਨਜ਼ਰ ਦੀ ਨਸ ਵੇਖਦੇ ਹਨ। ਜੇ ਪਰਦਾ ਕਮਜ਼ੋਰ ਹੈ ਤਾਂ ਸਿਰਫ਼ ਆਪਰੇਸ਼ਨ ਨਾਲ ਪੂਰੀ ਨਜ਼ਰ ਵਾਪਸ ਨਹੀਂ ਆ ਸਕਦੀ, ਅਤੇ ਇਹ ਗੱਲ ਫ਼ੈਸਲੇ ਤੋਂ ਪਹਿਲਾਂ ਤੁਹਾਨੂੰ ਪਤਾ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਲੈਂਜ਼ ਦਾ ਮਾਪ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਜੇ ਤੁਸੀਂ ਆਪਰੇਸ਼ਨ ਕਰਵਾਉਣਾ ਚੁਣਦੇ ਹੋ, ਤਾਂ ਨਵੇਂ ਲੈਂਜ਼ ਦੀ ਪਾਵਰ ਲਈ ਅੱਖ ਦੀ ਲੰਬਾਈ ਅਤੇ ਗੋਲਾਈ ਮਾਪੀ ਜਾਂਦੀ ਹੈ।"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "ਫੇਕੋ ਸਰਜਰੀ, ਕਦਮ-ਦਰ-ਕਦਮ",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਫੇਕੋਇਮਲਸੀਫਿਕੇਸ਼ਨ, ਜਿਸ ਨੂੰ ਆਮ ਤੌਰ ਤੇ ਫੇਕੋ ਕਿਹਾ ਜਾਂਦਾ ਹੈ, ਅੱਜ ਮੋਤੀਆਬਿੰਦ ਦਾ ਮਿਆਰੀ ਆਪਰੇਸ਼ਨ ਹੈ। ਕੁਝ ਮਿਲੀਮੀਟਰ ਦੇ ਛੋਟੇ ਚੀਰੇ ਰਾਹੀਂ ਧੁੰਦਲੇ ਲੈਂਜ਼ ਨੂੰ ਅਲਟ੍ਰਾਸਾਊਂਡ ਨਾਲ ਤੋੜ ਕੇ ਹੌਲੀ ਨਾਲ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਉਸੇ ਥਾਂ ਮੁੜਿਆ ਹੋਇਆ ਨਕਲੀ ਲੈਂਜ਼ (IOL) ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ, ਜੋ ਅੱਖ ਦੇ ਅੰਦਰ ਖੁੱਲ੍ਹ ਜਾਂਦਾ ਹੈ। ਜ਼ਿਆਦਾਤਰ ਟਾਂਕਿਆਂ ਦੀ ਲੋੜ ਨਹੀਂ ਪੈਂਦੀ।"
+      },
+      {
+       "t": "p",
+       "x": "ਅੱਖ ਨੂੰ ਸੁੰਨ ਕੀਤਾ ਜਾਂਦਾ ਹੈ, ਆਮ ਤੌਰ ਤੇ ਬੂੰਦਾਂ ਨਾਲ। ਤੁਸੀਂ ਜਾਗਦੇ ਰਹਿੰਦੇ ਹੋ ਅਤੇ ਸਰਜਨ ਨਾਲ ਗੱਲ ਕਰ ਸਕਦੇ ਹੋ। ਆਪਰੇਸ਼ਨ ਅਕਸਰ 30 ਮਿੰਟ ਤੋਂ ਘੱਟ ਸਮਾਂ ਲੈਂਦਾ ਹੈ। ਅੱਖਾਂ ਦੇ ਵਿਭਾਗ ਦਾ ਆਪਣਾ ਮਾਡਿਊਲਰ ਆਪਰੇਸ਼ਨ ਥੀਏਟਰ ਹੈ।"
+      },
+      {
+       "t": "p",
+       "x": "ਮੋਤੀਆਬਿੰਦ ਦੇ \"ਪੱਕਣ\" ਦੀ ਉਡੀਕ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ। ਬਹੁਤ ਸਖ਼ਤ ਹੋਣ ਤੱਕ ਉਡੀਕਣ ਨਾਲ ਆਪਰੇਸ਼ਨ ਔਖਾ ਹੋ ਸਕਦਾ ਹੈ ਅਤੇ ਖ਼ਤਰਾ ਵਧ ਸਕਦਾ ਹੈ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਨਵੇਂ ਲੈਂਜ਼ ਦੀ ਚੋਣ",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਨਵਾਂ ਲੈਂਜ਼ ਸਾਰੀ ਉਮਰ ਅੱਖ ਵਿੱਚ ਰਹਿੰਦਾ ਹੈ, ਇਸ ਲਈ ਚੋਣ ਅਹਿਮ ਹੈ। ਆਪਰੇਸ਼ਨ ਤੋਂ ਪਹਿਲਾਂ ਡਾ. ਪਾਰੁਲ ਅੱਖ ਮਾਪਦੇ ਹਨ ਅਤੇ ਤੁਹਾਡੀਆਂ ਰੋਜ਼ਾਨਾ ਲੋੜਾਂ ਅਤੇ ਹਰੇਕ ਦੇ ਖ਼ਰਚੇ ਸਮੇਤ ਸਾਰੇ ਵਿਕਲਪ ਸਮਝਾਉਂਦੇ ਹਨ।"
+      },
+      {
+       "t": "table",
+       "head": [
+        "ਲੈਂਜ਼ ਦੀ ਕਿਸਮ",
+        "ਕੀ ਕਰਦਾ ਹੈ",
+        "ਜਾਣਨ ਯੋਗ"
+       ],
+       "rows": [
+        [
+         "ਮੋਨੋਫੋਕਲ",
+         "ਇੱਕ ਦੂਰੀ ਤੇ ਸਾਫ਼, ਆਮ ਤੌਰ ਤੇ ਦੂਰ ਲਈ",
+         "ਜ਼ਿਆਦਾਤਰ ਲੋਕ ਪੜ੍ਹਨ ਲਈ ਐਨਕ ਵਰਤਦੇ ਹਨ"
+        ],
+        [
+         "ਟੋਰਿਕ",
+         "ਸਿਲੰਡਰ ਨੰਬਰ (ਐਸਟਿਗਮੈਟਿਜ਼ਮ) ਠੀਕ ਕਰਦਾ ਹੈ",
+         "ਸਿਲੰਡਰ ਵਾਲਿਆਂ ਨੂੰ ਦੂਰ ਦੀ ਨਜ਼ਰ ਵੱਧ ਸਾਫ਼"
+        ],
+        [
+         "ਮਲਟੀਫੋਕਲ",
+         "ਨੇੜੇ ਅਤੇ ਦੂਰ ਦੋਵੇਂ ਸਾਫ਼",
+         "ਐਨਕ ਦੀ ਲੋੜ ਘਟ ਸਕਦੀ ਹੈ; ਕੁਝ ਲੋਕਾਂ ਨੂੰ ਰਾਤ ਨੂੰ ਲਾਈਟਾਂ ਦੁਆਲੇ ਗੋਲੇ ਦਿਸਦੇ ਹਨ"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "x": "ਕਿਹੜੇ ਲੈਂਜ਼ ਉਪਲਬਧ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਦਾ ਖ਼ਰਚਾ ਸਲਾਹ ਵੇਲੇ ਦੱਸਿਆ ਜਾਂਦਾ ਹੈ। [CONFIRM: ਉਪਲਬਧ ਲੈਂਜ਼ਾਂ ਦੇ ਬ੍ਰਾਂਡ ਅਤੇ ਕਿਸਮਾਂ]"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਆਪਰੇਸ਼ਨ ਤੋਂ ਬਾਅਦ",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "ਜ਼ਿਆਦਾਤਰ ਲੋਕ ਆਪਰੇਸ਼ਨ ਤੋਂ ਲਗਭਗ ਦੋ ਘੰਟੇ ਬਾਅਦ ਪਰਿਵਾਰ ਦੇ ਕਿਸੇ ਮੈਂਬਰ ਨਾਲ ਘਰ ਜਾਂਦੇ ਹਨ।",
+        "ਅਗਲੇ ਦਿਨ ਦੀ ਜਾਂਚ ਤੈਅ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।",
+        "ਕੁਝ ਹਫ਼ਤੇ ਅੱਖ ਵਿੱਚ ਬੂੰਦਾਂ ਪਾਉਣੀਆਂ ਪੈਂਦੀਆਂ ਹਨ। ਟੀਮ ਤਰੀਕਾ ਸਿਖਾਉਂਦੀ ਹੈ ਅਤੇ ਸਮਾਂ-ਸਾਰਣੀ ਲਿਖ ਕੇ ਦਿੰਦੀ ਹੈ।",
+        "ਪਹਿਲੇ ਦਿਨਾਂ ਵਿੱਚ ਰਾਤ ਨੂੰ ਅੱਖ ਦੀ ਸ਼ੀਲਡ ਲਗਾ ਕੇ ਸੌਂਵੋ ਤਾਂ ਜੋ ਨੀਂਦ ਵਿੱਚ ਅੱਖ ਨਾ ਮਲੀ ਜਾਵੇ।",
+        "ਪਹਿਲੇ ਹਫ਼ਤੇ ਅੱਖ ਵਿੱਚ ਪਾਣੀ ਅਤੇ ਸਾਬਣ ਨਾ ਜਾਣ ਦਿਓ। ਚਿਹਰਾ ਗਿੱਲੇ ਕੱਪੜੇ ਨਾਲ ਸਾਫ਼ ਕਰੋ।",
+        "ਡਾਕਟਰ ਵੱਲੋਂ ਦੱਸੇ ਸਮੇਂ ਤੱਕ ਭਾਰੀ ਚੀਜ਼ ਚੁੱਕਣ, ਬਹੁਤ ਝੁਕਣ ਅਤੇ ਧੂੜ ਵਾਲੇ ਕੰਮ ਤੋਂ ਬਚੋ।",
+        "ਨਵੀਂ ਐਨਕ ਦੀ ਲੋੜ ਹੋਵੇ ਤਾਂ ਆਮ ਤੌਰ ਤੇ ਅੱਖ ਠੀਕ ਹੋਣ ਤੋਂ ਬਾਅਦ, ਆਪਰੇਸ਼ਨ ਤੋਂ ਕੁਝ ਹਫ਼ਤੇ ਬਾਅਦ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ।"
+       ]
+      },
+      {
+       "t": "p",
+       "x": "ਜੇ ਦੋਵਾਂ ਅੱਖਾਂ ਵਿੱਚ ਮੋਤੀਆਬਿੰਦ ਹੈ, ਤਾਂ ਦੂਜੀ ਅੱਖ ਦਾ ਆਪਰੇਸ਼ਨ ਆਮ ਤੌਰ ਤੇ ਪਹਿਲੀ ਅੱਖ ਠੀਕ ਹੋਣ ਤੋਂ ਬਾਅਦ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਇਨ੍ਹਾਂ ਹਾਲਤਾਂ ਵਿੱਚ ਉਸੇ ਦਿਨ ਫ਼ੋਨ ਕਰੋ",
+     "kind": "urgent",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "ਆਪਰੇਸ਼ਨ ਵਾਲੀ ਅੱਖ ਦਾ ਦਰਦ ਘਟਣ ਦੀ ਬਜਾਏ ਵਧੇ",
+        "ਸੁਧਰੀ ਹੋਈ ਨਜ਼ਰ ਅਚਾਨਕ ਘਟ ਜਾਵੇ",
+        "ਅੱਖ ਬਹੁਤ ਲਾਲ, ਚਿਪਚਿਪੀ ਜਾਂ ਸੁੱਜੀ ਹੋ ਜਾਵੇ",
+        "ਪਰਦਾ ਜਾਂ ਪਰਛਾਵਾਂ ਦਿਸੇ, ਜਾਂ ਅਚਾਨਕ ਬਹੁਤ ਸਾਰੇ ਤੈਰਦੇ ਧੱਬੇ ਜਾਂ ਚਮਕਾਂ ਦਿਸਣ"
+       ]
+      },
+      {
+       "t": "p",
+       "x": "ਅੱਖਾਂ ਦੇ ਵਿਭਾਗ ਨੂੰ +91 99886 32241 ਤੇ ਫ਼ੋਨ ਕਰੋ। ਰਾਤ ਨੂੰ ਹਸਪਤਾਲ ਦੀ 24x7 ਐਮਰਜੈਂਸੀ ਵਿੱਚ ਆਓ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਆਮ ਸਵਾਲ",
+     "kind": "faq",
+     "blocks": [],
+     "items": [
+      {
+       "h": "ਕੀ ਬੂੰਦਾਂ ਜਾਂ ਦਵਾਈਆਂ ਨਾਲ ਮੋਤੀਆਬਿੰਦ ਘੁਲ ਸਕਦਾ ਹੈ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਨਹੀਂ। ਕੋਈ ਬੂੰਦ, ਗੋਲੀ ਜਾਂ ਘਰੇਲੂ ਨੁਸਖ਼ਾ ਮੋਤੀਆਬਿੰਦ ਸਾਫ਼ ਨਹੀਂ ਕਰ ਸਕਦਾ। ਇਸ ਨੂੰ ਕੱਢਣ ਦਾ ਇੱਕੋ-ਇੱਕ ਇਲਾਜ ਆਪਰੇਸ਼ਨ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੀ ਮੋਤੀਆਬਿੰਦ ਦੇ ਆਪਰੇਸ਼ਨ ਵਿੱਚ ਦਰਦ ਹੁੰਦਾ ਹੈ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਆਪਰੇਸ਼ਨ ਤੋਂ ਪਹਿਲਾਂ ਅੱਖ ਸੁੰਨ ਕੀਤੀ ਜਾਂਦੀ ਹੈ, ਇਸ ਲਈ ਜ਼ਿਆਦਾਤਰ ਲੋਕਾਂ ਨੂੰ ਸਿਰਫ਼ ਹਲਕਾ ਦਬਾਅ ਮਹਿਸੂਸ ਹੁੰਦਾ ਹੈ। ਬਾਅਦ ਵਿੱਚ ਇੱਕ-ਦੋ ਦਿਨ ਹਲਕੀ ਰੜਕ ਆਮ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੀ ਮੋਤੀਆਬਿੰਦ ਦੇ ਪੱਕਣ ਦੀ ਉਡੀਕ ਕਰਨੀ ਪਵੇਗੀ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਨਹੀਂ। ਫੇਕੋ ਸਰਜਰੀ ਨਾਲ ਸਹੀ ਸਮਾਂ ਉਹ ਹੈ ਜਦੋਂ ਮੋਤੀਆਬਿੰਦ ਤੁਹਾਡੇ ਰੋਜ਼ਾਨਾ ਕੰਮਾਂ ਤੇ ਅਸਰ ਪਾਉਣ ਲੱਗੇ: ਪੜ੍ਹਨਾ, ਗੱਡੀ ਚਲਾਉਣਾ, ਕੰਮ ਜਾਂ ਸੁਰੱਖਿਅਤ ਤੁਰਨਾ-ਫਿਰਨਾ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੀ ਸ਼ੂਗਰ ਹੋਣ ਤੇ ਮੋਤੀਆਬਿੰਦ ਦਾ ਆਪਰੇਸ਼ਨ ਹੋ ਸਕਦਾ ਹੈ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਹਾਂ, ਜੇ ਸ਼ੂਗਰ ਠੀਕ-ਠਾਕ ਕਾਬੂ ਵਿੱਚ ਹੋਵੇ। ਸ਼ੂਗਰ ਵਾਲਿਆਂ ਲਈ ਆਪਰੇਸ਼ਨ ਤੋਂ ਪਹਿਲਾਂ ਪਰਦੇ ਦੀ ਜਾਂਚ ਖ਼ਾਸ ਤੌਰ ਤੇ ਜ਼ਰੂਰੀ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੀ ਆਪਰੇਸ਼ਨ ਤੋਂ ਬਾਅਦ ਐਨਕ ਲੱਗੇਗੀ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਇਹ ਲੈਂਜ਼ ਤੇ ਨਿਰਭਰ ਹੈ। ਮੋਨੋਫੋਕਲ ਲੈਂਜ਼ ਨਾਲ ਜ਼ਿਆਦਾਤਰ ਲੋਕਾਂ ਨੂੰ ਪੜ੍ਹਨ ਲਈ ਐਨਕ ਚਾਹੀਦੀ ਹੈ। ਮਲਟੀਫੋਕਲ ਲੈਂਜ਼ ਨਾਲ ਐਨਕ ਦੀ ਲੋੜ ਘਟ ਸਕਦੀ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੀ ਮੋਤੀਆਬਿੰਦ ਦੁਬਾਰਾ ਹੋ ਸਕਦਾ ਹੈ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਮੋਤੀਆਬਿੰਦ ਆਪ ਦੁਬਾਰਾ ਨਹੀਂ ਹੁੰਦਾ। ਕੁਝ ਲੋਕਾਂ ਵਿੱਚ ਮਹੀਨਿਆਂ ਜਾਂ ਸਾਲਾਂ ਬਾਅਦ ਨਵੇਂ ਲੈਂਜ਼ ਦੇ ਪਿੱਛੇ ਦੀ ਪਤਲੀ ਝਿੱਲੀ ਧੁੰਦਲੀ ਹੋ ਜਾਂਦੀ ਹੈ। ਇਹ ਕਲੀਨਿਕ ਵਿੱਚ ਕੁਝ ਮਿੰਟਾਂ ਵਿੱਚ ਲੇਜ਼ਰ ਨਾਲ ਸਾਫ਼ ਹੋ ਜਾਂਦੀ ਹੈ। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ YAG ਲੇਜ਼ਰ ਉਪਲਬਧ ਹੈ]"
+        }
+       ]
+      },
+      {
+       "h": "ਕੀ ਆਯੁਸ਼ਮਾਨ ਭਾਰਤ ਜਾਂ ਬੀਮੇ ਵਿੱਚ ਮੋਤੀਆਬਿੰਦ ਦਾ ਆਪਰੇਸ਼ਨ ਆਉਂਦਾ ਹੈ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਮੋਤੀਆਬਿੰਦ ਦਾ ਆਪਰੇਸ਼ਨ ਆਮ ਤੌਰ ਤੇ ਕਵਰ ਹੁੰਦਾ ਹੈ। ਆਪਣਾ ਕਾਰਡ ਜਾਂ ਪਾਲਿਸੀ ਦੇ ਵੇਰਵੇ ਲਿਆਓ, TPA ਡੈਸਕ ਦੱਸੇਗਾ ਕਿ ਤੁਹਾਡੇ ਤੇ ਕੀ ਲਾਗੂ ਹੁੰਦਾ ਹੈ। ਵੇਖੋ [ਬੀਮਾ ਅਤੇ TPA](/pa/insurance-and-tpa/)।"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "ਅੱਖਾਂ ਦੀ ਜਾਂਚ ਕਰਵਾਉਣੀ ਹੈ?",
+     "kind": "cta",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ ਨਾਲ ਸਮਾਂ ਬੁੱਕ ਕਰੋ। ਆਪਣੀ ਮੌਜੂਦਾ ਐਨਕ ਅਤੇ ਲਈਆਂ ਜਾਂਦੀਆਂ ਦਵਾਈਆਂ ਦੀ ਸੂਚੀ ਨਾਲ ਲਿਆਓ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    }
+   ]
+  }
+ },
+ "eye-cornea": {
+  "id": "eye-cornea",
+  "slug": "/eye-care/cornea/",
+  "kind": "eye",
+  "image": "/images/photos/eye-exam-room.jpg",
+  "reviewer": "Dr. Parul Gupta",
+  "reviewerHref": "/doctors/dr-parul-gupta/",
+  "approved": "no",
+  "file": "cornea.md",
+  "en": {
+   "metaTitle": "Cornea Problems: Infection, Injury, Keratoconus | Bathinda",
+   "metaDescription": "Red, painful eye after an injury? Corneal ulcers, foreign bodies, keratoconus and dry eye: when to come in and how they are treated, with Dr. Parul Gupta in Bathinda.",
+   "label": "Eye care · Cornea",
+   "h1": "Cornea: the clear window of the eye",
+   "lede": [
+    {
+     "t": "p",
+     "x": "The cornea is the clear, dome-shaped front of the eye. It lets light in and does most of the focusing. Because it faces the outside world, it takes the hit from dust, crop husk, metal chips, chemicals and germs. Many cornea problems clear up fully if treated early, and some can scar the eye if left alone. In a farming district like ours, eye injuries during harvest are common, so please do not delay."
+    }
+   ],
+   "sections": [
+    {
+     "h": "Common cornea problems",
+     "kind": "cards",
+     "blocks": [],
+     "items": [
+      {
+       "h": "Corneal ulcer (infection) {shield}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "An infection by bacteria, fungus or a virus that eats into the cornea. The eye is red, painful, watery and sensitive to light, often with a white spot. Fungal ulcers are common after injury with plant matter."
+        }
+       ]
+      },
+      {
+       "h": "Foreign body in the eye {hands}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Dust, husk, grit or a metal chip stuck on the cornea. It feels like something is in the eye and the eye keeps watering."
+        }
+       ]
+      },
+      {
+       "h": "Injury and chemical burns {heart}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "A scratch (abrasion), a blow or a splash of chemical such as lime, cement or pesticide. Chemical splashes are an emergency."
+        }
+       ]
+      },
+      {
+       "h": "Keratoconus {lens}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "The cornea thins and bulges into a cone. It usually starts in the teens or twenties, with the glasses number changing quickly and vision becoming distorted."
+        }
+       ]
+      },
+      {
+       "h": "Dry eye {drop}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Too few tears or poor-quality tears. Eyes feel gritty, burning or tired, especially with screens, air conditioning or dust."
+        }
+       ]
+      },
+      {
+       "h": "Corneal scars {cataract}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Old infections or injuries can leave a white scar that blurs vision."
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "First aid for eye injuries",
+     "kind": "urgent",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "**Chemical splash:** wash the eye straight away with plenty of clean running water for at least 15 minutes, holding the lids open. Then come to the hospital.",
+        "**Something stuck in the eye:** do not rub. Blink, and rinse with clean water. If it does not come out, come in. Never try to remove it with a needle, straw or cloth corner.",
+        "**Do not put** home remedies, honey, milk, oil or old leftover drops into an injured eye.",
+        "**Do not** use steroid drops from a chemist without a doctor's advice. They can make an infection much worse."
+       ]
+      },
+      {
+       "t": "p",
+       "x": "Call +91 99886 32241. At night, come to the hospital's 24x7 emergency."
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "How cornea problems are checked",
+     "kind": "steps",
+     "blocks": [],
+     "items": [
+      {
+       "h": "History of the injury",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Tell the doctor what went into the eye, when, and what you have put in the eye since."
+        }
+       ]
+      },
+      {
+       "h": "Slit-lamp examination",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "The microscope shows scratches, ulcers, swelling or scars. A yellow dye (fluorescein) lights up damaged areas."
+        }
+       ]
+      },
+      {
+       "h": "Scraping for the germ, if needed",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "For an ulcer, a tiny sample may be taken from the surface to find the germ and choose the right medicine. [CONFIRM: corneal scraping and microbiology done at the hospital lab]"
+        }
+       ]
+      },
+      {
+       "h": "Corneal mapping, if needed",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "For keratoconus, topography maps the shape and thickness of the cornea. [CONFIRM: corneal topography available]"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "Treatment",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "**Ulcers:** frequent antibiotic or antifungal drops, sometimes every hour at first. Follow-up visits are essential until it heals.",
+        "**Foreign bodies:** removed in the clinic under numbing drops, followed by drops to prevent infection.",
+        "**Scratches:** drops and sometimes a pad or bandage contact lens while the surface heals.",
+        "**Keratoconus:** glasses or special contact lenses in early stages. A treatment called corneal cross-linking can slow or stop the bulging. [CONFIRM: cross-linking offered at the hospital]",
+        "**Dry eye:** lubricating drops, warm compresses and screen breaks, with treatment of any cause found.",
+        "**Severe scarring:** a corneal transplant (keratoplasty) may be needed. Dr. Parul will explain where and how this can be done. [CONFIRM: corneal transplant done at the hospital or referred]"
+       ]
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "Common questions",
+     "kind": "faq",
+     "blocks": [],
+     "items": [
+      {
+       "h": "Something went into my eye during harvest. Can I wait and see?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Please do not wait. Injuries with crop husk or plant matter can lead to fungal infection, which is harder to treat if it starts late. Come in the same day."
+        }
+       ]
+      },
+      {
+       "h": "Can I use the eye drops left over from last time?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "No. Old drops may be the wrong medicine or contaminated, and steroid drops can make an infection worse. Use only what the doctor prescribes for this problem."
+        }
+       ]
+      },
+      {
+       "h": "Is keratoconus the same as a high glasses number?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "No. In keratoconus the cornea itself changes shape. Glasses help early on, but the condition needs monitoring and sometimes treatment to stop it progressing."
+        }
+       ]
+      },
+      {
+       "h": "Can I have LASIK if I have keratoconus?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "LASIK is usually not advised for keratoconus because it can weaken the cornea further. See our [LASIK page](/eye-care/lasik-surgery/) for who is suitable."
+        }
+       ]
+      },
+      {
+       "h": "Will a corneal ulcer leave a mark?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Small ulcers treated early often heal with little or no scar. Larger or late-treated ulcers can leave a scar that affects vision."
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "Eye injury or a red, painful eye?",
+     "kind": "cta",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "Come in the same day. For routine cornea or dry-eye problems, book a visit with Dr. Parul Gupta."
+      }
+     ],
+     "items": [],
+     "form": {}
+    }
+   ]
+  },
+  "pa": {
+   "metaTitle": "ਕੋਰਨੀਆ ਦੀਆਂ ਸਮੱਸਿਆਵਾਂ: ਇਨਫੈਕਸ਼ਨ, ਸੱਟ, ਕੇਰਾਟੋਕੋਨਸ | ਬਠਿੰਡਾ",
+   "metaDescription": "ਸੱਟ ਤੋਂ ਬਾਅਦ ਲਾਲ, ਦੁਖਦੀ ਅੱਖ? ਕੋਰਨੀਆ ਦਾ ਜ਼ਖ਼ਮ, ਅੱਖ ਵਿੱਚ ਕੁਝ ਪੈਣਾ, ਕੇਰਾਟੋਕੋਨਸ ਅਤੇ ਖੁਸ਼ਕ ਅੱਖਾਂ: ਕਦੋਂ ਆਉਣਾ ਹੈ ਅਤੇ ਇਲਾਜ ਕਿਵੇਂ ਹੁੰਦਾ ਹੈ, ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ, ਬਠਿੰਡਾ।",
+   "label": "ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਕੋਰਨੀਆ",
+   "h1": "ਕੋਰਨੀਆ: ਅੱਖ ਦੀ ਸਾਫ਼ ਖਿੜਕੀ",
+   "lede": [
+    {
+     "t": "p",
+     "x": "ਕੋਰਨੀਆ ਅੱਖ ਦਾ ਸਾਫ਼, ਗੁੰਬਦ ਵਰਗਾ ਅਗਲਾ ਹਿੱਸਾ ਹੈ। ਇਹ ਰੌਸ਼ਨੀ ਅੰਦਰ ਆਉਣ ਦਿੰਦਾ ਹੈ ਅਤੇ ਜ਼ਿਆਦਾਤਰ ਫੋਕਸ ਕਰਦਾ ਹੈ। ਬਾਹਰ ਵੱਲ ਹੋਣ ਕਾਰਨ ਇਹ ਧੂੜ, ਫ਼ਸਲ ਦਾ ਤੂੜੀ-ਭੂਸਾ, ਲੋਹੇ ਦੇ ਕਣ, ਰਸਾਇਣ ਅਤੇ ਕੀਟਾਣੂਆਂ ਦੀ ਮਾਰ ਝੱਲਦਾ ਹੈ। ਕੋਰਨੀਆ ਦੀਆਂ ਬਹੁਤ ਸਮੱਸਿਆਵਾਂ ਜਲਦੀ ਇਲਾਜ ਨਾਲ ਪੂਰੀਆਂ ਠੀਕ ਹੋ ਜਾਂਦੀਆਂ ਹਨ, ਅਤੇ ਕੁਝ ਛੱਡ ਦੇਣ ਤੇ ਅੱਖ ਤੇ ਨਿਸ਼ਾਨ ਛੱਡ ਸਕਦੀਆਂ ਹਨ। ਸਾਡੇ ਵਰਗੇ ਖੇਤੀ ਵਾਲੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਵਾਢੀ ਦੌਰਾਨ ਅੱਖ ਦੀਆਂ ਸੱਟਾਂ ਆਮ ਹਨ, ਇਸ ਲਈ ਕਿਰਪਾ ਕਰਕੇ ਦੇਰ ਨਾ ਕਰੋ।"
+    }
+   ],
+   "sections": [
+    {
+     "h": "ਕੋਰਨੀਆ ਦੀਆਂ ਆਮ ਸਮੱਸਿਆਵਾਂ",
+     "kind": "cards",
+     "blocks": [],
+     "items": [
+      {
+       "h": "ਕੋਰਨੀਆ ਦਾ ਜ਼ਖ਼ਮ (ਇਨਫੈਕਸ਼ਨ) {shield}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਬੈਕਟੀਰੀਆ, ਉੱਲੀ ਜਾਂ ਵਾਇਰਸ ਦੀ ਇਨਫੈਕਸ਼ਨ ਜੋ ਕੋਰਨੀਆ ਨੂੰ ਖਾਂਦੀ ਹੈ। ਅੱਖ ਲਾਲ, ਦੁਖਦੀ, ਪਾਣੀ ਵਗਦੀ ਅਤੇ ਰੌਸ਼ਨੀ ਨਾਲ ਚੁਭਦੀ ਹੈ, ਅਕਸਰ ਚਿੱਟੇ ਧੱਬੇ ਨਾਲ। ਪੌਦਿਆਂ ਵਾਲੀ ਸੱਟ ਤੋਂ ਬਾਅਦ ਉੱਲੀ ਵਾਲਾ ਜ਼ਖ਼ਮ ਆਮ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਅੱਖ ਵਿੱਚ ਕੁਝ ਪੈ ਜਾਣਾ {hands}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਧੂੜ, ਭੂਸਾ, ਰੇਤ ਜਾਂ ਲੋਹੇ ਦਾ ਕਣ ਕੋਰਨੀਆ ਤੇ ਫਸ ਜਾਣਾ। ਲੱਗਦਾ ਹੈ ਜਿਵੇਂ ਅੱਖ ਵਿੱਚ ਕੁਝ ਹੈ ਅਤੇ ਪਾਣੀ ਵਗਦਾ ਰਹਿੰਦਾ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਸੱਟ ਅਤੇ ਰਸਾਇਣ ਨਾਲ ਸੜਨਾ {heart}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਝਰੀਟ, ਟੱਕਰ, ਜਾਂ ਚੂਨਾ, ਸੀਮੈਂਟ ਜਾਂ ਕੀਟਨਾਸ਼ਕ ਵਰਗੇ ਰਸਾਇਣ ਦੀ ਛਿੱਟ। ਰਸਾਇਣ ਦੀ ਛਿੱਟ ਐਮਰਜੈਂਸੀ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੇਰਾਟੋਕੋਨਸ {lens}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਕੋਰਨੀਆ ਪਤਲਾ ਹੋ ਕੇ ਸ਼ੰਕੂ ਵਾਂਗ ਉੱਭਰ ਜਾਂਦਾ ਹੈ। ਆਮ ਤੌਰ ਤੇ ਇਹ ਕਿਸ਼ੋਰ ਉਮਰ ਜਾਂ ਵੀਹਵਿਆਂ ਵਿੱਚ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ, ਐਨਕ ਦਾ ਨੰਬਰ ਜਲਦੀ ਬਦਲਦਾ ਹੈ ਅਤੇ ਨਜ਼ਰ ਟੇਢੀ-ਮੇਢੀ ਹੋ ਜਾਂਦੀ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਖੁਸ਼ਕ ਅੱਖਾਂ {drop}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਅੱਥਰੂ ਘੱਟ ਜਾਂ ਮਾੜੇ ਬਣਨਾ। ਅੱਖਾਂ ਵਿੱਚ ਰੜਕ, ਜਲਣ ਜਾਂ ਥਕਾਵਟ, ਖ਼ਾਸ ਕਰਕੇ ਸਕਰੀਨ, AC ਜਾਂ ਧੂੜ ਨਾਲ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੋਰਨੀਆ ਤੇ ਨਿਸ਼ਾਨ {cataract}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਪੁਰਾਣੀ ਇਨਫੈਕਸ਼ਨ ਜਾਂ ਸੱਟ ਚਿੱਟਾ ਨਿਸ਼ਾਨ ਛੱਡ ਸਕਦੀ ਹੈ ਜੋ ਨਜ਼ਰ ਧੁੰਦਲੀ ਕਰਦਾ ਹੈ।"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "ਅੱਖ ਦੀ ਸੱਟ ਲਈ ਮੁਢਲੀ ਸਹਾਇਤਾ",
+     "kind": "urgent",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "**ਰਸਾਇਣ ਦੀ ਛਿੱਟ:** ਤੁਰੰਤ ਸਾਫ਼ ਵਗਦੇ ਪਾਣੀ ਨਾਲ ਘੱਟੋ-ਘੱਟ 15 ਮਿੰਟ ਅੱਖ ਧੋਵੋ, ਪਲਕਾਂ ਖੋਲ੍ਹ ਕੇ। ਫਿਰ ਹਸਪਤਾਲ ਆਓ।",
+        "**ਅੱਖ ਵਿੱਚ ਕੁਝ ਫਸ ਜਾਵੇ:** ਮਲੋ ਨਾ। ਝਪਕੋ ਅਤੇ ਸਾਫ਼ ਪਾਣੀ ਨਾਲ ਧੋਵੋ। ਨਾ ਨਿਕਲੇ ਤਾਂ ਹਸਪਤਾਲ ਆਓ। ਕਦੇ ਵੀ ਸੂਈ, ਤੀਲੇ ਜਾਂ ਕੱਪੜੇ ਦੀ ਨੋਕ ਨਾਲ ਕੱਢਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਨਾ ਕਰੋ।",
+        "ਜ਼ਖ਼ਮੀ ਅੱਖ ਵਿੱਚ **ਨਾ ਪਾਓ:** ਘਰੇਲੂ ਨੁਸਖ਼ੇ, ਸ਼ਹਿਦ, ਦੁੱਧ, ਤੇਲ ਜਾਂ ਪੁਰਾਣੀਆਂ ਬਚੀਆਂ ਬੂੰਦਾਂ।",
+        "ਡਾਕਟਰ ਦੀ ਸਲਾਹ ਤੋਂ ਬਿਨਾਂ ਕੈਮਿਸਟ ਤੋਂ ਸਟੀਰੌਇਡ ਬੂੰਦਾਂ **ਨਾ ਵਰਤੋ**। ਇਹ ਇਨਫੈਕਸ਼ਨ ਨੂੰ ਬਹੁਤ ਵਧਾ ਸਕਦੀਆਂ ਹਨ।"
+       ]
+      },
+      {
+       "t": "p",
+       "x": "+91 99886 32241 ਤੇ ਫ਼ੋਨ ਕਰੋ। ਰਾਤ ਨੂੰ ਹਸਪਤਾਲ ਦੀ 24x7 ਐਮਰਜੈਂਸੀ ਵਿੱਚ ਆਓ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਕੋਰਨੀਆ ਦੀ ਜਾਂਚ ਕਿਵੇਂ ਹੁੰਦੀ ਹੈ",
+     "kind": "steps",
+     "blocks": [],
+     "items": [
+      {
+       "h": "ਸੱਟ ਦਾ ਵੇਰਵਾ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਡਾਕਟਰ ਨੂੰ ਦੱਸੋ ਕਿ ਅੱਖ ਵਿੱਚ ਕੀ ਪਿਆ, ਕਦੋਂ, ਅਤੇ ਉਸ ਤੋਂ ਬਾਅਦ ਤੁਸੀਂ ਅੱਖ ਵਿੱਚ ਕੀ ਪਾਇਆ।"
+        }
+       ]
+      },
+      {
+       "h": "ਸਲਿਟ-ਲੈਂਪ ਜਾਂਚ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਮਾਈਕ੍ਰੋਸਕੋਪ ਨਾਲ ਝਰੀਟਾਂ, ਜ਼ਖ਼ਮ, ਸੋਜ ਜਾਂ ਨਿਸ਼ਾਨ ਦਿਸਦੇ ਹਨ। ਇੱਕ ਪੀਲਾ ਰੰਗ (ਫਲੋਰੈਸੀਨ) ਖ਼ਰਾਬ ਹਿੱਸਿਆਂ ਨੂੰ ਚਮਕਾ ਦਿੰਦਾ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਲੋੜ ਹੋਵੇ ਤਾਂ ਕੀਟਾਣੂ ਲਈ ਨਮੂਨਾ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਜ਼ਖ਼ਮ ਵਿੱਚ ਕੀਟਾਣੂ ਲੱਭਣ ਅਤੇ ਸਹੀ ਦਵਾਈ ਚੁਣਨ ਲਈ ਸਤ੍ਹਾ ਤੋਂ ਬਹੁਤ ਛੋਟਾ ਨਮੂਨਾ ਲਿਆ ਜਾ ਸਕਦਾ ਹੈ। [CONFIRM: ਕੋਰਨੀਆ ਦਾ ਨਮੂਨਾ ਅਤੇ ਮਾਈਕ੍ਰੋਬਾਇਓਲੋਜੀ ਹਸਪਤਾਲ ਦੀ ਲੈਬ ਵਿੱਚ ਹੁੰਦੀ ਹੈ]"
+        }
+       ]
+      },
+      {
+       "h": "ਲੋੜ ਹੋਵੇ ਤਾਂ ਕੋਰਨੀਆ ਦੀ ਮੈਪਿੰਗ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਕੇਰਾਟੋਕੋਨਸ ਵਿੱਚ ਟੋਪੋਗ੍ਰਾਫੀ ਕੋਰਨੀਆ ਦੀ ਸ਼ਕਲ ਅਤੇ ਮੋਟਾਈ ਦਾ ਨਕਸ਼ਾ ਬਣਾਉਂਦੀ ਹੈ। [CONFIRM: ਕੋਰਨੀਆ ਟੋਪੋਗ੍ਰਾਫੀ ਉਪਲਬਧ ਹੈ]"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "ਇਲਾਜ",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "**ਜ਼ਖ਼ਮ:** ਵਾਰ-ਵਾਰ ਐਂਟੀਬਾਇਓਟਿਕ ਜਾਂ ਉੱਲੀ-ਰੋਧੀ ਬੂੰਦਾਂ, ਸ਼ੁਰੂ ਵਿੱਚ ਕਈ ਵਾਰ ਹਰ ਘੰਟੇ। ਠੀਕ ਹੋਣ ਤੱਕ ਮੁੜ ਜਾਂਚ ਜ਼ਰੂਰੀ ਹੈ।",
+        "**ਫਸੀ ਚੀਜ਼:** ਸੁੰਨ ਕਰਨ ਵਾਲੀਆਂ ਬੂੰਦਾਂ ਪਾ ਕੇ ਕਲੀਨਿਕ ਵਿੱਚ ਕੱਢੀ ਜਾਂਦੀ ਹੈ, ਫਿਰ ਇਨਫੈਕਸ਼ਨ ਤੋਂ ਬਚਾਅ ਲਈ ਬੂੰਦਾਂ।",
+        "**ਝਰੀਟਾਂ:** ਬੂੰਦਾਂ, ਅਤੇ ਕਦੇ ਸਤ੍ਹਾ ਭਰਨ ਤੱਕ ਪੈਡ ਜਾਂ ਪੱਟੀ ਵਾਲਾ ਕਾਂਟੈਕਟ ਲੈਂਜ਼।",
+        "**ਕੇਰਾਟੋਕੋਨਸ:** ਸ਼ੁਰੂ ਵਿੱਚ ਐਨਕ ਜਾਂ ਖ਼ਾਸ ਕਾਂਟੈਕਟ ਲੈਂਜ਼। ਕੋਰਨੀਅਲ ਕ੍ਰਾਸ-ਲਿੰਕਿੰਗ ਨਾਂ ਦਾ ਇਲਾਜ ਉਭਾਰ ਨੂੰ ਹੌਲੀ ਜਾਂ ਬੰਦ ਕਰ ਸਕਦਾ ਹੈ। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ ਕ੍ਰਾਸ-ਲਿੰਕਿੰਗ ਉਪਲਬਧ ਹੈ]",
+        "**ਖੁਸ਼ਕ ਅੱਖਾਂ:** ਨਮੀ ਵਾਲੀਆਂ ਬੂੰਦਾਂ, ਗਰਮ ਸੇਕ ਅਤੇ ਸਕਰੀਨ ਤੋਂ ਵਕਫ਼ਾ, ਨਾਲ ਹੀ ਮਿਲੇ ਕਾਰਨ ਦਾ ਇਲਾਜ।",
+        "**ਗੰਭੀਰ ਨਿਸ਼ਾਨ:** ਕੋਰਨੀਆ ਬਦਲਣ (ਕੇਰਾਟੋਪਲਾਸਟੀ) ਦੀ ਲੋੜ ਪੈ ਸਕਦੀ ਹੈ। ਡਾ. ਪਾਰੁਲ ਦੱਸਣਗੇ ਕਿ ਇਹ ਕਿੱਥੇ ਅਤੇ ਕਿਵੇਂ ਹੋ ਸਕਦਾ ਹੈ। [CONFIRM: ਕੋਰਨੀਆ ਟਰਾਂਸਪਲਾਂਟ ਹਸਪਤਾਲ ਵਿੱਚ ਹੁੰਦਾ ਹੈ ਜਾਂ ਰੈਫਰ ਕੀਤਾ ਜਾਂਦਾ ਹੈ]"
+       ]
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਆਮ ਸਵਾਲ",
+     "kind": "faq",
+     "blocks": [],
+     "items": [
+      {
+       "h": "ਵਾਢੀ ਦੌਰਾਨ ਅੱਖ ਵਿੱਚ ਕੁਝ ਪੈ ਗਿਆ। ਕੀ ਉਡੀਕ ਕਰ ਸਕਦਾ ਹਾਂ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਕਿਰਪਾ ਕਰਕੇ ਉਡੀਕ ਨਾ ਕਰੋ। ਫ਼ਸਲ ਦੇ ਭੂਸੇ ਜਾਂ ਪੌਦਿਆਂ ਵਾਲੀ ਸੱਟ ਨਾਲ ਉੱਲੀ ਦੀ ਇਨਫੈਕਸ਼ਨ ਹੋ ਸਕਦੀ ਹੈ, ਜਿਸ ਦਾ ਇਲਾਜ ਦੇਰ ਨਾਲ ਸ਼ੁਰੂ ਹੋਵੇ ਤਾਂ ਔਖਾ ਹੁੰਦਾ ਹੈ। ਉਸੇ ਦਿਨ ਆਓ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੀ ਪਿਛਲੀ ਵਾਰ ਦੀਆਂ ਬਚੀਆਂ ਬੂੰਦਾਂ ਵਰਤ ਸਕਦਾ ਹਾਂ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਨਹੀਂ। ਪੁਰਾਣੀਆਂ ਬੂੰਦਾਂ ਗ਼ਲਤ ਦਵਾਈ ਜਾਂ ਦੂਸ਼ਿਤ ਹੋ ਸਕਦੀਆਂ ਹਨ, ਅਤੇ ਸਟੀਰੌਇਡ ਬੂੰਦਾਂ ਇਨਫੈਕਸ਼ਨ ਵਧਾ ਸਕਦੀਆਂ ਹਨ। ਇਸ ਸਮੱਸਿਆ ਲਈ ਡਾਕਟਰ ਦੀ ਲਿਖੀ ਦਵਾਈ ਹੀ ਵਰਤੋ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੀ ਕੇਰਾਟੋਕੋਨਸ ਅਤੇ ਵੱਧ ਨੰਬਰ ਇੱਕੋ ਗੱਲ ਹੈ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਨਹੀਂ। ਕੇਰਾਟੋਕੋਨਸ ਵਿੱਚ ਕੋਰਨੀਆ ਦੀ ਆਪਣੀ ਸ਼ਕਲ ਬਦਲਦੀ ਹੈ। ਸ਼ੁਰੂ ਵਿੱਚ ਐਨਕ ਮਦਦ ਕਰਦੀ ਹੈ, ਪਰ ਹਾਲਤ ਨੂੰ ਵਧਣ ਤੋਂ ਰੋਕਣ ਲਈ ਨਿਗਰਾਨੀ ਅਤੇ ਕਦੇ ਇਲਾਜ ਦੀ ਲੋੜ ਹੁੰਦੀ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੀ ਕੇਰਾਟੋਕੋਨਸ ਵਿੱਚ ਲੇਸਿਕ ਹੋ ਸਕਦਾ ਹੈ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਕੇਰਾਟੋਕੋਨਸ ਵਿੱਚ ਆਮ ਤੌਰ ਤੇ ਲੇਸਿਕ ਦੀ ਸਲਾਹ ਨਹੀਂ ਦਿੱਤੀ ਜਾਂਦੀ ਕਿਉਂਕਿ ਇਹ ਕੋਰਨੀਆ ਨੂੰ ਹੋਰ ਕਮਜ਼ੋਰ ਕਰ ਸਕਦਾ ਹੈ। ਕੌਣ ਯੋਗ ਹੈ, ਇਸ ਲਈ ਸਾਡਾ [ਲੇਸਿਕ ਪੰਨਾ](/pa/eye-care/lasik-surgery/) ਵੇਖੋ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੀ ਕੋਰਨੀਆ ਦਾ ਜ਼ਖ਼ਮ ਨਿਸ਼ਾਨ ਛੱਡੇਗਾ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਜਲਦੀ ਇਲਾਜ ਵਾਲੇ ਛੋਟੇ ਜ਼ਖ਼ਮ ਅਕਸਰ ਬਹੁਤ ਘੱਟ ਜਾਂ ਬਿਨਾਂ ਨਿਸ਼ਾਨ ਭਰ ਜਾਂਦੇ ਹਨ। ਵੱਡੇ ਜਾਂ ਦੇਰ ਨਾਲ ਇਲਾਜ ਵਾਲੇ ਜ਼ਖ਼ਮ ਨਜ਼ਰ ਤੇ ਅਸਰ ਪਾਉਣ ਵਾਲਾ ਨਿਸ਼ਾਨ ਛੱਡ ਸਕਦੇ ਹਨ।"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "ਅੱਖ ਤੇ ਸੱਟ ਜਾਂ ਲਾਲ, ਦੁਖਦੀ ਅੱਖ?",
+     "kind": "cta",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਉਸੇ ਦਿਨ ਆਓ। ਕੋਰਨੀਆ ਜਾਂ ਖੁਸ਼ਕ ਅੱਖਾਂ ਦੀਆਂ ਆਮ ਸਮੱਸਿਆਵਾਂ ਲਈ ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ ਨਾਲ ਸਮਾਂ ਬੁੱਕ ਕਰੋ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    }
+   ]
+  }
+ },
+ "eye-diabetic-retinopathy": {
+  "id": "eye-diabetic-retinopathy",
+  "slug": "/eye-care/diabetic-retinopathy/",
+  "kind": "eye",
+  "image": "/images/photos/eye-exam-slit-lamp.jpg",
+  "reviewer": "Dr. Parul Gupta",
+  "reviewerHref": "/doctors/dr-parul-gupta/",
+  "approved": "no",
+  "file": "diabetic-retinopathy.md",
+  "en": {
+   "metaTitle": "Diabetic Retinopathy Check in Bathinda | Gupta Hospital",
+   "metaDescription": "Diabetes can damage the retina long before vision drops. Yearly retina checks, warning signs and treatment with Dr. Parul Gupta at Gupta Hospital, Bathinda.",
+   "label": "Eye care · Diabetic retinopathy",
+   "h1": "Diabetic retinopathy: protect your sight before it is too late",
+   "lede": [
+    {
+     "t": "p",
+     "x": "High blood sugar slowly damages the tiny blood vessels of the retina, the light-sensing layer at the back of the eye. This is diabetic retinopathy. In its early stages you see perfectly well, which is exactly why so many people in Punjab find out late. A simple dilated eye check once a year can catch it early, when treatment works best."
+    }
+   ],
+   "sections": [
+    {
+     "h": "Who is at risk",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "Anyone with diabetes, type 1 or type 2, can develop retinopathy. The risk goes up when:"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "you have had diabetes for many years",
+        "your sugar (HbA1c) stays high",
+        "you also have high blood pressure or high cholesterol",
+        "you have kidney disease linked to diabetes",
+        "you are pregnant and have diabetes"
+       ]
+      },
+      {
+       "t": "p",
+       "x": "Good control of sugar, blood pressure and cholesterol lowers the risk a great deal. It does not remove the need for eye checks."
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "What happens inside the eye",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "Damaged vessels in the retina start to leak fluid and blood. When fluid collects at the centre of the retina, the macula, reading and seeing faces become blurred. This is called diabetic macular oedema."
+      },
+      {
+       "t": "p",
+       "x": "In later stages the retina, starved of oxygen, grows fragile new vessels. These can bleed into the eye or pull on the retina and detach it. At this stage sight can be lost quickly, and some of that loss cannot be reversed."
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "Signs you should not ignore",
+     "kind": "cards",
+     "blocks": [],
+     "items": [
+      {
+       "h": "Blurred or patchy vision {lens}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Words on the page swim or parts of the picture go missing."
+        }
+       ]
+      },
+      {
+       "h": "Floaters or dark spots {drop}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "New specks, threads or a dark patch drifting across your sight."
+        }
+       ]
+      },
+      {
+       "h": "Vision that changes during the day {sunmoon}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Sight that comes and goes, often linked with swings in sugar."
+        }
+       ]
+      },
+      {
+       "h": "Poor night vision {moon}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Difficulty seeing in dim light that was not there before."
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "How the retina is checked",
+     "kind": "steps",
+     "blocks": [],
+     "items": [
+      {
+       "h": "Vision test",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "We measure how well each eye sees, with your glasses."
+        }
+       ]
+      },
+      {
+       "h": "Dilated retina examination",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Drops widen the pupil for 4 to 6 hours so the doctor can examine the whole retina. Do not drive yourself home after this test."
+        }
+       ]
+      },
+      {
+       "h": "Retina imaging, if needed",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Photographs or scans of the retina show swelling and leaks more clearly and help track changes. [CONFIRM: retina imaging available at the hospital, for example fundus camera or OCT]"
+        }
+       ]
+      },
+      {
+       "h": "Your eye plan",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Dr. Parul explains the stage of retinopathy, how often to come back and whether treatment is needed now."
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "Treatment",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "Early retinopathy often needs no eye treatment, only better control of sugar, blood pressure and cholesterol, and regular checks."
+      },
+      {
+       "t": "p",
+       "x": "When the retina is at risk, the usual treatments are:"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Laser treatment** to seal leaking vessels or stop new fragile vessels from growing.",
+        "**Injections into the eye** (anti-VEGF medicines or steroids) to reduce swelling at the macula.",
+        "**Surgery (vitrectomy)** for bleeding that does not clear or for a pulled retina."
+       ]
+      },
+      {
+       "t": "p",
+       "x": "Dr. Parul will tell you which treatment your eyes need and whether it is done at Gupta Hospital or by a retina specialist she works with. [CONFIRM: which retina treatments are done in-house: laser, injections, vitrectomy]"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "See an eye doctor the same day if",
+     "kind": "urgent",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "You suddenly lose part or all of the vision in one eye",
+        "A shower of new floaters or flashes of light appears",
+        "A curtain or shadow moves across your sight"
+       ]
+      },
+      {
+       "t": "p",
+       "x": "These can mean bleeding inside the eye or retinal detachment. Call +91 99886 32241, or come to the hospital's 24x7 emergency."
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "How often to get checked",
+     "kind": "note",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "Most people with diabetes need a dilated retina check at least once a year, even if they see well. If retinopathy is found, checks may be needed every few months. Pregnant women with diabetes need closer checks. Your doctor will set the right interval for you."
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "Common questions",
+     "kind": "faq",
+     "blocks": [],
+     "items": [
+      {
+       "h": "My vision is clear. Do I still need a retina check?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Yes. Retinopathy can be well advanced before it affects your sight. A yearly check finds it early, when it is easiest to treat."
+        }
+       ]
+      },
+      {
+       "h": "Can retinopathy be cured?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Damage that has already happened usually cannot be undone. Treatment aims to stop it getting worse and to protect the sight you have. That is why early checks matter."
+        }
+       ]
+      },
+      {
+       "h": "Will laser treatment hurt?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Most people feel only mild discomfort or a few sharp flashes. Numbing drops are used."
+        }
+       ]
+      },
+      {
+       "h": "Do I need to stop my diabetes medicines before the eye check?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "No. Take your medicines and eat as usual. Bring your latest sugar reports and the list of your medicines."
+        }
+       ]
+      },
+      {
+       "h": "Can I drive after the dilated eye test?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "No. Your vision stays blurred and sensitive to light for some hours. Bring someone with you, and carry sunglasses."
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "Book a diabetic eye check",
+     "kind": "cta",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "If you have diabetes and have not had a retina check this year, book one with Dr. Parul Gupta. Bring your latest HbA1c or sugar reports."
+      }
+     ],
+     "items": [],
+     "form": {}
+    }
+   ]
+  },
+  "pa": {
+   "metaTitle": "ਬਠਿੰਡਾ ਵਿੱਚ ਸ਼ੂਗਰ ਨਾਲ ਪਰਦੇ ਦੀ ਜਾਂਚ | ਗੁਪਤਾ ਹਸਪਤਾਲ",
+   "metaDescription": "ਨਜ਼ਰ ਘਟਣ ਤੋਂ ਬਹੁਤ ਪਹਿਲਾਂ ਸ਼ੂਗਰ ਪਰਦੇ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾ ਸਕਦੀ ਹੈ। ਗੁਪਤਾ ਹਸਪਤਾਲ, ਬਠਿੰਡਾ ਵਿੱਚ ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ ਨਾਲ ਸਾਲਾਨਾ ਪਰਦੇ ਦੀ ਜਾਂਚ, ਚੇਤਾਵਨੀ ਲੱਛਣ ਅਤੇ ਇਲਾਜ।",
+   "label": "ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਸ਼ੂਗਰ ਨਾਲ ਪਰਦੇ ਦਾ ਨੁਕਸਾਨ",
+   "h1": "ਡਾਇਬਟਿਕ ਰੈਟੀਨੋਪੈਥੀ: ਦੇਰ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਨਜ਼ਰ ਬਚਾਓ",
+   "lede": [
+    {
+     "t": "p",
+     "x": "ਵੱਧ ਬਲੱਡ ਸ਼ੂਗਰ ਹੌਲੀ-ਹੌਲੀ ਪਰਦੇ (ਰੈਟੀਨਾ) ਦੀਆਂ ਬਰੀਕ ਖ਼ੂਨ ਦੀਆਂ ਨਾੜੀਆਂ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾਉਂਦੀ ਹੈ। ਪਰਦਾ ਅੱਖ ਦੇ ਪਿਛਲੇ ਪਾਸੇ ਰੌਸ਼ਨੀ ਮਹਿਸੂਸ ਕਰਨ ਵਾਲੀ ਪਰਤ ਹੈ। ਇਸ ਨੂੰ ਡਾਇਬਟਿਕ ਰੈਟੀਨੋਪੈਥੀ ਕਹਿੰਦੇ ਹਨ। ਸ਼ੁਰੂ ਵਿੱਚ ਨਜ਼ਰ ਬਿਲਕੁਲ ਠੀਕ ਰਹਿੰਦੀ ਹੈ, ਇਸੇ ਕਰਕੇ ਪੰਜਾਬ ਵਿੱਚ ਬਹੁਤ ਲੋਕਾਂ ਨੂੰ ਦੇਰ ਨਾਲ ਪਤਾ ਲੱਗਦਾ ਹੈ। ਸਾਲ ਵਿੱਚ ਇੱਕ ਵਾਰ ਪੁਤਲੀ ਖੋਲ੍ਹ ਕੇ ਸਧਾਰਨ ਜਾਂਚ ਨਾਲ ਇਹ ਜਲਦੀ ਫੜੀ ਜਾ ਸਕਦੀ ਹੈ, ਜਦੋਂ ਇਲਾਜ ਸਭ ਤੋਂ ਵੱਧ ਅਸਰਦਾਰ ਹੁੰਦਾ ਹੈ।"
+    }
+   ],
+   "sections": [
+    {
+     "h": "ਕਿਸ ਨੂੰ ਖ਼ਤਰਾ ਹੈ",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਸ਼ੂਗਰ ਵਾਲੇ ਹਰ ਵਿਅਕਤੀ ਨੂੰ, ਟਾਈਪ 1 ਜਾਂ ਟਾਈਪ 2, ਰੈਟੀਨੋਪੈਥੀ ਹੋ ਸਕਦੀ ਹੈ। ਖ਼ਤਰਾ ਵਧਦਾ ਹੈ ਜਦੋਂ:"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "ਸ਼ੂਗਰ ਨੂੰ ਕਈ ਸਾਲ ਹੋ ਗਏ ਹੋਣ",
+        "ਸ਼ੂਗਰ (HbA1c) ਵੱਧ ਰਹਿੰਦੀ ਹੋਵੇ",
+        "ਨਾਲ ਹਾਈ ਬਲੱਡ ਪ੍ਰੈਸ਼ਰ ਜਾਂ ਵੱਧ ਕੋਲੈਸਟ੍ਰੋਲ ਹੋਵੇ",
+        "ਸ਼ੂਗਰ ਕਾਰਨ ਗੁਰਦਿਆਂ ਦੀ ਬਿਮਾਰੀ ਹੋਵੇ",
+        "ਗਰਭ ਦੌਰਾਨ ਸ਼ੂਗਰ ਹੋਵੇ"
+       ]
+      },
+      {
+       "t": "p",
+       "x": "ਸ਼ੂਗਰ, ਬਲੱਡ ਪ੍ਰੈਸ਼ਰ ਅਤੇ ਕੋਲੈਸਟ੍ਰੋਲ ਦਾ ਚੰਗਾ ਕਾਬੂ ਖ਼ਤਰੇ ਨੂੰ ਬਹੁਤ ਘਟਾਉਂਦਾ ਹੈ। ਪਰ ਇਸ ਨਾਲ ਅੱਖਾਂ ਦੀ ਜਾਂਚ ਦੀ ਲੋੜ ਖ਼ਤਮ ਨਹੀਂ ਹੁੰਦੀ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਅੱਖ ਦੇ ਅੰਦਰ ਕੀ ਹੁੰਦਾ ਹੈ",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਪਰਦੇ ਦੀਆਂ ਖ਼ਰਾਬ ਨਾੜੀਆਂ ਵਿੱਚੋਂ ਪਾਣੀ ਅਤੇ ਖ਼ੂਨ ਰਿਸਣ ਲੱਗਦਾ ਹੈ। ਜਦੋਂ ਪਾਣੀ ਪਰਦੇ ਦੇ ਵਿਚਕਾਰਲੇ ਹਿੱਸੇ, ਮੈਕੂਲਾ, ਵਿੱਚ ਇਕੱਠਾ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਪੜ੍ਹਨਾ ਅਤੇ ਚਿਹਰੇ ਪਛਾਣਨਾ ਧੁੰਦਲਾ ਹੋ ਜਾਂਦਾ ਹੈ। ਇਸ ਨੂੰ ਡਾਇਬਟਿਕ ਮੈਕੂਲਰ ਈਡੀਮਾ ਕਹਿੰਦੇ ਹਨ।"
+      },
+      {
+       "t": "p",
+       "x": "ਬਾਅਦ ਦੇ ਪੜਾਅ ਵਿੱਚ ਆਕਸੀਜਨ ਦੀ ਘਾਟ ਕਾਰਨ ਪਰਦੇ ਵਿੱਚ ਨਵੀਆਂ ਕਮਜ਼ੋਰ ਨਾੜੀਆਂ ਉੱਗਦੀਆਂ ਹਨ। ਇਹ ਅੱਖ ਵਿੱਚ ਖ਼ੂਨ ਵਹਾ ਸਕਦੀਆਂ ਹਨ ਜਾਂ ਪਰਦੇ ਨੂੰ ਖਿੱਚ ਕੇ ਉਖਾੜ ਸਕਦੀਆਂ ਹਨ। ਇਸ ਪੜਾਅ ਤੇ ਨਜ਼ਰ ਜਲਦੀ ਜਾ ਸਕਦੀ ਹੈ, ਅਤੇ ਕੁਝ ਨੁਕਸਾਨ ਵਾਪਸ ਨਹੀਂ ਹੁੰਦਾ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਲੱਛਣ ਜਿਨ੍ਹਾਂ ਨੂੰ ਨਜ਼ਰਅੰਦਾਜ਼ ਨਾ ਕਰੋ",
+     "kind": "cards",
+     "blocks": [],
+     "items": [
+      {
+       "h": "ਧੁੰਦਲੀ ਜਾਂ ਟੁਕੜਿਆਂ ਵਿੱਚ ਨਜ਼ਰ {lens}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਪੰਨੇ ਤੇ ਸ਼ਬਦ ਹਿੱਲਦੇ ਲੱਗਦੇ ਹਨ ਜਾਂ ਤਸਵੀਰ ਦੇ ਕੁਝ ਹਿੱਸੇ ਗਾਇਬ ਹੁੰਦੇ ਹਨ।"
+        }
+       ]
+      },
+      {
+       "h": "ਤੈਰਦੇ ਧੱਬੇ ਜਾਂ ਕਾਲੇ ਨਿਸ਼ਾਨ {drop}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਨਜ਼ਰ ਸਾਹਮਣੇ ਨਵੇਂ ਧੱਬੇ, ਧਾਗੇ ਜਾਂ ਕਾਲਾ ਹਿੱਸਾ ਤੈਰਦਾ ਦਿਸੇ।"
+        }
+       ]
+      },
+      {
+       "h": "ਦਿਨ ਵਿੱਚ ਬਦਲਦੀ ਨਜ਼ਰ {sunmoon}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਨਜ਼ਰ ਆਉਂਦੀ-ਜਾਂਦੀ ਰਹੇ, ਅਕਸਰ ਸ਼ੂਗਰ ਦੇ ਉਤਾਰ-ਚੜ੍ਹਾਅ ਨਾਲ।"
+        }
+       ]
+      },
+      {
+       "h": "ਰਾਤ ਨੂੰ ਘੱਟ ਦਿਸਣਾ {moon}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਮੱਧਮ ਰੌਸ਼ਨੀ ਵਿੱਚ ਵੇਖਣ ਵਿੱਚ ਨਵੀਂ ਮੁਸ਼ਕਲ।"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "ਪਰਦੇ ਦੀ ਜਾਂਚ ਕਿਵੇਂ ਹੁੰਦੀ ਹੈ",
+     "kind": "steps",
+     "blocks": [],
+     "items": [
+      {
+       "h": "ਨਜ਼ਰ ਦਾ ਟੈਸਟ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਤੁਹਾਡੀ ਐਨਕ ਨਾਲ ਹਰ ਅੱਖ ਦੀ ਨਜ਼ਰ ਮਾਪੀ ਜਾਂਦੀ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਪੁਤਲੀ ਖੋਲ੍ਹ ਕੇ ਪਰਦੇ ਦੀ ਜਾਂਚ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਬੂੰਦਾਂ ਨਾਲ 4 ਤੋਂ 6 ਘੰਟੇ ਲਈ ਪੁਤਲੀ ਖੁੱਲ੍ਹਦੀ ਹੈ ਤਾਂ ਜੋ ਡਾਕਟਰ ਪੂਰਾ ਪਰਦਾ ਵੇਖ ਸਕਣ। ਇਸ ਟੈਸਟ ਤੋਂ ਬਾਅਦ ਆਪ ਗੱਡੀ ਚਲਾ ਕੇ ਘਰ ਨਾ ਜਾਓ।"
+        }
+       ]
+      },
+      {
+       "h": "ਲੋੜ ਹੋਵੇ ਤਾਂ ਪਰਦੇ ਦੀਆਂ ਤਸਵੀਰਾਂ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਪਰਦੇ ਦੀਆਂ ਫ਼ੋਟੋਆਂ ਜਾਂ ਸਕੈਨ ਸੋਜ ਅਤੇ ਰਿਸਾਅ ਨੂੰ ਵੱਧ ਸਾਫ਼ ਵਿਖਾਉਂਦੇ ਹਨ ਅਤੇ ਤਬਦੀਲੀਆਂ ਤੇ ਨਜ਼ਰ ਰੱਖਣ ਵਿੱਚ ਮਦਦ ਕਰਦੇ ਹਨ। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ ਪਰਦੇ ਦੀ ਇਮੇਜਿੰਗ ਉਪਲਬਧ ਹੈ, ਜਿਵੇਂ ਫੰਡਸ ਕੈਮਰਾ ਜਾਂ OCT]"
+        }
+       ]
+      },
+      {
+       "h": "ਤੁਹਾਡੀ ਅੱਖ ਦੀ ਯੋਜਨਾ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਡਾ. ਪਾਰੁਲ ਦੱਸਦੇ ਹਨ ਕਿ ਰੈਟੀਨੋਪੈਥੀ ਕਿਸ ਪੜਾਅ ਤੇ ਹੈ, ਕਿੰਨੇ ਸਮੇਂ ਬਾਅਦ ਮੁੜ ਆਉਣਾ ਹੈ ਅਤੇ ਕੀ ਹੁਣ ਇਲਾਜ ਦੀ ਲੋੜ ਹੈ।"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "ਇਲਾਜ",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਸ਼ੁਰੂਆਤੀ ਰੈਟੀਨੋਪੈਥੀ ਵਿੱਚ ਅਕਸਰ ਅੱਖ ਦੇ ਇਲਾਜ ਦੀ ਲੋੜ ਨਹੀਂ ਹੁੰਦੀ, ਸਿਰਫ਼ ਸ਼ੂਗਰ, ਬਲੱਡ ਪ੍ਰੈਸ਼ਰ ਅਤੇ ਕੋਲੈਸਟ੍ਰੋਲ ਦਾ ਵਧੀਆ ਕਾਬੂ ਅਤੇ ਨਿਯਮਤ ਜਾਂਚ।"
+      },
+      {
+       "t": "p",
+       "x": "ਜਦੋਂ ਪਰਦੇ ਨੂੰ ਖ਼ਤਰਾ ਹੋਵੇ, ਤਾਂ ਆਮ ਇਲਾਜ ਇਹ ਹਨ:"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**ਲੇਜ਼ਰ ਇਲਾਜ**, ਰਿਸਦੀਆਂ ਨਾੜੀਆਂ ਨੂੰ ਬੰਦ ਕਰਨ ਜਾਂ ਨਵੀਆਂ ਕਮਜ਼ੋਰ ਨਾੜੀਆਂ ਨੂੰ ਵਧਣ ਤੋਂ ਰੋਕਣ ਲਈ।",
+        "**ਅੱਖ ਵਿੱਚ ਟੀਕੇ** (ਐਂਟੀ-VEGF ਦਵਾਈਆਂ ਜਾਂ ਸਟੀਰੌਇਡ), ਮੈਕੂਲਾ ਦੀ ਸੋਜ ਘਟਾਉਣ ਲਈ।",
+        "**ਸਰਜਰੀ (ਵਿਟ੍ਰੈਕਟੋਮੀ)**, ਨਾ ਸਾਫ਼ ਹੋਣ ਵਾਲੇ ਖ਼ੂਨ ਜਾਂ ਖਿੱਚੇ ਹੋਏ ਪਰਦੇ ਲਈ।"
+       ]
+      },
+      {
+       "t": "p",
+       "x": "ਡਾ. ਪਾਰੁਲ ਦੱਸਣਗੇ ਕਿ ਤੁਹਾਡੀਆਂ ਅੱਖਾਂ ਨੂੰ ਕਿਹੜਾ ਇਲਾਜ ਚਾਹੀਦਾ ਹੈ ਅਤੇ ਉਹ ਗੁਪਤਾ ਹਸਪਤਾਲ ਵਿੱਚ ਹੁੰਦਾ ਹੈ ਜਾਂ ਉਨ੍ਹਾਂ ਨਾਲ ਕੰਮ ਕਰਨ ਵਾਲੇ ਪਰਦਾ ਮਾਹਰ ਕੋਲ। [CONFIRM: ਪਰਦੇ ਦੇ ਕਿਹੜੇ ਇਲਾਜ ਹਸਪਤਾਲ ਵਿੱਚ ਹੁੰਦੇ ਹਨ: ਲੇਜ਼ਰ, ਟੀਕੇ, ਵਿਟ੍ਰੈਕਟੋਮੀ]"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਇਨ੍ਹਾਂ ਹਾਲਤਾਂ ਵਿੱਚ ਉਸੇ ਦਿਨ ਅੱਖਾਂ ਦੇ ਡਾਕਟਰ ਨੂੰ ਮਿਲੋ",
+     "kind": "urgent",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "ਇੱਕ ਅੱਖ ਦੀ ਨਜ਼ਰ ਅਚਾਨਕ ਅੰਸ਼ਕ ਜਾਂ ਪੂਰੀ ਚਲੀ ਜਾਵੇ",
+        "ਅਚਾਨਕ ਬਹੁਤ ਸਾਰੇ ਨਵੇਂ ਤੈਰਦੇ ਧੱਬੇ ਜਾਂ ਰੌਸ਼ਨੀ ਦੀਆਂ ਚਮਕਾਂ ਦਿਸਣ",
+        "ਨਜ਼ਰ ਸਾਹਮਣੇ ਪਰਦਾ ਜਾਂ ਪਰਛਾਵਾਂ ਸਰਕਦਾ ਦਿਸੇ"
+       ]
+      },
+      {
+       "t": "p",
+       "x": "ਇਹ ਅੱਖ ਦੇ ਅੰਦਰ ਖ਼ੂਨ ਵਹਿਣ ਜਾਂ ਪਰਦਾ ਉਖੜਨ ਦੇ ਲੱਛਣ ਹੋ ਸਕਦੇ ਹਨ। +91 99886 32241 ਤੇ ਫ਼ੋਨ ਕਰੋ, ਜਾਂ ਹਸਪਤਾਲ ਦੀ 24x7 ਐਮਰਜੈਂਸੀ ਵਿੱਚ ਆਓ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਜਾਂਚ ਕਿੰਨੀ ਵਾਰ ਕਰਵਾਈਏ",
+     "kind": "note",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਸ਼ੂਗਰ ਵਾਲੇ ਜ਼ਿਆਦਾਤਰ ਲੋਕਾਂ ਨੂੰ ਸਾਲ ਵਿੱਚ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਾਰ ਪੁਤਲੀ ਖੋਲ੍ਹ ਕੇ ਪਰਦੇ ਦੀ ਜਾਂਚ ਕਰਵਾਉਣੀ ਚਾਹੀਦੀ ਹੈ, ਭਾਵੇਂ ਨਜ਼ਰ ਠੀਕ ਹੋਵੇ। ਜੇ ਰੈਟੀਨੋਪੈਥੀ ਮਿਲੇ ਤਾਂ ਹਰ ਕੁਝ ਮਹੀਨਿਆਂ ਬਾਅਦ ਜਾਂਚ ਦੀ ਲੋੜ ਪੈ ਸਕਦੀ ਹੈ। ਸ਼ੂਗਰ ਵਾਲੀਆਂ ਗਰਭਵਤੀ ਔਰਤਾਂ ਨੂੰ ਵੱਧ ਜਾਂਚ ਚਾਹੀਦੀ ਹੈ। ਤੁਹਾਡੇ ਲਈ ਸਹੀ ਸਮਾਂ ਡਾਕਟਰ ਤੈਅ ਕਰਨਗੇ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਆਮ ਸਵਾਲ",
+     "kind": "faq",
+     "blocks": [],
+     "items": [
+      {
+       "h": "ਮੇਰੀ ਨਜ਼ਰ ਸਾਫ਼ ਹੈ। ਕੀ ਫਿਰ ਵੀ ਪਰਦੇ ਦੀ ਜਾਂਚ ਚਾਹੀਦੀ ਹੈ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਹਾਂ। ਨਜ਼ਰ ਤੇ ਅਸਰ ਪੈਣ ਤੋਂ ਪਹਿਲਾਂ ਹੀ ਰੈਟੀਨੋਪੈਥੀ ਕਾਫ਼ੀ ਵਧ ਚੁੱਕੀ ਹੋ ਸਕਦੀ ਹੈ। ਸਾਲਾਨਾ ਜਾਂਚ ਇਸ ਨੂੰ ਜਲਦੀ ਫੜਦੀ ਹੈ, ਜਦੋਂ ਇਲਾਜ ਸਭ ਤੋਂ ਸੌਖਾ ਹੁੰਦਾ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੀ ਰੈਟੀਨੋਪੈਥੀ ਪੂਰੀ ਠੀਕ ਹੋ ਸਕਦੀ ਹੈ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਜੋ ਨੁਕਸਾਨ ਹੋ ਚੁੱਕਾ ਹੈ ਉਹ ਆਮ ਤੌਰ ਤੇ ਵਾਪਸ ਨਹੀਂ ਹੁੰਦਾ। ਇਲਾਜ ਦਾ ਮਕਸਦ ਇਸ ਨੂੰ ਵਧਣ ਤੋਂ ਰੋਕਣਾ ਅਤੇ ਬਚੀ ਨਜ਼ਰ ਦੀ ਰਾਖੀ ਕਰਨਾ ਹੈ। ਇਸੇ ਲਈ ਜਲਦੀ ਜਾਂਚ ਜ਼ਰੂਰੀ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੀ ਲੇਜ਼ਰ ਇਲਾਜ ਵਿੱਚ ਦਰਦ ਹੁੰਦਾ ਹੈ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਜ਼ਿਆਦਾਤਰ ਲੋਕਾਂ ਨੂੰ ਸਿਰਫ਼ ਹਲਕੀ ਬੇਆਰਾਮੀ ਜਾਂ ਕੁਝ ਤੇਜ਼ ਚਮਕਾਂ ਮਹਿਸੂਸ ਹੁੰਦੀਆਂ ਹਨ। ਸੁੰਨ ਕਰਨ ਵਾਲੀਆਂ ਬੂੰਦਾਂ ਵਰਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੀ ਅੱਖਾਂ ਦੀ ਜਾਂਚ ਤੋਂ ਪਹਿਲਾਂ ਸ਼ੂਗਰ ਦੀਆਂ ਦਵਾਈਆਂ ਬੰਦ ਕਰਨੀਆਂ ਹਨ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਨਹੀਂ। ਦਵਾਈਆਂ ਲਓ ਅਤੇ ਆਮ ਵਾਂਗ ਖਾਣਾ ਖਾਓ। ਆਪਣੀਆਂ ਤਾਜ਼ਾ ਸ਼ੂਗਰ ਰਿਪੋਰਟਾਂ ਅਤੇ ਦਵਾਈਆਂ ਦੀ ਸੂਚੀ ਨਾਲ ਲਿਆਓ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੀ ਪੁਤਲੀ ਖੋਲ੍ਹਣ ਵਾਲੇ ਟੈਸਟ ਤੋਂ ਬਾਅਦ ਗੱਡੀ ਚਲਾ ਸਕਦਾ ਹਾਂ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਨਹੀਂ। ਕੁਝ ਘੰਟਿਆਂ ਲਈ ਨਜ਼ਰ ਧੁੰਦਲੀ ਅਤੇ ਰੌਸ਼ਨੀ ਪ੍ਰਤੀ ਸੰਵੇਦਨਸ਼ੀਲ ਰਹਿੰਦੀ ਹੈ। ਕਿਸੇ ਨੂੰ ਨਾਲ ਲਿਆਓ ਅਤੇ ਧੁੱਪ ਵਾਲੀ ਐਨਕ ਰੱਖੋ।"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "ਸ਼ੂਗਰ ਵਾਲੀ ਅੱਖਾਂ ਦੀ ਜਾਂਚ ਬੁੱਕ ਕਰੋ",
+     "kind": "cta",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਜੇ ਤੁਹਾਨੂੰ ਸ਼ੂਗਰ ਹੈ ਅਤੇ ਇਸ ਸਾਲ ਪਰਦੇ ਦੀ ਜਾਂਚ ਨਹੀਂ ਹੋਈ, ਤਾਂ ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ ਨਾਲ ਸਮਾਂ ਬੁੱਕ ਕਰੋ। ਆਪਣੀ ਤਾਜ਼ਾ HbA1c ਜਾਂ ਸ਼ੂਗਰ ਰਿਪੋਰਟ ਨਾਲ ਲਿਆਓ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    }
+   ]
+  }
+ },
+ "eye-glaucoma": {
+  "id": "eye-glaucoma",
+  "slug": "/eye-care/glaucoma/",
+  "kind": "eye",
+  "image": "/images/photos/eye-examination.jpg",
+  "reviewer": "Dr. Parul Gupta",
+  "reviewerHref": "/doctors/dr-parul-gupta/",
+  "approved": "no",
+  "file": "glaucoma.md",
+  "en": {
+   "metaTitle": "Glaucoma Check and Treatment in Bathinda | Gupta Hospital",
+   "metaDescription": "Glaucoma damages the optic nerve silently. Who should get checked, the tests and treatment with drops, laser or surgery with Dr. Parul Gupta, Gupta Hospital, Bathinda.",
+   "label": "Eye care · Glaucoma",
+   "h1": "Glaucoma: the silent thief of sight",
+   "lede": [
+    {
+     "t": "p",
+     "x": "Glaucoma is damage to the optic nerve, the cable that carries pictures from the eye to the brain. Most often it is linked with raised pressure inside the eye. The most common type gives no pain and no warning: side vision fades so slowly that people notice only when a large part is gone. In Punjab it is often called kala motia. Lost sight cannot be brought back, but further loss can usually be stopped if glaucoma is found in time."
+    }
+   ],
+   "sections": [
+    {
+     "h": "Who should get checked",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "A glaucoma check is part of a full eye examination. Ask for one if you:"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "are over 40",
+        "have a parent, brother or sister with glaucoma",
+        "have diabetes or high blood pressure",
+        "have a high minus or plus number in your glasses",
+        "have used steroid drops, tablets or inhalers for a long time",
+        "have had an eye injury in the past"
+       ]
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "Two main types",
+     "kind": "cards",
+     "blocks": [],
+     "items": [
+      {
+       "h": "Open-angle glaucoma {cataract}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "The most common type. Pressure rises slowly over years. There is no pain, and side vision shrinks unnoticed. Found mainly through routine checks."
+        }
+       ]
+      },
+      {
+       "h": "Angle-closure glaucoma {shield}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "The drainage angle of the eye is narrow and can close. It may come on suddenly with severe eye pain, redness, headache, nausea and blurred vision with coloured rings around lights. This is an emergency."
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "How glaucoma is checked",
+     "kind": "steps",
+     "blocks": [],
+     "items": [
+      {
+       "h": "Eye pressure",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "The pressure inside the eye is measured. It is quick and painless."
+        }
+       ]
+      },
+      {
+       "h": "Optic nerve examination",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "The doctor looks at the optic nerve at the back of the eye for signs of damage, usually after dilating drops."
+        }
+       ]
+      },
+      {
+       "h": "Drainage angle check",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "A special lens shows whether the drainage angle is open or narrow."
+        }
+       ]
+      },
+      {
+       "h": "Field of vision test",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "A machine maps your side vision to find blind spots you may not notice. [CONFIRM: visual field analyser available at the hospital]"
+        }
+       ]
+      },
+      {
+       "h": "Nerve scan, if needed",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "A scan of the optic nerve fibre layer helps detect early damage and track changes. [CONFIRM: OCT available at the hospital]"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "Treatment",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "The aim of treatment is to lower the eye pressure enough to protect the optic nerve."
+      },
+      {
+       "t": "h3",
+       "x": "Eye drops"
+      },
+      {
+       "t": "p",
+       "x": "Most people start with daily drops. They work only if used every day, at the right time, for life. Do not stop them because your eyes feel fine. If a drop stings or makes your eyes red, tell the doctor rather than stopping it."
+      },
+      {
+       "t": "h3",
+       "x": "Laser"
+      },
+      {
+       "t": "p",
+       "x": "Some types of glaucoma are treated with laser. For narrow angles, a small laser opening (iridotomy) can prevent a sudden attack. Other lasers improve drainage. [CONFIRM: glaucoma lasers available in-house]"
+      },
+      {
+       "t": "h3",
+       "x": "Surgery"
+      },
+      {
+       "t": "p",
+       "x": "If drops and laser do not control the pressure, an operation creates a new drainage path for fluid from the eye. [CONFIRM: glaucoma surgery done at the hospital]"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "Come straight to the hospital if",
+     "kind": "urgent",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "Sudden severe pain in one eye, with redness",
+        "Blurred vision and coloured rings around lights",
+        "Headache with nausea or vomiting along with eye pain"
+       ]
+      },
+      {
+       "t": "p",
+       "x": "This can be acute angle-closure glaucoma, which can damage sight within hours. Call +91 99886 32241, or come to the hospital's 24x7 emergency."
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "Living with glaucoma",
+     "kind": "note",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "Glaucoma is a lifelong condition, a bit like blood pressure. Keep a fixed time for your drops, carry them when you travel and bring them to every visit. Regular checks, usually every few months, show whether the pressure is under control. Ask your family members to get their eyes checked too, because glaucoma runs in families."
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "Common questions",
+     "kind": "faq",
+     "blocks": [],
+     "items": [
+      {
+       "h": "Can glaucoma be cured?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Glaucoma cannot be cured, and sight already lost does not come back. With regular treatment, most people keep useful vision for life."
+        }
+       ]
+      },
+      {
+       "h": "I see well. Can I still have glaucoma?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Yes. In the common type, central vision stays clear until late. Only an eye check can find it early."
+        }
+       ]
+      },
+      {
+       "h": "Is glaucoma the same as cataract?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "No. A cataract clouds the lens and can be removed by surgery, with vision usually restored. Glaucoma damages the optic nerve, and that damage is permanent."
+        }
+       ]
+      },
+      {
+       "h": "How long will I need eye drops?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Usually for life, unless laser or surgery controls the pressure well enough. Never stop drops without asking your doctor."
+        }
+       ]
+      },
+      {
+       "h": "Should my children be checked?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Yes. Glaucoma runs in families. Brothers, sisters and grown-up children of a person with glaucoma should have regular eye checks, especially after 40."
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "Book a glaucoma check",
+     "kind": "cta",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "If you are over 40 or glaucoma runs in your family, book an eye check with Dr. Parul Gupta. Bring all your current eye drops with you."
+      }
+     ],
+     "items": [],
+     "form": {}
+    }
+   ]
+  },
+  "pa": {
+   "metaTitle": "ਬਠਿੰਡਾ ਵਿੱਚ ਕਾਲਾ ਮੋਤੀਆ (ਗਲੂਕੋਮਾ) ਦੀ ਜਾਂਚ ਅਤੇ ਇਲਾਜ",
+   "metaDescription": "ਗਲੂਕੋਮਾ ਚੁੱਪ-ਚਾਪ ਨਜ਼ਰ ਦੀ ਨਸ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾਉਂਦਾ ਹੈ। ਕਿਸ ਨੂੰ ਜਾਂਚ ਚਾਹੀਦੀ ਹੈ, ਟੈਸਟ, ਅਤੇ ਬੂੰਦਾਂ, ਲੇਜ਼ਰ ਜਾਂ ਸਰਜਰੀ ਨਾਲ ਇਲਾਜ, ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ, ਗੁਪਤਾ ਹਸਪਤਾਲ, ਬਠਿੰਡਾ।",
+   "label": "ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਕਾਲਾ ਮੋਤੀਆ",
+   "h1": "ਗਲੂਕੋਮਾ (ਕਾਲਾ ਮੋਤੀਆ): ਨਜ਼ਰ ਦਾ ਚੁੱਪ ਚੋਰ",
+   "lede": [
+    {
+     "t": "p",
+     "x": "ਗਲੂਕੋਮਾ ਨਜ਼ਰ ਦੀ ਨਸ ਦਾ ਨੁਕਸਾਨ ਹੈ, ਉਹ ਤਾਰ ਜੋ ਅੱਖ ਤੋਂ ਦਿਮਾਗ਼ ਤੱਕ ਤਸਵੀਰਾਂ ਲੈ ਕੇ ਜਾਂਦੀ ਹੈ। ਜ਼ਿਆਦਾਤਰ ਇਹ ਅੱਖ ਦੇ ਅੰਦਰ ਵਧੇ ਦਬਾਅ ਨਾਲ ਜੁੜਿਆ ਹੁੰਦਾ ਹੈ। ਸਭ ਤੋਂ ਆਮ ਕਿਸਮ ਵਿੱਚ ਨਾ ਦਰਦ ਹੁੰਦਾ ਹੈ ਨਾ ਕੋਈ ਚੇਤਾਵਨੀ: ਪਾਸਿਆਂ ਦੀ ਨਜ਼ਰ ਇੰਨੀ ਹੌਲੀ ਘਟਦੀ ਹੈ ਕਿ ਲੋਕਾਂ ਨੂੰ ਉਦੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ ਜਦੋਂ ਵੱਡਾ ਹਿੱਸਾ ਜਾ ਚੁੱਕਾ ਹੁੰਦਾ ਹੈ। ਗਈ ਨਜ਼ਰ ਵਾਪਸ ਨਹੀਂ ਆਉਂਦੀ, ਪਰ ਸਮੇਂ ਸਿਰ ਪਤਾ ਲੱਗੇ ਤਾਂ ਅੱਗੇ ਦਾ ਨੁਕਸਾਨ ਆਮ ਤੌਰ ਤੇ ਰੋਕਿਆ ਜਾ ਸਕਦਾ ਹੈ।"
+    }
+   ],
+   "sections": [
+    {
+     "h": "ਕਿਸ ਨੂੰ ਜਾਂਚ ਕਰਵਾਉਣੀ ਚਾਹੀਦੀ ਹੈ",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਗਲੂਕੋਮਾ ਦੀ ਜਾਂਚ ਅੱਖਾਂ ਦੀ ਪੂਰੀ ਜਾਂਚ ਦਾ ਹਿੱਸਾ ਹੈ। ਜਾਂਚ ਜ਼ਰੂਰ ਕਰਵਾਓ ਜੇ ਤੁਸੀਂ:"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "40 ਸਾਲ ਤੋਂ ਵੱਧ ਉਮਰ ਦੇ ਹੋ",
+        "ਤੁਹਾਡੇ ਮਾਤਾ-ਪਿਤਾ, ਭਰਾ ਜਾਂ ਭੈਣ ਨੂੰ ਗਲੂਕੋਮਾ ਹੈ",
+        "ਤੁਹਾਨੂੰ ਸ਼ੂਗਰ ਜਾਂ ਹਾਈ ਬਲੱਡ ਪ੍ਰੈਸ਼ਰ ਹੈ",
+        "ਤੁਹਾਡੀ ਐਨਕ ਦਾ ਮਾਈਨਸ ਜਾਂ ਪਲੱਸ ਨੰਬਰ ਵੱਧ ਹੈ",
+        "ਤੁਸੀਂ ਲੰਮੇ ਸਮੇਂ ਤੋਂ ਸਟੀਰੌਇਡ ਬੂੰਦਾਂ, ਗੋਲੀਆਂ ਜਾਂ ਇਨਹੇਲਰ ਵਰਤੇ ਹਨ",
+        "ਪਹਿਲਾਂ ਅੱਖ ਤੇ ਸੱਟ ਲੱਗੀ ਸੀ"
+       ]
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਦੋ ਮੁੱਖ ਕਿਸਮਾਂ",
+     "kind": "cards",
+     "blocks": [],
+     "items": [
+      {
+       "h": "ਓਪਨ-ਐਂਗਲ ਗਲੂਕੋਮਾ {cataract}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਸਭ ਤੋਂ ਆਮ ਕਿਸਮ। ਦਬਾਅ ਸਾਲਾਂ ਵਿੱਚ ਹੌਲੀ-ਹੌਲੀ ਵਧਦਾ ਹੈ। ਦਰਦ ਨਹੀਂ ਹੁੰਦਾ, ਅਤੇ ਪਾਸਿਆਂ ਦੀ ਨਜ਼ਰ ਬਿਨਾਂ ਪਤਾ ਲੱਗੇ ਘਟਦੀ ਹੈ। ਜ਼ਿਆਦਾਤਰ ਨਿਯਮਤ ਜਾਂਚ ਨਾਲ ਫੜਿਆ ਜਾਂਦਾ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਐਂਗਲ-ਕਲੋਜ਼ਰ ਗਲੂਕੋਮਾ {shield}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਅੱਖ ਦਾ ਪਾਣੀ ਨਿਕਲਣ ਵਾਲਾ ਰਾਹ ਤੰਗ ਹੁੰਦਾ ਹੈ ਅਤੇ ਬੰਦ ਹੋ ਸਕਦਾ ਹੈ। ਇਹ ਅਚਾਨਕ ਆ ਸਕਦਾ ਹੈ: ਅੱਖ ਵਿੱਚ ਤੇਜ਼ ਦਰਦ, ਲਾਲੀ, ਸਿਰ ਦਰਦ, ਜੀ ਕੱਚਾ ਹੋਣਾ ਅਤੇ ਲਾਈਟਾਂ ਦੁਆਲੇ ਰੰਗਦਾਰ ਗੋਲਿਆਂ ਨਾਲ ਧੁੰਦਲੀ ਨਜ਼ਰ। ਇਹ ਐਮਰਜੈਂਸੀ ਹੈ।"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "ਗਲੂਕੋਮਾ ਦੀ ਜਾਂਚ ਕਿਵੇਂ ਹੁੰਦੀ ਹੈ",
+     "kind": "steps",
+     "blocks": [],
+     "items": [
+      {
+       "h": "ਅੱਖ ਦਾ ਦਬਾਅ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਅੱਖ ਦੇ ਅੰਦਰ ਦਾ ਦਬਾਅ ਮਾਪਿਆ ਜਾਂਦਾ ਹੈ। ਇਹ ਜਲਦੀ ਹੁੰਦਾ ਹੈ ਅਤੇ ਦਰਦ ਨਹੀਂ ਹੁੰਦਾ।"
+        }
+       ]
+      },
+      {
+       "h": "ਨਜ਼ਰ ਦੀ ਨਸ ਦੀ ਜਾਂਚ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਡਾਕਟਰ ਅੱਖ ਦੇ ਪਿੱਛੇ ਨਜ਼ਰ ਦੀ ਨਸ ਤੇ ਨੁਕਸਾਨ ਦੇ ਨਿਸ਼ਾਨ ਵੇਖਦੇ ਹਨ, ਆਮ ਤੌਰ ਤੇ ਪੁਤਲੀ ਖੋਲ੍ਹਣ ਵਾਲੀਆਂ ਬੂੰਦਾਂ ਤੋਂ ਬਾਅਦ।"
+        }
+       ]
+      },
+      {
+       "h": "ਪਾਣੀ ਨਿਕਲਣ ਵਾਲੇ ਰਾਹ ਦੀ ਜਾਂਚ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਇੱਕ ਖ਼ਾਸ ਲੈਂਜ਼ ਨਾਲ ਵੇਖਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਰਾਹ ਖੁੱਲ੍ਹਾ ਹੈ ਜਾਂ ਤੰਗ।"
+        }
+       ]
+      },
+      {
+       "h": "ਨਜ਼ਰ ਦੇ ਦਾਇਰੇ ਦਾ ਟੈਸਟ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਇੱਕ ਮਸ਼ੀਨ ਤੁਹਾਡੀ ਪਾਸਿਆਂ ਦੀ ਨਜ਼ਰ ਦਾ ਨਕਸ਼ਾ ਬਣਾਉਂਦੀ ਹੈ ਤਾਂ ਜੋ ਉਹ ਅੰਨ੍ਹੇ ਹਿੱਸੇ ਲੱਭੇ ਜਾਣ ਜਿਨ੍ਹਾਂ ਦਾ ਤੁਹਾਨੂੰ ਪਤਾ ਨਹੀਂ ਲੱਗਦਾ। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ ਵਿਜ਼ੁਅਲ ਫੀਲਡ ਮਸ਼ੀਨ ਉਪਲਬਧ ਹੈ]"
+        }
+       ]
+      },
+      {
+       "h": "ਲੋੜ ਹੋਵੇ ਤਾਂ ਨਸ ਦਾ ਸਕੈਨ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਨਜ਼ਰ ਦੀ ਨਸ ਦੀ ਪਰਤ ਦਾ ਸਕੈਨ ਸ਼ੁਰੂਆਤੀ ਨੁਕਸਾਨ ਫੜਨ ਅਤੇ ਤਬਦੀਲੀਆਂ ਤੇ ਨਜ਼ਰ ਰੱਖਣ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ OCT ਉਪਲਬਧ ਹੈ]"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "ਇਲਾਜ",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਇਲਾਜ ਦਾ ਮਕਸਦ ਅੱਖ ਦਾ ਦਬਾਅ ਇੰਨਾ ਘਟਾਉਣਾ ਹੈ ਕਿ ਨਜ਼ਰ ਦੀ ਨਸ ਬਚੀ ਰਹੇ।"
+      },
+      {
+       "t": "h3",
+       "x": "ਅੱਖਾਂ ਦੀਆਂ ਬੂੰਦਾਂ"
+      },
+      {
+       "t": "p",
+       "x": "ਜ਼ਿਆਦਾਤਰ ਲੋਕ ਰੋਜ਼ਾਨਾ ਬੂੰਦਾਂ ਨਾਲ ਸ਼ੁਰੂ ਕਰਦੇ ਹਨ। ਇਹ ਤਾਂ ਹੀ ਕੰਮ ਕਰਦੀਆਂ ਹਨ ਜੇ ਹਰ ਰੋਜ਼, ਸਹੀ ਸਮੇਂ, ਸਾਰੀ ਉਮਰ ਪਾਈਆਂ ਜਾਣ। ਅੱਖਾਂ ਠੀਕ ਲੱਗਣ ਤੇ ਇਨ੍ਹਾਂ ਨੂੰ ਬੰਦ ਨਾ ਕਰੋ। ਜੇ ਕੋਈ ਬੂੰਦ ਚੁਭਦੀ ਹੈ ਜਾਂ ਅੱਖਾਂ ਲਾਲ ਕਰਦੀ ਹੈ, ਤਾਂ ਬੰਦ ਕਰਨ ਦੀ ਬਜਾਏ ਡਾਕਟਰ ਨੂੰ ਦੱਸੋ।"
+      },
+      {
+       "t": "h3",
+       "x": "ਲੇਜ਼ਰ"
+      },
+      {
+       "t": "p",
+       "x": "ਗਲੂਕੋਮਾ ਦੀਆਂ ਕੁਝ ਕਿਸਮਾਂ ਦਾ ਇਲਾਜ ਲੇਜ਼ਰ ਨਾਲ ਹੁੰਦਾ ਹੈ। ਤੰਗ ਰਾਹ ਵਿੱਚ ਛੋਟਾ ਲੇਜ਼ਰ ਸੁਰਾਖ਼ (ਇਰੀਡੋਟੋਮੀ) ਅਚਾਨਕ ਹਮਲੇ ਤੋਂ ਬਚਾ ਸਕਦਾ ਹੈ। ਹੋਰ ਲੇਜ਼ਰ ਪਾਣੀ ਦੀ ਨਿਕਾਸੀ ਸੁਧਾਰਦੇ ਹਨ। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ ਗਲੂਕੋਮਾ ਲੇਜ਼ਰ ਉਪਲਬਧ ਹਨ]"
+      },
+      {
+       "t": "h3",
+       "x": "ਸਰਜਰੀ"
+      },
+      {
+       "t": "p",
+       "x": "ਜੇ ਬੂੰਦਾਂ ਅਤੇ ਲੇਜ਼ਰ ਨਾਲ ਦਬਾਅ ਕਾਬੂ ਨਾ ਹੋਵੇ, ਤਾਂ ਆਪਰੇਸ਼ਨ ਨਾਲ ਅੱਖ ਦੇ ਪਾਣੀ ਲਈ ਨਵਾਂ ਨਿਕਾਸੀ ਰਾਹ ਬਣਾਇਆ ਜਾਂਦਾ ਹੈ। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ ਗਲੂਕੋਮਾ ਸਰਜਰੀ ਹੁੰਦੀ ਹੈ]"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਇਨ੍ਹਾਂ ਹਾਲਤਾਂ ਵਿੱਚ ਸਿੱਧੇ ਹਸਪਤਾਲ ਆਓ",
+     "kind": "urgent",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "ਇੱਕ ਅੱਖ ਵਿੱਚ ਅਚਾਨਕ ਤੇਜ਼ ਦਰਦ ਅਤੇ ਲਾਲੀ",
+        "ਧੁੰਦਲੀ ਨਜ਼ਰ ਅਤੇ ਲਾਈਟਾਂ ਦੁਆਲੇ ਰੰਗਦਾਰ ਗੋਲੇ",
+        "ਅੱਖ ਦੇ ਦਰਦ ਨਾਲ ਸਿਰ ਦਰਦ, ਜੀ ਕੱਚਾ ਹੋਣਾ ਜਾਂ ਉਲਟੀ"
+       ]
+      },
+      {
+       "t": "p",
+       "x": "ਇਹ ਅਚਾਨਕ ਐਂਗਲ-ਕਲੋਜ਼ਰ ਗਲੂਕੋਮਾ ਹੋ ਸਕਦਾ ਹੈ, ਜੋ ਕੁਝ ਘੰਟਿਆਂ ਵਿੱਚ ਨਜ਼ਰ ਖ਼ਰਾਬ ਕਰ ਸਕਦਾ ਹੈ। +91 99886 32241 ਤੇ ਫ਼ੋਨ ਕਰੋ, ਜਾਂ ਹਸਪਤਾਲ ਦੀ 24x7 ਐਮਰਜੈਂਸੀ ਵਿੱਚ ਆਓ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਗਲੂਕੋਮਾ ਨਾਲ ਜੀਣਾ",
+     "kind": "note",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਗਲੂਕੋਮਾ ਬਲੱਡ ਪ੍ਰੈਸ਼ਰ ਵਾਂਗ ਸਾਰੀ ਉਮਰ ਦੀ ਹਾਲਤ ਹੈ। ਬੂੰਦਾਂ ਦਾ ਸਮਾਂ ਪੱਕਾ ਰੱਖੋ, ਸਫ਼ਰ ਵਿੱਚ ਨਾਲ ਰੱਖੋ ਅਤੇ ਹਰ ਮੁਲਾਕਾਤ ਤੇ ਨਾਲ ਲਿਆਓ। ਨਿਯਮਤ ਜਾਂਚ, ਆਮ ਤੌਰ ਤੇ ਹਰ ਕੁਝ ਮਹੀਨਿਆਂ ਬਾਅਦ, ਦੱਸਦੀ ਹੈ ਕਿ ਦਬਾਅ ਕਾਬੂ ਵਿੱਚ ਹੈ ਜਾਂ ਨਹੀਂ। ਪਰਿਵਾਰ ਦੇ ਮੈਂਬਰਾਂ ਨੂੰ ਵੀ ਅੱਖਾਂ ਦੀ ਜਾਂਚ ਕਰਵਾਉਣ ਲਈ ਕਹੋ, ਕਿਉਂਕਿ ਗਲੂਕੋਮਾ ਪਰਿਵਾਰਾਂ ਵਿੱਚ ਚੱਲਦਾ ਹੈ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਆਮ ਸਵਾਲ",
+     "kind": "faq",
+     "blocks": [],
+     "items": [
+      {
+       "h": "ਕੀ ਗਲੂਕੋਮਾ ਪੂਰਾ ਠੀਕ ਹੋ ਸਕਦਾ ਹੈ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਗਲੂਕੋਮਾ ਪੂਰਾ ਠੀਕ ਨਹੀਂ ਹੁੰਦਾ, ਅਤੇ ਜਾ ਚੁੱਕੀ ਨਜ਼ਰ ਵਾਪਸ ਨਹੀਂ ਆਉਂਦੀ। ਨਿਯਮਤ ਇਲਾਜ ਨਾਲ ਜ਼ਿਆਦਾਤਰ ਲੋਕਾਂ ਦੀ ਕੰਮ ਦੀ ਨਜ਼ਰ ਸਾਰੀ ਉਮਰ ਬਣੀ ਰਹਿੰਦੀ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਮੈਨੂੰ ਠੀਕ ਦਿਸਦਾ ਹੈ। ਕੀ ਫਿਰ ਵੀ ਗਲੂਕੋਮਾ ਹੋ ਸਕਦਾ ਹੈ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਹਾਂ। ਆਮ ਕਿਸਮ ਵਿੱਚ ਵਿਚਕਾਰਲੀ ਨਜ਼ਰ ਅਖ਼ੀਰ ਤੱਕ ਸਾਫ਼ ਰਹਿੰਦੀ ਹੈ। ਸਿਰਫ਼ ਅੱਖਾਂ ਦੀ ਜਾਂਚ ਨਾਲ ਹੀ ਇਹ ਜਲਦੀ ਫੜਿਆ ਜਾਂਦਾ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੀ ਗਲੂਕੋਮਾ ਅਤੇ ਮੋਤੀਆਬਿੰਦ ਇੱਕੋ ਚੀਜ਼ ਹਨ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਨਹੀਂ। ਮੋਤੀਆਬਿੰਦ ਲੈਂਜ਼ ਨੂੰ ਧੁੰਦਲਾ ਕਰਦਾ ਹੈ ਅਤੇ ਆਪਰੇਸ਼ਨ ਨਾਲ ਕੱਢਿਆ ਜਾ ਸਕਦਾ ਹੈ, ਨਜ਼ਰ ਆਮ ਤੌਰ ਤੇ ਵਾਪਸ ਆ ਜਾਂਦੀ ਹੈ। ਗਲੂਕੋਮਾ ਨਜ਼ਰ ਦੀ ਨਸ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾਉਂਦਾ ਹੈ, ਅਤੇ ਉਹ ਨੁਕਸਾਨ ਪੱਕਾ ਹੁੰਦਾ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਬੂੰਦਾਂ ਕਿੰਨਾ ਚਿਰ ਪਾਉਣੀਆਂ ਪੈਣਗੀਆਂ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਆਮ ਤੌਰ ਤੇ ਸਾਰੀ ਉਮਰ, ਜਦੋਂ ਤੱਕ ਲੇਜ਼ਰ ਜਾਂ ਸਰਜਰੀ ਨਾਲ ਦਬਾਅ ਚੰਗੀ ਤਰ੍ਹਾਂ ਕਾਬੂ ਨਾ ਹੋ ਜਾਵੇ। ਡਾਕਟਰ ਨੂੰ ਪੁੱਛੇ ਬਿਨਾਂ ਕਦੇ ਬੂੰਦਾਂ ਬੰਦ ਨਾ ਕਰੋ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੀ ਮੇਰੇ ਬੱਚਿਆਂ ਦੀ ਜਾਂਚ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਹਾਂ। ਗਲੂਕੋਮਾ ਪਰਿਵਾਰਾਂ ਵਿੱਚ ਚੱਲਦਾ ਹੈ। ਗਲੂਕੋਮਾ ਵਾਲੇ ਵਿਅਕਤੀ ਦੇ ਭਰਾ, ਭੈਣਾਂ ਅਤੇ ਵੱਡੇ ਬੱਚਿਆਂ ਨੂੰ ਨਿਯਮਤ ਅੱਖਾਂ ਦੀ ਜਾਂਚ ਕਰਵਾਉਣੀ ਚਾਹੀਦੀ ਹੈ, ਖ਼ਾਸ ਕਰਕੇ 40 ਸਾਲ ਤੋਂ ਬਾਅਦ।"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "ਗਲੂਕੋਮਾ ਦੀ ਜਾਂਚ ਬੁੱਕ ਕਰੋ",
+     "kind": "cta",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਜੇ ਤੁਸੀਂ 40 ਤੋਂ ਵੱਧ ਹੋ ਜਾਂ ਪਰਿਵਾਰ ਵਿੱਚ ਗਲੂਕੋਮਾ ਹੈ, ਤਾਂ ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ ਨਾਲ ਅੱਖਾਂ ਦੀ ਜਾਂਚ ਬੁੱਕ ਕਰੋ। ਆਪਣੀਆਂ ਸਾਰੀਆਂ ਮੌਜੂਦਾ ਬੂੰਦਾਂ ਨਾਲ ਲਿਆਓ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    }
+   ]
+  }
+ },
+ "tpa": {
+  "id": "tpa",
+  "slug": "/insurance-and-tpa/",
+  "kind": "info",
+  "image": "/images/photos/reception-2026.jpg",
+  "reviewer": "Gupta Hospital",
+  "approved": "no",
+  "form": "tpa",
+  "file": "insurance-and-tpa.md",
+  "en": {
+   "metaTitle": "Insurance, TPA and Cashless Treatment | Gupta Hospital Bathinda",
+   "metaDescription": "ECHS, Ayushman Bharat (PM-JAY), CAPF and cashless treatment with 16 insurers and TPAs at Gupta Hospital, Bathinda. Documents to bring and a Speak to TPA form.",
+   "label": "Insurance and TPA",
+   "h1": "Insurance, TPA and government schemes",
+   "lede": [
+    {
+     "t": "p",
+     "x": "Most of our patients pay through a health policy or a government scheme. Our TPA desk handles the paperwork with your insurer so you can concentrate on getting better. If you are not sure whether your card or policy is accepted, ask us before admission and we will check."
+    }
+   ],
+   "sections": [
+    {
+     "h": "Schemes, insurers and TPAs we work with",
+     "kind": "grid",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "Cashless treatment is available under these government schemes and with these insurers and TPAs. Cover depends on your own policy terms. [CONFIRM: list is current]"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "How cashless treatment works",
+     "kind": "steps",
+     "blocks": [],
+     "items": [
+      {
+       "h": "Show your card at admission",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Give your insurance card or scheme card, with a photo ID, at the TPA desk when the admission is planned."
+        }
+       ]
+      },
+      {
+       "h": "Pre-authorisation",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "We send the doctor's notes and estimate to your insurer or TPA and ask for approval. For a planned operation, do this a few days before admission."
+        }
+       ]
+      },
+      {
+       "h": "Approval",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "The insurer replies with the approved amount. We tell you if anything is not covered, such as some room types or consumables, before treatment wherever possible."
+        }
+       ]
+      },
+      {
+       "h": "Discharge",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "At discharge, the final bill goes to the insurer. You pay only for what the policy does not cover."
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "Documents to bring",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "Insurance card, policy copy or scheme card (ECHS, Ayushman Bharat or CAPF)",
+        "Aadhaar card or other photo ID of the patient",
+        "Photo ID of the policy holder, if different from the patient",
+        "Doctor's advice for admission, with earlier reports",
+        "ECHS patients: the referral from the polyclinic, where required [CONFIRM: ECHS referral process at the hospital]"
+       ]
+      },
+      {
+       "t": "p",
+       "x": "For a reimbursement claim (when cashless is not possible), keep every original bill, report and the discharge summary. Our staff will tell you what your insurer usually asks for."
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "Speak to TPA",
+     "kind": "form",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "Questions about cashless approval, your policy limit or a scheme card? Leave your details and the TPA desk will call you back. The message opens in WhatsApp, already filled in."
+      }
+     ],
+     "items": [],
+     "form": {
+      "anchor": "speak-to-tpa",
+      "heading": "Speak to TPA request",
+      "cta.speak": "Speak to TPA",
+      "cta.page": "Insurance and TPA details",
+      "name": "Patient name",
+      "phone": "Phone number",
+      "insurer": "Scheme, insurer or TPA",
+      "stage": "Where are you right now?",
+      "stage.options": "Planning treatment | Admitted now | Discharged, claim pending | Just a question",
+      "requirement": "What do you need help with?",
+      "requirement.hint": "Example: cashless approval for knee replacement next week",
+      "select.placeholder": "Choose one",
+      "privacy": "Your details go only to the hospital's TPA desk on WhatsApp. We do not store them on this website.",
+      "submit": "Send on WhatsApp",
+      "error.required": "Please fill this in.",
+      "error.phone": "Please enter a valid 10-digit mobile number.",
+      "error.email": "Please check the email address.",
+      "success.title": "WhatsApp has opened with your request.",
+      "success.text": "Press send in WhatsApp and the TPA desk will get back to you. If WhatsApp did not open, use the button below.",
+      "success.again": "Open WhatsApp again",
+      "success.reset": "Send another request"
+     }
+    },
+    {
+     "h": "Common questions",
+     "kind": "faq",
+     "blocks": [],
+     "items": [
+      {
+       "h": "Is all treatment cashless if I have insurance?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Only what your policy covers. Waiting periods, room-rent limits and exclusions are set by your insurer. We check these with them before admission."
+        }
+       ]
+      },
+      {
+       "h": "Can I use Ayushman Bharat for a knee replacement?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Eligible Ayushman Bharat (PM-JAY) card holders are being treated at the hospital. Whether a particular operation is covered depends on the scheme's package list. Bring your card and the TPA desk will check. [CONFIRM: orthopaedic and eye procedures covered under PM-JAY at the hospital]"
+        }
+       ]
+      },
+      {
+       "h": "My policy is not in the list. What now?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "You can still be treated and claim reimbursement from your insurer later. Ask the TPA desk; new tie-ups are added from time to time."
+        }
+       ]
+      },
+      {
+       "h": "Is there an ECHS facility?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Yes. The hospital has ECHS facility for ex-servicemen and their dependants."
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "Need help with insurance?",
+     "kind": "cta",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "Call the hospital or message us on WhatsApp before admission, and we will check your cover."
+      }
+     ],
+     "items": [],
+     "form": {}
+    }
+   ]
+  },
+  "pa": {
+   "metaTitle": "ਬੀਮਾ, TPA ਅਤੇ ਕੈਸ਼ਲੈੱਸ ਇਲਾਜ | ਗੁਪਤਾ ਹਸਪਤਾਲ ਬਠਿੰਡਾ",
+   "metaDescription": "ਗੁਪਤਾ ਹਸਪਤਾਲ, ਬਠਿੰਡਾ ਵਿੱਚ ECHS, ਆਯੁਸ਼ਮਾਨ ਭਾਰਤ (PM-JAY), CAPF ਅਤੇ 16 ਬੀਮਾ ਕੰਪਨੀਆਂ ਤੇ TPA ਨਾਲ ਕੈਸ਼ਲੈੱਸ ਇਲਾਜ। ਨਾਲ ਲਿਆਉਣ ਵਾਲੇ ਦਸਤਾਵੇਜ਼ ਅਤੇ TPA ਨਾਲ ਗੱਲ ਕਰਨ ਦਾ ਫ਼ਾਰਮ।",
+   "label": "ਬੀਮਾ ਅਤੇ TPA",
+   "h1": "ਬੀਮਾ, TPA ਅਤੇ ਸਰਕਾਰੀ ਸਕੀਮਾਂ",
+   "lede": [
+    {
+     "t": "p",
+     "x": "ਸਾਡੇ ਜ਼ਿਆਦਾਤਰ ਮਰੀਜ਼ ਸਿਹਤ ਬੀਮਾ ਪਾਲਿਸੀ ਜਾਂ ਸਰਕਾਰੀ ਸਕੀਮ ਰਾਹੀਂ ਭੁਗਤਾਨ ਕਰਦੇ ਹਨ। ਸਾਡਾ TPA ਡੈਸਕ ਤੁਹਾਡੀ ਬੀਮਾ ਕੰਪਨੀ ਨਾਲ ਕਾਗਜ਼ੀ ਕਾਰਵਾਈ ਸੰਭਾਲਦਾ ਹੈ ਤਾਂ ਜੋ ਤੁਸੀਂ ਠੀਕ ਹੋਣ ਤੇ ਧਿਆਨ ਦੇ ਸਕੋ। ਜੇ ਪੱਕਾ ਨਹੀਂ ਕਿ ਤੁਹਾਡਾ ਕਾਰਡ ਜਾਂ ਪਾਲਿਸੀ ਮੰਨੀ ਜਾਂਦੀ ਹੈ, ਤਾਂ ਦਾਖ਼ਲੇ ਤੋਂ ਪਹਿਲਾਂ ਪੁੱਛੋ, ਅਸੀਂ ਜਾਂਚ ਕਰਾਂਗੇ।"
+    }
+   ],
+   "sections": [
+    {
+     "h": "ਸਕੀਮਾਂ, ਬੀਮਾ ਕੰਪਨੀਆਂ ਅਤੇ TPA ਜਿਨ੍ਹਾਂ ਨਾਲ ਅਸੀਂ ਕੰਮ ਕਰਦੇ ਹਾਂ",
+     "kind": "grid",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਇਨ੍ਹਾਂ ਸਰਕਾਰੀ ਸਕੀਮਾਂ ਅਤੇ ਬੀਮਾ ਕੰਪਨੀਆਂ ਤੇ TPA ਨਾਲ ਕੈਸ਼ਲੈੱਸ ਇਲਾਜ ਮਿਲਦਾ ਹੈ। ਕਵਰ ਤੁਹਾਡੀ ਪਾਲਿਸੀ ਦੀਆਂ ਸ਼ਰਤਾਂ ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। [CONFIRM: ਸੂਚੀ ਮੌਜੂਦਾ ਹੈ]"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਕੈਸ਼ਲੈੱਸ ਇਲਾਜ ਕਿਵੇਂ ਹੁੰਦਾ ਹੈ",
+     "kind": "steps",
+     "blocks": [],
+     "items": [
+      {
+       "h": "ਦਾਖ਼ਲੇ ਵੇਲੇ ਕਾਰਡ ਵਿਖਾਓ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਦਾਖ਼ਲਾ ਤੈਅ ਹੋਣ ਤੇ TPA ਡੈਸਕ ਤੇ ਆਪਣਾ ਬੀਮਾ ਕਾਰਡ ਜਾਂ ਸਕੀਮ ਕਾਰਡ, ਫ਼ੋਟੋ ਪਛਾਣ ਪੱਤਰ ਨਾਲ ਦਿਓ।"
+        }
+       ]
+      },
+      {
+       "h": "ਪਹਿਲਾਂ ਮਨਜ਼ੂਰੀ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਅਸੀਂ ਡਾਕਟਰ ਦੇ ਨੋਟ ਅਤੇ ਅਨੁਮਾਨ ਤੁਹਾਡੀ ਬੀਮਾ ਕੰਪਨੀ ਜਾਂ TPA ਨੂੰ ਭੇਜ ਕੇ ਮਨਜ਼ੂਰੀ ਮੰਗਦੇ ਹਾਂ। ਯੋਜਨਾਬੱਧ ਆਪਰੇਸ਼ਨ ਲਈ ਇਹ ਦਾਖ਼ਲੇ ਤੋਂ ਕੁਝ ਦਿਨ ਪਹਿਲਾਂ ਕਰੋ।"
+        }
+       ]
+      },
+      {
+       "h": "ਮਨਜ਼ੂਰੀ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਬੀਮਾ ਕੰਪਨੀ ਮਨਜ਼ੂਰ ਰਕਮ ਨਾਲ ਜਵਾਬ ਦਿੰਦੀ ਹੈ। ਜੇ ਕੁਝ ਕਵਰ ਨਹੀਂ, ਜਿਵੇਂ ਕੁਝ ਕਮਰਿਆਂ ਦੀ ਕਿਸਮ ਜਾਂ ਸਾਮਾਨ, ਤਾਂ ਜਿੱਥੇ ਸੰਭਵ ਹੋਵੇ ਇਲਾਜ ਤੋਂ ਪਹਿਲਾਂ ਦੱਸ ਦਿੰਦੇ ਹਾਂ।"
+        }
+       ]
+      },
+      {
+       "h": "ਛੁੱਟੀ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਛੁੱਟੀ ਵੇਲੇ ਆਖ਼ਰੀ ਬਿੱਲ ਬੀਮਾ ਕੰਪਨੀ ਨੂੰ ਜਾਂਦਾ ਹੈ। ਤੁਸੀਂ ਸਿਰਫ਼ ਉਹੀ ਭਰਦੇ ਹੋ ਜੋ ਪਾਲਿਸੀ ਵਿੱਚ ਕਵਰ ਨਹੀਂ।"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "ਨਾਲ ਲਿਆਉਣ ਵਾਲੇ ਦਸਤਾਵੇਜ਼",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "ਬੀਮਾ ਕਾਰਡ, ਪਾਲਿਸੀ ਦੀ ਕਾਪੀ ਜਾਂ ਸਕੀਮ ਕਾਰਡ (ECHS, ਆਯੁਸ਼ਮਾਨ ਭਾਰਤ ਜਾਂ CAPF)",
+        "ਮਰੀਜ਼ ਦਾ ਆਧਾਰ ਕਾਰਡ ਜਾਂ ਹੋਰ ਫ਼ੋਟੋ ਪਛਾਣ ਪੱਤਰ",
+        "ਜੇ ਪਾਲਿਸੀ ਧਾਰਕ ਮਰੀਜ਼ ਤੋਂ ਵੱਖਰਾ ਹੈ ਤਾਂ ਉਸ ਦਾ ਫ਼ੋਟੋ ਪਛਾਣ ਪੱਤਰ",
+        "ਦਾਖ਼ਲੇ ਲਈ ਡਾਕਟਰ ਦੀ ਸਲਾਹ, ਪਹਿਲੀਆਂ ਰਿਪੋਰਟਾਂ ਨਾਲ",
+        "ECHS ਮਰੀਜ਼: ਜਿੱਥੇ ਲੋੜ ਹੋਵੇ, ਪੌਲੀਕਲੀਨਿਕ ਦਾ ਰੈਫਰਲ [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ ECHS ਰੈਫਰਲ ਪ੍ਰਕਿਰਿਆ]"
+       ]
+      },
+      {
+       "t": "p",
+       "x": "ਖ਼ਰਚਾ ਵਾਪਸੀ ਦੇ ਦਾਅਵੇ ਲਈ (ਜਦੋਂ ਕੈਸ਼ਲੈੱਸ ਸੰਭਵ ਨਾ ਹੋਵੇ), ਹਰ ਅਸਲ ਬਿੱਲ, ਰਿਪੋਰਟ ਅਤੇ ਡਿਸਚਾਰਜ ਸਮਰੀ ਸੰਭਾਲ ਕੇ ਰੱਖੋ। ਸਾਡਾ ਸਟਾਫ਼ ਦੱਸੇਗਾ ਕਿ ਤੁਹਾਡੀ ਬੀਮਾ ਕੰਪਨੀ ਆਮ ਤੌਰ ਤੇ ਕੀ ਮੰਗਦੀ ਹੈ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "TPA ਨਾਲ ਗੱਲ ਕਰੋ",
+     "kind": "form",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਕੈਸ਼ਲੈੱਸ ਮਨਜ਼ੂਰੀ, ਪਾਲਿਸੀ ਦੀ ਹੱਦ ਜਾਂ ਸਕੀਮ ਕਾਰਡ ਬਾਰੇ ਸਵਾਲ ਹਨ? ਆਪਣੀ ਜਾਣਕਾਰੀ ਛੱਡੋ, TPA ਡੈਸਕ ਤੁਹਾਨੂੰ ਵਾਪਸ ਫ਼ੋਨ ਕਰੇਗਾ। ਸੁਨੇਹਾ ਪਹਿਲਾਂ ਤੋਂ ਭਰਿਆ WhatsApp ਵਿੱਚ ਖੁੱਲ੍ਹਦਾ ਹੈ।"
+      }
+     ],
+     "items": [],
+     "form": {
+      "anchor": "speak-to-tpa",
+      "heading": "Speak to TPA request",
+      "cta.speak": "TPA ਨਾਲ ਗੱਲ ਕਰੋ",
+      "cta.page": "ਬੀਮਾ ਅਤੇ TPA ਦੀ ਜਾਣਕਾਰੀ",
+      "name": "ਮਰੀਜ਼ ਦਾ ਨਾਂ",
+      "phone": "ਫ਼ੋਨ ਨੰਬਰ",
+      "insurer": "ਸਕੀਮ, ਬੀਮਾ ਕੰਪਨੀ ਜਾਂ TPA",
+      "stage": "ਇਸ ਵੇਲੇ ਤੁਸੀਂ ਕਿੱਥੇ ਹੋ?",
+      "stage.options": "ਇਲਾਜ ਦੀ ਯੋਜਨਾ ਬਣਾ ਰਹੇ ਹਾਂ | ਹੁਣ ਦਾਖ਼ਲ ਹਾਂ | ਛੁੱਟੀ ਹੋ ਗਈ, ਦਾਅਵਾ ਬਾਕੀ | ਸਿਰਫ਼ ਇੱਕ ਸਵਾਲ",
+      "requirement": "ਤੁਹਾਨੂੰ ਕਿਸ ਚੀਜ਼ ਵਿੱਚ ਮਦਦ ਚਾਹੀਦੀ ਹੈ?",
+      "requirement.hint": "ਉਦਾਹਰਨ: ਅਗਲੇ ਹਫ਼ਤੇ ਗੋਡਾ ਬਦਲਣ ਲਈ ਕੈਸ਼ਲੈੱਸ ਮਨਜ਼ੂਰੀ",
+      "select.placeholder": "ਇੱਕ ਚੁਣੋ",
+      "privacy": "ਤੁਹਾਡੀ ਜਾਣਕਾਰੀ ਸਿਰਫ਼ WhatsApp ਤੇ ਹਸਪਤਾਲ ਦੇ TPA ਡੈਸਕ ਕੋਲ ਜਾਂਦੀ ਹੈ। ਅਸੀਂ ਇਸ ਵੈੱਬਸਾਈਟ ਤੇ ਇਸ ਨੂੰ ਸਟੋਰ ਨਹੀਂ ਕਰਦੇ।",
+      "submit": "WhatsApp ਤੇ ਭੇਜੋ",
+      "error.required": "ਕਿਰਪਾ ਕਰਕੇ ਇਹ ਭਰੋ।",
+      "error.phone": "ਕਿਰਪਾ ਕਰਕੇ ਸਹੀ 10 ਅੰਕਾਂ ਦਾ ਮੋਬਾਈਲ ਨੰਬਰ ਲਿਖੋ।",
+      "error.email": "ਕਿਰਪਾ ਕਰਕੇ ਈਮੇਲ ਪਤਾ ਜਾਂਚੋ।",
+      "success.title": "ਤੁਹਾਡੀ ਬੇਨਤੀ ਨਾਲ WhatsApp ਖੁੱਲ੍ਹ ਗਿਆ ਹੈ।",
+      "success.text": "WhatsApp ਵਿੱਚ ਭੇਜੋ ਦਬਾਓ, TPA ਡੈਸਕ ਤੁਹਾਡੇ ਨਾਲ ਸੰਪਰਕ ਕਰੇਗਾ। ਜੇ WhatsApp ਨਹੀਂ ਖੁੱਲ੍ਹਿਆ, ਤਾਂ ਹੇਠਲਾ ਬਟਨ ਵਰਤੋ।",
+      "success.again": "WhatsApp ਦੁਬਾਰਾ ਖੋਲ੍ਹੋ",
+      "success.reset": "ਹੋਰ ਬੇਨਤੀ ਭੇਜੋ"
+     }
+    },
+    {
+     "h": "ਆਮ ਸਵਾਲ",
+     "kind": "faq",
+     "blocks": [],
+     "items": [
+      {
+       "h": "ਬੀਮਾ ਹੋਵੇ ਤਾਂ ਕੀ ਸਾਰਾ ਇਲਾਜ ਕੈਸ਼ਲੈੱਸ ਹੁੰਦਾ ਹੈ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਸਿਰਫ਼ ਉਹੀ ਜੋ ਤੁਹਾਡੀ ਪਾਲਿਸੀ ਵਿੱਚ ਕਵਰ ਹੈ। ਉਡੀਕ ਸਮਾਂ, ਕਮਰੇ ਦੇ ਕਿਰਾਏ ਦੀ ਹੱਦ ਅਤੇ ਬਾਹਰ ਰੱਖੀਆਂ ਚੀਜ਼ਾਂ ਬੀਮਾ ਕੰਪਨੀ ਤੈਅ ਕਰਦੀ ਹੈ। ਅਸੀਂ ਦਾਖ਼ਲੇ ਤੋਂ ਪਹਿਲਾਂ ਉਨ੍ਹਾਂ ਤੋਂ ਇਹ ਜਾਂਚ ਲੈਂਦੇ ਹਾਂ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੀ ਗੋਡਾ ਬਦਲਣ ਲਈ ਆਯੁਸ਼ਮਾਨ ਭਾਰਤ ਵਰਤ ਸਕਦੇ ਹਾਂ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਯੋਗ ਆਯੁਸ਼ਮਾਨ ਭਾਰਤ (PM-JAY) ਕਾਰਡ ਧਾਰਕਾਂ ਦਾ ਹਸਪਤਾਲ ਵਿੱਚ ਇਲਾਜ ਹੋ ਰਿਹਾ ਹੈ। ਕੋਈ ਖ਼ਾਸ ਆਪਰੇਸ਼ਨ ਕਵਰ ਹੈ ਜਾਂ ਨਹੀਂ, ਇਹ ਸਕੀਮ ਦੀ ਪੈਕੇਜ ਸੂਚੀ ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। ਆਪਣਾ ਕਾਰਡ ਲਿਆਓ, TPA ਡੈਸਕ ਜਾਂਚ ਕਰੇਗਾ। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ PM-JAY ਅਧੀਨ ਕਵਰ ਹੱਡੀਆਂ ਅਤੇ ਅੱਖਾਂ ਦੇ ਆਪਰੇਸ਼ਨ]"
+        }
+       ]
+      },
+      {
+       "h": "ਮੇਰੀ ਪਾਲਿਸੀ ਸੂਚੀ ਵਿੱਚ ਨਹੀਂ। ਹੁਣ ਕੀ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਤੁਹਾਡਾ ਇਲਾਜ ਫਿਰ ਵੀ ਹੋ ਸਕਦਾ ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਬੀਮਾ ਕੰਪਨੀ ਤੋਂ ਖ਼ਰਚਾ ਵਾਪਸ ਮੰਗ ਸਕਦੇ ਹੋ। TPA ਡੈਸਕ ਤੋਂ ਪੁੱਛੋ; ਨਵੇਂ ਸਮਝੌਤੇ ਸਮੇਂ-ਸਮੇਂ ਜੁੜਦੇ ਰਹਿੰਦੇ ਹਨ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੀ ECHS ਦੀ ਸਹੂਲਤ ਹੈ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਹਾਂ। ਹਸਪਤਾਲ ਵਿੱਚ ਸਾਬਕਾ ਫ਼ੌਜੀਆਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਆਸ਼ਰਿਤਾਂ ਲਈ ECHS ਦੀ ਸਹੂਲਤ ਹੈ।"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "ਬੀਮੇ ਬਾਰੇ ਮਦਦ ਚਾਹੀਦੀ ਹੈ?",
+     "kind": "cta",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਦਾਖ਼ਲੇ ਤੋਂ ਪਹਿਲਾਂ ਹਸਪਤਾਲ ਨੂੰ ਫ਼ੋਨ ਕਰੋ ਜਾਂ WhatsApp ਕਰੋ, ਅਸੀਂ ਤੁਹਾਡਾ ਕਵਰ ਜਾਂਚ ਦੇਵਾਂਗੇ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    }
+   ]
+  }
+ },
+ "international": {
+  "id": "international",
+  "slug": "/international-patients/",
+  "kind": "info",
+  "image": "/images/photos/building-front-2026.jpg",
+  "reviewer": "Gupta Hospital",
+  "approved": "no",
+  "form": "international",
+  "file": "international-patients.md",
+  "en": {
+   "metaTitle": "International Patients | Treatment in Bathinda, Punjab | Gupta Hospital",
+   "metaDescription": "Coming from abroad for knee replacement, fracture care, LASIK or cataract surgery? Medical visa steps, how we plan your treatment and stay, and an enquiry form.",
+   "label": "International patients",
+   "h1": "Treatment in Bathinda for patients from abroad",
+   "lede": [
+    {
+     "t": "p",
+     "x": "Many of our patients from abroad are Punjabi families settled in Canada, the UK, Australia, the USA and the Gulf, who prefer to have a knee replaced or a cataract removed close to home, with relatives around them. Others come on a doctor's recommendation. This page explains how to plan the trip, from the first message to the follow-up after you fly back."
+    }
+   ],
+   "sections": [
+    {
+     "h": "Before you travel: send us your reports",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "The single most useful thing you can do is share your reports before booking a ticket. A doctor looks at them and tells you honestly whether treatment here makes sense, roughly how long you need to stay and what will happen on each day. Send X-rays, MRI or CT reports, eye reports, current medicines and any earlier operation notes. Clear phone photos are fine."
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "How it works, step by step",
+     "kind": "steps",
+     "blocks": [],
+     "items": [
+      {
+       "h": "Enquiry",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Fill in the form on this page or message us on WhatsApp with your problem, country and preferred month of travel."
+        }
+       ]
+      },
+      {
+       "h": "Medical opinion",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "The concerned specialist reviews your reports and replies with an opinion, the treatment plan, the expected length of stay and an estimate of costs. [CONFIRM: usual time taken to reply to an international enquiry]"
+        }
+       ]
+      },
+      {
+       "h": "Visa invitation letter",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "If you need a medical visa, we issue a letter on hospital letterhead stating the planned treatment, for you and your attendants. [CONFIRM: hospital issues medical visa invitation letters, and the documents needed for it]"
+        }
+       ]
+      },
+      {
+       "h": "Travel",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Book your flights once the visa is granted. Tell us your arrival date so the consultation, tests and operation date can be fixed in advance."
+        }
+       ]
+      },
+      {
+       "h": "Treatment",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "You meet the doctor in person, tests are repeated if needed, and treatment goes ahead as planned. Our staff help with admission, billing and medicines."
+        }
+       ]
+      },
+      {
+       "h": "Follow-up",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Before you fly back you get a discharge summary, a written medicine plan and the dates of any checks. Later follow-up can happen over a video or WhatsApp call, with photos or X-rays done near your home. [CONFIRM: video follow-up offered]"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "The Indian medical visa in brief",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "People who are not citizens of India need a valid visa for treatment. India offers a medical visa, and an e-Medical visa can be applied for online for nationals of many countries. A separate medical attendant visa is available for family members travelling with the patient. Rules, fees and the number of attendants allowed change from time to time, so please check the current details on the official Government of India visa website before you apply."
+      },
+      {
+       "t": "ul",
+       "items": [
+        "Apply only through the official government website or the Indian embassy or consulate in your country.",
+        "Keep your passport valid for at least six months beyond your travel dates.",
+        "Carry the hospital's invitation letter and copies of your medical reports."
+       ]
+      },
+      {
+       "t": "p",
+       "x": "Indian citizens living abroad and OCI cardholders usually do not need a visa. Confirm your own status with the embassy."
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "At Gupta Hospital",
+     "kind": "cards",
+     "blocks": [],
+     "items": [
+      {
+       "h": "NABH Entry Level Certified {shield}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "The hospital is NABH Entry Level Certified, with infection control practices and documented care processes."
+        }
+       ]
+      },
+      {
+       "h": "Specialists you can name {talk}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Knee and hip replacement, robotic-assisted knee replacement, fracture and trauma care with Dr. Mohit Gupta. Cataract, LASIK and other eye care with Dr. Parul Gupta."
+        }
+       ]
+      },
+      {
+       "h": "Everything in one building {ot}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Modular operation theatres, a High Dependency Unit, deluxe rooms, a step-down ward after surgery, in-house X-ray, pathology laboratory and pharmacy."
+        }
+       ]
+      },
+      {
+       "h": "Help through your stay {hands}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Help with admission and billing, a WhatsApp line for questions and staff who speak Punjabi, Hindi and English. [CONFIRM: help with airport pickup or nearby accommodation]"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "Getting to Bathinda",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "Bathinda is well connected by train and road with Delhi, Chandigarh and the rest of Punjab. Most international travellers fly into Delhi, Amritsar or Chandigarh and continue by train, taxi or a domestic flight. [CONFIRM: current flights to Bathinda airport and the usual travel time from Delhi, Amritsar and Chandigarh]. The hospital is on Power House Road, Bathinda."
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "Send an enquiry",
+     "kind": "form",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "Tell us about the problem and when you would like to come. The message opens in WhatsApp, already filled in, and goes to our team."
+      }
+     ],
+     "items": [],
+     "form": {
+      "heading": "International patient enquiry",
+      "name": "Patient name",
+      "country": "Country you live in",
+      "phone": "Phone or WhatsApp number (with country code)",
+      "phone.hint": "Example: +1 416 555 0123",
+      "email": "Email",
+      "department": "Department",
+      "department.options": "Orthopaedics and joint replacement | Eye care | Mental health | Not sure",
+      "travel": "Preferred month of travel",
+      "condition": "Your problem, in a few lines",
+      "condition.hint": "Mention any reports you can share. You can send them in the same WhatsApp chat.",
+      "select.placeholder": "Choose one",
+      "privacy": "Your details go only to the hospital's team on WhatsApp. We do not store them on this website.",
+      "submit": "Send on WhatsApp",
+      "error.required": "Please fill this in.",
+      "error.phone": "Please enter a valid phone number with country code.",
+      "error.email": "Please check the email address.",
+      "success.title": "WhatsApp has opened with your enquiry.",
+      "success.text": "Press send in WhatsApp to reach us, and attach your reports in the same chat. If WhatsApp did not open, use the button below.",
+      "success.again": "Open WhatsApp again",
+      "success.reset": "Send another enquiry"
+     }
+    },
+    {
+     "h": "Common questions",
+     "kind": "faq",
+     "blocks": [],
+     "items": [
+      {
+       "h": "How much will my treatment cost?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "It depends on the condition, the treatment chosen and the room. After seeing your reports we send an estimate in writing. We do not quote prices without reports."
+        }
+       ]
+      },
+      {
+       "h": "Can I use my foreign health insurance?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Some overseas policies reimburse treatment abroad. Ask your insurer before you travel and get the bills and reports you need from us at discharge. [CONFIRM: any direct tie-ups with international insurers]"
+        }
+       ]
+      },
+      {
+       "h": "How long will I need to stay?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "For a knee replacement, plan on about two to three weeks in Bathinda, including the first checks after surgery. Cataract and LASIK need a few days. The doctor will tell you exactly once your reports are seen. [CONFIRM: stay durations]"
+        }
+       ]
+      },
+      {
+       "h": "Can a family member stay with me?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Yes, one attendant can stay with the patient in the room. [CONFIRM: attendant stay rules by room type]"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "Plan your treatment with us",
+     "kind": "cta",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "Send your reports on WhatsApp and we will reply with a doctor's opinion and a plan."
+      }
+     ],
+     "items": [],
+     "form": {}
+    }
+   ]
+  },
+  "pa": {
+   "metaTitle": "ਵਿਦੇਸ਼ੀ ਮਰੀਜ਼ | ਬਠਿੰਡਾ, ਪੰਜਾਬ ਵਿੱਚ ਇਲਾਜ | ਗੁਪਤਾ ਹਸਪਤਾਲ",
+   "metaDescription": "ਗੋਡਾ ਬਦਲਣ, ਹੱਡੀ ਟੁੱਟਣ ਦੇ ਇਲਾਜ, ਲੇਸਿਕ ਜਾਂ ਮੋਤੀਆਬਿੰਦ ਦੇ ਆਪਰੇਸ਼ਨ ਲਈ ਵਿਦੇਸ਼ ਤੋਂ ਆ ਰਹੇ ਹੋ? ਮੈਡੀਕਲ ਵੀਜ਼ਾ ਦੇ ਕਦਮ, ਇਲਾਜ ਅਤੇ ਠਹਿਰ ਦੀ ਯੋਜਨਾ, ਅਤੇ ਪੁੱਛਗਿੱਛ ਫ਼ਾਰਮ।",
+   "label": "ਵਿਦੇਸ਼ੀ ਮਰੀਜ਼",
+   "h1": "ਵਿਦੇਸ਼ ਤੋਂ ਆਉਣ ਵਾਲੇ ਮਰੀਜ਼ਾਂ ਲਈ ਬਠਿੰਡਾ ਵਿੱਚ ਇਲਾਜ",
+   "lede": [
+    {
+     "t": "p",
+     "x": "ਸਾਡੇ ਬਹੁਤ ਸਾਰੇ ਵਿਦੇਸ਼ੀ ਮਰੀਜ਼ ਕੈਨੇਡਾ, ਯੂ.ਕੇ., ਆਸਟ੍ਰੇਲੀਆ, ਅਮਰੀਕਾ ਅਤੇ ਖਾੜੀ ਦੇਸ਼ਾਂ ਵਿੱਚ ਵਸੇ ਪੰਜਾਬੀ ਪਰਿਵਾਰ ਹਨ, ਜੋ ਗੋਡਾ ਬਦਲਵਾਉਣਾ ਜਾਂ ਮੋਤੀਆਬਿੰਦ ਕਢਵਾਉਣਾ ਘਰ ਦੇ ਨੇੜੇ, ਆਪਣਿਆਂ ਦੇ ਵਿਚਕਾਰ ਪਸੰਦ ਕਰਦੇ ਹਨ। ਕੁਝ ਡਾਕਟਰ ਦੀ ਸਲਾਹ ਤੇ ਆਉਂਦੇ ਹਨ। ਇਹ ਪੰਨਾ ਦੱਸਦਾ ਹੈ ਕਿ ਪਹਿਲੇ ਸੁਨੇਹੇ ਤੋਂ ਲੈ ਕੇ ਵਾਪਸ ਜਾਣ ਤੋਂ ਬਾਅਦ ਦੀ ਜਾਂਚ ਤੱਕ ਸਫ਼ਰ ਦੀ ਯੋਜਨਾ ਕਿਵੇਂ ਬਣਾਈਏ।"
+    }
+   ],
+   "sections": [
+    {
+     "h": "ਸਫ਼ਰ ਤੋਂ ਪਹਿਲਾਂ: ਆਪਣੀਆਂ ਰਿਪੋਰਟਾਂ ਭੇਜੋ",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਸਭ ਤੋਂ ਲਾਭਦਾਇਕ ਕੰਮ ਇਹ ਹੈ ਕਿ ਟਿਕਟ ਬੁੱਕ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਰਿਪੋਰਟਾਂ ਭੇਜ ਦਿਓ। ਡਾਕਟਰ ਉਨ੍ਹਾਂ ਨੂੰ ਵੇਖ ਕੇ ਈਮਾਨਦਾਰੀ ਨਾਲ ਦੱਸਦੇ ਹਨ ਕਿ ਇੱਥੇ ਇਲਾਜ ਠੀਕ ਰਹੇਗਾ ਜਾਂ ਨਹੀਂ, ਲਗਭਗ ਕਿੰਨਾ ਸਮਾਂ ਰੁਕਣਾ ਪਵੇਗਾ ਅਤੇ ਹਰ ਦਿਨ ਕੀ ਹੋਵੇਗਾ। ਐਕਸ-ਰੇ, MRI ਜਾਂ CT ਰਿਪੋਰਟਾਂ, ਅੱਖਾਂ ਦੀਆਂ ਰਿਪੋਰਟਾਂ, ਮੌਜੂਦਾ ਦਵਾਈਆਂ ਅਤੇ ਪਹਿਲਾਂ ਦੇ ਆਪਰੇਸ਼ਨਾਂ ਦੇ ਨੋਟ ਭੇਜੋ। ਫ਼ੋਨ ਨਾਲ ਖਿੱਚੀਆਂ ਸਾਫ਼ ਫ਼ੋਟੋਆਂ ਵੀ ਚੱਲਦੀਆਂ ਹਨ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਕਦਮ-ਦਰ-ਕਦਮ ਕਿਵੇਂ ਹੁੰਦਾ ਹੈ",
+     "kind": "steps",
+     "blocks": [],
+     "items": [
+      {
+       "h": "ਪੁੱਛਗਿੱਛ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਇਸ ਪੰਨੇ ਤੇ ਫ਼ਾਰਮ ਭਰੋ ਜਾਂ WhatsApp ਤੇ ਆਪਣੀ ਸਮੱਸਿਆ, ਦੇਸ਼ ਅਤੇ ਸਫ਼ਰ ਦਾ ਪਸੰਦੀਦਾ ਮਹੀਨਾ ਲਿਖ ਭੇਜੋ।"
+        }
+       ]
+      },
+      {
+       "h": "ਡਾਕਟਰ ਦੀ ਰਾਇ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਸਬੰਧਤ ਮਾਹਰ ਤੁਹਾਡੀਆਂ ਰਿਪੋਰਟਾਂ ਵੇਖ ਕੇ ਰਾਇ, ਇਲਾਜ ਦੀ ਯੋਜਨਾ, ਰੁਕਣ ਦਾ ਅੰਦਾਜ਼ਨ ਸਮਾਂ ਅਤੇ ਖ਼ਰਚੇ ਦਾ ਅਨੁਮਾਨ ਭੇਜਦੇ ਹਨ। [CONFIRM: ਵਿਦੇਸ਼ੀ ਪੁੱਛਗਿੱਛ ਦਾ ਜਵਾਬ ਦੇਣ ਵਿੱਚ ਆਮ ਤੌਰ ਤੇ ਲੱਗਣ ਵਾਲਾ ਸਮਾਂ]"
+        }
+       ]
+      },
+      {
+       "h": "ਵੀਜ਼ਾ ਸੱਦਾ ਪੱਤਰ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਜੇ ਮੈਡੀਕਲ ਵੀਜ਼ਾ ਚਾਹੀਦਾ ਹੈ, ਤਾਂ ਅਸੀਂ ਤੁਹਾਡੇ ਅਤੇ ਨਾਲ ਆਉਣ ਵਾਲਿਆਂ ਲਈ ਹਸਪਤਾਲ ਦੇ ਲੈਟਰਹੈੱਡ ਤੇ ਯੋਜਨਾਬੱਧ ਇਲਾਜ ਵਾਲਾ ਪੱਤਰ ਦਿੰਦੇ ਹਾਂ। [CONFIRM: ਹਸਪਤਾਲ ਮੈਡੀਕਲ ਵੀਜ਼ਾ ਸੱਦਾ ਪੱਤਰ ਦਿੰਦਾ ਹੈ, ਅਤੇ ਇਸ ਲਈ ਲੋੜੀਂਦੇ ਦਸਤਾਵੇਜ਼]"
+        }
+       ]
+      },
+      {
+       "h": "ਸਫ਼ਰ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਵੀਜ਼ਾ ਮਿਲਣ ਤੋਂ ਬਾਅਦ ਟਿਕਟ ਬੁੱਕ ਕਰੋ। ਆਪਣੀ ਪਹੁੰਚਣ ਦੀ ਤਾਰੀਖ਼ ਦੱਸੋ ਤਾਂ ਜੋ ਮੁਲਾਕਾਤ, ਟੈਸਟ ਅਤੇ ਆਪਰੇਸ਼ਨ ਦੀ ਤਾਰੀਖ਼ ਪਹਿਲਾਂ ਹੀ ਪੱਕੀ ਹੋ ਸਕੇ।"
+        }
+       ]
+      },
+      {
+       "h": "ਇਲਾਜ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਤੁਸੀਂ ਡਾਕਟਰ ਨੂੰ ਖ਼ੁਦ ਮਿਲਦੇ ਹੋ, ਲੋੜ ਹੋਵੇ ਤਾਂ ਟੈਸਟ ਦੁਬਾਰਾ ਹੁੰਦੇ ਹਨ, ਅਤੇ ਇਲਾਜ ਯੋਜਨਾ ਮੁਤਾਬਕ ਹੁੰਦਾ ਹੈ। ਸਾਡਾ ਸਟਾਫ਼ ਦਾਖ਼ਲੇ, ਬਿਲਿੰਗ ਅਤੇ ਦਵਾਈਆਂ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਬਾਅਦ ਦੀ ਜਾਂਚ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਵਾਪਸ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਤੁਹਾਨੂੰ ਡਿਸਚਾਰਜ ਸਮਰੀ, ਦਵਾਈਆਂ ਦੀ ਲਿਖਤੀ ਯੋਜਨਾ ਅਤੇ ਜਾਂਚਾਂ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ ਮਿਲਦੀਆਂ ਹਨ। ਬਾਅਦ ਦੀ ਜਾਂਚ ਵੀਡੀਓ ਜਾਂ WhatsApp ਕਾਲ ਤੇ ਹੋ ਸਕਦੀ ਹੈ, ਫ਼ੋਟੋਆਂ ਜਾਂ ਘਰ ਦੇ ਨੇੜੇ ਕਰਵਾਏ ਐਕਸ-ਰੇ ਨਾਲ। [CONFIRM: ਵੀਡੀਓ ਫਾਲੋ-ਅੱਪ ਦੀ ਸਹੂਲਤ]"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "ਭਾਰਤੀ ਮੈਡੀਕਲ ਵੀਜ਼ਾ ਸੰਖੇਪ ਵਿੱਚ",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਜੋ ਲੋਕ ਭਾਰਤ ਦੇ ਨਾਗਰਿਕ ਨਹੀਂ ਹਨ, ਉਨ੍ਹਾਂ ਨੂੰ ਇਲਾਜ ਲਈ ਜਾਇਜ਼ ਵੀਜ਼ਾ ਚਾਹੀਦਾ ਹੈ। ਭਾਰਤ ਮੈਡੀਕਲ ਵੀਜ਼ਾ ਦਿੰਦਾ ਹੈ, ਅਤੇ ਕਈ ਦੇਸ਼ਾਂ ਦੇ ਨਾਗਰਿਕ ਈ-ਮੈਡੀਕਲ ਵੀਜ਼ਾ ਲਈ ਔਨਲਾਈਨ ਅਰਜ਼ੀ ਦੇ ਸਕਦੇ ਹਨ। ਮਰੀਜ਼ ਨਾਲ ਆਉਣ ਵਾਲੇ ਪਰਿਵਾਰਕ ਮੈਂਬਰਾਂ ਲਈ ਵੱਖਰਾ ਮੈਡੀਕਲ ਅਟੈਂਡੈਂਟ ਵੀਜ਼ਾ ਮਿਲਦਾ ਹੈ। ਨਿਯਮ, ਫ਼ੀਸ ਅਤੇ ਨਾਲ ਆਉਣ ਵਾਲਿਆਂ ਦੀ ਗਿਣਤੀ ਸਮੇਂ-ਸਮੇਂ ਬਦਲਦੀ ਹੈ, ਇਸ ਲਈ ਅਰਜ਼ੀ ਤੋਂ ਪਹਿਲਾਂ ਭਾਰਤ ਸਰਕਾਰ ਦੀ ਅਧਿਕਾਰਤ ਵੀਜ਼ਾ ਵੈੱਬਸਾਈਟ ਤੇ ਤਾਜ਼ਾ ਜਾਣਕਾਰੀ ਜ਼ਰੂਰ ਵੇਖੋ।"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "ਅਰਜ਼ੀ ਸਿਰਫ਼ ਅਧਿਕਾਰਤ ਸਰਕਾਰੀ ਵੈੱਬਸਾਈਟ ਜਾਂ ਆਪਣੇ ਦੇਸ਼ ਵਿੱਚ ਭਾਰਤੀ ਦੂਤਾਵਾਸ ਜਾਂ ਕੌਂਸਲੇਟ ਰਾਹੀਂ ਦਿਓ।",
+        "ਪਾਸਪੋਰਟ ਸਫ਼ਰ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ ਤੋਂ ਘੱਟੋ-ਘੱਟ ਛੇ ਮਹੀਨੇ ਅੱਗੇ ਤੱਕ ਜਾਇਜ਼ ਹੋਵੇ।",
+        "ਹਸਪਤਾਲ ਦਾ ਸੱਦਾ ਪੱਤਰ ਅਤੇ ਮੈਡੀਕਲ ਰਿਪੋਰਟਾਂ ਦੀਆਂ ਕਾਪੀਆਂ ਨਾਲ ਰੱਖੋ।"
+       ]
+      },
+      {
+       "t": "p",
+       "x": "ਵਿਦੇਸ਼ ਵਿੱਚ ਰਹਿੰਦੇ ਭਾਰਤੀ ਨਾਗਰਿਕਾਂ ਅਤੇ OCI ਕਾਰਡ ਵਾਲਿਆਂ ਨੂੰ ਆਮ ਤੌਰ ਤੇ ਵੀਜ਼ੇ ਦੀ ਲੋੜ ਨਹੀਂ ਹੁੰਦੀ। ਆਪਣੀ ਸਥਿਤੀ ਦੂਤਾਵਾਸ ਤੋਂ ਪੱਕੀ ਕਰੋ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਗੁਪਤਾ ਹਸਪਤਾਲ ਵਿੱਚ",
+     "kind": "cards",
+     "blocks": [],
+     "items": [
+      {
+       "h": "NABH ਐਂਟਰੀ ਲੈਵਲ ਪ੍ਰਮਾਣਿਤ {shield}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਹਸਪਤਾਲ NABH ਐਂਟਰੀ ਲੈਵਲ ਪ੍ਰਮਾਣਿਤ ਹੈ, ਇਨਫੈਕਸ਼ਨ ਕੰਟਰੋਲ ਦੇ ਤਰੀਕਿਆਂ ਅਤੇ ਲਿਖਤੀ ਦੇਖਭਾਲ ਪ੍ਰਕਿਰਿਆਵਾਂ ਨਾਲ।"
+        }
+       ]
+      },
+      {
+       "h": "ਨਾਂ ਨਾਲ ਜਾਣੇ ਜਾਂਦੇ ਮਾਹਰ {talk}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਗੋਡਾ ਅਤੇ ਕੂਲ੍ਹਾ ਬਦਲਣਾ, ਰੋਬੋਟਿਕ ਮਦਦ ਨਾਲ ਗੋਡਾ ਬਦਲਣਾ, ਹੱਡੀ ਟੁੱਟਣ ਅਤੇ ਸੱਟਾਂ ਦਾ ਇਲਾਜ ਡਾ. ਮੋਹਿਤ ਗੁਪਤਾ ਨਾਲ। ਮੋਤੀਆਬਿੰਦ, ਲੇਸਿਕ ਅਤੇ ਅੱਖਾਂ ਦੀ ਹੋਰ ਦੇਖਭਾਲ ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ ਨਾਲ।"
+        }
+       ]
+      },
+      {
+       "h": "ਸਭ ਕੁਝ ਇੱਕੋ ਇਮਾਰਤ ਵਿੱਚ {ot}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਮਾਡਿਊਲਰ ਆਪਰੇਸ਼ਨ ਥੀਏਟਰ, ਹਾਈ ਡਿਪੈਂਡੈਂਸੀ ਯੂਨਿਟ, ਡੀਲਕਸ ਕਮਰੇ, ਸਰਜਰੀ ਤੋਂ ਬਾਅਦ ਸਟੈੱਪ-ਡਾਊਨ ਵਾਰਡ, ਅੰਦਰ ਹੀ ਐਕਸ-ਰੇ, ਪੈਥੋਲੋਜੀ ਲੈਬ ਅਤੇ ਫਾਰਮੇਸੀ।"
+        }
+       ]
+      },
+      {
+       "h": "ਠਹਿਰ ਦੌਰਾਨ ਮਦਦ {hands}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਦਾਖ਼ਲੇ ਅਤੇ ਬਿਲਿੰਗ ਵਿੱਚ ਮਦਦ, ਸਵਾਲਾਂ ਲਈ WhatsApp ਲਾਈਨ, ਅਤੇ ਪੰਜਾਬੀ, ਹਿੰਦੀ ਅਤੇ ਅੰਗਰੇਜ਼ੀ ਬੋਲਣ ਵਾਲਾ ਸਟਾਫ਼। [CONFIRM: ਏਅਰਪੋਰਟ ਤੋਂ ਲਿਆਉਣ ਜਾਂ ਨੇੜੇ ਠਹਿਰਨ ਦੇ ਪ੍ਰਬੰਧ ਵਿੱਚ ਮਦਦ]"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "ਬਠਿੰਡਾ ਕਿਵੇਂ ਪਹੁੰਚੀਏ",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਬਠਿੰਡਾ ਰੇਲ ਅਤੇ ਸੜਕ ਰਾਹੀਂ ਦਿੱਲੀ, ਚੰਡੀਗੜ੍ਹ ਅਤੇ ਬਾਕੀ ਪੰਜਾਬ ਨਾਲ ਚੰਗੀ ਤਰ੍ਹਾਂ ਜੁੜਿਆ ਹੈ। ਜ਼ਿਆਦਾਤਰ ਵਿਦੇਸ਼ੀ ਯਾਤਰੀ ਦਿੱਲੀ, ਅੰਮ੍ਰਿਤਸਰ ਜਾਂ ਚੰਡੀਗੜ੍ਹ ਉੱਤਰਦੇ ਹਨ ਅਤੇ ਅੱਗੇ ਰੇਲ, ਟੈਕਸੀ ਜਾਂ ਘਰੇਲੂ ਉਡਾਣ ਰਾਹੀਂ ਆਉਂਦੇ ਹਨ। [CONFIRM: ਬਠਿੰਡਾ ਏਅਰਪੋਰਟ ਲਈ ਮੌਜੂਦਾ ਉਡਾਣਾਂ ਅਤੇ ਦਿੱਲੀ, ਅੰਮ੍ਰਿਤਸਰ ਅਤੇ ਚੰਡੀਗੜ੍ਹ ਤੋਂ ਆਮ ਸਫ਼ਰ ਸਮਾਂ]। ਹਸਪਤਾਲ ਪਾਵਰ ਹਾਊਸ ਰੋਡ, ਬਠਿੰਡਾ ਤੇ ਹੈ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਪੁੱਛਗਿੱਛ ਭੇਜੋ",
+     "kind": "form",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਸਮੱਸਿਆ ਅਤੇ ਆਉਣ ਦਾ ਸਮਾਂ ਦੱਸੋ। ਸੁਨੇਹਾ ਪਹਿਲਾਂ ਤੋਂ ਭਰਿਆ WhatsApp ਵਿੱਚ ਖੁੱਲ੍ਹਦਾ ਹੈ ਅਤੇ ਸਾਡੀ ਟੀਮ ਕੋਲ ਜਾਂਦਾ ਹੈ।"
+      }
+     ],
+     "items": [],
+     "form": {
+      "heading": "International patient enquiry",
+      "name": "ਮਰੀਜ਼ ਦਾ ਨਾਂ",
+      "country": "ਤੁਸੀਂ ਕਿਸ ਦੇਸ਼ ਵਿੱਚ ਰਹਿੰਦੇ ਹੋ",
+      "phone": "ਫ਼ੋਨ ਜਾਂ WhatsApp ਨੰਬਰ (ਦੇਸ਼ ਦੇ ਕੋਡ ਨਾਲ)",
+      "phone.hint": "ਉਦਾਹਰਨ: +1 416 555 0123",
+      "email": "ਈਮੇਲ",
+      "department": "ਵਿਭਾਗ",
+      "department.options": "ਹੱਡੀਆਂ ਅਤੇ ਜੋੜ ਬਦਲਣਾ | ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ | ਮਾਨਸਿਕ ਸਿਹਤ | ਪੱਕਾ ਨਹੀਂ",
+      "travel": "ਸਫ਼ਰ ਦਾ ਪਸੰਦੀਦਾ ਮਹੀਨਾ",
+      "condition": "ਤੁਹਾਡੀ ਸਮੱਸਿਆ, ਕੁਝ ਲਾਈਨਾਂ ਵਿੱਚ",
+      "condition.hint": "ਜੋ ਰਿਪੋਰਟਾਂ ਭੇਜ ਸਕਦੇ ਹੋ ਉਨ੍ਹਾਂ ਦਾ ਜ਼ਿਕਰ ਕਰੋ। ਉਹ ਇਸੇ WhatsApp ਚੈਟ ਵਿੱਚ ਭੇਜ ਸਕਦੇ ਹੋ।",
+      "select.placeholder": "ਇੱਕ ਚੁਣੋ",
+      "privacy": "ਤੁਹਾਡੀ ਜਾਣਕਾਰੀ ਸਿਰਫ਼ WhatsApp ਤੇ ਹਸਪਤਾਲ ਦੀ ਟੀਮ ਕੋਲ ਜਾਂਦੀ ਹੈ। ਅਸੀਂ ਇਸ ਵੈੱਬਸਾਈਟ ਤੇ ਇਸ ਨੂੰ ਸਟੋਰ ਨਹੀਂ ਕਰਦੇ।",
+      "submit": "WhatsApp ਤੇ ਭੇਜੋ",
+      "error.required": "ਕਿਰਪਾ ਕਰਕੇ ਇਹ ਭਰੋ।",
+      "error.phone": "ਕਿਰਪਾ ਕਰਕੇ ਦੇਸ਼ ਦੇ ਕੋਡ ਨਾਲ ਸਹੀ ਫ਼ੋਨ ਨੰਬਰ ਲਿਖੋ।",
+      "error.email": "ਕਿਰਪਾ ਕਰਕੇ ਈਮੇਲ ਪਤਾ ਜਾਂਚੋ।",
+      "success.title": "ਤੁਹਾਡੀ ਪੁੱਛਗਿੱਛ ਨਾਲ WhatsApp ਖੁੱਲ੍ਹ ਗਿਆ ਹੈ।",
+      "success.text": "ਸਾਡੇ ਤੱਕ ਪਹੁੰਚਣ ਲਈ WhatsApp ਵਿੱਚ ਭੇਜੋ ਦਬਾਓ, ਅਤੇ ਰਿਪੋਰਟਾਂ ਉਸੇ ਚੈਟ ਵਿੱਚ ਲਾਓ। ਜੇ WhatsApp ਨਹੀਂ ਖੁੱਲ੍ਹਿਆ, ਤਾਂ ਹੇਠਲਾ ਬਟਨ ਵਰਤੋ।",
+      "success.again": "WhatsApp ਦੁਬਾਰਾ ਖੋਲ੍ਹੋ",
+      "success.reset": "ਹੋਰ ਪੁੱਛਗਿੱਛ ਭੇਜੋ"
+     }
+    },
+    {
+     "h": "ਆਮ ਸਵਾਲ",
+     "kind": "faq",
+     "blocks": [],
+     "items": [
+      {
+       "h": "ਮੇਰੇ ਇਲਾਜ ਤੇ ਕਿੰਨਾ ਖ਼ਰਚਾ ਆਵੇਗਾ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਇਹ ਬਿਮਾਰੀ, ਚੁਣੇ ਗਏ ਇਲਾਜ ਅਤੇ ਕਮਰੇ ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। ਰਿਪੋਰਟਾਂ ਵੇਖ ਕੇ ਅਸੀਂ ਲਿਖਤੀ ਅਨੁਮਾਨ ਭੇਜਦੇ ਹਾਂ। ਰਿਪੋਰਟਾਂ ਤੋਂ ਬਿਨਾਂ ਅਸੀਂ ਕੀਮਤ ਨਹੀਂ ਦੱਸਦੇ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੀ ਮੈਂ ਆਪਣਾ ਵਿਦੇਸ਼ੀ ਸਿਹਤ ਬੀਮਾ ਵਰਤ ਸਕਦਾ ਹਾਂ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਕੁਝ ਵਿਦੇਸ਼ੀ ਪਾਲਿਸੀਆਂ ਬਾਹਰ ਹੋਏ ਇਲਾਜ ਦਾ ਖ਼ਰਚਾ ਵਾਪਸ ਕਰਦੀਆਂ ਹਨ। ਸਫ਼ਰ ਤੋਂ ਪਹਿਲਾਂ ਆਪਣੀ ਬੀਮਾ ਕੰਪਨੀ ਤੋਂ ਪੁੱਛੋ ਅਤੇ ਡਿਸਚਾਰਜ ਵੇਲੇ ਲੋੜੀਂਦੇ ਬਿੱਲ ਅਤੇ ਰਿਪੋਰਟਾਂ ਸਾਡੇ ਤੋਂ ਲਓ। [CONFIRM: ਵਿਦੇਸ਼ੀ ਬੀਮਾ ਕੰਪਨੀਆਂ ਨਾਲ ਕੋਈ ਸਿੱਧਾ ਸਮਝੌਤਾ]"
+        }
+       ]
+      },
+      {
+       "h": "ਮੈਨੂੰ ਕਿੰਨਾ ਸਮਾਂ ਰੁਕਣਾ ਪਵੇਗਾ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਗੋਡਾ ਬਦਲਣ ਲਈ ਬਠਿੰਡਾ ਵਿੱਚ ਲਗਭਗ ਦੋ ਤੋਂ ਤਿੰਨ ਹਫ਼ਤੇ ਦੀ ਯੋਜਨਾ ਬਣਾਓ, ਸਰਜਰੀ ਤੋਂ ਬਾਅਦ ਦੀਆਂ ਪਹਿਲੀਆਂ ਜਾਂਚਾਂ ਸਮੇਤ। ਮੋਤੀਆਬਿੰਦ ਅਤੇ ਲੇਸਿਕ ਲਈ ਕੁਝ ਦਿਨ ਕਾਫ਼ੀ ਹਨ। ਰਿਪੋਰਟਾਂ ਵੇਖ ਕੇ ਡਾਕਟਰ ਪੱਕਾ ਦੱਸਣਗੇ। [CONFIRM: ਠਹਿਰ ਦਾ ਸਮਾਂ]"
+        }
+       ]
+      },
+      {
+       "h": "ਕੀ ਪਰਿਵਾਰ ਦਾ ਕੋਈ ਮੈਂਬਰ ਮੇਰੇ ਨਾਲ ਰਹਿ ਸਕਦਾ ਹੈ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਹਾਂ, ਇੱਕ ਸਾਥੀ ਮਰੀਜ਼ ਨਾਲ ਕਮਰੇ ਵਿੱਚ ਰਹਿ ਸਕਦਾ ਹੈ। [CONFIRM: ਕਮਰੇ ਦੀ ਕਿਸਮ ਮੁਤਾਬਕ ਸਾਥੀ ਦੇ ਰਹਿਣ ਦੇ ਨਿਯਮ]"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "ਸਾਡੇ ਨਾਲ ਆਪਣੇ ਇਲਾਜ ਦੀ ਯੋਜਨਾ ਬਣਾਓ",
+     "kind": "cta",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਆਪਣੀਆਂ ਰਿਪੋਰਟਾਂ WhatsApp ਤੇ ਭੇਜੋ, ਅਸੀਂ ਡਾਕਟਰ ਦੀ ਰਾਇ ਅਤੇ ਯੋਜਨਾ ਨਾਲ ਜਵਾਬ ਦੇਵਾਂਗੇ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    }
+   ]
+  }
+ },
+ "eye-lasik": {
+  "id": "eye-lasik",
+  "slug": "/eye-care/lasik-surgery/",
+  "kind": "eye",
+  "image": "/images/photos/eye-hero-eye-model-consult.jpg",
+  "reviewer": "Dr. Parul Gupta",
+  "reviewerHref": "/doctors/dr-parul-gupta/",
+  "approved": "no",
+  "file": "lasik-surgery.md",
+  "en": {
+   "metaTitle": "LASIK Surgery in Bathinda: Eligibility and Recovery",
+   "metaDescription": "LASIK at Gupta Hospital, Bathinda: who can have it, the tests before surgery, what happens on the day and recovery. Book a LASIK check with Dr. Parul Gupta.",
+   "label": "Eye care · LASIK",
+   "h1": "LASIK surgery: freedom from glasses, if your eyes are suitable",
+   "lede": [
+    {
+     "t": "p",
+     "x": "LASIK is a laser treatment that reshapes the front surface of the eye, the cornea, so that light focuses correctly without glasses or contact lenses. At Gupta Hospital, every LASIK journey starts with a detailed suitability check by Dr. Parul Gupta. Many people are good candidates. Some are not, and we will tell you plainly if that is the case."
+    }
+   ],
+   "sections": [
+    {
+     "h": "Who LASIK is for",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "LASIK corrects the common \"numbers\" of the eye:"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Myopia (short sight):** a minus number, where far objects look blurred.",
+        "**Hypermetropia (long sight):** a plus number, where near work strains the eyes.",
+        "**Astigmatism:** a cylindrical number, where vision is blurred or stretched at all distances."
+       ]
+      },
+      {
+       "t": "p",
+       "x": "It suits adults whose number has stopped changing and who want to be free of glasses for work, sport, travel or daily comfort. Young people preparing for jobs with eyesight standards, such as the armed forces, police or aviation, often ask about it. Each service has its own rules about laser surgery, so check the current rules for your job before you decide."
+      },
+      {
+       "t": "p",
+       "x": "The range of numbers that can be corrected depends on the thickness and shape of your cornea and on the laser platform. [CONFIRM: laser platform used at the hospital and the range of numbers it treats]"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "Are you a good candidate?",
+     "kind": "cards",
+     "blocks": [],
+     "items": [
+      {
+       "h": "Age 18 or above {family}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Most people are advised to wait until 18 or later, when the eyes have stopped growing."
+        }
+       ]
+      },
+      {
+       "h": "A stable number {file}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Your glasses number should not have changed much in the last year."
+        }
+       ]
+      },
+      {
+       "h": "Healthy cornea {lens}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "The cornea must be thick enough and regular in shape. This is measured with corneal mapping before surgery."
+        }
+       ]
+      },
+      {
+       "h": "No active eye disease {shield}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Infections, uncontrolled glaucoma, cataract or certain retina problems need treatment first, or rule LASIK out."
+        }
+       ]
+      },
+      {
+       "h": "Good general health {heart}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Uncontrolled diabetes and some autoimmune conditions slow healing. Tell the doctor about every medicine you take."
+        }
+       ]
+      },
+      {
+       "h": "Not pregnant or breastfeeding {calm}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Hormone changes can alter the number for a while. LASIK is usually planned after this period."
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "When LASIK may not be right",
+     "kind": "note",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "LASIK is not suitable for everyone. It is usually not advised if the cornea is thin or irregular (for example keratoconus), if the number is still changing, if you have severe dry eye, or if other eye disease is present. In such cases Dr. Parul will explain the alternatives that may suit you, such as a surface laser treatment, an implantable lens or simply better glasses or contact lenses. [CONFIRM: which alternatives to LASIK are offered at the hospital]"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "The LASIK check before surgery",
+     "kind": "steps",
+     "blocks": [],
+     "items": [
+      {
+       "h": "Stop contact lenses first",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Soft lenses change the shape of the cornea. Stop wearing them for the period the team tells you before the check (rigid lenses need longer)."
+        }
+       ]
+      },
+      {
+       "h": "Number and vision",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Your glasses number is measured carefully, often with and without dilating drops, to find the true number."
+        }
+       ]
+      },
+      {
+       "h": "Corneal mapping and thickness",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Topography and pachymetry map the shape and thickness of the cornea. These two tests decide whether LASIK is safe for you. [CONFIRM: corneal topography and pachymetry machines available]"
+        }
+       ]
+      },
+      {
+       "h": "Full eye examination",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "The front of the eye, tear film, eye pressure and the retina are checked, so no hidden problem is missed."
+        }
+       ]
+      },
+      {
+       "h": "Talk it through",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Dr. Parul explains your results, what LASIK can and cannot do for your eyes, the risks, the cost and whether you are a suitable candidate. You decide only after this conversation."
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "What happens on the day of surgery",
+     "kind": "steps",
+     "blocks": [],
+     "items": [
+      {
+       "h": "Arrive and get ready",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Come without eye make-up, cream or perfume. Bring a family member who can take you home. Numbing drops are put in the eye."
+        }
+       ]
+      },
+      {
+       "h": "The eye is held open gently",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "A small clip keeps the eyelids open so you do not need to worry about blinking."
+        }
+       ]
+      },
+      {
+       "h": "A thin flap is made",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "A thin, hinged flap is made on the surface of the cornea. You may feel pressure and your vision may dim for a few seconds. [CONFIRM: flap made with a microkeratome or a femtosecond laser]"
+        }
+       ]
+      },
+      {
+       "h": "The laser reshapes the cornea",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "You look at a blinking light while the laser works, usually for less than a minute per eye. A tracking system follows small eye movements. There is a ticking sound and sometimes a faint smell; both are normal."
+        }
+       ]
+      },
+      {
+       "h": "The flap is laid back",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "The flap is smoothed into place. It sticks back on its own, without stitches."
+        }
+       ]
+      },
+      {
+       "h": "Rest and go home",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "After a short rest and a check, you go home with protective eye shields, drops and written instructions. The whole visit takes a few hours; the laser part takes minutes."
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "Recovery: what to expect",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "h3",
+       "x": "The first day"
+      },
+      {
+       "t": "p",
+       "x": "Expect watering, mild burning or a gritty feeling for a few hours. Vision is hazy at first. Sleep helps. Most people notice clearer sight by the next morning."
+      },
+      {
+       "t": "h3",
+       "x": "The first week"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "A check-up is done the day after surgery.",
+        "Use the drops exactly as prescribed: usually antibiotic, anti-inflammatory and lubricating drops.",
+        "Wear the eye shields while sleeping for the period advised, so you do not rub your eyes in sleep.",
+        "Do not rub or press your eyes.",
+        "Keep water, soap and shampoo out of your eyes. No swimming, no eye make-up.",
+        "Avoid dusty or smoky places, and wear sunglasses outdoors.",
+        "Most people can return to office work and screens within a few days, with breaks."
+       ]
+      },
+      {
+       "t": "h3",
+       "x": "The first months"
+      },
+      {
+       "t": "p",
+       "x": "Vision keeps settling for a few weeks. Dry eye, glare or halos around lights at night are common early and usually fade. Lubricating drops help. Follow-up visits are fixed so the doctor can confirm the eye is healing well."
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "Benefits and limits, honestly",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "LASIK can free most suitable patients from daily glasses or contact lenses for distance vision. Recovery is quick, and both eyes are usually treated on the same day."
+      },
+      {
+       "t": "p",
+       "x": "It has limits. LASIK does not prevent age-related changes: most people still need reading glasses after about 40, when the eye's focusing power for near work naturally weakens. A small number of people need a second laser touch-up. Like any surgery, LASIK has risks, including dry eye, night glare, under- or over-correction and, rarely, flap problems or infection. Your doctor goes through these with you before you decide."
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "Call us the same day if",
+     "kind": "urgent",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "Pain gets worse instead of better after the first day",
+        "Vision drops suddenly or keeps getting worse",
+        "The eye becomes very red, swollen or produces discharge",
+        "You have rubbed or injured the operated eye"
+       ]
+      },
+      {
+       "t": "p",
+       "x": "Call the eye department on +91 99886 32241. At night, come to the hospital's 24x7 emergency."
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "Common questions",
+     "kind": "faq",
+     "blocks": [],
+     "items": [
+      {
+       "h": "Is LASIK painful?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Numbing drops are used, so the surgery itself is not painful. You may feel pressure for a few seconds. Burning or watering for a few hours afterwards is common."
+        }
+       ]
+      },
+      {
+       "h": "How long does LASIK take?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "The laser itself usually works for under a minute per eye. With preparation and rest, plan for a few hours at the hospital."
+        }
+       ]
+      },
+      {
+       "h": "Are both eyes done on the same day?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Usually yes, if both eyes are suitable. Your doctor will confirm this at the check."
+        }
+       ]
+      },
+      {
+       "h": "When can I go back to work?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Many people return to desk work within a few days. Jobs with heavy dust, water or physical contact need longer. Ask the doctor about your own work."
+        }
+       ]
+      },
+      {
+       "h": "Is the result permanent?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "The reshaping of the cornea is permanent. The eye can still change with age, and reading glasses are usually needed after about 40."
+        }
+       ]
+      },
+      {
+       "h": "Can I have LASIK if my number is very high?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "It depends on your corneal thickness and shape. If LASIK is not safe for you, other options may be possible. The check will tell."
+        }
+       ]
+      },
+      {
+       "h": "I have dry eyes. Can I still have LASIK?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Mild dry eye can often be treated first. Severe dry eye may rule LASIK out. The tear test before surgery helps decide."
+        }
+       ]
+      },
+      {
+       "h": "Is LASIK covered by insurance?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "LASIK is usually treated as a cosmetic or elective procedure and is often not covered. Policies differ, so check yours with the TPA desk. See [Insurance and TPA](/insurance-and-tpa/)."
+        }
+       ]
+      },
+      {
+       "h": "What does LASIK cost?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "The cost depends on the type of laser treatment you need, which is known only after the check. The team gives you a clear estimate before you decide."
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "Find out if LASIK suits your eyes",
+     "kind": "cta",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "Book a LASIK suitability check with Dr. Parul Gupta. If you wear contact lenses, ask the team how long to stop them before the visit."
+      }
+     ],
+     "items": [],
+     "form": {}
+    }
+   ]
+  },
+  "pa": {
+   "metaTitle": "ਬਠਿੰਡਾ ਵਿੱਚ ਲੇਸਿਕ ਸਰਜਰੀ: ਯੋਗਤਾ ਅਤੇ ਠੀਕ ਹੋਣਾ",
+   "metaDescription": "ਗੁਪਤਾ ਹਸਪਤਾਲ, ਬਠਿੰਡਾ ਵਿੱਚ ਲੇਸਿਕ: ਕੌਣ ਕਰਵਾ ਸਕਦਾ ਹੈ, ਸਰਜਰੀ ਤੋਂ ਪਹਿਲਾਂ ਦੇ ਟੈਸਟ, ਉਸ ਦਿਨ ਕੀ ਹੁੰਦਾ ਹੈ ਅਤੇ ਠੀਕ ਹੋਣਾ। ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ ਨਾਲ ਲੇਸਿਕ ਜਾਂਚ ਬੁੱਕ ਕਰੋ।",
+   "label": "ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਲੇਸਿਕ",
+   "h1": "ਲੇਸਿਕ ਸਰਜਰੀ: ਐਨਕ ਤੋਂ ਛੁਟਕਾਰਾ, ਜੇ ਤੁਹਾਡੀਆਂ ਅੱਖਾਂ ਇਸ ਦੇ ਯੋਗ ਹਨ",
+   "lede": [
+    {
+     "t": "p",
+     "x": "ਲੇਸਿਕ ਇੱਕ ਲੇਜ਼ਰ ਇਲਾਜ ਹੈ ਜੋ ਅੱਖ ਦੀ ਅਗਲੀ ਸਤ੍ਹਾ, ਯਾਨੀ ਕੋਰਨੀਆ, ਦੀ ਸ਼ਕਲ ਬਦਲਦਾ ਹੈ, ਤਾਂ ਜੋ ਐਨਕ ਜਾਂ ਕਾਂਟੈਕਟ ਲੈਂਜ਼ ਤੋਂ ਬਿਨਾਂ ਰੌਸ਼ਨੀ ਸਹੀ ਫੋਕਸ ਹੋਵੇ। ਗੁਪਤਾ ਹਸਪਤਾਲ ਵਿੱਚ ਹਰ ਲੇਸਿਕ ਦੀ ਸ਼ੁਰੂਆਤ ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ ਦੀ ਵਿਸਥਾਰਤ ਯੋਗਤਾ ਜਾਂਚ ਨਾਲ ਹੁੰਦੀ ਹੈ। ਬਹੁਤ ਲੋਕ ਇਸ ਦੇ ਯੋਗ ਹੁੰਦੇ ਹਨ। ਕੁਝ ਨਹੀਂ ਹੁੰਦੇ, ਅਤੇ ਜੇ ਅਜਿਹਾ ਹੋਵੇ ਤਾਂ ਅਸੀਂ ਤੁਹਾਨੂੰ ਸਾਫ਼ ਦੱਸਾਂਗੇ।"
+    }
+   ],
+   "sections": [
+    {
+     "h": "ਲੇਸਿਕ ਕਿਸ ਲਈ ਹੈ",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਲੇਸਿਕ ਅੱਖ ਦੇ ਆਮ \"ਨੰਬਰ\" ਠੀਕ ਕਰਦਾ ਹੈ:"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**ਮਾਇਓਪੀਆ (ਦੂਰ ਦੀ ਨਜ਼ਰ ਕਮਜ਼ੋਰ):** ਮਾਈਨਸ ਨੰਬਰ, ਜਿਸ ਵਿੱਚ ਦੂਰ ਦੀਆਂ ਚੀਜ਼ਾਂ ਧੁੰਦਲੀਆਂ ਦਿਸਦੀਆਂ ਹਨ।",
+        "**ਹਾਈਪਰਮੈਟ੍ਰੋਪੀਆ (ਨੇੜੇ ਦੀ ਨਜ਼ਰ ਕਮਜ਼ੋਰ):** ਪਲੱਸ ਨੰਬਰ, ਜਿਸ ਵਿੱਚ ਨੇੜੇ ਦੇ ਕੰਮ ਨਾਲ ਅੱਖਾਂ ਥੱਕਦੀਆਂ ਹਨ।",
+        "**ਐਸਟਿਗਮੈਟਿਜ਼ਮ:** ਸਿਲੰਡਰ ਨੰਬਰ, ਜਿਸ ਵਿੱਚ ਹਰ ਦੂਰੀ ਤੇ ਨਜ਼ਰ ਧੁੰਦਲੀ ਜਾਂ ਖਿੱਚੀ ਹੋਈ ਲੱਗਦੀ ਹੈ।"
+       ]
+      },
+      {
+       "t": "p",
+       "x": "ਇਹ ਉਨ੍ਹਾਂ ਬਾਲਗਾਂ ਲਈ ਠੀਕ ਹੈ ਜਿਨ੍ਹਾਂ ਦਾ ਨੰਬਰ ਬਦਲਣਾ ਬੰਦ ਹੋ ਗਿਆ ਹੈ ਅਤੇ ਜੋ ਕੰਮ, ਖੇਡ, ਸਫ਼ਰ ਜਾਂ ਰੋਜ਼ਾਨਾ ਆਰਾਮ ਲਈ ਐਨਕ ਤੋਂ ਛੁਟਕਾਰਾ ਚਾਹੁੰਦੇ ਹਨ। ਫੌਜ, ਪੁਲਿਸ ਜਾਂ ਹਵਾਬਾਜ਼ੀ ਵਰਗੀਆਂ ਨਜ਼ਰ ਦੇ ਮਿਆਰ ਵਾਲੀਆਂ ਨੌਕਰੀਆਂ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਨੌਜਵਾਨ ਅਕਸਰ ਇਸ ਬਾਰੇ ਪੁੱਛਦੇ ਹਨ। ਹਰ ਸੇਵਾ ਦੇ ਲੇਜ਼ਰ ਸਰਜਰੀ ਬਾਰੇ ਆਪਣੇ ਨਿਯਮ ਹਨ, ਇਸ ਲਈ ਫ਼ੈਸਲੇ ਤੋਂ ਪਹਿਲਾਂ ਆਪਣੀ ਨੌਕਰੀ ਦੇ ਮੌਜੂਦਾ ਨਿਯਮ ਜਾਂਚ ਲਓ।"
+      },
+      {
+       "t": "p",
+       "x": "ਕਿੰਨਾ ਨੰਬਰ ਠੀਕ ਹੋ ਸਕਦਾ ਹੈ, ਇਹ ਤੁਹਾਡੇ ਕੋਰਨੀਆ ਦੀ ਮੋਟਾਈ ਅਤੇ ਸ਼ਕਲ ਅਤੇ ਲੇਜ਼ਰ ਮਸ਼ੀਨ ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। [CONFIRM: ਹਸਪਤਾਲ ਦੀ ਲੇਜ਼ਰ ਮਸ਼ੀਨ ਅਤੇ ਉਹ ਕਿੰਨੇ ਨੰਬਰ ਤੱਕ ਇਲਾਜ ਕਰਦੀ ਹੈ]"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਕੀ ਤੁਸੀਂ ਲੇਸਿਕ ਦੇ ਯੋਗ ਹੋ?",
+     "kind": "cards",
+     "blocks": [],
+     "items": [
+      {
+       "h": "18 ਸਾਲ ਜਾਂ ਵੱਧ ਉਮਰ {family}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਜ਼ਿਆਦਾਤਰ ਲੋਕਾਂ ਨੂੰ 18 ਸਾਲ ਜਾਂ ਬਾਅਦ ਤੱਕ ਉਡੀਕਣ ਦੀ ਸਲਾਹ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ, ਜਦੋਂ ਅੱਖਾਂ ਦਾ ਵਧਣਾ ਰੁਕ ਜਾਂਦਾ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਟਿਕਿਆ ਹੋਇਆ ਨੰਬਰ {file}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਪਿਛਲੇ ਇੱਕ ਸਾਲ ਵਿੱਚ ਐਨਕ ਦਾ ਨੰਬਰ ਬਹੁਤਾ ਨਹੀਂ ਬਦਲਣਾ ਚਾਹੀਦਾ।"
+        }
+       ]
+      },
+      {
+       "h": "ਸਿਹਤਮੰਦ ਕੋਰਨੀਆ {lens}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਕੋਰਨੀਆ ਕਾਫ਼ੀ ਮੋਟਾ ਅਤੇ ਬਰਾਬਰ ਸ਼ਕਲ ਦਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ। ਇਹ ਸਰਜਰੀ ਤੋਂ ਪਹਿਲਾਂ ਕੋਰਨੀਆ ਮੈਪਿੰਗ ਨਾਲ ਮਾਪਿਆ ਜਾਂਦਾ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਅੱਖ ਦੀ ਕੋਈ ਚੱਲਦੀ ਬਿਮਾਰੀ ਨਹੀਂ {shield}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਇਨਫੈਕਸ਼ਨ, ਬੇਕਾਬੂ ਗਲੂਕੋਮਾ, ਮੋਤੀਆਬਿੰਦ ਜਾਂ ਪਰਦੇ ਦੀਆਂ ਕੁਝ ਸਮੱਸਿਆਵਾਂ ਦਾ ਪਹਿਲਾਂ ਇਲਾਜ ਜ਼ਰੂਰੀ ਹੈ, ਜਾਂ ਫਿਰ ਲੇਸਿਕ ਨਹੀਂ ਹੋ ਸਕਦਾ।"
+        }
+       ]
+      },
+      {
+       "h": "ਚੰਗੀ ਆਮ ਸਿਹਤ {heart}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਬੇਕਾਬੂ ਸ਼ੂਗਰ ਅਤੇ ਕੁਝ ਆਟੋਇਮਿਊਨ ਬਿਮਾਰੀਆਂ ਨਾਲ ਜ਼ਖ਼ਮ ਹੌਲੀ ਭਰਦਾ ਹੈ। ਡਾਕਟਰ ਨੂੰ ਆਪਣੀ ਹਰ ਦਵਾਈ ਬਾਰੇ ਦੱਸੋ।"
+        }
+       ]
+      },
+      {
+       "h": "ਗਰਭ ਜਾਂ ਦੁੱਧ ਚੁੰਘਾਉਣ ਦਾ ਸਮਾਂ ਨਹੀਂ {calm}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਹਾਰਮੋਨ ਦੀਆਂ ਤਬਦੀਲੀਆਂ ਨਾਲ ਕੁਝ ਸਮੇਂ ਲਈ ਨੰਬਰ ਬਦਲ ਸਕਦਾ ਹੈ। ਲੇਸਿਕ ਆਮ ਤੌਰ ਤੇ ਇਸ ਸਮੇਂ ਤੋਂ ਬਾਅਦ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "ਜਦੋਂ ਲੇਸਿਕ ਠੀਕ ਨਾ ਹੋਵੇ",
+     "kind": "note",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਲੇਸਿਕ ਹਰ ਕਿਸੇ ਲਈ ਠੀਕ ਨਹੀਂ। ਜੇ ਕੋਰਨੀਆ ਪਤਲਾ ਜਾਂ ਟੇਢਾ ਹੋਵੇ (ਜਿਵੇਂ ਕੇਰਾਟੋਕੋਨਸ), ਨੰਬਰ ਹਾਲੇ ਬਦਲ ਰਿਹਾ ਹੋਵੇ, ਅੱਖਾਂ ਬਹੁਤ ਖੁਸ਼ਕ ਹੋਣ, ਜਾਂ ਅੱਖ ਦੀ ਕੋਈ ਹੋਰ ਬਿਮਾਰੀ ਹੋਵੇ, ਤਾਂ ਆਮ ਤੌਰ ਤੇ ਇਸ ਦੀ ਸਲਾਹ ਨਹੀਂ ਦਿੱਤੀ ਜਾਂਦੀ। ਅਜਿਹੀ ਹਾਲਤ ਵਿੱਚ ਡਾ. ਪਾਰੁਲ ਤੁਹਾਡੇ ਲਈ ਢੁਕਵੇਂ ਹੋਰ ਵਿਕਲਪ ਸਮਝਾਉਣਗੇ, ਜਿਵੇਂ ਸਤ੍ਹਾ ਵਾਲਾ ਲੇਜ਼ਰ ਇਲਾਜ, ਅੱਖ ਵਿੱਚ ਪਾਇਆ ਜਾਣ ਵਾਲਾ ਲੈਂਜ਼, ਜਾਂ ਸਿਰਫ਼ ਵਧੀਆ ਐਨਕ ਜਾਂ ਕਾਂਟੈਕਟ ਲੈਂਜ਼। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ ਲੇਸਿਕ ਦੇ ਕਿਹੜੇ ਵਿਕਲਪ ਉਪਲਬਧ ਹਨ]"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਸਰਜਰੀ ਤੋਂ ਪਹਿਲਾਂ ਲੇਸਿਕ ਜਾਂਚ",
+     "kind": "steps",
+     "blocks": [],
+     "items": [
+      {
+       "h": "ਪਹਿਲਾਂ ਕਾਂਟੈਕਟ ਲੈਂਜ਼ ਬੰਦ ਕਰੋ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਨਰਮ ਲੈਂਜ਼ ਕੋਰਨੀਆ ਦੀ ਸ਼ਕਲ ਬਦਲ ਦਿੰਦੇ ਹਨ। ਜਾਂਚ ਤੋਂ ਪਹਿਲਾਂ ਟੀਮ ਵੱਲੋਂ ਦੱਸੇ ਸਮੇਂ ਲਈ ਇਨ੍ਹਾਂ ਨੂੰ ਪਾਉਣਾ ਬੰਦ ਕਰੋ (ਸਖ਼ਤ ਲੈਂਜ਼ਾਂ ਲਈ ਵੱਧ ਸਮਾਂ)।"
+        }
+       ]
+      },
+      {
+       "h": "ਨੰਬਰ ਅਤੇ ਨਜ਼ਰ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਐਨਕ ਦਾ ਨੰਬਰ ਧਿਆਨ ਨਾਲ ਮਾਪਿਆ ਜਾਂਦਾ ਹੈ, ਅਕਸਰ ਪੁਤਲੀ ਖੋਲ੍ਹਣ ਵਾਲੀਆਂ ਬੂੰਦਾਂ ਨਾਲ ਅਤੇ ਬਿਨਾਂ, ਤਾਂ ਜੋ ਅਸਲ ਨੰਬਰ ਪਤਾ ਲੱਗੇ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੋਰਨੀਆ ਦੀ ਮੈਪਿੰਗ ਅਤੇ ਮੋਟਾਈ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਟੋਪੋਗ੍ਰਾਫੀ ਅਤੇ ਪੈਕੀਮੈਟ੍ਰੀ ਨਾਲ ਕੋਰਨੀਆ ਦੀ ਸ਼ਕਲ ਅਤੇ ਮੋਟਾਈ ਦਾ ਨਕਸ਼ਾ ਬਣਦਾ ਹੈ। ਇਹ ਦੋ ਟੈਸਟ ਤੈਅ ਕਰਦੇ ਹਨ ਕਿ ਲੇਸਿਕ ਤੁਹਾਡੇ ਲਈ ਸੁਰੱਖਿਅਤ ਹੈ ਜਾਂ ਨਹੀਂ। [CONFIRM: ਕੋਰਨੀਆ ਟੋਪੋਗ੍ਰਾਫੀ ਅਤੇ ਪੈਕੀਮੈਟ੍ਰੀ ਮਸ਼ੀਨਾਂ ਉਪਲਬਧ ਹਨ]"
+        }
+       ]
+      },
+      {
+       "h": "ਅੱਖ ਦੀ ਪੂਰੀ ਜਾਂਚ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਅੱਖ ਦਾ ਅਗਲਾ ਹਿੱਸਾ, ਅੱਥਰੂਆਂ ਦੀ ਪਰਤ, ਅੱਖ ਦਾ ਦਬਾਅ ਅਤੇ ਪਰਦਾ ਜਾਂਚਿਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਜੋ ਕੋਈ ਲੁਕੀ ਸਮੱਸਿਆ ਨਾ ਰਹਿ ਜਾਵੇ।"
+        }
+       ]
+      },
+      {
+       "h": "ਖੁੱਲ੍ਹ ਕੇ ਗੱਲਬਾਤ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਡਾ. ਪਾਰੁਲ ਤੁਹਾਡੇ ਨਤੀਜੇ ਸਮਝਾਉਂਦੇ ਹਨ, ਲੇਸਿਕ ਤੁਹਾਡੀਆਂ ਅੱਖਾਂ ਲਈ ਕੀ ਕਰ ਸਕਦਾ ਹੈ ਅਤੇ ਕੀ ਨਹੀਂ, ਖ਼ਤਰੇ, ਖ਼ਰਚਾ ਅਤੇ ਕੀ ਤੁਸੀਂ ਯੋਗ ਹੋ। ਫ਼ੈਸਲਾ ਤੁਸੀਂ ਇਸ ਗੱਲਬਾਤ ਤੋਂ ਬਾਅਦ ਹੀ ਕਰਦੇ ਹੋ।"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "ਸਰਜਰੀ ਵਾਲੇ ਦਿਨ ਕੀ ਹੁੰਦਾ ਹੈ",
+     "kind": "steps",
+     "blocks": [],
+     "items": [
+      {
+       "h": "ਪਹੁੰਚੋ ਅਤੇ ਤਿਆਰੀ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਅੱਖਾਂ ਦਾ ਮੇਕਅੱਪ, ਕਰੀਮ ਜਾਂ ਖ਼ੁਸ਼ਬੂ ਲਗਾ ਕੇ ਨਾ ਆਓ। ਘਰ ਲਿਜਾਣ ਲਈ ਪਰਿਵਾਰ ਦੇ ਕਿਸੇ ਮੈਂਬਰ ਨੂੰ ਨਾਲ ਲਿਆਓ। ਅੱਖ ਵਿੱਚ ਸੁੰਨ ਕਰਨ ਵਾਲੀਆਂ ਬੂੰਦਾਂ ਪਾਈਆਂ ਜਾਂਦੀਆਂ ਹਨ।"
+        }
+       ]
+      },
+      {
+       "h": "ਅੱਖ ਨੂੰ ਹੌਲੀ ਨਾਲ ਖੁੱਲ੍ਹਾ ਰੱਖਣਾ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਇੱਕ ਛੋਟੀ ਕਲਿੱਪ ਪਲਕਾਂ ਨੂੰ ਖੁੱਲ੍ਹਾ ਰੱਖਦੀ ਹੈ, ਇਸ ਲਈ ਝਪਕਣ ਦੀ ਚਿੰਤਾ ਨਹੀਂ ਕਰਨੀ ਪੈਂਦੀ।"
+        }
+       ]
+      },
+      {
+       "h": "ਪਤਲਾ ਫਲੈਪ ਬਣਾਉਣਾ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਕੋਰਨੀਆ ਦੀ ਸਤ੍ਹਾ ਤੇ ਇੱਕ ਪਤਲਾ, ਕਬਜ਼ੇ ਵਾਲਾ ਫਲੈਪ ਬਣਾਇਆ ਜਾਂਦਾ ਹੈ। ਕੁਝ ਸਕਿੰਟਾਂ ਲਈ ਦਬਾਅ ਮਹਿਸੂਸ ਹੋ ਸਕਦਾ ਹੈ ਅਤੇ ਨਜ਼ਰ ਮੱਧਮ ਹੋ ਸਕਦੀ ਹੈ। [CONFIRM: ਫਲੈਪ ਮਾਈਕ੍ਰੋਕੇਰਾਟੋਮ ਨਾਲ ਬਣਦਾ ਹੈ ਜਾਂ ਫੈਮਟੋਸੈਕੰਡ ਲੇਜ਼ਰ ਨਾਲ]"
+        }
+       ]
+      },
+      {
+       "h": "ਲੇਜ਼ਰ ਕੋਰਨੀਆ ਦੀ ਸ਼ਕਲ ਬਦਲਦਾ ਹੈ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਲੇਜ਼ਰ ਦੇ ਕੰਮ ਦੌਰਾਨ ਤੁਸੀਂ ਇੱਕ ਝਪਕਦੀ ਰੌਸ਼ਨੀ ਵੱਲ ਵੇਖਦੇ ਹੋ, ਆਮ ਤੌਰ ਤੇ ਹਰ ਅੱਖ ਲਈ ਇੱਕ ਮਿੰਟ ਤੋਂ ਘੱਟ। ਟ੍ਰੈਕਿੰਗ ਸਿਸਟਮ ਅੱਖ ਦੀਆਂ ਛੋਟੀਆਂ ਹਰਕਤਾਂ ਦਾ ਪਿੱਛਾ ਕਰਦਾ ਹੈ। ਟਿਕ-ਟਿਕ ਦੀ ਆਵਾਜ਼ ਅਤੇ ਕਦੇ ਹਲਕੀ ਗੰਧ ਆਉਂਦੀ ਹੈ; ਦੋਵੇਂ ਆਮ ਹਨ।"
+        }
+       ]
+      },
+      {
+       "h": "ਫਲੈਪ ਵਾਪਸ ਰੱਖਣਾ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਫਲੈਪ ਨੂੰ ਪੱਧਰਾ ਕਰਕੇ ਥਾਂ ਤੇ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ। ਇਹ ਬਿਨਾਂ ਟਾਂਕਿਆਂ ਦੇ ਆਪਣੇ ਆਪ ਚਿਪਕ ਜਾਂਦਾ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਆਰਾਮ ਅਤੇ ਘਰ ਵਾਪਸੀ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਥੋੜ੍ਹੇ ਆਰਾਮ ਅਤੇ ਜਾਂਚ ਤੋਂ ਬਾਅਦ ਤੁਸੀਂ ਅੱਖਾਂ ਦੀਆਂ ਸ਼ੀਲਡਾਂ, ਬੂੰਦਾਂ ਅਤੇ ਲਿਖਤੀ ਹਦਾਇਤਾਂ ਨਾਲ ਘਰ ਜਾਂਦੇ ਹੋ। ਪੂਰੀ ਮੁਲਾਕਾਤ ਕੁਝ ਘੰਟੇ ਲੈਂਦੀ ਹੈ; ਲੇਜ਼ਰ ਵਾਲਾ ਹਿੱਸਾ ਕੁਝ ਮਿੰਟ।"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "ਠੀਕ ਹੋਣਾ: ਕੀ ਉਮੀਦ ਰੱਖੋ",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "h3",
+       "x": "ਪਹਿਲਾ ਦਿਨ"
+      },
+      {
+       "t": "p",
+       "x": "ਕੁਝ ਘੰਟਿਆਂ ਲਈ ਪਾਣੀ ਵਗਣਾ, ਹਲਕੀ ਜਲਣ ਜਾਂ ਰੜਕ ਹੋ ਸਕਦੀ ਹੈ। ਸ਼ੁਰੂ ਵਿੱਚ ਨਜ਼ਰ ਧੁੰਦਲੀ ਹੁੰਦੀ ਹੈ। ਨੀਂਦ ਮਦਦ ਕਰਦੀ ਹੈ। ਜ਼ਿਆਦਾਤਰ ਲੋਕਾਂ ਨੂੰ ਅਗਲੀ ਸਵੇਰ ਤੱਕ ਸਾਫ਼ ਦਿਸਣ ਲੱਗਦਾ ਹੈ।"
+      },
+      {
+       "t": "h3",
+       "x": "ਪਹਿਲਾ ਹਫ਼ਤਾ"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "ਸਰਜਰੀ ਤੋਂ ਅਗਲੇ ਦਿਨ ਜਾਂਚ ਹੁੰਦੀ ਹੈ।",
+        "ਬੂੰਦਾਂ ਬਿਲਕੁਲ ਦੱਸੇ ਮੁਤਾਬਕ ਪਾਓ: ਆਮ ਤੌਰ ਤੇ ਐਂਟੀਬਾਇਓਟਿਕ, ਸੋਜ ਘਟਾਉਣ ਵਾਲੀਆਂ ਅਤੇ ਨਮੀ ਵਾਲੀਆਂ ਬੂੰਦਾਂ।",
+        "ਦੱਸੇ ਸਮੇਂ ਤੱਕ ਸੌਣ ਵੇਲੇ ਅੱਖਾਂ ਦੀਆਂ ਸ਼ੀਲਡਾਂ ਲਗਾਓ, ਤਾਂ ਜੋ ਨੀਂਦ ਵਿੱਚ ਅੱਖਾਂ ਨਾ ਮਲੀਆਂ ਜਾਣ।",
+        "ਅੱਖਾਂ ਨੂੰ ਨਾ ਮਲੋ ਅਤੇ ਨਾ ਦਬਾਓ।",
+        "ਪਾਣੀ, ਸਾਬਣ ਅਤੇ ਸ਼ੈਂਪੂ ਅੱਖਾਂ ਵਿੱਚ ਨਾ ਜਾਣ ਦਿਓ। ਤੈਰਾਕੀ ਨਹੀਂ, ਅੱਖਾਂ ਦਾ ਮੇਕਅੱਪ ਨਹੀਂ।",
+        "ਧੂੜ ਜਾਂ ਧੂੰਏਂ ਵਾਲੀਆਂ ਥਾਵਾਂ ਤੋਂ ਬਚੋ ਅਤੇ ਬਾਹਰ ਧੁੱਪ ਵਾਲੀ ਐਨਕ ਲਗਾਓ।",
+        "ਜ਼ਿਆਦਾਤਰ ਲੋਕ ਕੁਝ ਦਿਨਾਂ ਵਿੱਚ ਵਿਚ-ਵਿਚ ਆਰਾਮ ਕਰਦਿਆਂ ਦਫ਼ਤਰੀ ਕੰਮ ਅਤੇ ਸਕਰੀਨ ਤੇ ਵਾਪਸ ਆ ਜਾਂਦੇ ਹਨ।"
+       ]
+      },
+      {
+       "t": "h3",
+       "x": "ਪਹਿਲੇ ਕੁਝ ਮਹੀਨੇ"
+      },
+      {
+       "t": "p",
+       "x": "ਨਜ਼ਰ ਕੁਝ ਹਫ਼ਤਿਆਂ ਤੱਕ ਟਿਕਦੀ ਰਹਿੰਦੀ ਹੈ। ਸ਼ੁਰੂ ਵਿੱਚ ਅੱਖਾਂ ਦੀ ਖੁਸ਼ਕੀ, ਚੁੰਧਿਆਹਟ ਜਾਂ ਰਾਤ ਨੂੰ ਲਾਈਟਾਂ ਦੁਆਲੇ ਗੋਲੇ ਆਮ ਹਨ ਅਤੇ ਆਮ ਤੌਰ ਤੇ ਘਟ ਜਾਂਦੇ ਹਨ। ਨਮੀ ਵਾਲੀਆਂ ਬੂੰਦਾਂ ਮਦਦ ਕਰਦੀਆਂ ਹਨ। ਫਾਲੋ-ਅੱਪ ਮੁਲਾਕਾਤਾਂ ਤੈਅ ਕੀਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ ਤਾਂ ਜੋ ਡਾਕਟਰ ਯਕੀਨੀ ਬਣਾ ਸਕਣ ਕਿ ਅੱਖ ਠੀਕ ਤਰ੍ਹਾਂ ਭਰ ਰਹੀ ਹੈ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਫ਼ਾਇਦੇ ਅਤੇ ਹੱਦਾਂ, ਸਾਫ਼-ਸਾਫ਼",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਲੇਸਿਕ ਨਾਲ ਜ਼ਿਆਦਾਤਰ ਯੋਗ ਮਰੀਜ਼ ਦੂਰ ਦੀ ਨਜ਼ਰ ਲਈ ਰੋਜ਼ਾਨਾ ਐਨਕ ਜਾਂ ਕਾਂਟੈਕਟ ਲੈਂਜ਼ ਤੋਂ ਛੁਟਕਾਰਾ ਪਾ ਸਕਦੇ ਹਨ। ਠੀਕ ਹੋਣਾ ਜਲਦੀ ਹੁੰਦਾ ਹੈ, ਅਤੇ ਆਮ ਤੌਰ ਤੇ ਦੋਵੇਂ ਅੱਖਾਂ ਇੱਕੋ ਦਿਨ ਕੀਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।"
+      },
+      {
+       "t": "p",
+       "x": "ਇਸ ਦੀਆਂ ਹੱਦਾਂ ਵੀ ਹਨ। ਲੇਸਿਕ ਉਮਰ ਨਾਲ ਆਉਣ ਵਾਲੀਆਂ ਤਬਦੀਲੀਆਂ ਨਹੀਂ ਰੋਕਦਾ: ਲਗਭਗ 40 ਸਾਲ ਤੋਂ ਬਾਅਦ, ਜਦੋਂ ਨੇੜੇ ਵੇਖਣ ਦੀ ਤਾਕਤ ਕੁਦਰਤੀ ਤੌਰ ਤੇ ਘਟਦੀ ਹੈ, ਜ਼ਿਆਦਾਤਰ ਲੋਕਾਂ ਨੂੰ ਪੜ੍ਹਨ ਵਾਲੀ ਐਨਕ ਚਾਹੀਦੀ ਹੈ। ਥੋੜ੍ਹੇ ਲੋਕਾਂ ਨੂੰ ਦੁਬਾਰਾ ਹਲਕਾ ਲੇਜ਼ਰ ਕਰਵਾਉਣਾ ਪੈਂਦਾ ਹੈ। ਹਰ ਸਰਜਰੀ ਵਾਂਗ ਲੇਸਿਕ ਦੇ ਵੀ ਖ਼ਤਰੇ ਹਨ, ਜਿਵੇਂ ਅੱਖਾਂ ਦੀ ਖੁਸ਼ਕੀ, ਰਾਤ ਨੂੰ ਚੁੰਧਿਆਹਟ, ਨੰਬਰ ਦਾ ਘੱਟ ਜਾਂ ਵੱਧ ਠੀਕ ਹੋਣਾ, ਅਤੇ ਕਦੇ-ਕਦਾਈਂ ਫਲੈਪ ਦੀ ਸਮੱਸਿਆ ਜਾਂ ਇਨਫੈਕਸ਼ਨ। ਫ਼ੈਸਲੇ ਤੋਂ ਪਹਿਲਾਂ ਡਾਕਟਰ ਇਹ ਸਭ ਤੁਹਾਡੇ ਨਾਲ ਵਿਚਾਰਦੇ ਹਨ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਇਨ੍ਹਾਂ ਹਾਲਤਾਂ ਵਿੱਚ ਉਸੇ ਦਿਨ ਫ਼ੋਨ ਕਰੋ",
+     "kind": "urgent",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "ਪਹਿਲੇ ਦਿਨ ਤੋਂ ਬਾਅਦ ਦਰਦ ਘਟਣ ਦੀ ਬਜਾਏ ਵਧੇ",
+        "ਨਜ਼ਰ ਅਚਾਨਕ ਘਟੇ ਜਾਂ ਲਗਾਤਾਰ ਵਿਗੜਦੀ ਜਾਵੇ",
+        "ਅੱਖ ਬਹੁਤ ਲਾਲ, ਸੁੱਜੀ ਹੋਵੇ ਜਾਂ ਉਸ ਵਿੱਚੋਂ ਗਿੱਡ ਆਵੇ",
+        "ਤੁਸੀਂ ਆਪਰੇਸ਼ਨ ਵਾਲੀ ਅੱਖ ਮਲ ਦਿੱਤੀ ਹੋਵੇ ਜਾਂ ਸੱਟ ਲੱਗ ਗਈ ਹੋਵੇ"
+       ]
+      },
+      {
+       "t": "p",
+       "x": "ਅੱਖਾਂ ਦੇ ਵਿਭਾਗ ਨੂੰ +91 99886 32241 ਤੇ ਫ਼ੋਨ ਕਰੋ। ਰਾਤ ਨੂੰ ਹਸਪਤਾਲ ਦੀ 24x7 ਐਮਰਜੈਂਸੀ ਵਿੱਚ ਆਓ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਆਮ ਸਵਾਲ",
+     "kind": "faq",
+     "blocks": [],
+     "items": [
+      {
+       "h": "ਕੀ ਲੇਸਿਕ ਵਿੱਚ ਦਰਦ ਹੁੰਦਾ ਹੈ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਸੁੰਨ ਕਰਨ ਵਾਲੀਆਂ ਬੂੰਦਾਂ ਵਰਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ, ਇਸ ਲਈ ਸਰਜਰੀ ਵਿੱਚ ਦਰਦ ਨਹੀਂ ਹੁੰਦਾ। ਕੁਝ ਸਕਿੰਟਾਂ ਲਈ ਦਬਾਅ ਮਹਿਸੂਸ ਹੋ ਸਕਦਾ ਹੈ। ਬਾਅਦ ਵਿੱਚ ਕੁਝ ਘੰਟੇ ਜਲਣ ਜਾਂ ਪਾਣੀ ਵਗਣਾ ਆਮ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਲੇਸਿਕ ਵਿੱਚ ਕਿੰਨਾ ਸਮਾਂ ਲੱਗਦਾ ਹੈ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਲੇਜ਼ਰ ਆਮ ਤੌਰ ਤੇ ਹਰ ਅੱਖ ਤੇ ਇੱਕ ਮਿੰਟ ਤੋਂ ਘੱਟ ਕੰਮ ਕਰਦਾ ਹੈ। ਤਿਆਰੀ ਅਤੇ ਆਰਾਮ ਮਿਲਾ ਕੇ ਹਸਪਤਾਲ ਵਿੱਚ ਕੁਝ ਘੰਟੇ ਲੱਗਦੇ ਹਨ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੀ ਦੋਵੇਂ ਅੱਖਾਂ ਇੱਕੋ ਦਿਨ ਹੁੰਦੀਆਂ ਹਨ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਆਮ ਤੌਰ ਤੇ ਹਾਂ, ਜੇ ਦੋਵੇਂ ਅੱਖਾਂ ਯੋਗ ਹੋਣ। ਡਾਕਟਰ ਜਾਂਚ ਵੇਲੇ ਇਸ ਦੀ ਪੁਸ਼ਟੀ ਕਰਨਗੇ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੰਮ ਤੇ ਕਦੋਂ ਵਾਪਸ ਜਾ ਸਕਦਾ ਹਾਂ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਬਹੁਤ ਲੋਕ ਕੁਝ ਦਿਨਾਂ ਵਿੱਚ ਦਫ਼ਤਰੀ ਕੰਮ ਤੇ ਵਾਪਸ ਆ ਜਾਂਦੇ ਹਨ। ਜ਼ਿਆਦਾ ਧੂੜ, ਪਾਣੀ ਜਾਂ ਸਰੀਰਕ ਟੱਕਰ ਵਾਲੇ ਕੰਮਾਂ ਲਈ ਵੱਧ ਸਮਾਂ ਚਾਹੀਦਾ ਹੈ। ਆਪਣੇ ਕੰਮ ਬਾਰੇ ਡਾਕਟਰ ਤੋਂ ਪੁੱਛੋ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੀ ਨਤੀਜਾ ਪੱਕਾ ਹੁੰਦਾ ਹੈ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਕੋਰਨੀਆ ਦੀ ਬਦਲੀ ਸ਼ਕਲ ਪੱਕੀ ਹੁੰਦੀ ਹੈ। ਉਮਰ ਨਾਲ ਅੱਖ ਫਿਰ ਵੀ ਬਦਲ ਸਕਦੀ ਹੈ, ਅਤੇ ਲਗਭਗ 40 ਸਾਲ ਤੋਂ ਬਾਅਦ ਆਮ ਤੌਰ ਤੇ ਪੜ੍ਹਨ ਵਾਲੀ ਐਨਕ ਲੱਗਦੀ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਜੇ ਮੇਰਾ ਨੰਬਰ ਬਹੁਤ ਵੱਧ ਹੈ ਤਾਂ ਕੀ ਲੇਸਿਕ ਹੋ ਸਕਦਾ ਹੈ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਇਹ ਕੋਰਨੀਆ ਦੀ ਮੋਟਾਈ ਅਤੇ ਸ਼ਕਲ ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। ਜੇ ਲੇਸਿਕ ਤੁਹਾਡੇ ਲਈ ਸੁਰੱਖਿਅਤ ਨਹੀਂ, ਤਾਂ ਹੋਰ ਵਿਕਲਪ ਹੋ ਸਕਦੇ ਹਨ। ਜਾਂਚ ਨਾਲ ਪਤਾ ਲੱਗੇਗਾ।"
+        }
+       ]
+      },
+      {
+       "h": "ਮੇਰੀਆਂ ਅੱਖਾਂ ਖੁਸ਼ਕ ਰਹਿੰਦੀਆਂ ਹਨ। ਕੀ ਫਿਰ ਵੀ ਲੇਸਿਕ ਹੋ ਸਕਦਾ ਹੈ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਹਲਕੀ ਖੁਸ਼ਕੀ ਦਾ ਅਕਸਰ ਪਹਿਲਾਂ ਇਲਾਜ ਹੋ ਸਕਦਾ ਹੈ। ਬਹੁਤ ਜ਼ਿਆਦਾ ਖੁਸ਼ਕੀ ਵਿੱਚ ਲੇਸਿਕ ਨਹੀਂ ਹੋ ਸਕਦਾ। ਸਰਜਰੀ ਤੋਂ ਪਹਿਲਾਂ ਅੱਥਰੂਆਂ ਦਾ ਟੈਸਟ ਫ਼ੈਸਲੇ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੀ ਲੇਸਿਕ ਬੀਮੇ ਵਿੱਚ ਆਉਂਦਾ ਹੈ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਲੇਸਿਕ ਨੂੰ ਆਮ ਤੌਰ ਤੇ ਕਾਸਮੈਟਿਕ ਜਾਂ ਆਪਣੀ ਮਰਜ਼ੀ ਦਾ ਇਲਾਜ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਅਕਸਰ ਕਵਰ ਨਹੀਂ ਹੁੰਦਾ। ਪਾਲਿਸੀਆਂ ਵੱਖ-ਵੱਖ ਹਨ, ਇਸ ਲਈ TPA ਡੈਸਕ ਤੋਂ ਆਪਣੀ ਪਾਲਿਸੀ ਜਾਂਚ ਕਰਵਾਓ। ਵੇਖੋ [ਬੀਮਾ ਅਤੇ TPA](/pa/insurance-and-tpa/)।"
+        }
+       ]
+      },
+      {
+       "h": "ਲੇਸਿਕ ਦਾ ਖ਼ਰਚਾ ਕਿੰਨਾ ਹੈ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਖ਼ਰਚਾ ਇਸ ਗੱਲ ਤੇ ਨਿਰਭਰ ਹੈ ਕਿ ਤੁਹਾਨੂੰ ਕਿਹੜਾ ਲੇਜ਼ਰ ਇਲਾਜ ਚਾਹੀਦਾ ਹੈ, ਜੋ ਜਾਂਚ ਤੋਂ ਬਾਅਦ ਹੀ ਪਤਾ ਲੱਗਦਾ ਹੈ। ਫ਼ੈਸਲੇ ਤੋਂ ਪਹਿਲਾਂ ਟੀਮ ਤੁਹਾਨੂੰ ਸਾਫ਼ ਅੰਦਾਜ਼ਾ ਦਿੰਦੀ ਹੈ।"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "ਜਾਣੋ ਕੀ ਲੇਸਿਕ ਤੁਹਾਡੀਆਂ ਅੱਖਾਂ ਲਈ ਠੀਕ ਹੈ",
+     "kind": "cta",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ ਨਾਲ ਲੇਸਿਕ ਯੋਗਤਾ ਜਾਂਚ ਬੁੱਕ ਕਰੋ। ਜੇ ਤੁਸੀਂ ਕਾਂਟੈਕਟ ਲੈਂਜ਼ ਪਾਉਂਦੇ ਹੋ, ਤਾਂ ਟੀਮ ਤੋਂ ਪੁੱਛੋ ਕਿ ਮੁਲਾਕਾਤ ਤੋਂ ਕਿੰਨਾ ਸਮਾਂ ਪਹਿਲਾਂ ਇਨ੍ਹਾਂ ਨੂੰ ਬੰਦ ਕਰਨਾ ਹੈ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    }
+   ]
+  }
+ },
+ "eye-paediatric": {
+  "id": "eye-paediatric",
+  "slug": "/eye-care/paediatric-ophthalmology/",
+  "kind": "eye",
+  "image": "/images/photos/eye-children-vision-test.jpg",
+  "reviewer": "Dr. Parul Gupta",
+  "reviewerHref": "/doctors/dr-parul-gupta/",
+  "approved": "no",
+  "file": "paediatric-ophthalmology.md",
+  "en": {
+   "metaTitle": "Children's Eye Care in Bathinda: Squint, Lazy Eye, Glasses",
+   "metaDescription": "Squint, lazy eye, a glasses number or a white reflex in photos? When to get your child's eyes checked and how it is done, with Dr. Parul Gupta at Gupta Hospital.",
+   "label": "Eye care · Children's eyes",
+   "h1": "Children's eyes: catch problems while they can still be fixed",
+   "lede": [
+    {
+     "t": "p",
+     "x": "A child's vision develops through the early years. If one eye does not see clearly during this time, the brain learns to ignore it, and that loss can become permanent. Children rarely complain, because they think everyone sees the way they do. That is why an eye check before school, and whenever something seems off, matters so much."
+    }
+   ],
+   "sections": [
+    {
+     "h": "Signs parents should not ignore",
+     "kind": "cards",
+     "blocks": [],
+     "items": [
+      {
+       "h": "Eyes not straight {cataract}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "One eye turns in, out, up or down, all the time or only when the child is tired. This is a squint."
+        }
+       ]
+      },
+      {
+       "h": "Sitting close or squinting {lens}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Holding books very near, sitting close to the TV or screwing up the eyes to see the board."
+        }
+       ]
+      },
+      {
+       "h": "Head tilt or covering one eye {head}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "A habit of tilting the head or closing one eye to look at things."
+        }
+       ]
+      },
+      {
+       "h": "Frequent rubbing or watering {drop}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Constant rubbing, watery or red eyes, or headaches after reading."
+        }
+       ]
+      },
+      {
+       "h": "White reflex in photos {sunmoon}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "A white or yellow glow in the pupil in flash photos, instead of the usual red. See a doctor quickly."
+        }
+       ]
+      },
+      {
+       "h": "Poor school progress {file}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Trouble reading, losing place on the line or avoiding close work can be a vision problem."
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "When to get a child's eyes checked",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "**Newborns and babies:** if the eyes look cloudy, watery all the time, do not follow faces by about three months, or wobble.",
+        "**Before starting school:** a full eye check, even if there is no complaint.",
+        "**School years:** whenever the teacher or you notice a problem, and as your doctor advises if the child wears glasses.",
+        "**Premature babies** may need an early retina check as advised by the child's doctor.",
+        "**Family history:** if parents had a squint, lazy eye or a high glasses number, check early."
+       ]
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "Common conditions we see",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "h3",
+       "x": "Refractive errors (a glasses number)"
+      },
+      {
+       "t": "p",
+       "x": "Short sight, long sight and astigmatism are common in children. Correct glasses help the eyes develop normally. Screen time and little outdoor play are linked with rising short sight; at least an hour or two outdoors every day helps."
+      },
+      {
+       "t": "h3",
+       "x": "Lazy eye (amblyopia)"
+      },
+      {
+       "t": "p",
+       "x": "One eye sees less because it was not used properly in early childhood, often due to a squint or a large difference in number between the eyes. Treatment with glasses and patching the better eye works best when started young."
+      },
+      {
+       "t": "h3",
+       "x": "Squint (strabismus)"
+      },
+      {
+       "t": "p",
+       "x": "Misaligned eyes. Treatment can include glasses, patching, eye exercises in some cases and surgery to straighten the eyes. [CONFIRM: squint surgery done at the hospital]"
+      },
+      {
+       "t": "h3",
+       "x": "Watering eye in babies"
+      },
+      {
+       "t": "p",
+       "x": "Often a blocked tear duct. Many open up on their own in the first year with gentle massage taught by the doctor. Some need a small procedure."
+      },
+      {
+       "t": "h3",
+       "x": "Eye injuries and infections"
+      },
+      {
+       "t": "p",
+       "x": "Children's eyes get hurt in play. Any injury with pain, blood in the eye or reduced vision needs the same-day attention."
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "What happens at the check",
+     "kind": "steps",
+     "blocks": [],
+     "items": [
+      {
+       "h": "A friendly start",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "We use pictures, letters or matching games depending on the child's age. No reading skills are needed."
+        }
+       ]
+      },
+      {
+       "h": "Alignment and movement",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Simple tests show whether both eyes are straight and work together."
+        }
+       ]
+      },
+      {
+       "h": "Number check with drops",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Drops relax the focusing muscles so the true glasses number can be found. They also widen the pupil for a retina check. The effect lasts some hours, so plan a quiet afternoon."
+        }
+       ]
+      },
+      {
+       "h": "A plan you understand",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Dr. Parul explains what was found, how to use glasses or patches at home and when to come back."
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "Come in the same day if",
+     "kind": "urgent",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "An eye injury with pain, bleeding or reduced vision",
+        "A chemical or anything sharp has gone into the eye",
+        "A white reflex in the pupil, a sudden squint, or the eye suddenly bulges",
+        "A red, swollen eye with fever"
+       ]
+      },
+      {
+       "t": "p",
+       "x": "Call +91 99886 32241, or come to the hospital's 24x7 emergency."
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "Common questions",
+     "kind": "faq",
+     "blocks": [],
+     "items": [
+      {
+       "h": "Will my child grow out of a squint?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "A true squint does not go away on its own. Early treatment gives the best chance of good vision and straight eyes."
+        }
+       ]
+      },
+      {
+       "h": "My child hates wearing glasses. What can we do?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Choose a comfortable, sturdy frame, praise the child and make sure the glasses are worn from morning. Most children accept glasses once they notice they see better. Tell the doctor if your child keeps refusing."
+        }
+       ]
+      },
+      {
+       "h": "How long does patching take?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "It varies from weeks to months, depending on age and how weak the eye is. Regular follow-up shows when it can be reduced."
+        }
+       ]
+      },
+      {
+       "h": "Do mobile phones damage children's eyes?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Long hours of close screen use are linked with short sight and tired, dry eyes. Keep breaks, limit screen time and encourage outdoor play every day."
+        }
+       ]
+      },
+      {
+       "h": "Is the eye check painful for a child?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "No. The drops may sting for a moment. Nothing touches the eye during the routine check."
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "Book a child's eye check",
+     "kind": "cta",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "Book a visit with Dr. Parul Gupta. Bring any old glasses and earlier eye reports. Keep the rest of the day light after the drops."
+      }
+     ],
+     "items": [],
+     "form": {}
+    }
+   ]
+  },
+  "pa": {
+   "metaTitle": "ਬਠਿੰਡਾ ਵਿੱਚ ਬੱਚਿਆਂ ਦੀਆਂ ਅੱਖਾਂ: ਟੀਰ, ਆਲਸੀ ਅੱਖ, ਐਨਕ",
+   "metaDescription": "ਟੀਰ, ਆਲਸੀ ਅੱਖ, ਐਨਕ ਦਾ ਨੰਬਰ ਜਾਂ ਫ਼ੋਟੋ ਵਿੱਚ ਚਿੱਟੀ ਚਮਕ? ਬੱਚੇ ਦੀਆਂ ਅੱਖਾਂ ਦੀ ਜਾਂਚ ਕਦੋਂ ਅਤੇ ਕਿਵੇਂ, ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ, ਗੁਪਤਾ ਹਸਪਤਾਲ।",
+   "label": "ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਬੱਚਿਆਂ ਦੀਆਂ ਅੱਖਾਂ",
+   "h1": "ਬੱਚਿਆਂ ਦੀਆਂ ਅੱਖਾਂ: ਸਮੱਸਿਆ ਉਦੋਂ ਫੜੋ ਜਦੋਂ ਠੀਕ ਹੋ ਸਕਦੀ ਹੈ",
+   "lede": [
+    {
+     "t": "p",
+     "x": "ਬੱਚੇ ਦੀ ਨਜ਼ਰ ਸ਼ੁਰੂਆਤੀ ਸਾਲਾਂ ਵਿੱਚ ਵਿਕਸਿਤ ਹੁੰਦੀ ਹੈ। ਜੇ ਇਸ ਸਮੇਂ ਇੱਕ ਅੱਖ ਸਾਫ਼ ਨਾ ਵੇਖੇ, ਤਾਂ ਦਿਮਾਗ਼ ਉਸ ਨੂੰ ਨਜ਼ਰਅੰਦਾਜ਼ ਕਰਨਾ ਸਿੱਖ ਲੈਂਦਾ ਹੈ, ਅਤੇ ਇਹ ਨੁਕਸਾਨ ਪੱਕਾ ਹੋ ਸਕਦਾ ਹੈ। ਬੱਚੇ ਘੱਟ ਹੀ ਸ਼ਿਕਾਇਤ ਕਰਦੇ ਹਨ, ਕਿਉਂਕਿ ਉਹ ਸੋਚਦੇ ਹਨ ਕਿ ਸਾਰੇ ਇਸੇ ਤਰ੍ਹਾਂ ਵੇਖਦੇ ਹਨ। ਇਸੇ ਲਈ ਸਕੂਲ ਤੋਂ ਪਹਿਲਾਂ, ਅਤੇ ਜਦੋਂ ਵੀ ਕੁਝ ਠੀਕ ਨਾ ਲੱਗੇ, ਅੱਖਾਂ ਦੀ ਜਾਂਚ ਬਹੁਤ ਜ਼ਰੂਰੀ ਹੈ।"
+    }
+   ],
+   "sections": [
+    {
+     "h": "ਲੱਛਣ ਜਿਨ੍ਹਾਂ ਨੂੰ ਮਾਪੇ ਨਜ਼ਰਅੰਦਾਜ਼ ਨਾ ਕਰਨ",
+     "kind": "cards",
+     "blocks": [],
+     "items": [
+      {
+       "h": "ਅੱਖਾਂ ਸਿੱਧੀਆਂ ਨਹੀਂ {cataract}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਇੱਕ ਅੱਖ ਅੰਦਰ, ਬਾਹਰ, ਉੱਪਰ ਜਾਂ ਹੇਠਾਂ ਮੁੜਦੀ ਹੈ, ਹਰ ਵੇਲੇ ਜਾਂ ਸਿਰਫ਼ ਥਕਾਵਟ ਵੇਲੇ। ਇਸ ਨੂੰ ਟੀਰ (ਸਕੁਇੰਟ) ਕਹਿੰਦੇ ਹਨ।"
+        }
+       ]
+      },
+      {
+       "h": "ਨੇੜੇ ਬੈਠਣਾ ਜਾਂ ਅੱਖਾਂ ਮੀਚਣਾ {lens}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਕਿਤਾਬ ਬਹੁਤ ਨੇੜੇ ਰੱਖਣਾ, TV ਦੇ ਕੋਲ ਬੈਠਣਾ ਜਾਂ ਬੋਰਡ ਵੇਖਣ ਲਈ ਅੱਖਾਂ ਸੁੰਗੇੜਨਾ।"
+        }
+       ]
+      },
+      {
+       "h": "ਸਿਰ ਟੇਢਾ ਕਰਨਾ ਜਾਂ ਇੱਕ ਅੱਖ ਢੱਕਣਾ {head}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਚੀਜ਼ਾਂ ਵੇਖਣ ਲਈ ਸਿਰ ਟੇਢਾ ਕਰਨ ਜਾਂ ਇੱਕ ਅੱਖ ਬੰਦ ਕਰਨ ਦੀ ਆਦਤ।"
+        }
+       ]
+      },
+      {
+       "h": "ਵਾਰ-ਵਾਰ ਮਲਣਾ ਜਾਂ ਪਾਣੀ ਵਗਣਾ {drop}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਲਗਾਤਾਰ ਅੱਖਾਂ ਮਲਣਾ, ਪਾਣੀ ਵਗਣਾ ਜਾਂ ਲਾਲੀ, ਜਾਂ ਪੜ੍ਹਨ ਤੋਂ ਬਾਅਦ ਸਿਰ ਦਰਦ।"
+        }
+       ]
+      },
+      {
+       "h": "ਫ਼ੋਟੋ ਵਿੱਚ ਚਿੱਟੀ ਚਮਕ {sunmoon}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਫਲੈਸ਼ ਵਾਲੀ ਫ਼ੋਟੋ ਵਿੱਚ ਆਮ ਲਾਲ ਦੀ ਬਜਾਏ ਪੁਤਲੀ ਵਿੱਚ ਚਿੱਟੀ ਜਾਂ ਪੀਲੀ ਚਮਕ। ਜਲਦੀ ਡਾਕਟਰ ਨੂੰ ਵਿਖਾਓ।"
+        }
+       ]
+      },
+      {
+       "h": "ਪੜ੍ਹਾਈ ਵਿੱਚ ਪਿੱਛੇ ਰਹਿਣਾ {file}",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਪੜ੍ਹਨ ਵਿੱਚ ਮੁਸ਼ਕਲ, ਲਾਈਨ ਗੁਆ ਲੈਣਾ ਜਾਂ ਨੇੜੇ ਦੇ ਕੰਮ ਤੋਂ ਬਚਣਾ ਨਜ਼ਰ ਦੀ ਸਮੱਸਿਆ ਹੋ ਸਕਦੀ ਹੈ।"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "ਬੱਚੇ ਦੀਆਂ ਅੱਖਾਂ ਦੀ ਜਾਂਚ ਕਦੋਂ ਕਰਵਾਈਏ",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "**ਨਵਜੰਮੇ ਅਤੇ ਛੋਟੇ ਬੱਚੇ:** ਜੇ ਅੱਖਾਂ ਧੁੰਦਲੀਆਂ ਲੱਗਣ, ਹਰ ਵੇਲੇ ਪਾਣੀ ਵਗੇ, ਲਗਭਗ ਤਿੰਨ ਮਹੀਨੇ ਤੱਕ ਚਿਹਰਿਆਂ ਦਾ ਪਿੱਛਾ ਨਾ ਕਰਨ, ਜਾਂ ਕੰਬਦੀਆਂ ਹੋਣ।",
+        "**ਸਕੂਲ ਸ਼ੁਰੂ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ:** ਅੱਖਾਂ ਦੀ ਪੂਰੀ ਜਾਂਚ, ਭਾਵੇਂ ਕੋਈ ਸ਼ਿਕਾਇਤ ਨਾ ਹੋਵੇ।",
+        "**ਸਕੂਲ ਦੇ ਸਾਲ:** ਜਦੋਂ ਵੀ ਅਧਿਆਪਕ ਜਾਂ ਤੁਹਾਨੂੰ ਕੋਈ ਸਮੱਸਿਆ ਲੱਗੇ, ਅਤੇ ਐਨਕ ਲੱਗੀ ਹੋਵੇ ਤਾਂ ਡਾਕਟਰ ਦੀ ਸਲਾਹ ਮੁਤਾਬਕ।",
+        "**ਸਮੇਂ ਤੋਂ ਪਹਿਲਾਂ ਜਨਮੇ ਬੱਚਿਆਂ** ਨੂੰ ਬੱਚਿਆਂ ਦੇ ਡਾਕਟਰ ਦੀ ਸਲਾਹ ਨਾਲ ਜਲਦੀ ਪਰਦੇ ਦੀ ਜਾਂਚ ਦੀ ਲੋੜ ਹੋ ਸਕਦੀ ਹੈ।",
+        "**ਪਰਿਵਾਰਕ ਇਤਿਹਾਸ:** ਜੇ ਮਾਪਿਆਂ ਨੂੰ ਟੀਰ, ਆਲਸੀ ਅੱਖ ਜਾਂ ਵੱਧ ਨੰਬਰ ਸੀ, ਤਾਂ ਜਲਦੀ ਜਾਂਚ ਕਰਵਾਓ।"
+       ]
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਆਮ ਹਾਲਤਾਂ ਜੋ ਅਸੀਂ ਵੇਖਦੇ ਹਾਂ",
+     "kind": "text",
+     "blocks": [
+      {
+       "t": "h3",
+       "x": "ਐਨਕ ਦਾ ਨੰਬਰ"
+      },
+      {
+       "t": "p",
+       "x": "ਬੱਚਿਆਂ ਵਿੱਚ ਦੂਰ ਜਾਂ ਨੇੜੇ ਦੀ ਕਮਜ਼ੋਰ ਨਜ਼ਰ ਅਤੇ ਸਿਲੰਡਰ ਨੰਬਰ ਆਮ ਹਨ। ਸਹੀ ਐਨਕ ਨਾਲ ਅੱਖਾਂ ਠੀਕ ਤਰ੍ਹਾਂ ਵਿਕਸਿਤ ਹੁੰਦੀਆਂ ਹਨ। ਵੱਧ ਸਕਰੀਨ ਅਤੇ ਘੱਟ ਬਾਹਰ ਖੇਡਣ ਦਾ ਸਬੰਧ ਵਧਦੀ ਦੂਰ ਦੀ ਕਮਜ਼ੋਰ ਨਜ਼ਰ ਨਾਲ ਹੈ; ਹਰ ਰੋਜ਼ ਘੱਟੋ-ਘੱਟ ਇੱਕ-ਦੋ ਘੰਟੇ ਬਾਹਰ ਖੇਡਣਾ ਮਦਦ ਕਰਦਾ ਹੈ।"
+      },
+      {
+       "t": "h3",
+       "x": "ਆਲਸੀ ਅੱਖ (ਐਂਬਲਾਇਓਪੀਆ)"
+      },
+      {
+       "t": "p",
+       "x": "ਬਚਪਨ ਵਿੱਚ ਠੀਕ ਤਰ੍ਹਾਂ ਨਾ ਵਰਤੀ ਜਾਣ ਕਾਰਨ ਇੱਕ ਅੱਖ ਘੱਟ ਵੇਖਦੀ ਹੈ, ਅਕਸਰ ਟੀਰ ਜਾਂ ਦੋਵਾਂ ਅੱਖਾਂ ਦੇ ਨੰਬਰ ਵਿੱਚ ਵੱਡੇ ਫ਼ਰਕ ਕਾਰਨ। ਐਨਕ ਅਤੇ ਚੰਗੀ ਅੱਖ ਤੇ ਪੱਟੀ (ਪੈਚਿੰਗ) ਵਾਲਾ ਇਲਾਜ ਛੋਟੀ ਉਮਰ ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਵੇ ਤਾਂ ਸਭ ਤੋਂ ਵਧੀਆ ਕੰਮ ਕਰਦਾ ਹੈ।"
+      },
+      {
+       "t": "h3",
+       "x": "ਟੀਰ (ਸਕੁਇੰਟ)"
+      },
+      {
+       "t": "p",
+       "x": "ਅੱਖਾਂ ਦਾ ਇੱਕ ਸੇਧ ਵਿੱਚ ਨਾ ਹੋਣਾ। ਇਲਾਜ ਵਿੱਚ ਐਨਕ, ਪੈਚਿੰਗ, ਕੁਝ ਹਾਲਤਾਂ ਵਿੱਚ ਅੱਖਾਂ ਦੀਆਂ ਕਸਰਤਾਂ ਅਤੇ ਅੱਖਾਂ ਸਿੱਧੀਆਂ ਕਰਨ ਲਈ ਆਪਰੇਸ਼ਨ ਸ਼ਾਮਲ ਹੋ ਸਕਦੇ ਹਨ। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ ਟੀਰ ਦਾ ਆਪਰੇਸ਼ਨ ਹੁੰਦਾ ਹੈ]"
+      },
+      {
+       "t": "h3",
+       "x": "ਛੋਟੇ ਬੱਚਿਆਂ ਦੀ ਅੱਖ ਵਿੱਚੋਂ ਪਾਣੀ ਵਗਣਾ"
+      },
+      {
+       "t": "p",
+       "x": "ਅਕਸਰ ਅੱਥਰੂਆਂ ਦੀ ਨਾਲੀ ਬੰਦ ਹੁੰਦੀ ਹੈ। ਬਹੁਤ ਸਾਰੀਆਂ ਪਹਿਲੇ ਸਾਲ ਵਿੱਚ ਡਾਕਟਰ ਵੱਲੋਂ ਸਿਖਾਈ ਹਲਕੀ ਮਾਲਿਸ਼ ਨਾਲ ਆਪ ਖੁੱਲ੍ਹ ਜਾਂਦੀਆਂ ਹਨ। ਕੁਝ ਨੂੰ ਛੋਟੀ ਪ੍ਰਕਿਰਿਆ ਦੀ ਲੋੜ ਪੈਂਦੀ ਹੈ।"
+      },
+      {
+       "t": "h3",
+       "x": "ਅੱਖ ਦੀਆਂ ਸੱਟਾਂ ਅਤੇ ਇਨਫੈਕਸ਼ਨ"
+      },
+      {
+       "t": "p",
+       "x": "ਖੇਡਦਿਆਂ ਬੱਚਿਆਂ ਦੀਆਂ ਅੱਖਾਂ ਨੂੰ ਸੱਟ ਲੱਗ ਜਾਂਦੀ ਹੈ। ਦਰਦ, ਅੱਖ ਵਿੱਚ ਖ਼ੂਨ ਜਾਂ ਘੱਟ ਨਜ਼ਰ ਵਾਲੀ ਕਿਸੇ ਵੀ ਸੱਟ ਲਈ ਉਸੇ ਦਿਨ ਧਿਆਨ ਚਾਹੀਦਾ ਹੈ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਜਾਂਚ ਵਿੱਚ ਕੀ ਹੁੰਦਾ ਹੈ",
+     "kind": "steps",
+     "blocks": [],
+     "items": [
+      {
+       "h": "ਦੋਸਤਾਨਾ ਸ਼ੁਰੂਆਤ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਬੱਚੇ ਦੀ ਉਮਰ ਮੁਤਾਬਕ ਤਸਵੀਰਾਂ, ਅੱਖਰ ਜਾਂ ਮਿਲਾਉਣ ਵਾਲੀਆਂ ਖੇਡਾਂ ਵਰਤਦੇ ਹਾਂ। ਪੜ੍ਹਨਾ ਆਉਣਾ ਜ਼ਰੂਰੀ ਨਹੀਂ।"
+        }
+       ]
+      },
+      {
+       "h": "ਸੇਧ ਅਤੇ ਹਰਕਤ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਸਧਾਰਨ ਟੈਸਟਾਂ ਨਾਲ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਦੋਵੇਂ ਅੱਖਾਂ ਸਿੱਧੀਆਂ ਹਨ ਅਤੇ ਮਿਲ ਕੇ ਕੰਮ ਕਰਦੀਆਂ ਹਨ।"
+        }
+       ]
+      },
+      {
+       "h": "ਬੂੰਦਾਂ ਨਾਲ ਨੰਬਰ ਦੀ ਜਾਂਚ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਬੂੰਦਾਂ ਫੋਕਸ ਕਰਨ ਵਾਲੀਆਂ ਮਾਸਪੇਸ਼ੀਆਂ ਨੂੰ ਢਿੱਲਾ ਕਰਦੀਆਂ ਹਨ ਤਾਂ ਜੋ ਅਸਲ ਨੰਬਰ ਪਤਾ ਲੱਗੇ। ਇਹ ਪਰਦੇ ਦੀ ਜਾਂਚ ਲਈ ਪੁਤਲੀ ਵੀ ਖੋਲ੍ਹਦੀਆਂ ਹਨ। ਅਸਰ ਕੁਝ ਘੰਟੇ ਰਹਿੰਦਾ ਹੈ, ਇਸ ਲਈ ਦੁਪਹਿਰ ਆਰਾਮ ਵਾਲੀ ਰੱਖੋ।"
+        }
+       ]
+      },
+      {
+       "h": "ਸਮਝ ਆਉਣ ਵਾਲੀ ਯੋਜਨਾ",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਡਾ. ਪਾਰੁਲ ਦੱਸਦੇ ਹਨ ਕਿ ਕੀ ਮਿਲਿਆ, ਘਰ ਵਿੱਚ ਐਨਕ ਜਾਂ ਪੱਟੀ ਕਿਵੇਂ ਵਰਤਣੀ ਹੈ ਅਤੇ ਮੁੜ ਕਦੋਂ ਆਉਣਾ ਹੈ।"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "ਇਨ੍ਹਾਂ ਹਾਲਤਾਂ ਵਿੱਚ ਉਸੇ ਦਿਨ ਆਓ",
+     "kind": "urgent",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        "ਦਰਦ, ਖ਼ੂਨ ਜਾਂ ਘੱਟ ਨਜ਼ਰ ਵਾਲੀ ਅੱਖ ਦੀ ਸੱਟ",
+        "ਅੱਖ ਵਿੱਚ ਕੋਈ ਰਸਾਇਣ ਜਾਂ ਤਿੱਖੀ ਚੀਜ਼ ਚਲੀ ਜਾਵੇ",
+        "ਪੁਤਲੀ ਵਿੱਚ ਚਿੱਟੀ ਚਮਕ, ਅਚਾਨਕ ਟੀਰ, ਜਾਂ ਅੱਖ ਅਚਾਨਕ ਬਾਹਰ ਨੂੰ ਉੱਭਰ ਆਵੇ",
+        "ਬੁਖ਼ਾਰ ਨਾਲ ਲਾਲ, ਸੁੱਜੀ ਅੱਖ"
+       ]
+      },
+      {
+       "t": "p",
+       "x": "+91 99886 32241 ਤੇ ਫ਼ੋਨ ਕਰੋ, ਜਾਂ ਹਸਪਤਾਲ ਦੀ 24x7 ਐਮਰਜੈਂਸੀ ਵਿੱਚ ਆਓ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    },
+    {
+     "h": "ਆਮ ਸਵਾਲ",
+     "kind": "faq",
+     "blocks": [],
+     "items": [
+      {
+       "h": "ਕੀ ਵੱਡਾ ਹੋ ਕੇ ਬੱਚੇ ਦੀ ਟੀਰ ਆਪੇ ਠੀਕ ਹੋ ਜਾਵੇਗੀ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਅਸਲ ਟੀਰ ਆਪਣੇ ਆਪ ਠੀਕ ਨਹੀਂ ਹੁੰਦੀ। ਜਲਦੀ ਇਲਾਜ ਨਾਲ ਚੰਗੀ ਨਜ਼ਰ ਅਤੇ ਸਿੱਧੀਆਂ ਅੱਖਾਂ ਦਾ ਸਭ ਤੋਂ ਵਧੀਆ ਮੌਕਾ ਮਿਲਦਾ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਮੇਰਾ ਬੱਚਾ ਐਨਕ ਨਹੀਂ ਲਗਾਉਣਾ ਚਾਹੁੰਦਾ। ਕੀ ਕਰੀਏ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਆਰਾਮਦਾਇਕ, ਮਜ਼ਬੂਤ ਫ੍ਰੇਮ ਚੁਣੋ, ਬੱਚੇ ਦੀ ਤਾਰੀਫ਼ ਕਰੋ ਅਤੇ ਸਵੇਰ ਤੋਂ ਐਨਕ ਲਗਵਾਓ। ਜ਼ਿਆਦਾਤਰ ਬੱਚੇ ਵਧੀਆ ਦਿਸਣ ਲੱਗਣ ਤੇ ਐਨਕ ਅਪਣਾ ਲੈਂਦੇ ਹਨ। ਜੇ ਬੱਚਾ ਲਗਾਤਾਰ ਇਨਕਾਰ ਕਰੇ ਤਾਂ ਡਾਕਟਰ ਨੂੰ ਦੱਸੋ।"
+        }
+       ]
+      },
+      {
+       "h": "ਪੈਚਿੰਗ ਕਿੰਨਾ ਸਮਾਂ ਚੱਲਦੀ ਹੈ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਇਹ ਉਮਰ ਅਤੇ ਅੱਖ ਦੀ ਕਮਜ਼ੋਰੀ ਮੁਤਾਬਕ ਹਫ਼ਤਿਆਂ ਤੋਂ ਮਹੀਨਿਆਂ ਤੱਕ ਹੁੰਦੀ ਹੈ। ਨਿਯਮਤ ਜਾਂਚ ਨਾਲ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਕਦੋਂ ਘਟਾਈ ਜਾ ਸਕਦੀ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੀ ਮੋਬਾਈਲ ਫ਼ੋਨ ਬੱਚਿਆਂ ਦੀਆਂ ਅੱਖਾਂ ਖ਼ਰਾਬ ਕਰਦਾ ਹੈ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਨੇੜੇ ਤੋਂ ਲੰਮੇ ਸਮੇਂ ਸਕਰੀਨ ਵੇਖਣ ਦਾ ਸਬੰਧ ਦੂਰ ਦੀ ਕਮਜ਼ੋਰ ਨਜ਼ਰ ਅਤੇ ਥੱਕੀਆਂ, ਖੁਸ਼ਕ ਅੱਖਾਂ ਨਾਲ ਹੈ। ਵਿਚ-ਵਿਚ ਵਕਫ਼ਾ ਰੱਖੋ, ਸਕਰੀਨ ਦਾ ਸਮਾਂ ਘਟਾਓ ਅਤੇ ਹਰ ਰੋਜ਼ ਬਾਹਰ ਖੇਡਣ ਲਈ ਉਤਸ਼ਾਹਿਤ ਕਰੋ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੀ ਬੱਚੇ ਦੀ ਅੱਖਾਂ ਦੀ ਜਾਂਚ ਵਿੱਚ ਦਰਦ ਹੁੰਦਾ ਹੈ?",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਨਹੀਂ। ਬੂੰਦਾਂ ਇੱਕ ਪਲ ਲਈ ਚੁਭ ਸਕਦੀਆਂ ਹਨ। ਆਮ ਜਾਂਚ ਦੌਰਾਨ ਅੱਖ ਨੂੰ ਕੁਝ ਨਹੀਂ ਛੂਹਦਾ।"
+        }
+       ]
+      }
+     ],
+     "form": {}
+    },
+    {
+     "h": "ਬੱਚੇ ਦੀਆਂ ਅੱਖਾਂ ਦੀ ਜਾਂਚ ਬੁੱਕ ਕਰੋ",
+     "kind": "cta",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ ਨਾਲ ਸਮਾਂ ਬੁੱਕ ਕਰੋ। ਪੁਰਾਣੀ ਐਨਕ ਅਤੇ ਪਹਿਲਾਂ ਦੀਆਂ ਅੱਖਾਂ ਦੀਆਂ ਰਿਪੋਰਟਾਂ ਨਾਲ ਲਿਆਓ। ਬੂੰਦਾਂ ਤੋਂ ਬਾਅਦ ਬਾਕੀ ਦਿਨ ਹਲਕਾ ਰੱਖੋ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    }
+   ]
+  }
+ },
+ "feedback": {
+  "id": "feedback",
+  "slug": "/patient-feedback/",
+  "kind": "info",
+  "reviewer": "Gupta Hospital",
+  "approved": "no",
+  "form": "feedback",
+  "file": "patient-feedback.md",
+  "en": {
+   "metaTitle": "Patient Feedback | Gupta Hospital, Bathinda",
+   "metaDescription": "Tell us about your visit to Gupta Hospital, Bathinda. Rate your experience, our staff, cleanliness and waiting time. Your feedback goes straight to the hospital.",
+   "label": "Patient feedback",
+   "h1": "Tell us how your visit went",
+   "lede": [
+    {
+     "t": "p",
+     "x": "Whether you came for an OPD visit, an operation or an emergency, we want to hear what went well and what did not. The management reads every response. It takes about a minute."
+    }
+   ],
+   "sections": [
+    {
+     "h": "Your feedback",
+     "kind": "form",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "Name and phone are optional. Leave them if you would like us to call you back about a problem. The form opens WhatsApp with your answers filled in; press send there."
+      }
+     ],
+     "items": [],
+     "form": {
+      "heading": "Patient Feedback",
+      "name": "Your name (optional)",
+      "phone": "Phone number (optional)",
+      "visit": "Date of visit",
+      "department": "Department visited",
+      "department.options": "Orthopaedics | Eye care | Mental health | Emergency | Other",
+      "overall": "Overall experience",
+      "staff": "Behaviour of doctors and staff",
+      "clean": "Cleanliness",
+      "wait": "Waiting time",
+      "rating.options": "Poor | Fair | Good | Very good | Excellent",
+      "suggestions": "What should we improve? Anything else?",
+      "select.placeholder": "Choose one",
+      "privacy": "Your answers go only to the hospital management on WhatsApp. We do not store them on this website.",
+      "submit": "Send feedback on WhatsApp",
+      "error.required": "Please choose a rating.",
+      "error.phone": "Please enter a valid 10-digit mobile number.",
+      "error.email": "Please check the email address.",
+      "success.title": "WhatsApp has opened with your feedback.",
+      "success.text": "Press send in WhatsApp to share it with us. Thank you for taking the time. If WhatsApp did not open, use the button below.",
+      "success.again": "Open WhatsApp again",
+      "success.reset": "Fill the form again"
+     }
+    },
+    {
+     "h": "Something needs attention right now?",
+     "kind": "note",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "If you are in the hospital and something needs attention now, please speak to the front desk or call +91 98787 52241. Do not wait to fill in this form."
+      }
+     ],
+     "items": [],
+     "form": {}
+    }
+   ]
+  },
+  "pa": {
+   "metaTitle": "ਮਰੀਜ਼ਾਂ ਦੀ ਰਾਇ | ਗੁਪਤਾ ਹਸਪਤਾਲ, ਬਠਿੰਡਾ",
+   "metaDescription": "ਗੁਪਤਾ ਹਸਪਤਾਲ, ਬਠਿੰਡਾ ਵਿੱਚ ਆਪਣੀ ਫੇਰੀ ਬਾਰੇ ਦੱਸੋ। ਆਪਣੇ ਤਜਰਬੇ, ਸਟਾਫ਼, ਸਫ਼ਾਈ ਅਤੇ ਉਡੀਕ ਸਮੇਂ ਨੂੰ ਰੇਟ ਕਰੋ। ਤੁਹਾਡੀ ਰਾਇ ਸਿੱਧੀ ਹਸਪਤਾਲ ਕੋਲ ਜਾਂਦੀ ਹੈ।",
+   "label": "ਮਰੀਜ਼ਾਂ ਦੀ ਰਾਇ",
+   "h1": "ਦੱਸੋ ਤੁਹਾਡੀ ਫੇਰੀ ਕਿਵੇਂ ਰਹੀ",
+   "lede": [
+    {
+     "t": "p",
+     "x": "ਭਾਵੇਂ ਤੁਸੀਂ OPD, ਆਪਰੇਸ਼ਨ ਜਾਂ ਐਮਰਜੈਂਸੀ ਲਈ ਆਏ, ਅਸੀਂ ਜਾਣਨਾ ਚਾਹੁੰਦੇ ਹਾਂ ਕਿ ਕੀ ਚੰਗਾ ਰਿਹਾ ਅਤੇ ਕੀ ਨਹੀਂ। ਪ੍ਰਬੰਧਕ ਹਰ ਜਵਾਬ ਪੜ੍ਹਦੇ ਹਨ। ਇਸ ਵਿੱਚ ਲਗਭਗ ਇੱਕ ਮਿੰਟ ਲੱਗਦਾ ਹੈ।"
+    }
+   ],
+   "sections": [
+    {
+     "h": "ਤੁਹਾਡੀ ਰਾਇ",
+     "kind": "form",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਨਾਂ ਅਤੇ ਫ਼ੋਨ ਲਿਖਣਾ ਜ਼ਰੂਰੀ ਨਹੀਂ। ਜੇ ਤੁਸੀਂ ਚਾਹੁੰਦੇ ਹੋ ਕਿ ਕਿਸੇ ਸਮੱਸਿਆ ਬਾਰੇ ਅਸੀਂ ਵਾਪਸ ਫ਼ੋਨ ਕਰੀਏ ਤਾਂ ਲਿਖ ਦਿਓ। ਫ਼ਾਰਮ ਤੁਹਾਡੇ ਜਵਾਬਾਂ ਨਾਲ WhatsApp ਖੋਲ੍ਹਦਾ ਹੈ; ਉੱਥੇ ਭੇਜੋ ਦਬਾਓ।"
+      }
+     ],
+     "items": [],
+     "form": {
+      "heading": "Patient Feedback",
+      "name": "ਤੁਹਾਡਾ ਨਾਂ (ਜ਼ਰੂਰੀ ਨਹੀਂ)",
+      "phone": "ਫ਼ੋਨ ਨੰਬਰ (ਜ਼ਰੂਰੀ ਨਹੀਂ)",
+      "visit": "ਫੇਰੀ ਦੀ ਤਾਰੀਖ਼",
+      "department": "ਕਿਸ ਵਿਭਾਗ ਵਿੱਚ ਗਏ",
+      "department.options": "ਹੱਡੀਆਂ ਦਾ ਵਿਭਾਗ | ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ | ਮਾਨਸਿਕ ਸਿਹਤ | ਐਮਰਜੈਂਸੀ | ਹੋਰ",
+      "overall": "ਕੁੱਲ ਤਜਰਬਾ",
+      "staff": "ਡਾਕਟਰਾਂ ਅਤੇ ਸਟਾਫ਼ ਦਾ ਵਿਹਾਰ",
+      "clean": "ਸਫ਼ਾਈ",
+      "wait": "ਉਡੀਕ ਦਾ ਸਮਾਂ",
+      "rating.options": "ਮਾੜਾ | ਠੀਕ-ਠਾਕ | ਚੰਗਾ | ਬਹੁਤ ਚੰਗਾ | ਸ਼ਾਨਦਾਰ",
+      "suggestions": "ਅਸੀਂ ਕੀ ਸੁਧਾਰੀਏ? ਹੋਰ ਕੁਝ?",
+      "select.placeholder": "ਇੱਕ ਚੁਣੋ",
+      "privacy": "ਤੁਹਾਡੇ ਜਵਾਬ ਸਿਰਫ਼ WhatsApp ਤੇ ਹਸਪਤਾਲ ਦੇ ਪ੍ਰਬੰਧਕਾਂ ਕੋਲ ਜਾਂਦੇ ਹਨ। ਅਸੀਂ ਇਸ ਵੈੱਬਸਾਈਟ ਤੇ ਇਨ੍ਹਾਂ ਨੂੰ ਸਟੋਰ ਨਹੀਂ ਕਰਦੇ।",
+      "submit": "WhatsApp ਤੇ ਰਾਇ ਭੇਜੋ",
+      "error.required": "ਕਿਰਪਾ ਕਰਕੇ ਰੇਟਿੰਗ ਚੁਣੋ।",
+      "error.phone": "ਕਿਰਪਾ ਕਰਕੇ ਸਹੀ 10 ਅੰਕਾਂ ਦਾ ਮੋਬਾਈਲ ਨੰਬਰ ਲਿਖੋ।",
+      "error.email": "ਕਿਰਪਾ ਕਰਕੇ ਈਮੇਲ ਪਤਾ ਜਾਂਚੋ।",
+      "success.title": "ਤੁਹਾਡੀ ਰਾਇ ਨਾਲ WhatsApp ਖੁੱਲ੍ਹ ਗਿਆ ਹੈ।",
+      "success.text": "ਸਾਡੇ ਨਾਲ ਸਾਂਝਾ ਕਰਨ ਲਈ WhatsApp ਵਿੱਚ ਭੇਜੋ ਦਬਾਓ। ਸਮਾਂ ਕੱਢਣ ਲਈ ਧੰਨਵਾਦ। ਜੇ WhatsApp ਨਹੀਂ ਖੁੱਲ੍ਹਿਆ, ਤਾਂ ਹੇਠਲਾ ਬਟਨ ਵਰਤੋ।",
+      "success.again": "WhatsApp ਦੁਬਾਰਾ ਖੋਲ੍ਹੋ",
+      "success.reset": "ਫ਼ਾਰਮ ਦੁਬਾਰਾ ਭਰੋ"
+     }
+    },
+    {
+     "h": "ਕੁਝ ਹੁਣੇ ਧਿਆਨ ਮੰਗਦਾ ਹੈ?",
+     "kind": "note",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਜੇ ਤੁਸੀਂ ਹਸਪਤਾਲ ਵਿੱਚ ਹੋ ਅਤੇ ਕਿਸੇ ਚੀਜ਼ ਤੇ ਹੁਣੇ ਧਿਆਨ ਦੀ ਲੋੜ ਹੈ, ਤਾਂ ਫ਼ਰੰਟ ਡੈਸਕ ਨਾਲ ਗੱਲ ਕਰੋ ਜਾਂ +91 98787 52241 ਤੇ ਫ਼ੋਨ ਕਰੋ। ਇਹ ਫ਼ਾਰਮ ਭਰਨ ਦੀ ਉਡੀਕ ਨਾ ਕਰੋ।"
+      }
+     ],
+     "items": [],
+     "form": {}
+    }
+   ]
+  }
+ },
+ "testimonials": {
+  "id": "testimonials",
+  "slug": "/media/#testimonials",
+  "kind": "section",
+  "reviewer": "Gupta Hospital",
+  "approved": "no",
+  "file": "testimonials.md",
+  "en": {
+   "metaTitle": "",
+   "metaDescription": "",
+   "label": "Testimonials",
+   "h1": "Testimonials",
+   "lede": [],
+   "sections": [
+    {
+     "h": "What our patients say",
+     "kind": "testimonials",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "Patients' own words about their treatment at Gupta Hospital will appear here soon. [TODO: testimonials to be supplied by the hospital, with each patient's written consent]"
+      }
+     ],
+     "items": [],
+     "form": {}
+    }
+   ]
+  },
+  "pa": {
+   "metaTitle": "",
+   "metaDescription": "",
+   "label": "ਮਰੀਜ਼ਾਂ ਦੇ ਸ਼ਬਦ",
+   "h1": "ਮਰੀਜ਼ਾਂ ਦੇ ਸ਼ਬਦ",
+   "lede": [],
+   "sections": [
+    {
+     "h": "ਸਾਡੇ ਮਰੀਜ਼ ਕੀ ਕਹਿੰਦੇ ਹਨ",
+     "kind": "testimonials",
+     "blocks": [
+      {
+       "t": "p",
+       "x": "ਗੁਪਤਾ ਹਸਪਤਾਲ ਵਿੱਚ ਆਪਣੇ ਇਲਾਜ ਬਾਰੇ ਮਰੀਜ਼ਾਂ ਦੇ ਆਪਣੇ ਸ਼ਬਦ ਜਲਦੀ ਇੱਥੇ ਹੋਣਗੇ। [TODO: ਹਸਪਤਾਲ ਵੱਲੋਂ ਭੇਜੀਆਂ ਜਾਣ ਵਾਲੀਆਂ ਗਵਾਹੀਆਂ, ਹਰ ਮਰੀਜ਼ ਦੀ ਲਿਖਤੀ ਸਹਿਮਤੀ ਨਾਲ]"
+      }
+     ],
+     "items": [],
+     "form": {}
+    }
+   ]
+  }
+ }
+}

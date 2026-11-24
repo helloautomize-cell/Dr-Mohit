@@ -20,7 +20,7 @@ const CARDS: { icon: V2IconName; img: string; focal: string; chips: string[] }[]
       '/orthopaedics/knee-and-hip-replacement/',
     ],
   },
-  { icon: 'i-bone', img: '/images/photos/FR-1.jpg', focal: '50% 40%', chips: ['/orthopaedics/fractures-and-trauma/', '/orthopaedics/fractures-and-trauma/', '/orthopaedics/fractures-and-trauma/', '/orthopaedics/fractures-and-trauma/'] },
+  { icon: 'i-bone', img: '/images/photos/FR-1-2026.jpg', focal: '50% 40%', chips: ['/orthopaedics/fractures-and-trauma/', '/orthopaedics/fractures-and-trauma/', '/orthopaedics/fractures-and-trauma/', '/orthopaedics/fractures-and-trauma/'] },
   { icon: 'i-physio', img: '/images/photos/SP-1.jpg', focal: '55% 40%', chips: ['/orthopaedics/arthroscopy-and-sports-injuries/', '/orthopaedics/arthroscopy-and-sports-injuries/', '/orthopaedics/arthroscopy-and-sports-injuries/', '/orthopaedics/arthroscopy-and-sports-injuries/'] },
   { icon: 'i-heart', img: '/images/photos/BP-1.jpg', focal: '45% 35%', chips: ['/orthopaedics/back-pain-clinic/', '/orthopaedics/back-pain-clinic/', '/orthopaedics/back-pain-clinic/', '/orthopaedics/back-pain-clinic/'] },
   { icon: 'i-eye', img: '/images/photos/eye-cataract-day-surgery.jpg', focal: '40% 45%', chips: ['/eye-care/', '/eye-care/', '/eye-care/', '/eye-care/'] },

@@ -4,17 +4,16 @@ import { useRef } from 'react';
 import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 import { gsap, useDeferredGSAP as useGSAP, ANIM_OK, whenSectionNear } from './v2gsap';
-import { V2Icon } from './icons';
 
 // Inside the hospital — theatre photo starts full-screen on desktop and
 // shrinks into its centre grid slot while the four side tiles slide in.
 // Ported from resources/reference/hero-sections.html + .js.
 const TILES: { cls: string; img: string; cap: 'building' | 'theatre' | 'reception' | 'corridor' | 'daycare'; focal?: string }[] = [
-  { cls: 'v2-l1', img: '/images/photos/building-front.jpg', cap: 'building' },
-  { cls: 'v2-c', img: '/images/photos/operation-theatre.jpg', cap: 'theatre', focal: '50% 50%' },
-  { cls: 'v2-r1', img: '/images/photos/reception.jpg', cap: 'reception', focal: '50% 30%' },
-  { cls: 'v2-l2', img: '/images/photos/opd-corridor.jpg', cap: 'corridor' },
-  { cls: 'v2-r2', img: '/images/photos/day-care.jpg', cap: 'daycare' },
+  { cls: 'v2-l1', img: '/images/photos/building-front-2026.jpg', cap: 'building' },
+  { cls: 'v2-c', img: '/images/photos/operation-theatre-2026.jpg', cap: 'theatre', focal: '50% 50%' },
+  { cls: 'v2-r1', img: '/images/photos/reception-2026.jpg', cap: 'reception', focal: '50% 30%' },
+  { cls: 'v2-l2', img: '/images/photos/opd-corridor-2026.jpg', cap: 'corridor' },
+  { cls: 'v2-r2', img: '/images/photos/day-care-2026.jpg', cap: 'daycare' },
 ];
 
 export function V2Inside() {
@@ -60,7 +59,6 @@ export function V2Inside() {
           .fromTo('.v2-in-head', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.5 }, 0.45)
           .fromTo('.v2-it.v2-l1, .v2-it.v2-l2', { xPercent: -40, opacity: 0 }, { xPercent: 0, opacity: 1, stagger: 0.08, duration: 0.55, ease: 'power2.out' }, 0.4)
           .fromTo('.v2-it.v2-r1, .v2-it.v2-r2', { xPercent: 40, opacity: 0 }, { xPercent: 0, opacity: 1, stagger: 0.08, duration: 0.55, ease: 'power2.out' }, 0.4)
-          .fromTo('.v2-in-note', { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.8)
           .to({}, { duration: 0.25 });
       });
       mm.add(`(max-width:1023px) and ${ANIM_OK}`, () => {
@@ -98,10 +96,6 @@ export function V2Inside() {
             </figure>
           ))}
         </div>
-        <p className="v2-in-note">
-          <V2Icon name="i-pin" style={{ width: 18, height: 18 }} />
-          <span>{t('note')}</span>
-        </p>
       </div>
     </section>
   );

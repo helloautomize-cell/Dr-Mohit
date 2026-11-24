@@ -5,7 +5,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { useTranslations } from 'next-intl';
 import { V2Icon, type V2IconName } from './icons';
-import { SITE } from '@/lib/site-config';
+import { SITE, HOSPITAL_STATS } from '@/lib/site-config';
 
 // Home hero — three doctor panels (tablist) that auto-advance every 6s, pause
 // on hover, and open on hover (mouse), click/tap or arrow keys. Ported from
@@ -17,6 +17,7 @@ const PANELS: { key: 'mohit' | 'parul' | 'amit'; icon: V2IconName; img: string; 
 ];
 
 const YEARS = new Date().getFullYear() - 1980;
+const fmtCount = (n: number) => `${n.toLocaleString('en-IN')}+`;
 const AUTO_MS = 6000;
 
 type PanelCopy = { vt: string; dept: string; name: string; role: string; aria: string; alt: string };
@@ -59,10 +60,15 @@ export function V2Hero() {
         if (counting) return;
         counting = true;
         const start = performance.now();
+        const stats = [...section.querySelectorAll<HTMLElement>('[data-count-to]')];
         const tick = (time: number) => {
           const progress = Math.min(1, (time - start) / 1600);
-          const text = String(Math.round(YEARS * (1 - Math.pow(1 - progress, 3))));
+          const ease = 1 - Math.pow(1 - progress, 3);
+          const text = String(Math.round(YEARS * ease));
           if (year.textContent !== text) year.textContent = text;
+          stats.forEach((el) => {
+            el.textContent = fmtCount(Math.round(Number(el.dataset.countTo) * ease));
+          });
           if (progress < 1) countFrame = requestAnimationFrame(tick);
         };
         countFrame = requestAnimationFrame(tick);
@@ -99,6 +105,9 @@ export function V2Hero() {
         window.removeEventListener('scroll', onScroll);
         images.forEach((image) => { image.style.transform = ''; });
         year.textContent = String(YEARS);
+        section.querySelectorAll<HTMLElement>('[data-count-to]').forEach((el) => {
+          el.textContent = fmtCount(Number(el.dataset.countTo));
+        });
       };
     };
     sync();
@@ -235,6 +244,23 @@ export function V2Hero() {
             <div>
               <b>2025</b>
               <span>{t('factAward')}</span>
+            </div>
+          </div>
+          {/* OPD / IPD counters: values in lib/site-config HOSPITAL_STATS (TODO
+              until the hospital supplies them; a dash shows meanwhile). */}
+          <div className="v2-facts v2-facts2 v2-hfade">
+            {(['opd', 'ipd'] as const).map((k) => {
+              const v = HOSPITAL_STATS[k];
+              return (
+                <div key={k}>
+                  {v === null ? <b>—</b> : <b data-count-to={v}>{fmtCount(v)}</b>}
+                  <span>{t(k === 'opd' ? 'factOpd' : 'factIpd')}</span>
+                </div>
+              );
+            })}
+            <div>
+              <b>NABH</b>
+              <span>{t('factNabh')}</span>
             </div>
           </div>
         </div>

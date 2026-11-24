@@ -16,6 +16,7 @@ import { LIcon, type LineIconName } from '@/components/icons';
 import { SecHead } from '@/components/home/sections';
 import { Swipe } from '@/components/Swipe';
 import { PressBoard, MEDIA_CLIPS } from '@/components/PressBoard';
+import { Testimonials } from '@/components/info/Testimonials';
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -110,6 +111,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
         </div>
       </section>
       <WaveDivider from="brand" to="white" />
+      <Testimonials locale={l} />
       <WaveDivider from="white" to="sky" />
 
       {/* 4. Social channels (sky) */}
