@@ -7,7 +7,7 @@ import Image from 'next/image';
 import { useLocale, useTranslations } from 'next-intl';
 import type { Locale } from '@/i18n/routing';
 import { SITE } from '@/lib/site-config';
-import { NAV_MAIN, LEGAL_PAGES, ANSWERS_ITEM, navLabel } from '@/lib/nav';
+import { NAV_MAIN, LEGAL_PAGES, FOOTER_EXTRA, navLabel } from '@/lib/nav';
 import { copy } from '@/lib/copy';
 import { Logo } from '@/components/Logo';
 import { LIcon } from '@/components/icons';
@@ -38,7 +38,7 @@ export default function SiteFooter() {
       h: copy('global', 'Hospital', l),
       links: [
         ...NAV_MAIN.slice(4).map((n) => ({ href: n.href, label: navLabel(n.key, l) })),
-        { href: ANSWERS_ITEM.href, label: navLabel(ANSWERS_ITEM.key, l) },
+        ...FOOTER_EXTRA.map((n) => ({ href: n.href, label: navLabel(n.key, l) })),
         { href: '/contact/', label: t('contact') },
       ],
     },
@@ -74,6 +74,22 @@ export default function SiteFooter() {
               <div className="fhour">
                 <LIcon name="pin" />
                 <a href={SITE.mapsUrl} target="_blank" rel="noopener">{t('directions')}</a>
+              </div>
+            </div>
+            <div className="fsoc">
+              <h4>{navLabel('Follow us', l)}</h4>
+              <div className="fsoc-row">
+                <small>Gupta Hospital</small>
+                <a href={SITE.social.facebook} target="_blank" rel="noopener" aria-label="Gupta Hospital on Facebook"><LIcon name="fb" /></a>
+                <a href={SITE.social.instagram} target="_blank" rel="noopener" aria-label="Gupta Hospital on Instagram"><LIcon name="ig" /></a>
+                <a href={SITE.social.youtube} target="_blank" rel="noopener" aria-label="Gupta Hospital on YouTube"><LIcon name="yt" /></a>
+              </div>
+              <div className="fsoc-row">
+                <small>Dr. Mohit Gupta</small>
+                <a href={SITE.socialMohit.facebook} target="_blank" rel="noopener" aria-label="Dr. Mohit Gupta on Facebook"><LIcon name="fb" /></a>
+                <a href={SITE.socialMohit.facebookRobotic} target="_blank" rel="noopener" aria-label="Dr. Mohit Gupta Ortho Robotic Centre on Facebook"><LIcon name="fb" /></a>
+                <a href={SITE.socialMohit.instagram} target="_blank" rel="noopener" aria-label="Dr. Mohit Gupta on Instagram"><LIcon name="ig" /></a>
+                <a href={SITE.socialMohit.linkedin} target="_blank" rel="noopener" aria-label="Dr. Mohit Gupta on LinkedIn"><LIcon name="li" /></a>
               </div>
             </div>
           </div>

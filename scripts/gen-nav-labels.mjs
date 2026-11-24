@@ -66,6 +66,28 @@ const LITERALS = ['Book appointment', 'Robotic knee', 'Plan your visit'];
 // Chrome labels that have no entry in the content JSONs.
 const EXTRA = {
   'Patient answers': { en: 'Patient answers', pa: 'ਮਰੀਜ਼ਾਂ ਦੇ ਸਵਾਲ-ਜਵਾਬ' },
+  'Patient Answers': { en: 'Patient Answers', pa: 'ਮਰੀਜ਼ਾਂ ਦੇ ਸਵਾਲ-ਜਵਾਬ' },
+  'View all answers': { en: 'View all answers', pa: 'ਸਾਰੇ ਜਵਾਬ ਵੇਖੋ' },
+  'International patients': { en: 'International patients', pa: 'ਵਿਦੇਸ਼ੀ ਮਰੀਜ਼' },
+  'Insurance and TPA': { en: 'Insurance and TPA', pa: 'ਬੀਮਾ ਅਤੇ TPA' },
+  'Careers': { en: 'Careers', pa: 'ਨੌਕਰੀਆਂ' },
+  'Patient feedback': { en: 'Patient feedback', pa: 'ਮਰੀਜ਼ ਫੀਡਬੈਕ' },
+  'BMI calculator': { en: 'BMI calculator', pa: 'BMI ਕੈਲਕੁਲੇਟਰ' },
+  'Follow us': { en: 'Follow us', pa: 'ਸਾਡੇ ਨਾਲ ਜੁੜੋ' },
+  'Eye care overview': { en: 'Eye care overview', pa: 'ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ: ਸੰਖੇਪ' },
+  'Cataract': { en: 'Cataract', pa: 'ਮੋਤੀਆਬਿੰਦ' },
+  'LASIK surgery': { en: 'LASIK surgery', pa: 'ਲੇਸਿਕ ਸਰਜਰੀ' },
+  'Diabetic retinopathy': { en: 'Diabetic retinopathy', pa: 'ਸ਼ੂਗਰ ਨਾਲ ਪਰਦੇ ਦਾ ਨੁਕਸਾਨ' },
+  'Glaucoma': { en: 'Glaucoma', pa: 'ਕਾਲਾ ਮੋਤੀਆ (ਗਲੂਕੋਮਾ)' },
+  'Cornea': { en: 'Cornea', pa: 'ਕੋਰਨੀਆ' },
+  'Paediatric ophthalmology': { en: 'Paediatric ophthalmology', pa: 'ਬੱਚਿਆਂ ਦੀਆਂ ਅੱਖਾਂ' },
+  'Knee pain and arthritis': { en: 'Knee pain and arthritis', pa: 'ਗੋਡਿਆਂ ਦਾ ਦਰਦ ਅਤੇ ਗਠੀਆ' },
+  'Knee replacement': { en: 'Knee replacement', pa: 'ਗੋਡਾ ਬਦਲਣਾ' },
+  'Robotic knee replacement': { en: 'Robotic knee replacement', pa: 'ਰੋਬੋਟਿਕ ਗੋਡਾ ਬਦਲਣਾ' },
+  'Hip replacement': { en: 'Hip replacement', pa: 'ਚੂਲਾ ਬਦਲਣਾ' },
+  'Fractures and trauma': { en: 'Fractures and trauma', pa: 'ਹੱਡੀ ਟੁੱਟਣਾ ਅਤੇ ਸੱਟਾਂ' },
+  'Arthroscopy and sports injuries': { en: 'Arthroscopy and sports injuries', pa: 'ਆਰਥਰੋਸਕੋਪੀ ਅਤੇ ਖੇਡ ਸੱਟਾਂ' },
+  'Back pain, slip disc and sciatica': { en: 'Back pain, slip disc and sciatica', pa: 'ਕਮਰ ਦਰਦ, ਸਲਿੱਪ ਡਿਸਕ ਅਤੇ ਸਾਇਟਿਕਾ' },
 };
 
 const keys = [...new Set([...NAV_MAIN, ...ORTHO_MENU, ...LITERALS])];

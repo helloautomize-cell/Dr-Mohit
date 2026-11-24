@@ -19,14 +19,6 @@
     "en": "A physiotherapist guides a woman through a core exercise",
     "pa": "ਫਿਜ਼ੀਓਥੈਰੇਪਿਸਟ ਇੱਕ ਔਰਤ ਨੂੰ ਕੋਰ ਕਸਰਤ ਕਰਵਾਉਂਦੇ ਹੋਏ"
   },
-  "photos/building-front": {
-    "en": "Gupta Hospital building on Power House Road, Bathinda",
-    "pa": "ਪਾਵਰ ਹਾਊਸ ਰੋਡ, ਬਠਿੰਡਾ ਤੇ ਗੁਪਤਾ ਹਸਪਤਾਲ ਦੀ ਇਮਾਰਤ"
-  },
-  "photos/day-care": {
-    "en": "Day care room at Gupta Hospital",
-    "pa": "ਗੁਪਤਾ ਹਸਪਤਾਲ ਦਾ ਡੇ-ਕੇਅਰ ਕਮਰਾ"
-  },
   "photos/doctor-amit-armchair-portrait": {
     "en": "Dr. Amit Gupta seated in the counselling room",
     "pa": "ਡਾ. ਅਮਿਤ ਗੁਪਤਾ ਸਲਾਹ ਕਮਰੇ ਵਿੱਚ ਬੈਠੇ"
@@ -195,10 +187,6 @@
     "en": "An artificial eye lens held on a gloved fingertip",
     "pa": "ਦਸਤਾਨੇ ਦੀ ਉੰਗਲੀ ਤੇ ਰੱਖਿਆ ਨਕਲੀ ਅੱਖ ਦਾ ਲੈਂਜ਼"
   },
-  "photos/FR-1": {
-    "en": "Dr. Mohit Gupta checks a young man's forearm cast",
-    "pa": "ਡਾ. ਮੋਹਿਤ ਗੁਪਤਾ ਇੱਕ ਨੌਜਵਾਨ ਦੀ ਬਾਂਹ ਦਾ ਪਲਸਤਰ ਜਾਂਚਦੇ ਹੋਏ"
-  },
   "photos/FR-2": {
     "en": "Dr. Mohit Gupta explains a hip fracture X-ray to a mother and son",
     "pa": "ਡਾ. ਮੋਹਿਤ ਗੁਪਤਾ ਮਾਂ ਅਤੇ ਪੁੱਤਰ ਨੂੰ ਚੂਲੇ ਦੇ ਫ੍ਰੈਕਚਰ ਦਾ ਐਕਸ-ਰੇ ਸਮਝਾਉਂਦੇ ਹੋਏ"
@@ -227,14 +215,6 @@
     "en": "Dr. Amit Gupta listens to a patient during a counselling session",
     "pa": "ਡਾ. ਅਮਿਤ ਗੁਪਤਾ ਸਲਾਹ ਸੈਸ਼ਨ ਵਿੱਚ ਮਰੀਜ਼ ਦੀ ਗੱਲ ਸੁਣਦੇ ਹਨ"
   },
-  "photos/opd-corridor": {
-    "en": "OPD corridor at Gupta Hospital",
-    "pa": "ਗੁਪਤਾ ਹਸਪਤਾਲ ਦਾ OPD ਗਲਿਆਰਾ"
-  },
-  "photos/operation-theatre": {
-    "en": "Operation theatre at Gupta Hospital",
-    "pa": "ਗੁਪਤਾ ਹਸਪਤਾਲ ਦਾ ਆਪਰੇਸ਼ਨ ਥਿਏਟਰ"
-  },
   "photos/ortho-hero-xray-consult": {
     "en": "Dr. Mohit Gupta explains a knee X-ray to an elderly couple",
     "pa": "ਡਾ. ਮੋਹਿਤ ਗੁਪਤਾ ਇੱਕ ਬਜ਼ੁਰਗ ਜੋੜੇ ਨੂੰ ਗੋਡੇ ਦਾ ਐਕਸ-ਰੇ ਸਮਝਾਉਂਦੇ ਹਨ"
@@ -258,10 +238,6 @@
   "photos/psychiatry-clinic": {
     "en": "Psychiatry consultation room at Gupta Hospital",
     "pa": "ਗੁਪਤਾ ਹਸਪਤਾਲ ਦਾ ਮਨੋਰੋਗ ਸਲਾਹ ਕਮਰਾ"
-  },
-  "photos/reception": {
-    "en": "Reception area at Gupta Hospital",
-    "pa": "ਗੁਪਤਾ ਹਸਪਤਾਲ ਦਾ ਰਿਸੈਪਸ਼ਨ"
   },
   "photos/robotic-hero-mohit-velys": {
     "en": "Dr. Mohit Gupta beside the VELYS robotic knee system in the operation theatre",
@@ -290,5 +266,29 @@
   "brand/nabh-badge": {
     "en": "NABH Entry Level Certified badge",
     "pa": "NABH ਐਂਟਰੀ ਲੈਵਲ ਸਰਟੀਫਾਈਡ ਬੈਜ"
+  },
+  "photos/building-front-2026": {
+    "en": "Gupta Hospital building on Power House Road, Bathinda",
+    "pa": "ਪਾਵਰ ਹਾਊਸ ਰੋਡ, ਬਠਿੰਡਾ ਤੇ ਗੁਪਤਾ ਹਸਪਤਾਲ ਦੀ ਇਮਾਰਤ"
+  },
+  "photos/operation-theatre-2026": {
+    "en": "Operation theatre at Gupta Hospital",
+    "pa": "ਗੁਪਤਾ ਹਸਪਤਾਲ ਦਾ ਆਪਰੇਸ਼ਨ ਥਿਏਟਰ"
+  },
+  "photos/reception-2026": {
+    "en": "Reception desk at Gupta Hospital",
+    "pa": "ਗੁਪਤਾ ਹਸਪਤਾਲ ਦਾ ਰਿਸੈਪਸ਼ਨ ਡੈਸਕ"
+  },
+  "photos/opd-corridor-2026": {
+    "en": "OPD corridor at Gupta Hospital",
+    "pa": "ਗੁਪਤਾ ਹਸਪਤਾਲ ਦਾ OPD ਗਲਿਆਰਾ"
+  },
+  "photos/day-care-2026": {
+    "en": "Day care room with reclining chairs at Gupta Hospital",
+    "pa": "ਗੁਪਤਾ ਹਸਪਤਾਲ ਦਾ ਡੇ-ਕੇਅਰ ਕਮਰਾ"
+  },
+  "photos/FR-1-2026": {
+    "en": "Dr. Mohit Gupta checks a young man's forearm cast",
+    "pa": "ਡਾ. ਮੋਹਿਤ ਗੁਪਤਾ ਇੱਕ ਨੌਜਵਾਨ ਦੀ ਬਾਂਹ ਦਾ ਪਲਸਤਰ ਜਾਂਚਦੇ ਹੋਏ"
   }
 }

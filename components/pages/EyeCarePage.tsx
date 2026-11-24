@@ -16,6 +16,7 @@ import { ImageSlot } from '../ImageSlot';
 import { ReviewerBox } from '../Confirm';
 import { slot } from '@/lib/image-slots';
 import { SITE } from '@/lib/site-config';
+import { EyeRelated } from '../info/EyeExtras';
 
 const SIGNS = [
   'Cloudy, dim or yellowed vision',
@@ -65,6 +66,12 @@ export function EyeCarePage({ locale }: { locale: Locale }) {
           <EyeServices label={c('Services')} />
         </div>
       </section>
+      <EyeRelated
+        current=""
+        locale={locale}
+        overview={false}
+        title={locale === 'pa' ? 'ਹਰ ਹਾਲਤ ਬਾਰੇ ਵਿਸਥਾਰ ਨਾਲ' : 'Detailed guides'}
+      />
       <WaveDivider from="white" to="mint" />
 
       <section className="sec" style={{ background: 'var(--mint)' }}>
