@@ -3,7 +3,7 @@
 import type { JSX } from 'react';
 
 export type IconName = "arm" | "assess" | "balance" | "bed" | "blood" | "body" | "bone" | "brain" | "bulb" | "calm" | "card" | "cataract" | "chat" | "cloud" | "drop" | "family" | "file" | "globe" | "gyn" | "hands" | "head" | "heart" | "home" | "icu" | "lab" | "leaf" | "lens" | "lock" | "map" | "mood" | "moon" | "ot" | "physio" | "pill" | "scale" | "shield" | "sprout" | "sunmoon" | "talk" | "walk" | "wave" | "xray";
-export type LineIconName = "card" | "clock" | "eye" | "fb" | "file" | "ig" | "img" | "mail" | "phone" | "pin" | "sun" | "wa" | "yt";
+export type LineIconName = "card" | "clock" | "eye" | "fb" | "file" | "ig" | "img" | "li" | "mail" | "phone" | "pin" | "sun" | "wa" | "yt";
 
 const D: Record<IconName, JSX.Element> = {
   "arm": <><circle className="b" cx="24" cy="24" r="22"/><path d="M34 37h8M38 37V27L26 19l-8 4" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"/><circle cx="38" cy="27" r="2.5" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"/><circle cx="26" cy="19" r="2.5" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"/><path d="M18 23l-6 3 2 4 6-3" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"/></>,
@@ -58,6 +58,8 @@ const L: Record<LineIconName, JSX.Element> = {
   "file": <><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h4"/></>,
   "ig": <><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></>,
   "img": <><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></>,
+  // added by hand (Nov 2026): the icon source folder is not in the repo
+  "li": <><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></>,
   "mail": <><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></>,
   "phone": <><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></>,
   "pin": <><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></>,

@@ -10,15 +10,40 @@ export interface NavItem {
   key: string;
   /** path under the locale root, e.g. "/orthopaedics/" */
   href: string;
+  /** dropdown shown for this item in the header and mobile menu */
+  menu?: 'ortho' | 'eye' | 'answers';
 }
 
+// Main navigation: 8 items at most. Careers, Feedback, BMI and Insurance/TPA
+// live in the footer (FOOTER_EXTRA).
 export const NAV_MAIN: NavItem[] = [
-  { key: 'Orthopaedics', href: '/orthopaedics/' },
-  { key: 'Eye care', href: '/eye-care/' },
+  { key: 'Orthopaedics', href: '/orthopaedics/', menu: 'ortho' },
+  { key: 'Eye care', href: '/eye-care/', menu: 'eye' },
   { key: 'Mental health', href: '/mental-health/' },
   { key: 'Doctors', href: '/doctors/' },
+  { key: 'Patient Answers', href: '/answers/', menu: 'answers' },
+  { key: 'International patients', href: '/international-patients/' },
   { key: 'About', href: '/about/' },
   { key: 'Media', href: '/media/' },
+];
+
+// Eye care dropdown entries.
+export const EYE_MENU: NavItem[] = [
+  { key: 'Eye care overview', href: '/eye-care/' },
+  { key: 'Cataract', href: '/eye-care/cataract/' },
+  { key: 'LASIK surgery', href: '/eye-care/lasik-surgery/' },
+  { key: 'Diabetic retinopathy', href: '/eye-care/diabetic-retinopathy/' },
+  { key: 'Glaucoma', href: '/eye-care/glaucoma/' },
+  { key: 'Cornea', href: '/eye-care/cornea/' },
+  { key: 'Paediatric ophthalmology', href: '/eye-care/paediatric-ophthalmology/' },
+];
+
+// Less-used pages, linked from the footer.
+export const FOOTER_EXTRA: NavItem[] = [
+  { key: 'Insurance and TPA', href: '/insurance-and-tpa/' },
+  { key: 'Careers', href: '/careers/' },
+  { key: 'Patient feedback', href: '/patient-feedback/' },
+  { key: 'BMI calculator', href: '/bmi-calculator/' },
 ];
 
 // Orthopaedics dropdown entries (compact grid).
@@ -31,8 +56,7 @@ export const ORTHO_MENU: NavItem[] = [
   { key: 'Back pain clinic', href: '/orthopaedics/back-pain-clinic/' },
 ];
 
-// Patient answers hub: shown as a highlighted full-width row in the
-// Orthopaedics dropdown, in the mobile Orthopaedics group and in the footer.
+// Patient answers hub ("View all answers" in the Patient Answers dropdown).
 export const ANSWERS_ITEM: NavItem = { key: 'Patient answers', href: '/answers/' };
 
 export const LEGAL_PAGES: NavItem[] = [

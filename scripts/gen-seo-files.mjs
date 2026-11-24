@@ -11,6 +11,23 @@ const site = JSON.parse(readFileSync(join(ROOT, 'resources/content/site-content.
 const ortho = JSON.parse(readFileSync(join(ROOT, 'resources/content/ortho-subpages.en-pa.json'), 'utf8'));
 // Patient answers (/answers/): doctor-approved question pages, English only.
 const answers = JSON.parse(readFileSync(join(ROOT, 'resources/content/answers.en.json'), 'utf8'));
+// Pages written for review (content-review/*.md -> review-pages.json, built
+// first at prebuild). Markers are stripped, so unconfirmed facts never appear.
+const review = JSON.parse(readFileSync(join(ROOT, 'resources/content/review-pages.json'), 'utf8'));
+const rPlain = (s) => mdPlain(s.replace(/\s*\[(?:CONFIRM|TODO):[^\]]*\]/g, '')).trim();
+const REVIEW_LIST = ['eye-cataract', 'eye-lasik', 'eye-diabetic-retinopathy', 'eye-glaucoma', 'eye-cornea', 'eye-paediatric', 'international', 'tpa', 'bmi'].filter((id) => review[id]);
+function reviewText(p, lang) {
+  const L = p[lang];
+  const bl = (b) =>
+    b.t === 'p' || b.t === 'h3' ? [rPlain(b.x)] : b.t === 'ul' ? b.items.map((i) => `- ${rPlain(i)}`) : b.t === 'ol' ? b.items.map((i, n) => `${n + 1}. ${rPlain(i)}`) : [b.head, ...b.rows].map((r) => r.map(rPlain).join(' | '));
+  const out = [`# ${rPlain(L.h1)}`, '', ...L.lede.flatMap(bl)];
+  for (const s of L.sections) {
+    if (s.kind === 'form' || s.kind === 'tool' || s.kind === 'cta') continue;
+    out.push('', `## ${rPlain(s.h)}`, ...s.blocks.flatMap(bl));
+    for (const it of s.items) out.push('', `### ${rPlain(it.h.replace(/\s*\{[a-z]+\}$/, ''))}`, ...it.blocks.flatMap(bl));
+  }
+  return out.filter((l, i, arr) => !(l === '' && arr[i - 1] === '')).join('\n');
+}
 const mdPlain = (s) => s.replace(/\*\*(.+?)\*\*/g, '$1').replace(/\[(.+?)\]\((.+?)\)/g, '$1');
 const ANSWER_GROUPS = [...new Set(answers.map((a) => a.cluster))];
 function answerText(a) {
@@ -217,7 +234,9 @@ const llmsLines = [
   `- WhatsApp: ${SITE_FACTS.whatsapp}`,
   `- Email: ${SITE_FACTS.email}`,
   `- Hours: ${SITE_FACTS.hours}`,
-  '- Insurance: Ayushman Bharat PM-JAY empanelled (since 2019); ask the team whether your card and procedure are eligible',
+  '- Accreditation: NABH Entry Level Certified hospital',
+  '- Insurance: Ayushman Bharat PM-JAY empanelled (since 2019), ECHS and CAPF; cashless treatment with Bajaj Allianz, Cholamandalam, HDFC ERGO, IFFCO Tokio, Tata AIG, ICICI Lombard, Star Health, Care Health, United Health Care Parekh, Medibuddy, MDIndia, Paramount, Family Health Plan, Medsave, Good Health and Safeway; ask the team whether your card and procedure are eligible',
+  '- Facilities: 24x7 emergency and casualty, modular operation theatres, High Dependency Unit, step-down ward for surgical patients, deluxe rooms, in-house X-ray, pathology laboratory and pharmacy, infection control',
   '- Consultation fee: shared at the time of booking',
   '- Languages: Punjabi, Hindi and English',
   '- Award: Tribune Health Care Award 2025',
@@ -251,6 +270,14 @@ const llmsLines = [
   `- Cataract surgery lens options and cost, same-day phaco surgery: ${BASE}/eye-care/`,
   `- Will I need psychiatric medicines for life, is de-addiction treatment confidential: ${BASE}/mental-health/`,
   `- Coming from outside Bathinda, what to bring, OPD timings: ${BASE}/plan-your-visit/`,
+  '',
+  '## Eye care guides (Dr. Parul Gupta)',
+  '',
+  ...REVIEW_LIST.filter((id) => review[id].kind === 'eye').map((id) => `- ${rPlain(review[id].en.h1)}: ${BASE}${review[id].slug}`),
+  '',
+  '## Patients from abroad, insurance and tools',
+  '',
+  ...REVIEW_LIST.filter((id) => review[id].kind !== 'eye').map((id) => `- ${rPlain(review[id].en.h1)}: ${BASE}${review[id].slug}`),
   '',
   '## Patient answers: each question and the page that answers it',
   '',
@@ -339,6 +366,12 @@ for (const lang of ['en', 'pa']) {
     const url = `${BASE}${lang === 'pa' ? '/pa' : ''}${routeOf(p)}`;
     full.push(`\n${'#'.repeat(72)}\n# ${p.title}\n# ${url}\n${'#'.repeat(72)}\n`);
     full.push(p.doctor ? doctorToMd(doctorFacts(p.doctor), lang) : stringsToMd(pageEntries(p), lang));
+    full.push('');
+  }
+  for (const id of REVIEW_LIST) {
+    const p = review[id];
+    full.push(`\n${'#'.repeat(72)}\n# ${rPlain(p[lang].h1)}\n# ${BASE}${lang === 'pa' ? '/pa' : ''}${p.slug}\n${'#'.repeat(72)}\n`);
+    full.push(reviewText(p, lang));
     full.push('');
   }
   if (lang === 'en') {

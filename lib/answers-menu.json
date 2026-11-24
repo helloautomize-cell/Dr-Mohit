@@ -1,0 +1,171 @@
+[
+ {
+  "name": "Knee pain and arthritis",
+  "icon": "Knee and hip replacement",
+  "anchor": "knee-pain-and-arthritis",
+  "items": [
+   {
+    "label": "Which doctor for knee pain",
+    "href": "/answers/knee-pain-orthopaedic-or-general-physician/"
+   },
+   {
+    "label": "Knee pain on stairs",
+    "href": "/answers/knee-pain-climbing-stairs/"
+   },
+   {
+    "label": "Knee arthritis without surgery",
+    "href": "/answers/knee-arthritis-treatment-without-surgery/"
+   }
+  ]
+ },
+ {
+  "name": "Knee replacement",
+  "icon": "Knee and hip replacement",
+  "anchor": "knee-replacement",
+  "items": [
+   {
+    "label": "Do I need knee replacement?",
+    "href": "/answers/do-i-need-knee-replacement/"
+   },
+   {
+    "label": "Total vs partial knee replacement",
+    "href": "/answers/total-vs-partial-knee-replacement/"
+   },
+   {
+    "label": "Knee replacement cost",
+    "href": "/answers/knee-replacement-cost-bathinda/"
+   },
+   {
+    "label": "Both knees at the same time",
+    "href": "/answers/both-knees-replacement-same-time/"
+   },
+   {
+    "label": "Second opinion before surgery",
+    "href": "/answers/second-opinion-before-knee-replacement/"
+   },
+   {
+    "label": "Walking after knee replacement",
+    "href": "/answers/walking-after-knee-replacement/"
+   },
+   {
+    "label": "Physiotherapy after knee replacement",
+    "href": "/answers/physiotherapy-after-knee-replacement/"
+   }
+  ]
+ },
+ {
+  "name": "Robotic knee replacement",
+  "icon": "Robotic knee replacement",
+  "anchor": "robotic-knee-replacement",
+  "items": [
+   {
+    "label": "Robotic vs traditional",
+    "href": "/answers/robotic-vs-traditional-knee-replacement/"
+   },
+   {
+    "label": "How VELYS works",
+    "href": "/answers/velys-robotic-knee-replacement/"
+   },
+   {
+    "label": "Who suits robotic surgery",
+    "href": "/answers/robotic-knee-replacement-eligibility/"
+   },
+   {
+    "label": "Robotic knee replacement cost",
+    "href": "/answers/robotic-knee-replacement-cost-bathinda/"
+   }
+  ]
+ },
+ {
+  "name": "Hip replacement",
+  "icon": "Knee and hip replacement",
+  "anchor": "hip-replacement",
+  "items": [
+   {
+    "label": "When hip replacement is needed",
+    "href": "/answers/when-is-hip-replacement-needed/"
+   },
+   {
+    "label": "Causes of hip pain",
+    "href": "/answers/hip-pain-causes-arthritis-or-other/"
+   },
+   {
+    "label": "Hip replacement cost",
+    "href": "/answers/hip-replacement-cost-bathinda/"
+   }
+  ]
+ },
+ {
+  "name": "Fractures and trauma",
+  "icon": "Fractures and trauma",
+  "anchor": "fractures-and-trauma",
+  "items": [
+   {
+    "label": "Does every fracture need surgery?",
+    "href": "/answers/does-every-fracture-need-surgery/"
+   },
+   {
+    "label": "Leg injury after an accident",
+    "href": "/answers/leg-injury-after-road-accident/"
+   },
+   {
+    "label": "Bone-setter for a fracture",
+    "href": "/answers/bone-setter-for-fracture/"
+   },
+   {
+    "label": "Hip fracture surgery in older adults",
+    "href": "/answers/hip-fracture-surgery-elderly/"
+   },
+   {
+    "label": "Untreated hip fracture",
+    "href": "/answers/untreated-hip-fracture-elderly/"
+   },
+   {
+    "label": "Walking after a hip fracture",
+    "href": "/answers/walking-after-hip-fracture/"
+   }
+  ]
+ },
+ {
+  "name": "Arthroscopy and sports injuries",
+  "icon": "Arthroscopy and sports injuries",
+  "anchor": "arthroscopy-and-sports-injuries",
+  "items": [
+   {
+    "label": "Meniscus tear: surgery or not",
+    "href": "/answers/meniscus-tear-surgery-or-not/"
+   },
+   {
+    "label": "Knee ligament tear signs",
+    "href": "/answers/knee-ligament-tear-symptoms/"
+   },
+   {
+    "label": "Arthroscopy recovery time",
+    "href": "/answers/knee-arthroscopy-recovery-time/"
+   }
+  ]
+ },
+ {
+  "name": "Back pain, slip disc and sciatica",
+  "icon": "Back pain clinic",
+  "anchor": "back-pain-slip-disc-and-sciatica",
+  "items": [
+   {
+    "label": "Slip disc without surgery",
+    "href": "/answers/slip-disc-treatment-without-surgery/"
+   },
+   {
+    "label": "Back pain down the leg",
+    "href": "/answers/back-pain-radiating-to-leg/"
+   },
+   {
+    "label": "When slip disc needs surgery",
+    "href": "/answers/slip-disc-surgery-when-needed/"
+   },
+   {
+    "label": "Neck pain from computer work",
+    "href": "/answers/neck-pain-from-computer-work/"
+   }
+  ]
+ }
+]

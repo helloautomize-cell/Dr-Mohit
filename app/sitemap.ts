@@ -22,6 +22,17 @@ const ROUTES: { path: string; priority: number }[] = [
   { path: '/media', priority: 0.5 },
   { path: '/contact', priority: 0.8 },
   { path: '/plan-your-visit', priority: 0.6 },
+  { path: '/eye-care/cataract', priority: 0.8 },
+  { path: '/eye-care/lasik-surgery', priority: 0.8 },
+  { path: '/eye-care/diabetic-retinopathy', priority: 0.7 },
+  { path: '/eye-care/glaucoma', priority: 0.7 },
+  { path: '/eye-care/cornea', priority: 0.7 },
+  { path: '/eye-care/paediatric-ophthalmology', priority: 0.7 },
+  { path: '/international-patients', priority: 0.7 },
+  { path: '/insurance-and-tpa', priority: 0.7 },
+  { path: '/careers', priority: 0.4 },
+  { path: '/patient-feedback', priority: 0.3 },
+  { path: '/bmi-calculator', priority: 0.5 },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

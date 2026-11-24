@@ -8,7 +8,8 @@ import { Link } from '@/i18n/navigation';
 import { useLocale, useTranslations } from 'next-intl';
 import type { Locale } from '@/i18n/routing';
 import { SITE } from '@/lib/site-config';
-import { NAV_MAIN, ORTHO_MENU, ANSWERS_ITEM, navLabel } from '@/lib/nav';
+import { NAV_MAIN, ORTHO_MENU, EYE_MENU, ANSWERS_ITEM, navLabel } from '@/lib/nav';
+import { ANSWER_MENU } from '@/lib/answers-menu';
 import LocaleSwitch from '@/components/LocaleSwitch';
 import { OrthoMenuIcon } from '@/components/shell/OrthoMenuIcons';
 
@@ -52,31 +53,56 @@ export default function MobileMenu({
         <Link href="/" onClick={onClose} className="mrow">
           {t('homePage')}
         </Link>
-        {/* Orthopaedics group as accordion */}
-        <details className="mgrp">
-          <summary className="mrow">{navLabel('Orthopaedics', l)}</summary>
-          <div className="msub">
-            {ORTHO_MENU.map((s) => (
-              <Link key={s.key} href={s.href} onClick={onClose} className="mrow sub">
-                <span className="ddic" aria-hidden="true">
-                  <OrthoMenuIcon k={s.key} />
-                </span>
-                {navLabel(s.key, l)}
-              </Link>
-            ))}
-            <Link href={ANSWERS_ITEM.href} onClick={onClose} className="mrow sub mans">
-              <span className="ddic" aria-hidden="true">
-                <OrthoMenuIcon k={ANSWERS_ITEM.key} />
-              </span>
-              {navLabel(ANSWERS_ITEM.key, l)}
+        {NAV_MAIN.map((item) =>
+          item.menu === 'answers' ? (
+            <details className="mgrp" key={item.href}>
+              <summary className="mrow">{navLabel(item.key, l)}</summary>
+              <div className="msub mans-sub">
+                {ANSWER_MENU.map((g) => (
+                  <details className="mgrp mgrp2" key={g.name}>
+                    <summary className="mrow sub">
+                      <span className="ddic" aria-hidden="true">
+                        <OrthoMenuIcon k={g.icon} />
+                      </span>
+                      {navLabel(g.name, l)}
+                    </summary>
+                    <div className="msub" lang="en">
+                      {g.items.map((a) => (
+                        <Link key={a.href} href={a.href} onClick={onClose} className="mrow sub mq2">
+                          {a.label}
+                        </Link>
+                      ))}
+                    </div>
+                  </details>
+                ))}
+                <Link href={ANSWERS_ITEM.href} onClick={onClose} className="mrow sub mans">
+                  <span className="ddic" aria-hidden="true">
+                    <OrthoMenuIcon k="Patient answers" />
+                  </span>
+                  {navLabel('View all answers', l)}
+                </Link>
+              </div>
+            </details>
+          ) : item.menu ? (
+            <details className="mgrp" key={item.href}>
+              <summary className="mrow">{navLabel(item.key, l)}</summary>
+              <div className="msub">
+                {(item.menu === 'eye' ? EYE_MENU : ORTHO_MENU).map((s) => (
+                  <Link key={s.key} href={s.href} onClick={onClose} className="mrow sub">
+                    <span className="ddic" aria-hidden="true">
+                      <OrthoMenuIcon k={s.key} />
+                    </span>
+                    {navLabel(s.key, l)}
+                  </Link>
+                ))}
+              </div>
+            </details>
+          ) : (
+            <Link key={item.href} href={item.href} onClick={onClose} className="mrow">
+              {navLabel(item.key, l)}
             </Link>
-          </div>
-        </details>
-        {NAV_MAIN.slice(1).map((item) => (
-          <Link key={item.href} href={item.href} onClick={onClose} className="mrow">
-            {navLabel(item.key, l)}
-          </Link>
-        ))}
+          ),
+        )}
         <Link href="/contact/" onClick={onClose} className="mrow">
           {navLabel('Book appointment', l)}
         </Link>

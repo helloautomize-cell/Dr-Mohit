@@ -10,7 +10,8 @@ import { Link, usePathname } from '@/i18n/navigation';
 import { useLocale, useTranslations } from 'next-intl';
 import type { Locale } from '@/i18n/routing';
 import { SITE } from '@/lib/site-config';
-import { NAV_MAIN, ORTHO_MENU, ANSWERS_ITEM, navLabel } from '@/lib/nav';
+import { NAV_MAIN, ORTHO_MENU, EYE_MENU, ANSWERS_ITEM, navLabel, type NavItem } from '@/lib/nav';
+import { ANSWER_MENU } from '@/lib/answers-menu';
 import LocaleSwitch from '@/components/LocaleSwitch';
 import { BookButton } from '@/components/Buttons';
 
@@ -58,9 +59,9 @@ export default function SiteHeader({ onMenu }: { onMenu: () => void }) {
 
           <Nav.Root className="navroot" delayDuration={150}>
             <Nav.List className="main navlist" aria-label={t('main')}>
-              {NAV_MAIN.map((item, i) =>
-                i === 0 ? (
-                  <Nav.Item key={item.href} value="ortho">
+              {NAV_MAIN.map((item) =>
+                item.menu ? (
+                  <Nav.Item key={item.href} value={item.menu}>
                     <Nav.Trigger
                       className={`navlink${current(item.href) ? ' cur' : ''}`}
                       aria-current={current(item.href) ? 'page' : undefined}
@@ -69,42 +70,78 @@ export default function SiteHeader({ onMenu }: { onMenu: () => void }) {
                       <span className="caret" aria-hidden="true" />
                     </Nav.Trigger>
                     <Nav.Content className="ddpanel">
-                      {/* explicit CSS grid — Radix viewport bug workaround */}
-                      <div className="ddgrid">
-                        {ORTHO_MENU.map((sub) => (
-                          <Nav.Link key={sub.key} asChild>
-                            <Link href={sub.href} className="ddlink">
+                      {item.menu === 'answers' ? (
+                        <div className="ddgrid ddans">
+                          {ANSWER_MENU.map((g) => (
+                            <div className="ddgrp" key={g.name}>
+                              <Nav.Link asChild>
+                                <Link href={`/answers/#${g.anchor}`} className="ddgh">
+                                  <span className="ddic" aria-hidden="true">
+                                    <OrthoMenuIcon k={g.icon} />
+                                  </span>
+                                  {navLabel(g.name, l)}
+                                </Link>
+                              </Nav.Link>
+                              <ul lang="en">
+                                {g.items.map((a) => (
+                                  <li key={a.href}>
+                                    <Nav.Link asChild>
+                                      <Link href={a.href} prefetch={false}>
+                                        {a.label}
+                                      </Link>
+                                    </Nav.Link>
+                                  </li>
+                                ))}
+                              </ul>
+                            </div>
+                          ))}
+                          <Nav.Link asChild>
+                            <Link href={ANSWERS_ITEM.href} className="ddlink ddwide ddall">
                               <span className="ddic" aria-hidden="true">
-                                <OrthoMenuIcon k={sub.key} />
+                                <OrthoMenuIcon k="Patient answers" />
                               </span>
-                              {navLabel(sub.key, l)}
+                              {navLabel('View all answers', l)}
+                              <span aria-hidden="true">→</span>
                             </Link>
                           </Nav.Link>
-                        ))}
-                        <Nav.Link asChild>
-                          <Link href={ANSWERS_ITEM.href} className="ddlink ddwide">
-                            <span className="ddic" aria-hidden="true">
-                              <OrthoMenuIcon k={ANSWERS_ITEM.key} />
-                            </span>
-                            {navLabel(ANSWERS_ITEM.key, l)}
-                          </Link>
-                        </Nav.Link>
-                        <Nav.Link asChild>
-                          <Link href="/doctors/" className="dddoc">
-                            <Image
-                              src="/images/photos/dr-mohit-gupta-desk-avatar.jpg"
-                              alt=""
-                              width={44}
-                              height={44}
-                              className="dddoc-im"
-                            />
-                            <span>
-                              <b>Dr. Mohit Gupta</b>
-                              <small>{t('orthoLead')}</small>
-                            </span>
-                          </Link>
-                        </Nav.Link>
-                      </div>
+                        </div>
+                      ) : (
+                        /* explicit CSS grid — Radix viewport bug workaround */
+                        <div className="ddgrid">
+                          {(item.menu === 'eye' ? EYE_MENU : ORTHO_MENU).map((sub: NavItem) => (
+                            <Nav.Link key={sub.key} asChild>
+                              <Link href={sub.href} className="ddlink">
+                                <span className="ddic" aria-hidden="true">
+                                  <OrthoMenuIcon k={sub.key} />
+                                </span>
+                                {navLabel(sub.key, l)}
+                              </Link>
+                            </Nav.Link>
+                          ))}
+                          <Nav.Link asChild>
+                            <Link
+                              href={item.menu === 'eye' ? '/doctors/dr-parul-gupta/' : '/doctors/'}
+                              className="dddoc"
+                            >
+                              <Image
+                                src={
+                                  item.menu === 'eye'
+                                    ? '/images/photos/dr-parul-gupta-saree-avatar.jpg'
+                                    : '/images/photos/dr-mohit-gupta-desk-avatar.jpg'
+                                }
+                                alt=""
+                                width={44}
+                                height={44}
+                                className="dddoc-im"
+                              />
+                              <span>
+                                <b>{item.menu === 'eye' ? 'Dr. Parul Gupta' : 'Dr. Mohit Gupta'}</b>
+                                <small>{item.menu === 'eye' ? t('eyeLead') : t('orthoLead')}</small>
+                              </span>
+                            </Link>
+                          </Nav.Link>
+                        </div>
+                      )}
                     </Nav.Content>
                   </Nav.Item>
                 ) : (

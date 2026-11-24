@@ -22,6 +22,8 @@ import { V2Story } from '@/components/home-v2/V2Story';
 import { V2Faq } from '@/components/home-v2/V2Faq';
 import { V2Visit } from '@/components/home-v2/V2Visit';
 import { V2Fx } from '@/components/home-v2/V2Fx';
+import { UspStrip } from '@/components/home-v2/UspStrip';
+import { HomeInsurance } from '@/components/home-v2/HomeInsurance';
 import '@/components/home-v2/home-v2.css';
 import type { Metadata } from 'next';
 
@@ -81,6 +83,9 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       {/* 1. Hero — three doctor panels (white + sky panel) */}
       <V2Hero />
 
+      {/* 1b. Facilities and schemes strip (white) */}
+      <UspStrip />
+
       {/* 2. Who we are statement (white) */}
       <V2Statement locale={l} />
       <WaveDivider from="white" to="navy" />
@@ -108,7 +113,11 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 
       {/* 6. Four decades, one address (mint) — years is computed, not typed */}
       <V2Bento locale={l} />
-      <WaveDivider from="mint" to="white" />
+      <WaveDivider from="mint" to="sky" />
+
+      {/* 6b. Insurance, schemes and TPA (sky) */}
+      <HomeInsurance locale={l} />
+      <WaveDivider from="sky" to="white" />
 
       {/* 7. Inside the hospital (white, pinned shrink into grid) */}
       <V2Inside />

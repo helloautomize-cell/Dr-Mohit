@@ -275,6 +275,7 @@ export function physicianLd({
     availableLanguage: ['English', 'Hindi', 'Punjabi'],
     knowsLanguage: ['en-IN', 'hi-IN', 'pa-IN'],
     ...(knowsAbout.length ? { knowsAbout } : {}),
+    ...(id === 'dr-mohit-gupta' ? { sameAs: Object.values(SITE.socialMohit) } : {}),
     ...(identifier
       ? {
           identifier: {
