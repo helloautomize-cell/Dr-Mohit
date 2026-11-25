@@ -198,7 +198,7 @@
    ],
    "sections": [
     {
-     "h": "Work out your BMI",
+     "h": "Check your BMI",
      "kind": "tool",
      "blocks": [
       {
@@ -226,9 +226,9 @@
       "error": "Please enter a height and weight in a sensible range.",
       "result": "is your BMI",
       "band.under": "Underweight (below 18.5)",
-      "band.normal": "Healthy weight (18.5 to 24.9)",
-      "band.over": "Overweight (25 to 29.9)",
-      "band.obese": "Obese (30 or above)",
+      "band.normal": "Healthy weight (18.5 to 22.9)",
+      "band.over": "Overweight (23 to 24.9)",
+      "band.obese": "Obese (25 or above)",
       "advice.under": "Your weight is below the healthy range. A doctor can check whether there is a cause and whether your bones are strong enough.",
       "advice.normal": "You are in the healthy range. Staying active keeps your muscles and joints strong.",
       "advice.over": "Losing even a few kilos can ease knee and back pain noticeably. Walking, cycling and swimming are kind to the joints.",
@@ -241,7 +241,7 @@
      "blocks": [
       {
        "t": "p",
-       "x": "The ranges on this page are the standard WHO adult categories. Many doctors in India use slightly lower cut-offs for Asian adults, because health risks can start at a lower BMI. [CONFIRM: whether to also show the Asian Indian cut-offs, 23 and 25]"
+       "x": "This calculator uses the cut-offs recommended for Indian adults: healthy from 18.5 to 22.9, overweight from 23 to 24.9, and obese from 25. They are lower than the international (WHO) cut-offs of 25 and 30, because in Indians the risk of diabetes, heart disease and joint strain starts at a lower BMI."
       },
       {
        "t": "p",
@@ -278,7 +278,7 @@
    ],
    "sections": [
     {
-     "h": "ਆਪਣਾ BMI ਕੱਢੋ",
+     "h": "ਆਪਣਾ BMI ਜਾਂਚੋ",
      "kind": "tool",
      "blocks": [
       {
@@ -306,9 +306,9 @@
       "error": "ਕਿਰਪਾ ਕਰਕੇ ਠੀਕ ਹੱਦ ਵਿੱਚ ਕੱਦ ਅਤੇ ਭਾਰ ਲਿਖੋ।",
       "result": "ਤੁਹਾਡਾ BMI ਹੈ",
       "band.under": "ਘੱਟ ਭਾਰ (18.5 ਤੋਂ ਹੇਠਾਂ)",
-      "band.normal": "ਸਿਹਤਮੰਦ ਭਾਰ (18.5 ਤੋਂ 24.9)",
-      "band.over": "ਵੱਧ ਭਾਰ (25 ਤੋਂ 29.9)",
-      "band.obese": "ਮੋਟਾਪਾ (30 ਜਾਂ ਵੱਧ)",
+      "band.normal": "ਸਿਹਤਮੰਦ ਭਾਰ (18.5 ਤੋਂ 22.9)",
+      "band.over": "ਵੱਧ ਭਾਰ (23 ਤੋਂ 24.9)",
+      "band.obese": "ਮੋਟਾਪਾ (25 ਜਾਂ ਵੱਧ)",
       "advice.under": "ਤੁਹਾਡਾ ਭਾਰ ਸਿਹਤਮੰਦ ਹੱਦ ਤੋਂ ਘੱਟ ਹੈ। ਡਾਕਟਰ ਜਾਂਚ ਕਰ ਸਕਦੇ ਹਨ ਕਿ ਕੋਈ ਕਾਰਨ ਹੈ ਜਾਂ ਨਹੀਂ ਅਤੇ ਹੱਡੀਆਂ ਕਾਫ਼ੀ ਮਜ਼ਬੂਤ ਹਨ ਜਾਂ ਨਹੀਂ।",
       "advice.normal": "ਤੁਸੀਂ ਸਿਹਤਮੰਦ ਹੱਦ ਵਿੱਚ ਹੋ। ਸਰਗਰਮ ਰਹਿਣ ਨਾਲ ਮਾਸਪੇਸ਼ੀਆਂ ਅਤੇ ਜੋੜ ਮਜ਼ਬੂਤ ਰਹਿੰਦੇ ਹਨ।",
       "advice.over": "ਕੁਝ ਕਿਲੋ ਘਟਾਉਣ ਨਾਲ ਵੀ ਗੋਡਿਆਂ ਅਤੇ ਕਮਰ ਦਾ ਦਰਦ ਕਾਫ਼ੀ ਘਟ ਸਕਦਾ ਹੈ। ਤੁਰਨਾ, ਸਾਈਕਲ ਚਲਾਉਣਾ ਅਤੇ ਤੈਰਨਾ ਜੋੜਾਂ ਲਈ ਨਰਮ ਹਨ।",
@@ -321,7 +321,7 @@
      "blocks": [
       {
        "t": "p",
-       "x": "ਇਸ ਪੰਨੇ ਦੀਆਂ ਹੱਦਾਂ WHO ਦੀਆਂ ਬਾਲਗਾਂ ਲਈ ਮਿਆਰੀ ਸ਼੍ਰੇਣੀਆਂ ਹਨ। ਭਾਰਤ ਵਿੱਚ ਬਹੁਤ ਡਾਕਟਰ ਏਸ਼ੀਆਈ ਬਾਲਗਾਂ ਲਈ ਥੋੜ੍ਹੀਆਂ ਘੱਟ ਹੱਦਾਂ ਵਰਤਦੇ ਹਨ, ਕਿਉਂਕਿ ਸਿਹਤ ਖ਼ਤਰੇ ਘੱਟ BMI ਤੇ ਹੀ ਸ਼ੁਰੂ ਹੋ ਸਕਦੇ ਹਨ। [CONFIRM: ਕੀ ਏਸ਼ੀਆਈ ਭਾਰਤੀ ਹੱਦਾਂ, 23 ਅਤੇ 25, ਵੀ ਵਿਖਾਉਣੀਆਂ ਹਨ]"
+       "x": "ਇਹ ਕੈਲਕੁਲੇਟਰ ਭਾਰਤੀ ਬਾਲਗਾਂ ਲਈ ਸਿਫ਼ਾਰਸ਼ ਕੀਤੀਆਂ ਹੱਦਾਂ ਵਰਤਦਾ ਹੈ: 18.5 ਤੋਂ 22.9 ਸਿਹਤਮੰਦ, 23 ਤੋਂ 24.9 ਵੱਧ ਭਾਰ, ਅਤੇ 25 ਤੋਂ ਮੋਟਾਪਾ। ਇਹ ਅੰਤਰਰਾਸ਼ਟਰੀ (WHO) ਹੱਦਾਂ 25 ਅਤੇ 30 ਤੋਂ ਘੱਟ ਹਨ, ਕਿਉਂਕਿ ਭਾਰਤੀਆਂ ਵਿੱਚ ਸ਼ੂਗਰ, ਦਿਲ ਦੀ ਬਿਮਾਰੀ ਅਤੇ ਜੋੜਾਂ ਤੇ ਜ਼ੋਰ ਦਾ ਖ਼ਤਰਾ ਘੱਟ BMI ਤੇ ਹੀ ਸ਼ੁਰੂ ਹੋ ਜਾਂਦਾ ਹੈ।"
       },
       {
        "t": "p",
@@ -384,7 +384,7 @@
       },
       {
        "t": "p",
-       "x": "You can send your details even when no opening is announced; we keep them for future roles. [TODO: current openings, if the hospital wants to list them]"
+       "x": "You can send your details even when no opening is announced; we keep them for future roles."
       }
      ],
      "items": [],
@@ -499,7 +499,7 @@
       },
       {
        "t": "p",
-       "x": "ਕੋਈ ਅਸਾਮੀ ਐਲਾਨੀ ਨਾ ਵੀ ਹੋਵੇ ਤਾਂ ਵੀ ਆਪਣੀ ਜਾਣਕਾਰੀ ਭੇਜ ਸਕਦੇ ਹੋ; ਅਸੀਂ ਅਗਲੀਆਂ ਅਸਾਮੀਆਂ ਲਈ ਰੱਖ ਲੈਂਦੇ ਹਾਂ। [TODO: ਮੌਜੂਦਾ ਖ਼ਾਲੀ ਅਸਾਮੀਆਂ, ਜੇ ਹਸਪਤਾਲ ਦਿਖਾਉਣਾ ਚਾਹੇ]"
+       "x": "ਕੋਈ ਅਸਾਮੀ ਐਲਾਨੀ ਨਾ ਵੀ ਹੋਵੇ ਤਾਂ ਵੀ ਆਪਣੀ ਜਾਣਕਾਰੀ ਭੇਜ ਸਕਦੇ ਹੋ; ਅਸੀਂ ਅਗਲੀਆਂ ਅਸਾਮੀਆਂ ਲਈ ਰੱਖ ਲੈਂਦੇ ਹਾਂ।"
       }
      ],
      "items": [],
@@ -2789,7 +2789,7 @@
      "blocks": [
       {
        "t": "p",
-       "x": "Cashless treatment is available under these government schemes and with these insurers and TPAs. Cover depends on your own policy terms. [CONFIRM: list is current]"
+       "x": "Cashless treatment is available under these government schemes and with these insurers and TPAs. Cover depends on your own policy terms."
       }
      ],
      "items": [],
@@ -2910,11 +2910,11 @@
        ]
       },
       {
-       "h": "Can I use Ayushman Bharat for a knee replacement?",
+       "h": "Can I use Ayushman Bharat for bone, joint or eye surgery?",
        "blocks": [
         {
          "t": "p",
-         "x": "Eligible Ayushman Bharat (PM-JAY) card holders are being treated at the hospital. Whether a particular operation is covered depends on the scheme's package list. Bring your card and the TPA desk will check. [CONFIRM: orthopaedic and eye procedures covered under PM-JAY at the hospital]"
+         "x": "Yes. Eligible Ayushman Bharat (PM-JAY) card holders are being treated at the hospital for both orthopaedic and eye procedures, including joint replacement and cataract surgery, as per the scheme's package list. Bring your card and the TPA desk will check your eligibility."
         }
        ]
       },
@@ -2971,7 +2971,7 @@
      "blocks": [
       {
        "t": "p",
-       "x": "ਇਨ੍ਹਾਂ ਸਰਕਾਰੀ ਸਕੀਮਾਂ ਅਤੇ ਬੀਮਾ ਕੰਪਨੀਆਂ ਤੇ TPA ਨਾਲ ਕੈਸ਼ਲੈੱਸ ਇਲਾਜ ਮਿਲਦਾ ਹੈ। ਕਵਰ ਤੁਹਾਡੀ ਪਾਲਿਸੀ ਦੀਆਂ ਸ਼ਰਤਾਂ ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। [CONFIRM: ਸੂਚੀ ਮੌਜੂਦਾ ਹੈ]"
+       "x": "ਇਨ੍ਹਾਂ ਸਰਕਾਰੀ ਸਕੀਮਾਂ ਅਤੇ ਬੀਮਾ ਕੰਪਨੀਆਂ ਤੇ TPA ਨਾਲ ਕੈਸ਼ਲੈੱਸ ਇਲਾਜ ਮਿਲਦਾ ਹੈ। ਕਵਰ ਤੁਹਾਡੀ ਪਾਲਿਸੀ ਦੀਆਂ ਸ਼ਰਤਾਂ ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ।"
       }
      ],
      "items": [],
@@ -3092,11 +3092,11 @@
        ]
       },
       {
-       "h": "ਕੀ ਗੋਡਾ ਬਦਲਣ ਲਈ ਆਯੁਸ਼ਮਾਨ ਭਾਰਤ ਵਰਤ ਸਕਦੇ ਹਾਂ?",
+       "h": "ਕੀ ਹੱਡੀਆਂ, ਜੋੜਾਂ ਜਾਂ ਅੱਖਾਂ ਦੇ ਆਪਰੇਸ਼ਨ ਲਈ ਆਯੁਸ਼ਮਾਨ ਭਾਰਤ ਵਰਤ ਸਕਦੇ ਹਾਂ?",
        "blocks": [
         {
          "t": "p",
-         "x": "ਯੋਗ ਆਯੁਸ਼ਮਾਨ ਭਾਰਤ (PM-JAY) ਕਾਰਡ ਧਾਰਕਾਂ ਦਾ ਹਸਪਤਾਲ ਵਿੱਚ ਇਲਾਜ ਹੋ ਰਿਹਾ ਹੈ। ਕੋਈ ਖ਼ਾਸ ਆਪਰੇਸ਼ਨ ਕਵਰ ਹੈ ਜਾਂ ਨਹੀਂ, ਇਹ ਸਕੀਮ ਦੀ ਪੈਕੇਜ ਸੂਚੀ ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। ਆਪਣਾ ਕਾਰਡ ਲਿਆਓ, TPA ਡੈਸਕ ਜਾਂਚ ਕਰੇਗਾ। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ PM-JAY ਅਧੀਨ ਕਵਰ ਹੱਡੀਆਂ ਅਤੇ ਅੱਖਾਂ ਦੇ ਆਪਰੇਸ਼ਨ]"
+         "x": "ਹਾਂ। ਯੋਗ ਆਯੁਸ਼ਮਾਨ ਭਾਰਤ (PM-JAY) ਕਾਰਡ ਧਾਰਕਾਂ ਦਾ ਹਸਪਤਾਲ ਵਿੱਚ ਹੱਡੀਆਂ ਅਤੇ ਅੱਖਾਂ ਦੋਵਾਂ ਦੇ ਇਲਾਜ ਲਈ, ਜੋੜ ਬਦਲਣ ਅਤੇ ਮੋਤੀਆਬਿੰਦ ਦੇ ਆਪਰੇਸ਼ਨ ਸਮੇਤ, ਸਕੀਮ ਦੀ ਪੈਕੇਜ ਸੂਚੀ ਮੁਤਾਬਕ ਇਲਾਜ ਹੋ ਰਿਹਾ ਹੈ। ਆਪਣਾ ਕਾਰਡ ਲਿਆਓ, TPA ਡੈਸਕ ਤੁਹਾਡੀ ਯੋਗਤਾ ਜਾਂਚ ਕਰੇਗਾ।"
         }
        ]
       },
@@ -3188,16 +3188,16 @@
        "blocks": [
         {
          "t": "p",
-         "x": "The concerned specialist reviews your reports and replies with an opinion, the treatment plan, the expected length of stay and an estimate of costs. [CONFIRM: usual time taken to reply to an international enquiry]"
+         "x": "The concerned specialist reviews your reports and replies with an opinion, the treatment plan, the expected length of stay and an estimate of costs. We usually reply within 24 hours of receiving your enquiry."
         }
        ]
       },
       {
-       "h": "Visa invitation letter",
+       "h": "Visa and travel planning",
        "blocks": [
         {
          "t": "p",
-         "x": "If you need a medical visa, we issue a letter on hospital letterhead stating the planned treatment, for you and your attendants. [CONFIRM: hospital issues medical visa invitation letters, and the documents needed for it]"
+         "x": "If you need a medical visa or other help to plan the trip, mention it in your enquiry. Our team will talk it through with you and help arrange what can be arranged for your treatment."
         }
        ]
       },
@@ -3244,7 +3244,7 @@
        "items": [
         "Apply only through the official government website or the Indian embassy or consulate in your country.",
         "Keep your passport valid for at least six months beyond your travel dates.",
-        "Carry the hospital's invitation letter and copies of your medical reports."
+        "Carry copies of your medical reports and the doctor's opinion we send you."
        ]
       },
       {
@@ -3446,16 +3446,16 @@
        "blocks": [
         {
          "t": "p",
-         "x": "ਸਬੰਧਤ ਮਾਹਰ ਤੁਹਾਡੀਆਂ ਰਿਪੋਰਟਾਂ ਵੇਖ ਕੇ ਰਾਇ, ਇਲਾਜ ਦੀ ਯੋਜਨਾ, ਰੁਕਣ ਦਾ ਅੰਦਾਜ਼ਨ ਸਮਾਂ ਅਤੇ ਖ਼ਰਚੇ ਦਾ ਅਨੁਮਾਨ ਭੇਜਦੇ ਹਨ। [CONFIRM: ਵਿਦੇਸ਼ੀ ਪੁੱਛਗਿੱਛ ਦਾ ਜਵਾਬ ਦੇਣ ਵਿੱਚ ਆਮ ਤੌਰ ਤੇ ਲੱਗਣ ਵਾਲਾ ਸਮਾਂ]"
+         "x": "ਸਬੰਧਤ ਮਾਹਰ ਤੁਹਾਡੀਆਂ ਰਿਪੋਰਟਾਂ ਵੇਖ ਕੇ ਰਾਇ, ਇਲਾਜ ਦੀ ਯੋਜਨਾ, ਰੁਕਣ ਦਾ ਅੰਦਾਜ਼ਨ ਸਮਾਂ ਅਤੇ ਖ਼ਰਚੇ ਦਾ ਅਨੁਮਾਨ ਭੇਜਦੇ ਹਨ। ਪੁੱਛਗਿੱਛ ਮਿਲਣ ਤੋਂ ਬਾਅਦ ਅਸੀਂ ਆਮ ਤੌਰ ਤੇ 24 ਘੰਟਿਆਂ ਵਿੱਚ ਜਵਾਬ ਦਿੰਦੇ ਹਾਂ।"
         }
        ]
       },
       {
-       "h": "ਵੀਜ਼ਾ ਸੱਦਾ ਪੱਤਰ",
+       "h": "ਵੀਜ਼ਾ ਅਤੇ ਸਫ਼ਰ ਦੀ ਯੋਜਨਾ",
        "blocks": [
         {
          "t": "p",
-         "x": "ਜੇ ਮੈਡੀਕਲ ਵੀਜ਼ਾ ਚਾਹੀਦਾ ਹੈ, ਤਾਂ ਅਸੀਂ ਤੁਹਾਡੇ ਅਤੇ ਨਾਲ ਆਉਣ ਵਾਲਿਆਂ ਲਈ ਹਸਪਤਾਲ ਦੇ ਲੈਟਰਹੈੱਡ ਤੇ ਯੋਜਨਾਬੱਧ ਇਲਾਜ ਵਾਲਾ ਪੱਤਰ ਦਿੰਦੇ ਹਾਂ। [CONFIRM: ਹਸਪਤਾਲ ਮੈਡੀਕਲ ਵੀਜ਼ਾ ਸੱਦਾ ਪੱਤਰ ਦਿੰਦਾ ਹੈ, ਅਤੇ ਇਸ ਲਈ ਲੋੜੀਂਦੇ ਦਸਤਾਵੇਜ਼]"
+         "x": "ਜੇ ਮੈਡੀਕਲ ਵੀਜ਼ਾ ਜਾਂ ਸਫ਼ਰ ਦੀ ਯੋਜਨਾ ਲਈ ਕੋਈ ਹੋਰ ਮਦਦ ਚਾਹੀਦੀ ਹੈ, ਤਾਂ ਆਪਣੀ ਪੁੱਛਗਿੱਛ ਵਿੱਚ ਦੱਸੋ। ਸਾਡੀ ਟੀਮ ਤੁਹਾਡੇ ਨਾਲ ਗੱਲ ਕਰੇਗੀ ਅਤੇ ਤੁਹਾਡੇ ਇਲਾਜ ਲਈ ਜੋ ਪ੍ਰਬੰਧ ਹੋ ਸਕਦੇ ਹਨ ਉਹ ਕਰਨ ਵਿੱਚ ਮਦਦ ਕਰੇਗੀ।"
         }
        ]
       },
@@ -3502,7 +3502,7 @@
        "items": [
         "ਅਰਜ਼ੀ ਸਿਰਫ਼ ਅਧਿਕਾਰਤ ਸਰਕਾਰੀ ਵੈੱਬਸਾਈਟ ਜਾਂ ਆਪਣੇ ਦੇਸ਼ ਵਿੱਚ ਭਾਰਤੀ ਦੂਤਾਵਾਸ ਜਾਂ ਕੌਂਸਲੇਟ ਰਾਹੀਂ ਦਿਓ।",
         "ਪਾਸਪੋਰਟ ਸਫ਼ਰ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ ਤੋਂ ਘੱਟੋ-ਘੱਟ ਛੇ ਮਹੀਨੇ ਅੱਗੇ ਤੱਕ ਜਾਇਜ਼ ਹੋਵੇ।",
-        "ਹਸਪਤਾਲ ਦਾ ਸੱਦਾ ਪੱਤਰ ਅਤੇ ਮੈਡੀਕਲ ਰਿਪੋਰਟਾਂ ਦੀਆਂ ਕਾਪੀਆਂ ਨਾਲ ਰੱਖੋ।"
+        "ਆਪਣੀਆਂ ਮੈਡੀਕਲ ਰਿਪੋਰਟਾਂ ਅਤੇ ਸਾਡੇ ਵੱਲੋਂ ਭੇਜੀ ਡਾਕਟਰ ਦੀ ਰਾਇ ਦੀਆਂ ਕਾਪੀਆਂ ਨਾਲ ਰੱਖੋ।"
        ]
       },
       {

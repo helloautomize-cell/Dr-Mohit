@@ -25,10 +25,10 @@ The single most useful thing you can do is share your reports before booking a t
 Fill in the form on this page or message us on WhatsApp with your problem, country and preferred month of travel.
 
 ### Medical opinion
-The concerned specialist reviews your reports and replies with an opinion, the treatment plan, the expected length of stay and an estimate of costs. [CONFIRM: usual time taken to reply to an international enquiry]
+The concerned specialist reviews your reports and replies with an opinion, the treatment plan, the expected length of stay and an estimate of costs. We usually reply within 24 hours of receiving your enquiry.
 
-### Visa invitation letter
-If you need a medical visa, we issue a letter on hospital letterhead stating the planned treatment, for you and your attendants. [CONFIRM: hospital issues medical visa invitation letters, and the documents needed for it]
+### Visa and travel planning
+If you need a medical visa or other help to plan the trip, mention it in your enquiry. Our team will talk it through with you and help arrange what can be arranged for your treatment.
 
 ### Travel
 Book your flights once the visa is granted. Tell us your arrival date so the consultation, tests and operation date can be fixed in advance.
@@ -44,7 +44,7 @@ People who are not citizens of India need a valid visa for treatment. India offe
 
 - Apply only through the official government website or the Indian embassy or consulate in your country.
 - Keep your passport valid for at least six months beyond your travel dates.
-- Carry the hospital's invitation letter and copies of your medical reports.
+- Carry copies of your medical reports and the doctor's opinion we send you.
 
 Indian citizens living abroad and OCI cardholders usually do not need a visa. Confirm your own status with the embassy.
 
@@ -121,10 +121,10 @@ Label: ਵਿਦੇਸ਼ੀ ਮਰੀਜ਼
 ਇਸ ਪੰਨੇ ਤੇ ਫ਼ਾਰਮ ਭਰੋ ਜਾਂ WhatsApp ਤੇ ਆਪਣੀ ਸਮੱਸਿਆ, ਦੇਸ਼ ਅਤੇ ਸਫ਼ਰ ਦਾ ਪਸੰਦੀਦਾ ਮਹੀਨਾ ਲਿਖ ਭੇਜੋ।
 
 ### ਡਾਕਟਰ ਦੀ ਰਾਇ
-ਸਬੰਧਤ ਮਾਹਰ ਤੁਹਾਡੀਆਂ ਰਿਪੋਰਟਾਂ ਵੇਖ ਕੇ ਰਾਇ, ਇਲਾਜ ਦੀ ਯੋਜਨਾ, ਰੁਕਣ ਦਾ ਅੰਦਾਜ਼ਨ ਸਮਾਂ ਅਤੇ ਖ਼ਰਚੇ ਦਾ ਅਨੁਮਾਨ ਭੇਜਦੇ ਹਨ। [CONFIRM: ਵਿਦੇਸ਼ੀ ਪੁੱਛਗਿੱਛ ਦਾ ਜਵਾਬ ਦੇਣ ਵਿੱਚ ਆਮ ਤੌਰ ਤੇ ਲੱਗਣ ਵਾਲਾ ਸਮਾਂ]
+ਸਬੰਧਤ ਮਾਹਰ ਤੁਹਾਡੀਆਂ ਰਿਪੋਰਟਾਂ ਵੇਖ ਕੇ ਰਾਇ, ਇਲਾਜ ਦੀ ਯੋਜਨਾ, ਰੁਕਣ ਦਾ ਅੰਦਾਜ਼ਨ ਸਮਾਂ ਅਤੇ ਖ਼ਰਚੇ ਦਾ ਅਨੁਮਾਨ ਭੇਜਦੇ ਹਨ। ਪੁੱਛਗਿੱਛ ਮਿਲਣ ਤੋਂ ਬਾਅਦ ਅਸੀਂ ਆਮ ਤੌਰ ਤੇ 24 ਘੰਟਿਆਂ ਵਿੱਚ ਜਵਾਬ ਦਿੰਦੇ ਹਾਂ।
 
-### ਵੀਜ਼ਾ ਸੱਦਾ ਪੱਤਰ
-ਜੇ ਮੈਡੀਕਲ ਵੀਜ਼ਾ ਚਾਹੀਦਾ ਹੈ, ਤਾਂ ਅਸੀਂ ਤੁਹਾਡੇ ਅਤੇ ਨਾਲ ਆਉਣ ਵਾਲਿਆਂ ਲਈ ਹਸਪਤਾਲ ਦੇ ਲੈਟਰਹੈੱਡ ਤੇ ਯੋਜਨਾਬੱਧ ਇਲਾਜ ਵਾਲਾ ਪੱਤਰ ਦਿੰਦੇ ਹਾਂ। [CONFIRM: ਹਸਪਤਾਲ ਮੈਡੀਕਲ ਵੀਜ਼ਾ ਸੱਦਾ ਪੱਤਰ ਦਿੰਦਾ ਹੈ, ਅਤੇ ਇਸ ਲਈ ਲੋੜੀਂਦੇ ਦਸਤਾਵੇਜ਼]
+### ਵੀਜ਼ਾ ਅਤੇ ਸਫ਼ਰ ਦੀ ਯੋਜਨਾ
+ਜੇ ਮੈਡੀਕਲ ਵੀਜ਼ਾ ਜਾਂ ਸਫ਼ਰ ਦੀ ਯੋਜਨਾ ਲਈ ਕੋਈ ਹੋਰ ਮਦਦ ਚਾਹੀਦੀ ਹੈ, ਤਾਂ ਆਪਣੀ ਪੁੱਛਗਿੱਛ ਵਿੱਚ ਦੱਸੋ। ਸਾਡੀ ਟੀਮ ਤੁਹਾਡੇ ਨਾਲ ਗੱਲ ਕਰੇਗੀ ਅਤੇ ਤੁਹਾਡੇ ਇਲਾਜ ਲਈ ਜੋ ਪ੍ਰਬੰਧ ਹੋ ਸਕਦੇ ਹਨ ਉਹ ਕਰਨ ਵਿੱਚ ਮਦਦ ਕਰੇਗੀ।
 
 ### ਸਫ਼ਰ
 ਵੀਜ਼ਾ ਮਿਲਣ ਤੋਂ ਬਾਅਦ ਟਿਕਟ ਬੁੱਕ ਕਰੋ। ਆਪਣੀ ਪਹੁੰਚਣ ਦੀ ਤਾਰੀਖ਼ ਦੱਸੋ ਤਾਂ ਜੋ ਮੁਲਾਕਾਤ, ਟੈਸਟ ਅਤੇ ਆਪਰੇਸ਼ਨ ਦੀ ਤਾਰੀਖ਼ ਪਹਿਲਾਂ ਹੀ ਪੱਕੀ ਹੋ ਸਕੇ।
@@ -140,7 +140,7 @@ Label: ਵਿਦੇਸ਼ੀ ਮਰੀਜ਼
 
 - ਅਰਜ਼ੀ ਸਿਰਫ਼ ਅਧਿਕਾਰਤ ਸਰਕਾਰੀ ਵੈੱਬਸਾਈਟ ਜਾਂ ਆਪਣੇ ਦੇਸ਼ ਵਿੱਚ ਭਾਰਤੀ ਦੂਤਾਵਾਸ ਜਾਂ ਕੌਂਸਲੇਟ ਰਾਹੀਂ ਦਿਓ।
 - ਪਾਸਪੋਰਟ ਸਫ਼ਰ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ ਤੋਂ ਘੱਟੋ-ਘੱਟ ਛੇ ਮਹੀਨੇ ਅੱਗੇ ਤੱਕ ਜਾਇਜ਼ ਹੋਵੇ।
-- ਹਸਪਤਾਲ ਦਾ ਸੱਦਾ ਪੱਤਰ ਅਤੇ ਮੈਡੀਕਲ ਰਿਪੋਰਟਾਂ ਦੀਆਂ ਕਾਪੀਆਂ ਨਾਲ ਰੱਖੋ।
+- ਆਪਣੀਆਂ ਮੈਡੀਕਲ ਰਿਪੋਰਟਾਂ ਅਤੇ ਸਾਡੇ ਵੱਲੋਂ ਭੇਜੀ ਡਾਕਟਰ ਦੀ ਰਾਇ ਦੀਆਂ ਕਾਪੀਆਂ ਨਾਲ ਰੱਖੋ।
 
 ਵਿਦੇਸ਼ ਵਿੱਚ ਰਹਿੰਦੇ ਭਾਰਤੀ ਨਾਗਰਿਕਾਂ ਅਤੇ OCI ਕਾਰਡ ਵਾਲਿਆਂ ਨੂੰ ਆਮ ਤੌਰ ਤੇ ਵੀਜ਼ੇ ਦੀ ਲੋੜ ਨਹੀਂ ਹੁੰਦੀ। ਆਪਣੀ ਸਥਿਤੀ ਦੂਤਾਵਾਸ ਤੋਂ ਪੱਕੀ ਕਰੋ।
 

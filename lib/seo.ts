@@ -99,6 +99,12 @@ export const doctorId = (name: string) =>
     aggregateRating (hospital review schema is intentionally omitted
     site-wide). `geo` carries the pin resolved from the Google Business
     Profile URL; `hasMap` carries the query URL. */
+const PRICE_FIELDS = {
+  priceRange: 'Estimate given after consultation',
+  currenciesAccepted: 'INR',
+  paymentAccepted: 'Cash, Cashless insurance, ECHS, CAPF, Ayushman Bharat PM-JAY',
+} as const;
+
 export function hospitalLd() {
   return {
     '@context': 'https://schema.org',
@@ -110,10 +116,13 @@ export function hospitalLd() {
     logo: `${SITE_BASE}/images/brand/logo-2x.png`,
     image: `${SITE_BASE}/images/brand/logo-2x.png`,
     description: stripTags(
-      `${SITE.tagline} One family of doctors on Power House Road since ${SITE.founded}: orthopaedics and joint replacement (Dr. Mohit Gupta), eye care (Dr. Parul Gupta), and psychiatry with a licensed de-addiction centre (Dr. Amit Gupta). Open 24 hours. Empanelled under Ayushman Bharat PM-JAY since ${SITE.pmjaySince}.`,
+      `${SITE.tagline} One family of doctors on Power House Road since ${SITE.founded}: orthopaedics and joint replacement (Dr. Mohit Gupta), eye care (Dr. Parul Gupta), and psychiatry with a licensed de-addiction centre (Dr. Amit Gupta). Open 24 hours. NABH Entry Level Certified. Empanelled under Ayushman Bharat PM-JAY since ${SITE.pmjaySince}; ECHS and CAPF facility.`,
     ),
     telephone: SITE.phoneMain,
     email: SITE.email,
+    // No prices are published (Dr. Mohit's decision, 25 Nov). priceRange is
+    // still set, as text, so local-business validators do not flag it missing.
+    ...PRICE_FIELDS,
     address,
     geo: {
       '@type': 'GeoCoordinates',
@@ -269,6 +278,7 @@ export function physicianLd({
     // phone and hours so profile results never show as incomplete.
     address,
     telephone: SITE.phoneMain,
+    ...PRICE_FIELDS,
     geo: { '@type': 'GeoCoordinates', latitude: SITE.geo.latitude, longitude: SITE.geo.longitude },
     hasMap: SITE.googleBusiness,
     isAcceptingNewPatients: true,
