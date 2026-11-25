@@ -8,7 +8,7 @@ import type { ReactNode } from 'react';
 import type { Locale } from '@/i18n/routing';
 import { SITE } from '@/lib/site-config';
 import { bookingHref } from '@/lib/booking-context';
-import { type RBlock, type RPage, type RSection, rLang, plainR } from '@/lib/review-pages';
+import { type RBlock, type RPage, type RSection, rLang, plainR, REVIEWED_ON } from '@/lib/review-pages';
 import { FORMS } from '@/lib/form-defs';
 import altText from '../../public/images/alt-text.json';
 import { Icon, type IconName } from '../icons';
@@ -355,7 +355,13 @@ export function InfoPage({
       {page.reviewer && page.approved === 'yes' ? (
         <div className="wrap">
           <p className="reviewer">
-            {locale === 'pa' ? 'ਡਾਕਟਰੀ ਸਮੀਖਿਆ: ' : 'Medically reviewed by '}
+            {page.reviewer.startsWith('Dr.')
+              ? locale === 'pa'
+                ? 'ਡਾਕਟਰੀ ਸਮੀਖਿਆ: '
+                : 'Medically reviewed by '
+              : locale === 'pa'
+                ? 'ਪ੍ਰਵਾਨਗੀ: '
+                : 'Approved by '}
             {page.reviewerHref ? (
               <Link href={page.reviewerHref} prefetch={false}>
                 {page.reviewer}
@@ -363,6 +369,8 @@ export function InfoPage({
             ) : (
               page.reviewer
             )}
+            {' · '}
+            <time dateTime={REVIEWED_ON}>{locale === 'pa' ? '25 ਨਵੰਬਰ 2026' : '25 November 2026'}</time>
           </p>
         </div>
       ) : null}

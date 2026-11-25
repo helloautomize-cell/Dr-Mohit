@@ -24,6 +24,7 @@ import { V2Visit } from '@/components/home-v2/V2Visit';
 import { V2Fx } from '@/components/home-v2/V2Fx';
 import { UspStrip } from '@/components/home-v2/UspStrip';
 import { HomeInsurance } from '@/components/home-v2/HomeInsurance';
+import { HomeBmi } from '@/components/home-v2/HomeBmi';
 import '@/components/home-v2/home-v2.css';
 import type { Metadata } from 'next';
 
@@ -118,6 +119,9 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       {/* 6b. Insurance, schemes and TPA (sky) */}
       <HomeInsurance locale={l} />
       <WaveDivider from="sky" to="white" />
+
+      {/* 6c. Check your BMI (white) */}
+      <HomeBmi locale={l} />
 
       {/* 7. Inside the hospital (white, pinned shrink into grid) */}
       <V2Inside />

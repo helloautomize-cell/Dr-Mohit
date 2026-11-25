@@ -4,7 +4,7 @@ slug: /careers/
 kind: info
 image: /images/photos/opd-corridor-2026.jpg
 reviewer: Gupta Hospital
-approved: no
+approved: yes
 form: careers
 ---
 
@@ -25,7 +25,7 @@ Gupta Hospital has served Bathinda from Power House Road for four decades. We lo
 - Front office, billing and TPA staff
 - Resident doctors and consultants
 
-You can send your details even when no opening is announced; we keep them for future roles. [TODO: current openings, if the hospital wants to list them]
+You can send your details even when no opening is announced; we keep them for future roles.
 
 ## Working here {text}
 You work inside a NABH Entry Level Certified hospital with modular OTs, a High Dependency Unit and in-house X-ray, laboratory and pharmacy, so you see a wide range of cases. Senior doctors are on the floor every day and teaching happens on the job. [CONFIRM: any training, accommodation or other benefits the hospital wants to mention]
@@ -78,7 +78,7 @@ Label: ਨੌਕਰੀਆਂ
 - ਫ਼ਰੰਟ ਆਫ਼ਿਸ, ਬਿਲਿੰਗ ਅਤੇ TPA ਸਟਾਫ਼
 - ਰੈਜ਼ੀਡੈਂਟ ਡਾਕਟਰ ਅਤੇ ਕੰਸਲਟੈਂਟ
 
-ਕੋਈ ਅਸਾਮੀ ਐਲਾਨੀ ਨਾ ਵੀ ਹੋਵੇ ਤਾਂ ਵੀ ਆਪਣੀ ਜਾਣਕਾਰੀ ਭੇਜ ਸਕਦੇ ਹੋ; ਅਸੀਂ ਅਗਲੀਆਂ ਅਸਾਮੀਆਂ ਲਈ ਰੱਖ ਲੈਂਦੇ ਹਾਂ। [TODO: ਮੌਜੂਦਾ ਖ਼ਾਲੀ ਅਸਾਮੀਆਂ, ਜੇ ਹਸਪਤਾਲ ਦਿਖਾਉਣਾ ਚਾਹੇ]
+ਕੋਈ ਅਸਾਮੀ ਐਲਾਨੀ ਨਾ ਵੀ ਹੋਵੇ ਤਾਂ ਵੀ ਆਪਣੀ ਜਾਣਕਾਰੀ ਭੇਜ ਸਕਦੇ ਹੋ; ਅਸੀਂ ਅਗਲੀਆਂ ਅਸਾਮੀਆਂ ਲਈ ਰੱਖ ਲੈਂਦੇ ਹਾਂ।
 
 ## ਇੱਥੇ ਕੰਮ ਕਰਨਾ {text}
 ਤੁਸੀਂ ਮਾਡਿਊਲਰ OT, ਹਾਈ ਡਿਪੈਂਡੈਂਸੀ ਯੂਨਿਟ ਅਤੇ ਅੰਦਰ ਹੀ ਐਕਸ-ਰੇ, ਲੈਬੋਰੇਟਰੀ ਅਤੇ ਫਾਰਮੇਸੀ ਵਾਲੇ NABH ਐਂਟਰੀ ਲੈਵਲ ਪ੍ਰਮਾਣਿਤ ਹਸਪਤਾਲ ਵਿੱਚ ਕੰਮ ਕਰਦੇ ਹੋ, ਇਸ ਲਈ ਕਈ ਤਰ੍ਹਾਂ ਦੇ ਕੇਸ ਵੇਖਣ ਨੂੰ ਮਿਲਦੇ ਹਨ। ਸੀਨੀਅਰ ਡਾਕਟਰ ਹਰ ਰੋਜ਼ ਮੌਜੂਦ ਹੁੰਦੇ ਹਨ ਅਤੇ ਕੰਮ ਦੌਰਾਨ ਹੀ ਸਿਖਲਾਈ ਹੁੰਦੀ ਹੈ। [CONFIRM: ਸਿਖਲਾਈ, ਰਿਹਾਇਸ਼ ਜਾਂ ਹੋਰ ਸਹੂਲਤਾਂ ਜੋ ਹਸਪਤਾਲ ਦੱਸਣਾ ਚਾਹੇ]

@@ -39,8 +39,8 @@ export const SLOTS: Record<string, Slot> = {
     sizes: '(max-width:900px) 92vw, 76vw',
   },
   'home.fac-1': {
-    src: '/images/photos/reception-2026.jpg',
-    alt: alt('photos/reception-2026'),
+    src: '/images/photos/reception-front-desk-2026.jpg',
+    alt: alt('photos/reception-front-desk-2026'),
     ratio: '3/4',
     sizes: '(max-width:900px) 30vw, 21vw',
   },

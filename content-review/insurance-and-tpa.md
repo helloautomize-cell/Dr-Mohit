@@ -2,9 +2,9 @@
 id: tpa
 slug: /insurance-and-tpa/
 kind: info
-image: /images/photos/reception-2026.jpg
+image: /images/photos/reception-front-desk-2026.jpg
 reviewer: Gupta Hospital
-approved: no
+approved: yes
 form: tpa
 ---
 
@@ -18,7 +18,7 @@ Label: Insurance and TPA
 Most of our patients pay through a health policy or a government scheme. Our TPA desk handles the paperwork with your insurer so you can concentrate on getting better. If you are not sure whether your card or policy is accepted, ask us before admission and we will check.
 
 ## Schemes, insurers and TPAs we work with {grid}
-Cashless treatment is available under these government schemes and with these insurers and TPAs. Cover depends on your own policy terms. [CONFIRM: list is current]
+Cashless treatment is available under these government schemes and with these insurers and TPAs. Cover depends on your own policy terms.
 
 ## How cashless treatment works {steps}
 ### Show your card at admission
@@ -70,8 +70,8 @@ Questions about cashless approval, your policy limit or a scheme card? Leave you
 ### Is all treatment cashless if I have insurance?
 Only what your policy covers. Waiting periods, room-rent limits and exclusions are set by your insurer. We check these with them before admission.
 
-### Can I use Ayushman Bharat for a knee replacement?
-Eligible Ayushman Bharat (PM-JAY) card holders are being treated at the hospital. Whether a particular operation is covered depends on the scheme's package list. Bring your card and the TPA desk will check. [CONFIRM: orthopaedic and eye procedures covered under PM-JAY at the hospital]
+### Can I use Ayushman Bharat for bone, joint or eye surgery?
+Yes. Eligible Ayushman Bharat (PM-JAY) card holders are being treated at the hospital for both orthopaedic and eye procedures, including joint replacement and cataract surgery, as per the scheme's package list. Bring your card and the TPA desk will check your eligibility.
 
 ### My policy is not in the list. What now?
 You can still be treated and claim reimbursement from your insurer later. Ask the TPA desk; new tie-ups are added from time to time.
@@ -92,7 +92,7 @@ Label: ਬੀਮਾ ਅਤੇ TPA
 ਸਾਡੇ ਜ਼ਿਆਦਾਤਰ ਮਰੀਜ਼ ਸਿਹਤ ਬੀਮਾ ਪਾਲਿਸੀ ਜਾਂ ਸਰਕਾਰੀ ਸਕੀਮ ਰਾਹੀਂ ਭੁਗਤਾਨ ਕਰਦੇ ਹਨ। ਸਾਡਾ TPA ਡੈਸਕ ਤੁਹਾਡੀ ਬੀਮਾ ਕੰਪਨੀ ਨਾਲ ਕਾਗਜ਼ੀ ਕਾਰਵਾਈ ਸੰਭਾਲਦਾ ਹੈ ਤਾਂ ਜੋ ਤੁਸੀਂ ਠੀਕ ਹੋਣ ਤੇ ਧਿਆਨ ਦੇ ਸਕੋ। ਜੇ ਪੱਕਾ ਨਹੀਂ ਕਿ ਤੁਹਾਡਾ ਕਾਰਡ ਜਾਂ ਪਾਲਿਸੀ ਮੰਨੀ ਜਾਂਦੀ ਹੈ, ਤਾਂ ਦਾਖ਼ਲੇ ਤੋਂ ਪਹਿਲਾਂ ਪੁੱਛੋ, ਅਸੀਂ ਜਾਂਚ ਕਰਾਂਗੇ।
 
 ## ਸਕੀਮਾਂ, ਬੀਮਾ ਕੰਪਨੀਆਂ ਅਤੇ TPA ਜਿਨ੍ਹਾਂ ਨਾਲ ਅਸੀਂ ਕੰਮ ਕਰਦੇ ਹਾਂ {grid}
-ਇਨ੍ਹਾਂ ਸਰਕਾਰੀ ਸਕੀਮਾਂ ਅਤੇ ਬੀਮਾ ਕੰਪਨੀਆਂ ਤੇ TPA ਨਾਲ ਕੈਸ਼ਲੈੱਸ ਇਲਾਜ ਮਿਲਦਾ ਹੈ। ਕਵਰ ਤੁਹਾਡੀ ਪਾਲਿਸੀ ਦੀਆਂ ਸ਼ਰਤਾਂ ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। [CONFIRM: ਸੂਚੀ ਮੌਜੂਦਾ ਹੈ]
+ਇਨ੍ਹਾਂ ਸਰਕਾਰੀ ਸਕੀਮਾਂ ਅਤੇ ਬੀਮਾ ਕੰਪਨੀਆਂ ਤੇ TPA ਨਾਲ ਕੈਸ਼ਲੈੱਸ ਇਲਾਜ ਮਿਲਦਾ ਹੈ। ਕਵਰ ਤੁਹਾਡੀ ਪਾਲਿਸੀ ਦੀਆਂ ਸ਼ਰਤਾਂ ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ।
 
 ## ਕੈਸ਼ਲੈੱਸ ਇਲਾਜ ਕਿਵੇਂ ਹੁੰਦਾ ਹੈ {steps}
 ### ਦਾਖ਼ਲੇ ਵੇਲੇ ਕਾਰਡ ਵਿਖਾਓ
@@ -144,8 +144,8 @@ Label: ਬੀਮਾ ਅਤੇ TPA
 ### ਬੀਮਾ ਹੋਵੇ ਤਾਂ ਕੀ ਸਾਰਾ ਇਲਾਜ ਕੈਸ਼ਲੈੱਸ ਹੁੰਦਾ ਹੈ?
 ਸਿਰਫ਼ ਉਹੀ ਜੋ ਤੁਹਾਡੀ ਪਾਲਿਸੀ ਵਿੱਚ ਕਵਰ ਹੈ। ਉਡੀਕ ਸਮਾਂ, ਕਮਰੇ ਦੇ ਕਿਰਾਏ ਦੀ ਹੱਦ ਅਤੇ ਬਾਹਰ ਰੱਖੀਆਂ ਚੀਜ਼ਾਂ ਬੀਮਾ ਕੰਪਨੀ ਤੈਅ ਕਰਦੀ ਹੈ। ਅਸੀਂ ਦਾਖ਼ਲੇ ਤੋਂ ਪਹਿਲਾਂ ਉਨ੍ਹਾਂ ਤੋਂ ਇਹ ਜਾਂਚ ਲੈਂਦੇ ਹਾਂ।
 
-### ਕੀ ਗੋਡਾ ਬਦਲਣ ਲਈ ਆਯੁਸ਼ਮਾਨ ਭਾਰਤ ਵਰਤ ਸਕਦੇ ਹਾਂ?
-ਯੋਗ ਆਯੁਸ਼ਮਾਨ ਭਾਰਤ (PM-JAY) ਕਾਰਡ ਧਾਰਕਾਂ ਦਾ ਹਸਪਤਾਲ ਵਿੱਚ ਇਲਾਜ ਹੋ ਰਿਹਾ ਹੈ। ਕੋਈ ਖ਼ਾਸ ਆਪਰੇਸ਼ਨ ਕਵਰ ਹੈ ਜਾਂ ਨਹੀਂ, ਇਹ ਸਕੀਮ ਦੀ ਪੈਕੇਜ ਸੂਚੀ ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। ਆਪਣਾ ਕਾਰਡ ਲਿਆਓ, TPA ਡੈਸਕ ਜਾਂਚ ਕਰੇਗਾ। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ PM-JAY ਅਧੀਨ ਕਵਰ ਹੱਡੀਆਂ ਅਤੇ ਅੱਖਾਂ ਦੇ ਆਪਰੇਸ਼ਨ]
+### ਕੀ ਹੱਡੀਆਂ, ਜੋੜਾਂ ਜਾਂ ਅੱਖਾਂ ਦੇ ਆਪਰੇਸ਼ਨ ਲਈ ਆਯੁਸ਼ਮਾਨ ਭਾਰਤ ਵਰਤ ਸਕਦੇ ਹਾਂ?
+ਹਾਂ। ਯੋਗ ਆਯੁਸ਼ਮਾਨ ਭਾਰਤ (PM-JAY) ਕਾਰਡ ਧਾਰਕਾਂ ਦਾ ਹਸਪਤਾਲ ਵਿੱਚ ਹੱਡੀਆਂ ਅਤੇ ਅੱਖਾਂ ਦੋਵਾਂ ਦੇ ਇਲਾਜ ਲਈ, ਜੋੜ ਬਦਲਣ ਅਤੇ ਮੋਤੀਆਬਿੰਦ ਦੇ ਆਪਰੇਸ਼ਨ ਸਮੇਤ, ਸਕੀਮ ਦੀ ਪੈਕੇਜ ਸੂਚੀ ਮੁਤਾਬਕ ਇਲਾਜ ਹੋ ਰਿਹਾ ਹੈ। ਆਪਣਾ ਕਾਰਡ ਲਿਆਓ, TPA ਡੈਸਕ ਤੁਹਾਡੀ ਯੋਗਤਾ ਜਾਂਚ ਕਰੇਗਾ।
 
 ### ਮੇਰੀ ਪਾਲਿਸੀ ਸੂਚੀ ਵਿੱਚ ਨਹੀਂ। ਹੁਣ ਕੀ?
 ਤੁਹਾਡਾ ਇਲਾਜ ਫਿਰ ਵੀ ਹੋ ਸਕਦਾ ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਬੀਮਾ ਕੰਪਨੀ ਤੋਂ ਖ਼ਰਚਾ ਵਾਪਸ ਮੰਗ ਸਕਦੇ ਹੋ। TPA ਡੈਸਕ ਤੋਂ ਪੁੱਛੋ; ਨਵੇਂ ਸਮਝੌਤੇ ਸਮੇਂ-ਸਮੇਂ ਜੁੜਦੇ ਰਹਿੰਦੇ ਹਨ।

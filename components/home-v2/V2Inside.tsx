@@ -11,7 +11,7 @@ import { gsap, useDeferredGSAP as useGSAP, ANIM_OK, whenSectionNear } from './v2
 const TILES: { cls: string; img: string; cap: 'building' | 'theatre' | 'reception' | 'corridor' | 'daycare'; focal?: string }[] = [
   { cls: 'v2-l1', img: '/images/photos/building-front-2026.jpg', cap: 'building' },
   { cls: 'v2-c', img: '/images/photos/operation-theatre-2026.jpg', cap: 'theatre', focal: '50% 50%' },
-  { cls: 'v2-r1', img: '/images/photos/reception-2026.jpg', cap: 'reception', focal: '50% 30%' },
+  { cls: 'v2-r1', img: '/images/photos/reception-front-desk-2026.jpg', cap: 'reception', focal: '50% 30%' },
   { cls: 'v2-l2', img: '/images/photos/opd-corridor-2026.jpg', cap: 'corridor' },
   { cls: 'v2-r2', img: '/images/photos/day-care-2026.jpg', cap: 'daycare' },
 ];

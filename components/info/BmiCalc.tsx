@@ -11,11 +11,12 @@ export function bmiOf(kg: number, cm: number): number {
   return kg / (m * m);
 }
 
-/** WHO adult categories. */
+/** Cut-offs for Indian (Asian) adults: healthy 18.5 to 22.9, overweight
+    23 to 24.9, obese 25 and above (hospital's choice, 25 Nov 2026). */
 export function bmiBand(b: number): 'under' | 'normal' | 'over' | 'obese' {
   if (b < 18.5) return 'under';
-  if (b < 25) return 'normal';
-  if (b < 30) return 'over';
+  if (b < 23) return 'normal';
+  if (b < 25) return 'over';
   return 'obese';
 }
 
@@ -124,8 +125,8 @@ export function BmiCalc({ dict }: { dict: Dict }) {
             </div>
             <div className="bmi-scale" aria-hidden="true">
               <span>18.5</span>
+              <span>23</span>
               <span>25</span>
-              <span>30</span>
             </div>
             <p className="fnote">{t(`advice.${band}`)}</p>
           </>
