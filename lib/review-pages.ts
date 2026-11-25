@@ -70,3 +70,6 @@ export const plainR = (s: string) =>
     .replace(/\*\*(.+?)\*\*/g, '$1')
     .replace(/\[(.+?)\]\((.+?)\)/g, '$1')
     .trim();
+
+/** Date the hospital approved the content-review pages (shown and in schema). */
+export const REVIEWED_ON = '2026-11-25';

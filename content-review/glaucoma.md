@@ -5,7 +5,7 @@ kind: eye
 image: /images/photos/eye-examination.jpg
 reviewer: Dr. Parul Gupta
 reviewerHref: /doctors/dr-parul-gupta/
-approved: no
+approved: yes
 ---
 
 === EN ===

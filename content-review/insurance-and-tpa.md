@@ -4,7 +4,7 @@ slug: /insurance-and-tpa/
 kind: info
 image: /images/photos/reception-front-desk-2026.jpg
 reviewer: Gupta Hospital
-approved: no
+approved: yes
 form: tpa
 ---
 

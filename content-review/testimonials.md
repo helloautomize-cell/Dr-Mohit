@@ -3,7 +3,7 @@ id: testimonials
 slug: /media/#testimonials
 kind: section
 reviewer: Gupta Hospital
-approved: no
+approved: yes
 ---
 
 === EN ===

@@ -4,7 +4,7 @@
   "slug": "/about/#inside-the-hospital",
   "kind": "section",
   "reviewer": "Gupta Hospital",
-  "approved": "no",
+  "approved": "yes",
   "file": "about-facilities.md",
   "en": {
    "metaTitle": "",
@@ -183,7 +183,7 @@
   "kind": "info",
   "reviewer": "Dr. Mohit Gupta",
   "reviewerHref": "/doctors/dr-mohit-gupta/",
-  "approved": "no",
+  "approved": "yes",
   "file": "bmi-calculator.md",
   "en": {
    "metaTitle": "BMI Calculator (cm/kg or feet/lb) | Gupta Hospital, Bathinda",
@@ -352,7 +352,7 @@
   "kind": "info",
   "image": "/images/photos/opd-corridor-2026.jpg",
   "reviewer": "Gupta Hospital",
-  "approved": "no",
+  "approved": "yes",
   "form": "careers",
   "file": "careers.md",
   "en": {
@@ -593,7 +593,7 @@
   "image": "/images/photos/eye-lens-iol-banner.jpg",
   "reviewer": "Dr. Parul Gupta",
   "reviewerHref": "/doctors/dr-parul-gupta/",
-  "approved": "no",
+  "approved": "yes",
   "file": "cataract.md",
   "en": {
    "metaTitle": "Cataract Surgery in Bathinda | Gupta Hospital",
@@ -1253,7 +1253,7 @@
   "image": "/images/photos/eye-exam-room.jpg",
   "reviewer": "Dr. Parul Gupta",
   "reviewerHref": "/doctors/dr-parul-gupta/",
-  "approved": "no",
+  "approved": "yes",
   "file": "cornea.md",
   "en": {
    "metaTitle": "Cornea Problems: Infection, Injury, Keratoconus | Bathinda",
@@ -1713,7 +1713,7 @@
   "image": "/images/photos/eye-exam-slit-lamp.jpg",
   "reviewer": "Dr. Parul Gupta",
   "reviewerHref": "/doctors/dr-parul-gupta/",
-  "approved": "no",
+  "approved": "yes",
   "file": "diabetic-retinopathy.md",
   "en": {
    "metaTitle": "Diabetic Retinopathy Check in Bathinda | Gupta Hospital",
@@ -2261,7 +2261,7 @@
   "image": "/images/photos/eye-examination.jpg",
   "reviewer": "Dr. Parul Gupta",
   "reviewerHref": "/doctors/dr-parul-gupta/",
-  "approved": "no",
+  "approved": "yes",
   "file": "glaucoma.md",
   "en": {
    "metaTitle": "Glaucoma Check and Treatment in Bathinda | Gupta Hospital",
@@ -2768,7 +2768,7 @@
   "kind": "info",
   "image": "/images/photos/reception-front-desk-2026.jpg",
   "reviewer": "Gupta Hospital",
-  "approved": "no",
+  "approved": "yes",
   "form": "tpa",
   "file": "insurance-and-tpa.md",
   "en": {
@@ -3142,7 +3142,7 @@
   "kind": "info",
   "image": "/images/photos/building-front-2026.jpg",
   "reviewer": "Gupta Hospital",
-  "approved": "no",
+  "approved": "yes",
   "form": "international",
   "file": "international-patients.md",
   "en": {
@@ -3669,7 +3669,7 @@
   "image": "/images/photos/eye-hero-eye-model-consult.jpg",
   "reviewer": "Dr. Parul Gupta",
   "reviewerHref": "/doctors/dr-parul-gupta/",
-  "approved": "no",
+  "approved": "yes",
   "file": "lasik-surgery.md",
   "en": {
    "metaTitle": "LASIK Surgery in Bathinda: Eligibility and Recovery",
@@ -4497,7 +4497,7 @@
   "image": "/images/photos/eye-children-vision-test.jpg",
   "reviewer": "Dr. Parul Gupta",
   "reviewerHref": "/doctors/dr-parul-gupta/",
-  "approved": "no",
+  "approved": "yes",
   "file": "paediatric-ophthalmology.md",
   "en": {
    "metaTitle": "Children's Eye Care in Bathinda: Squint, Lazy Eye, Glasses",
@@ -5049,7 +5049,7 @@
   "slug": "/patient-feedback/",
   "kind": "info",
   "reviewer": "Gupta Hospital",
-  "approved": "no",
+  "approved": "yes",
   "form": "feedback",
   "file": "patient-feedback.md",
   "en": {
@@ -5180,7 +5180,7 @@
   "slug": "/media/#testimonials",
   "kind": "section",
   "reviewer": "Gupta Hospital",
-  "approved": "no",
+  "approved": "yes",
   "file": "testimonials.md",
   "en": {
    "metaTitle": "",
