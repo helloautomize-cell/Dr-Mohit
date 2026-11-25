@@ -3,9 +3,9 @@
 // the file is marked approved: yes, matching the visible reviewer line.
 import type { Metadata } from 'next';
 import type { Locale } from '@/i18n/routing';
-import { alternates, breadcrumbLd, doctorId, faqLd, ldGraph, SITE_BASE, LAST_REVIEWED } from './seo';
+import { alternates, breadcrumbLd, doctorId, faqLd, ldGraph, SITE_BASE } from './seo';
 import { crumbTrail } from './crumbs';
-import { plainR, rLang, type RBlock, type RPage } from './review-pages';
+import { plainR, rLang, REVIEWED_ON, type RBlock, type RPage } from './review-pages';
 
 export function reviewMeta(page: RPage, route: string, locale: Locale): Metadata {
   const L = rLang(page, locale);
@@ -53,7 +53,7 @@ export function reviewLd(page: RPage, route: string, locale: Locale) {
     ...(eye ? { specialty: 'Ophthalmologic', audience: { '@type': 'Patient' } } : {}),
     ...(approved && isDoctor
       ? {
-          lastReviewed: LAST_REVIEWED,
+          lastReviewed: REVIEWED_ON,
           reviewedBy: { '@type': 'Physician', '@id': doctorId(page.reviewer!), name: page.reviewer },
         }
       : {}),

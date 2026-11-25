@@ -3,7 +3,7 @@ id: feedback
 slug: /patient-feedback/
 kind: info
 reviewer: Gupta Hospital
-approved: no
+approved: yes
 form: feedback
 ---
 

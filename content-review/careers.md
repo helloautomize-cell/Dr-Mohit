@@ -4,7 +4,7 @@ slug: /careers/
 kind: info
 image: /images/photos/opd-corridor-2026.jpg
 reviewer: Gupta Hospital
-approved: no
+approved: yes
 form: careers
 ---
 

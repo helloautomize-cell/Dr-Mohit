@@ -3,7 +3,7 @@ id: about-facilities
 slug: /about/#inside-the-hospital
 kind: section
 reviewer: Gupta Hospital
-approved: no
+approved: yes
 ---
 
 === EN ===

@@ -4,7 +4,7 @@ slug: /international-patients/
 kind: info
 image: /images/photos/building-front-2026.jpg
 reviewer: Gupta Hospital
-approved: no
+approved: yes
 form: international
 ---
 

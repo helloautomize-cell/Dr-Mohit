@@ -4,7 +4,7 @@ slug: /bmi-calculator/
 kind: info
 reviewer: Dr. Mohit Gupta
 reviewerHref: /doctors/dr-mohit-gupta/
-approved: no
+approved: yes
 ---
 
 === EN ===

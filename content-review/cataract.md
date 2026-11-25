@@ -5,7 +5,7 @@ kind: eye
 image: /images/photos/eye-lens-iol-banner.jpg
 reviewer: Dr. Parul Gupta
 reviewerHref: /doctors/dr-parul-gupta/
-approved: no
+approved: yes
 ---
 
 === EN ===
