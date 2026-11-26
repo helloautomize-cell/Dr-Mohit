@@ -57,8 +57,8 @@ export const SITE = {
 /** Hero counters. TODO: the hospital will supply these totals. While a value
     is null the counter shows a dash. Numbers only, e.g. 250000. */
 export const HOSPITAL_STATS: { opd: number | null; ipd: number | null } = {
-  opd: null, // TODO: total OPD patients served
-  ipd: null, // TODO: total IPD patients treated
+  opd: 100000, // 1 lakh+ OPD patients (hospital, 26 Nov 2026)
+  ipd: 15000, // 15,000+ IPD patients (hospital, 26 Nov 2026)
 };
 
 // Until launch approval, every host must noindex.

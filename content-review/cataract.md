@@ -69,8 +69,9 @@ The new lens stays in your eye for life, so the choice matters. Before surgery, 
 | Monofocal | Clear at one distance, usually far | Most people still use reading glasses |
 | Toric | Corrects astigmatism (a cylindrical number) | Sharper distance vision for people with cylinder |
 | Multifocal | Clear for near and far | Can reduce dependence on glasses; some people see halos around lights at night |
+| EDOF (extended depth of focus) | Clear for far and middle distance, such as a computer or car dashboard | Fewer halos than multifocal; light reading glasses may still help for fine print |
 
-Which lenses are stocked and their cost are explained at the consultation. [CONFIRM: lens brands and types offered]
+All these lens types are available at Gupta Hospital, from all the major lens brands. Dr. Parul explains which suits your eye and the cost of each at the consultation.
 
 ## After surgery {text}
 - Most people go home about two hours after surgery, with a family member.
@@ -108,7 +109,7 @@ Yes, as long as your sugar is reasonably controlled. A retina check before surge
 That depends on the lens. With a monofocal lens most people need reading glasses. A multifocal lens can reduce the need for glasses.
 
 ### Can a cataract come back?
-The cataract itself cannot come back. In some people the thin layer behind the new lens turns hazy months or years later. This is cleared in a few minutes with a laser in the clinic. [CONFIRM: YAG laser available at the hospital]
+The cataract itself cannot come back. In some people the thin layer behind the new lens turns hazy months or years later. This is cleared in a few minutes with a YAG laser, available at the hospital.
 
 ### Is cataract surgery covered by Ayushman Bharat or insurance?
 Cataract surgery is commonly covered. Bring your card or policy details and the TPA desk will check what applies to you. See [Insurance and TPA](/insurance-and-tpa/).
@@ -177,8 +178,9 @@ Label: ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਮੋਤੀਆਬਿੰਦ
 | ਮੋਨੋਫੋਕਲ | ਇੱਕ ਦੂਰੀ ਤੇ ਸਾਫ਼, ਆਮ ਤੌਰ ਤੇ ਦੂਰ ਲਈ | ਜ਼ਿਆਦਾਤਰ ਲੋਕ ਪੜ੍ਹਨ ਲਈ ਐਨਕ ਵਰਤਦੇ ਹਨ |
 | ਟੋਰਿਕ | ਸਿਲੰਡਰ ਨੰਬਰ (ਐਸਟਿਗਮੈਟਿਜ਼ਮ) ਠੀਕ ਕਰਦਾ ਹੈ | ਸਿਲੰਡਰ ਵਾਲਿਆਂ ਨੂੰ ਦੂਰ ਦੀ ਨਜ਼ਰ ਵੱਧ ਸਾਫ਼ |
 | ਮਲਟੀਫੋਕਲ | ਨੇੜੇ ਅਤੇ ਦੂਰ ਦੋਵੇਂ ਸਾਫ਼ | ਐਨਕ ਦੀ ਲੋੜ ਘਟ ਸਕਦੀ ਹੈ; ਕੁਝ ਲੋਕਾਂ ਨੂੰ ਰਾਤ ਨੂੰ ਲਾਈਟਾਂ ਦੁਆਲੇ ਗੋਲੇ ਦਿਸਦੇ ਹਨ |
+| EDOF (ਵਧੀ ਫੋਕਸ ਡੂੰਘਾਈ) | ਦੂਰ ਅਤੇ ਵਿਚਕਾਰਲੀ ਦੂਰੀ, ਜਿਵੇਂ ਕੰਪਿਊਟਰ ਜਾਂ ਗੱਡੀ ਦਾ ਡੈਸ਼ਬੋਰਡ, ਸਾਫ਼ | ਮਲਟੀਫੋਕਲ ਨਾਲੋਂ ਘੱਟ ਗੋਲੇ; ਬਾਰੀਕ ਅੱਖਰਾਂ ਲਈ ਹਲਕੀ ਐਨਕ ਫਿਰ ਵੀ ਮਦਦ ਕਰ ਸਕਦੀ ਹੈ |
 
-ਕਿਹੜੇ ਲੈਂਜ਼ ਉਪਲਬਧ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਦਾ ਖ਼ਰਚਾ ਸਲਾਹ ਵੇਲੇ ਦੱਸਿਆ ਜਾਂਦਾ ਹੈ। [CONFIRM: ਉਪਲਬਧ ਲੈਂਜ਼ਾਂ ਦੇ ਬ੍ਰਾਂਡ ਅਤੇ ਕਿਸਮਾਂ]
+ਇਹ ਸਾਰੀਆਂ ਕਿਸਮਾਂ ਦੇ ਲੈਂਜ਼, ਸਾਰੇ ਵੱਡੇ ਬ੍ਰਾਂਡਾਂ ਦੇ, ਗੁਪਤਾ ਹਸਪਤਾਲ ਵਿੱਚ ਉਪਲਬਧ ਹਨ। ਤੁਹਾਡੀ ਅੱਖ ਲਈ ਕਿਹੜਾ ਠੀਕ ਹੈ ਅਤੇ ਹਰੇਕ ਦਾ ਖ਼ਰਚਾ, ਡਾ. ਪਾਰੁਲ ਸਲਾਹ ਵੇਲੇ ਸਮਝਾਉਂਦੇ ਹਨ।
 
 ## ਆਪਰੇਸ਼ਨ ਤੋਂ ਬਾਅਦ {text}
 - ਜ਼ਿਆਦਾਤਰ ਲੋਕ ਆਪਰੇਸ਼ਨ ਤੋਂ ਲਗਭਗ ਦੋ ਘੰਟੇ ਬਾਅਦ ਪਰਿਵਾਰ ਦੇ ਕਿਸੇ ਮੈਂਬਰ ਨਾਲ ਘਰ ਜਾਂਦੇ ਹਨ।
@@ -216,7 +218,7 @@ Label: ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਮੋਤੀਆਬਿੰਦ
 ਇਹ ਲੈਂਜ਼ ਤੇ ਨਿਰਭਰ ਹੈ। ਮੋਨੋਫੋਕਲ ਲੈਂਜ਼ ਨਾਲ ਜ਼ਿਆਦਾਤਰ ਲੋਕਾਂ ਨੂੰ ਪੜ੍ਹਨ ਲਈ ਐਨਕ ਚਾਹੀਦੀ ਹੈ। ਮਲਟੀਫੋਕਲ ਲੈਂਜ਼ ਨਾਲ ਐਨਕ ਦੀ ਲੋੜ ਘਟ ਸਕਦੀ ਹੈ।
 
 ### ਕੀ ਮੋਤੀਆਬਿੰਦ ਦੁਬਾਰਾ ਹੋ ਸਕਦਾ ਹੈ?
-ਮੋਤੀਆਬਿੰਦ ਆਪ ਦੁਬਾਰਾ ਨਹੀਂ ਹੁੰਦਾ। ਕੁਝ ਲੋਕਾਂ ਵਿੱਚ ਮਹੀਨਿਆਂ ਜਾਂ ਸਾਲਾਂ ਬਾਅਦ ਨਵੇਂ ਲੈਂਜ਼ ਦੇ ਪਿੱਛੇ ਦੀ ਪਤਲੀ ਝਿੱਲੀ ਧੁੰਦਲੀ ਹੋ ਜਾਂਦੀ ਹੈ। ਇਹ ਕਲੀਨਿਕ ਵਿੱਚ ਕੁਝ ਮਿੰਟਾਂ ਵਿੱਚ ਲੇਜ਼ਰ ਨਾਲ ਸਾਫ਼ ਹੋ ਜਾਂਦੀ ਹੈ। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ YAG ਲੇਜ਼ਰ ਉਪਲਬਧ ਹੈ]
+ਮੋਤੀਆਬਿੰਦ ਆਪ ਦੁਬਾਰਾ ਨਹੀਂ ਹੁੰਦਾ। ਕੁਝ ਲੋਕਾਂ ਵਿੱਚ ਮਹੀਨਿਆਂ ਜਾਂ ਸਾਲਾਂ ਬਾਅਦ ਨਵੇਂ ਲੈਂਜ਼ ਦੇ ਪਿੱਛੇ ਦੀ ਪਤਲੀ ਝਿੱਲੀ ਧੁੰਦਲੀ ਹੋ ਜਾਂਦੀ ਹੈ। ਇਹ ਹਸਪਤਾਲ ਵਿੱਚ ਉਪਲਬਧ YAG ਲੇਜ਼ਰ ਨਾਲ ਕੁਝ ਮਿੰਟਾਂ ਵਿੱਚ ਸਾਫ਼ ਹੋ ਜਾਂਦੀ ਹੈ।
 
 ### ਕੀ ਆਯੁਸ਼ਮਾਨ ਭਾਰਤ ਜਾਂ ਬੀਮੇ ਵਿੱਚ ਮੋਤੀਆਬਿੰਦ ਦਾ ਆਪਰੇਸ਼ਨ ਆਉਂਦਾ ਹੈ?
 ਮੋਤੀਆਬਿੰਦ ਦਾ ਆਪਰੇਸ਼ਨ ਆਮ ਤੌਰ ਤੇ ਕਵਰ ਹੁੰਦਾ ਹੈ। ਆਪਣਾ ਕਾਰਡ ਜਾਂ ਪਾਲਿਸੀ ਦੇ ਵੇਰਵੇ ਲਿਆਓ, TPA ਡੈਸਕ ਦੱਸੇਗਾ ਕਿ ਤੁਹਾਡੇ ਤੇ ਕੀ ਲਾਗੂ ਹੁੰਦਾ ਹੈ। ਵੇਖੋ [ਬੀਮਾ ਅਤੇ TPA](/pa/insurance-and-tpa/)।

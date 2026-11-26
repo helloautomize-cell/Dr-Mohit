@@ -54,7 +54,7 @@ We measure how well each eye sees, with your glasses.
 Drops widen the pupil for 4 to 6 hours so the doctor can examine the whole retina. Do not drive yourself home after this test.
 
 ### Retina imaging, if needed
-Photographs or scans of the retina show swelling and leaks more clearly and help track changes. [CONFIRM: retina imaging available at the hospital, for example fundus camera or OCT]
+Photographs or scans of the retina show swelling and leaks more clearly and help track changes. Both retina photographs (fundus camera) and OCT scans are done at the hospital.
 
 ### Your eye plan
 Dr. Parul explains the stage of retinopathy, how often to come back and whether treatment is needed now.
@@ -68,7 +68,7 @@ When the retina is at risk, the usual treatments are:
 - **Injections into the eye** (anti-VEGF medicines or steroids) to reduce swelling at the macula.
 - **Surgery (vitrectomy)** for bleeding that does not clear or for a pulled retina.
 
-Dr. Parul will tell you which treatment your eyes need and whether it is done at Gupta Hospital or by a retina specialist she works with. [CONFIRM: which retina treatments are done in-house: laser, injections, vitrectomy]
+Eye injections are given at Gupta Hospital. If your eye needs retina laser or vitrectomy surgery, Dr. Parul refers you to a retina specialist and stays involved in your follow-up.
 
 ## See an eye doctor the same day if {urgent}
 - You suddenly lose part or all of the vision in one eye
@@ -145,7 +145,7 @@ Label: ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਸ਼ੂਗਰ ਨਾਲ �
 ਬੂੰਦਾਂ ਨਾਲ 4 ਤੋਂ 6 ਘੰਟੇ ਲਈ ਪੁਤਲੀ ਖੁੱਲ੍ਹਦੀ ਹੈ ਤਾਂ ਜੋ ਡਾਕਟਰ ਪੂਰਾ ਪਰਦਾ ਵੇਖ ਸਕਣ। ਇਸ ਟੈਸਟ ਤੋਂ ਬਾਅਦ ਆਪ ਗੱਡੀ ਚਲਾ ਕੇ ਘਰ ਨਾ ਜਾਓ।
 
 ### ਲੋੜ ਹੋਵੇ ਤਾਂ ਪਰਦੇ ਦੀਆਂ ਤਸਵੀਰਾਂ
-ਪਰਦੇ ਦੀਆਂ ਫ਼ੋਟੋਆਂ ਜਾਂ ਸਕੈਨ ਸੋਜ ਅਤੇ ਰਿਸਾਅ ਨੂੰ ਵੱਧ ਸਾਫ਼ ਵਿਖਾਉਂਦੇ ਹਨ ਅਤੇ ਤਬਦੀਲੀਆਂ ਤੇ ਨਜ਼ਰ ਰੱਖਣ ਵਿੱਚ ਮਦਦ ਕਰਦੇ ਹਨ। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ ਪਰਦੇ ਦੀ ਇਮੇਜਿੰਗ ਉਪਲਬਧ ਹੈ, ਜਿਵੇਂ ਫੰਡਸ ਕੈਮਰਾ ਜਾਂ OCT]
+ਪਰਦੇ ਦੀਆਂ ਫ਼ੋਟੋਆਂ ਜਾਂ ਸਕੈਨ ਸੋਜ ਅਤੇ ਰਿਸਾਅ ਨੂੰ ਵੱਧ ਸਾਫ਼ ਵਿਖਾਉਂਦੇ ਹਨ ਅਤੇ ਤਬਦੀਲੀਆਂ ਤੇ ਨਜ਼ਰ ਰੱਖਣ ਵਿੱਚ ਮਦਦ ਕਰਦੇ ਹਨ। ਪਰਦੇ ਦੀਆਂ ਫ਼ੋਟੋਆਂ (ਫੰਡਸ ਕੈਮਰਾ) ਅਤੇ OCT ਸਕੈਨ ਦੋਵੇਂ ਹਸਪਤਾਲ ਵਿੱਚ ਹੁੰਦੇ ਹਨ।
 
 ### ਤੁਹਾਡੀ ਅੱਖ ਦੀ ਯੋਜਨਾ
 ਡਾ. ਪਾਰੁਲ ਦੱਸਦੇ ਹਨ ਕਿ ਰੈਟੀਨੋਪੈਥੀ ਕਿਸ ਪੜਾਅ ਤੇ ਹੈ, ਕਿੰਨੇ ਸਮੇਂ ਬਾਅਦ ਮੁੜ ਆਉਣਾ ਹੈ ਅਤੇ ਕੀ ਹੁਣ ਇਲਾਜ ਦੀ ਲੋੜ ਹੈ।
@@ -159,7 +159,7 @@ Label: ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਸ਼ੂਗਰ ਨਾਲ �
 - **ਅੱਖ ਵਿੱਚ ਟੀਕੇ** (ਐਂਟੀ-VEGF ਦਵਾਈਆਂ ਜਾਂ ਸਟੀਰੌਇਡ), ਮੈਕੂਲਾ ਦੀ ਸੋਜ ਘਟਾਉਣ ਲਈ।
 - **ਸਰਜਰੀ (ਵਿਟ੍ਰੈਕਟੋਮੀ)**, ਨਾ ਸਾਫ਼ ਹੋਣ ਵਾਲੇ ਖ਼ੂਨ ਜਾਂ ਖਿੱਚੇ ਹੋਏ ਪਰਦੇ ਲਈ।
 
-ਡਾ. ਪਾਰੁਲ ਦੱਸਣਗੇ ਕਿ ਤੁਹਾਡੀਆਂ ਅੱਖਾਂ ਨੂੰ ਕਿਹੜਾ ਇਲਾਜ ਚਾਹੀਦਾ ਹੈ ਅਤੇ ਉਹ ਗੁਪਤਾ ਹਸਪਤਾਲ ਵਿੱਚ ਹੁੰਦਾ ਹੈ ਜਾਂ ਉਨ੍ਹਾਂ ਨਾਲ ਕੰਮ ਕਰਨ ਵਾਲੇ ਪਰਦਾ ਮਾਹਰ ਕੋਲ। [CONFIRM: ਪਰਦੇ ਦੇ ਕਿਹੜੇ ਇਲਾਜ ਹਸਪਤਾਲ ਵਿੱਚ ਹੁੰਦੇ ਹਨ: ਲੇਜ਼ਰ, ਟੀਕੇ, ਵਿਟ੍ਰੈਕਟੋਮੀ]
+ਅੱਖ ਦੇ ਟੀਕੇ ਗੁਪਤਾ ਹਸਪਤਾਲ ਵਿੱਚ ਲੱਗਦੇ ਹਨ। ਜੇ ਅੱਖ ਨੂੰ ਪਰਦੇ ਦੇ ਲੇਜ਼ਰ ਜਾਂ ਵਿਟ੍ਰੈਕਟੋਮੀ ਸਰਜਰੀ ਦੀ ਲੋੜ ਹੋਵੇ, ਤਾਂ ਡਾ. ਪਾਰੁਲ ਤੁਹਾਨੂੰ ਪਰਦਾ ਮਾਹਰ ਕੋਲ ਭੇਜਦੇ ਹਨ ਅਤੇ ਬਾਅਦ ਦੀ ਦੇਖਭਾਲ ਵਿੱਚ ਨਾਲ ਰਹਿੰਦੇ ਹਨ।
 
 ## ਇਨ੍ਹਾਂ ਹਾਲਤਾਂ ਵਿੱਚ ਉਸੇ ਦਿਨ ਅੱਖਾਂ ਦੇ ਡਾਕਟਰ ਨੂੰ ਮਿਲੋ {urgent}
 - ਇੱਕ ਅੱਖ ਦੀ ਨਜ਼ਰ ਅਚਾਨਕ ਅੰਸ਼ਕ ਜਾਂ ਪੂਰੀ ਚਲੀ ਜਾਵੇ

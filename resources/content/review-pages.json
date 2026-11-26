@@ -779,12 +779,17 @@
          "Multifocal",
          "Clear for near and far",
          "Can reduce dependence on glasses; some people see halos around lights at night"
+        ],
+        [
+         "EDOF (extended depth of focus)",
+         "Clear for far and middle distance, such as a computer or car dashboard",
+         "Fewer halos than multifocal; light reading glasses may still help for fine print"
         ]
        ]
       },
       {
        "t": "p",
-       "x": "Which lenses are stocked and their cost are explained at the consultation. [CONFIRM: lens brands and types offered]"
+       "x": "All these lens types are available at Gupta Hospital, from all the major lens brands. Dr. Parul explains which suits your eye and the cost of each at the consultation."
       }
      ],
      "items": [],
@@ -890,7 +895,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "The cataract itself cannot come back. In some people the thin layer behind the new lens turns hazy months or years later. This is cleared in a few minutes with a laser in the clinic. [CONFIRM: YAG laser available at the hospital]"
+         "x": "The cataract itself cannot come back. In some people the thin layer behind the new lens turns hazy months or years later. This is cleared in a few minutes with a YAG laser, available at the hospital."
         }
        ]
       },
@@ -1104,12 +1109,17 @@
          "ਮਲਟੀਫੋਕਲ",
          "ਨੇੜੇ ਅਤੇ ਦੂਰ ਦੋਵੇਂ ਸਾਫ਼",
          "ਐਨਕ ਦੀ ਲੋੜ ਘਟ ਸਕਦੀ ਹੈ; ਕੁਝ ਲੋਕਾਂ ਨੂੰ ਰਾਤ ਨੂੰ ਲਾਈਟਾਂ ਦੁਆਲੇ ਗੋਲੇ ਦਿਸਦੇ ਹਨ"
+        ],
+        [
+         "EDOF (ਵਧੀ ਫੋਕਸ ਡੂੰਘਾਈ)",
+         "ਦੂਰ ਅਤੇ ਵਿਚਕਾਰਲੀ ਦੂਰੀ, ਜਿਵੇਂ ਕੰਪਿਊਟਰ ਜਾਂ ਗੱਡੀ ਦਾ ਡੈਸ਼ਬੋਰਡ, ਸਾਫ਼",
+         "ਮਲਟੀਫੋਕਲ ਨਾਲੋਂ ਘੱਟ ਗੋਲੇ; ਬਾਰੀਕ ਅੱਖਰਾਂ ਲਈ ਹਲਕੀ ਐਨਕ ਫਿਰ ਵੀ ਮਦਦ ਕਰ ਸਕਦੀ ਹੈ"
         ]
        ]
       },
       {
        "t": "p",
-       "x": "ਕਿਹੜੇ ਲੈਂਜ਼ ਉਪਲਬਧ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਦਾ ਖ਼ਰਚਾ ਸਲਾਹ ਵੇਲੇ ਦੱਸਿਆ ਜਾਂਦਾ ਹੈ। [CONFIRM: ਉਪਲਬਧ ਲੈਂਜ਼ਾਂ ਦੇ ਬ੍ਰਾਂਡ ਅਤੇ ਕਿਸਮਾਂ]"
+       "x": "ਇਹ ਸਾਰੀਆਂ ਕਿਸਮਾਂ ਦੇ ਲੈਂਜ਼, ਸਾਰੇ ਵੱਡੇ ਬ੍ਰਾਂਡਾਂ ਦੇ, ਗੁਪਤਾ ਹਸਪਤਾਲ ਵਿੱਚ ਉਪਲਬਧ ਹਨ। ਤੁਹਾਡੀ ਅੱਖ ਲਈ ਕਿਹੜਾ ਠੀਕ ਹੈ ਅਤੇ ਹਰੇਕ ਦਾ ਖ਼ਰਚਾ, ਡਾ. ਪਾਰੁਲ ਸਲਾਹ ਵੇਲੇ ਸਮਝਾਉਂਦੇ ਹਨ।"
       }
      ],
      "items": [],
@@ -1215,7 +1225,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "ਮੋਤੀਆਬਿੰਦ ਆਪ ਦੁਬਾਰਾ ਨਹੀਂ ਹੁੰਦਾ। ਕੁਝ ਲੋਕਾਂ ਵਿੱਚ ਮਹੀਨਿਆਂ ਜਾਂ ਸਾਲਾਂ ਬਾਅਦ ਨਵੇਂ ਲੈਂਜ਼ ਦੇ ਪਿੱਛੇ ਦੀ ਪਤਲੀ ਝਿੱਲੀ ਧੁੰਦਲੀ ਹੋ ਜਾਂਦੀ ਹੈ। ਇਹ ਕਲੀਨਿਕ ਵਿੱਚ ਕੁਝ ਮਿੰਟਾਂ ਵਿੱਚ ਲੇਜ਼ਰ ਨਾਲ ਸਾਫ਼ ਹੋ ਜਾਂਦੀ ਹੈ। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ YAG ਲੇਜ਼ਰ ਉਪਲਬਧ ਹੈ]"
+         "x": "ਮੋਤੀਆਬਿੰਦ ਆਪ ਦੁਬਾਰਾ ਨਹੀਂ ਹੁੰਦਾ। ਕੁਝ ਲੋਕਾਂ ਵਿੱਚ ਮਹੀਨਿਆਂ ਜਾਂ ਸਾਲਾਂ ਬਾਅਦ ਨਵੇਂ ਲੈਂਜ਼ ਦੇ ਪਿੱਛੇ ਦੀ ਪਤਲੀ ਝਿੱਲੀ ਧੁੰਦਲੀ ਹੋ ਜਾਂਦੀ ਹੈ। ਇਹ ਹਸਪਤਾਲ ਵਿੱਚ ਉਪਲਬਧ YAG ਲੇਜ਼ਰ ਨਾਲ ਕੁਝ ਮਿੰਟਾਂ ਵਿੱਚ ਸਾਫ਼ ਹੋ ਜਾਂਦੀ ਹੈ।"
         }
        ]
       },
@@ -1387,7 +1397,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "For keratoconus, topography maps the shape and thickness of the cornea. [CONFIRM: corneal topography available]"
+         "x": "For keratoconus, topography maps the shape and thickness of the cornea. This is done at the hospital."
         }
        ]
       }
@@ -1404,9 +1414,9 @@
         "**Ulcers:** frequent antibiotic or antifungal drops, sometimes every hour at first. Follow-up visits are essential until it heals.",
         "**Foreign bodies:** removed in the clinic under numbing drops, followed by drops to prevent infection.",
         "**Scratches:** drops and sometimes a pad or bandage contact lens while the surface heals.",
-        "**Keratoconus:** glasses or special contact lenses in early stages. A treatment called corneal cross-linking can slow or stop the bulging. [CONFIRM: cross-linking offered at the hospital]",
+        "**Keratoconus:** glasses or special contact lenses in early stages. A treatment called corneal cross-linking can slow or stop the bulging, and it is done at Gupta Hospital.",
         "**Dry eye:** lubricating drops, warm compresses and screen breaks, with treatment of any cause found.",
-        "**Severe scarring:** a corneal transplant (keratoplasty) may be needed. Dr. Parul will explain where and how this can be done. [CONFIRM: corneal transplant done at the hospital or referred]"
+        "**Severe scarring:** a corneal transplant (keratoplasty) may be needed. Dr. Parul refers patients who need a transplant to a cornea specialist."
        ]
       }
      ],
@@ -1612,7 +1622,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "ਕੇਰਾਟੋਕੋਨਸ ਵਿੱਚ ਟੋਪੋਗ੍ਰਾਫੀ ਕੋਰਨੀਆ ਦੀ ਸ਼ਕਲ ਅਤੇ ਮੋਟਾਈ ਦਾ ਨਕਸ਼ਾ ਬਣਾਉਂਦੀ ਹੈ। [CONFIRM: ਕੋਰਨੀਆ ਟੋਪੋਗ੍ਰਾਫੀ ਉਪਲਬਧ ਹੈ]"
+         "x": "ਕੇਰਾਟੋਕੋਨਸ ਵਿੱਚ ਟੋਪੋਗ੍ਰਾਫੀ ਕੋਰਨੀਆ ਦੀ ਸ਼ਕਲ ਅਤੇ ਮੋਟਾਈ ਦਾ ਨਕਸ਼ਾ ਬਣਾਉਂਦੀ ਹੈ। ਇਹ ਹਸਪਤਾਲ ਵਿੱਚ ਹੁੰਦੀ ਹੈ।"
         }
        ]
       }
@@ -1629,9 +1639,9 @@
         "**ਜ਼ਖ਼ਮ:** ਵਾਰ-ਵਾਰ ਐਂਟੀਬਾਇਓਟਿਕ ਜਾਂ ਉੱਲੀ-ਰੋਧੀ ਬੂੰਦਾਂ, ਸ਼ੁਰੂ ਵਿੱਚ ਕਈ ਵਾਰ ਹਰ ਘੰਟੇ। ਠੀਕ ਹੋਣ ਤੱਕ ਮੁੜ ਜਾਂਚ ਜ਼ਰੂਰੀ ਹੈ।",
         "**ਫਸੀ ਚੀਜ਼:** ਸੁੰਨ ਕਰਨ ਵਾਲੀਆਂ ਬੂੰਦਾਂ ਪਾ ਕੇ ਕਲੀਨਿਕ ਵਿੱਚ ਕੱਢੀ ਜਾਂਦੀ ਹੈ, ਫਿਰ ਇਨਫੈਕਸ਼ਨ ਤੋਂ ਬਚਾਅ ਲਈ ਬੂੰਦਾਂ।",
         "**ਝਰੀਟਾਂ:** ਬੂੰਦਾਂ, ਅਤੇ ਕਦੇ ਸਤ੍ਹਾ ਭਰਨ ਤੱਕ ਪੈਡ ਜਾਂ ਪੱਟੀ ਵਾਲਾ ਕਾਂਟੈਕਟ ਲੈਂਜ਼।",
-        "**ਕੇਰਾਟੋਕੋਨਸ:** ਸ਼ੁਰੂ ਵਿੱਚ ਐਨਕ ਜਾਂ ਖ਼ਾਸ ਕਾਂਟੈਕਟ ਲੈਂਜ਼। ਕੋਰਨੀਅਲ ਕ੍ਰਾਸ-ਲਿੰਕਿੰਗ ਨਾਂ ਦਾ ਇਲਾਜ ਉਭਾਰ ਨੂੰ ਹੌਲੀ ਜਾਂ ਬੰਦ ਕਰ ਸਕਦਾ ਹੈ। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ ਕ੍ਰਾਸ-ਲਿੰਕਿੰਗ ਉਪਲਬਧ ਹੈ]",
+        "**ਕੇਰਾਟੋਕੋਨਸ:** ਸ਼ੁਰੂ ਵਿੱਚ ਐਨਕ ਜਾਂ ਖ਼ਾਸ ਕਾਂਟੈਕਟ ਲੈਂਜ਼। ਕੋਰਨੀਅਲ ਕ੍ਰਾਸ-ਲਿੰਕਿੰਗ ਨਾਂ ਦਾ ਇਲਾਜ ਉਭਾਰ ਨੂੰ ਹੌਲੀ ਜਾਂ ਬੰਦ ਕਰ ਸਕਦਾ ਹੈ, ਅਤੇ ਇਹ ਗੁਪਤਾ ਹਸਪਤਾਲ ਵਿੱਚ ਹੁੰਦਾ ਹੈ।",
         "**ਖੁਸ਼ਕ ਅੱਖਾਂ:** ਨਮੀ ਵਾਲੀਆਂ ਬੂੰਦਾਂ, ਗਰਮ ਸੇਕ ਅਤੇ ਸਕਰੀਨ ਤੋਂ ਵਕਫ਼ਾ, ਨਾਲ ਹੀ ਮਿਲੇ ਕਾਰਨ ਦਾ ਇਲਾਜ।",
-        "**ਗੰਭੀਰ ਨਿਸ਼ਾਨ:** ਕੋਰਨੀਆ ਬਦਲਣ (ਕੇਰਾਟੋਪਲਾਸਟੀ) ਦੀ ਲੋੜ ਪੈ ਸਕਦੀ ਹੈ। ਡਾ. ਪਾਰੁਲ ਦੱਸਣਗੇ ਕਿ ਇਹ ਕਿੱਥੇ ਅਤੇ ਕਿਵੇਂ ਹੋ ਸਕਦਾ ਹੈ। [CONFIRM: ਕੋਰਨੀਆ ਟਰਾਂਸਪਲਾਂਟ ਹਸਪਤਾਲ ਵਿੱਚ ਹੁੰਦਾ ਹੈ ਜਾਂ ਰੈਫਰ ਕੀਤਾ ਜਾਂਦਾ ਹੈ]"
+        "**ਗੰਭੀਰ ਨਿਸ਼ਾਨ:** ਕੋਰਨੀਆ ਬਦਲਣ (ਕੇਰਾਟੋਪਲਾਸਟੀ) ਦੀ ਲੋੜ ਪੈ ਸਕਦੀ ਹੈ। ਟਰਾਂਸਪਲਾਂਟ ਦੀ ਲੋੜ ਵਾਲੇ ਮਰੀਜ਼ਾਂ ਨੂੰ ਡਾ. ਪਾਰੁਲ ਕੋਰਨੀਆ ਮਾਹਰ ਕੋਲ ਭੇਜਦੇ ਹਨ।"
        ]
       }
      ],
@@ -1841,7 +1851,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "Photographs or scans of the retina show swelling and leaks more clearly and help track changes. [CONFIRM: retina imaging available at the hospital, for example fundus camera or OCT]"
+         "x": "Photographs or scans of the retina show swelling and leaks more clearly and help track changes. Both retina photographs (fundus camera) and OCT scans are done at the hospital."
         }
        ]
       },
@@ -1879,7 +1889,7 @@
       },
       {
        "t": "p",
-       "x": "Dr. Parul will tell you which treatment your eyes need and whether it is done at Gupta Hospital or by a retina specialist she works with. [CONFIRM: which retina treatments are done in-house: laser, injections, vitrectomy]"
+       "x": "Eye injections are given at Gupta Hospital. If your eye needs retina laser or vitrectomy surgery, Dr. Parul refers you to a retina specialist and stays involved in your follow-up."
       }
      ],
      "items": [],
@@ -2110,7 +2120,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "ਪਰਦੇ ਦੀਆਂ ਫ਼ੋਟੋਆਂ ਜਾਂ ਸਕੈਨ ਸੋਜ ਅਤੇ ਰਿਸਾਅ ਨੂੰ ਵੱਧ ਸਾਫ਼ ਵਿਖਾਉਂਦੇ ਹਨ ਅਤੇ ਤਬਦੀਲੀਆਂ ਤੇ ਨਜ਼ਰ ਰੱਖਣ ਵਿੱਚ ਮਦਦ ਕਰਦੇ ਹਨ। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ ਪਰਦੇ ਦੀ ਇਮੇਜਿੰਗ ਉਪਲਬਧ ਹੈ, ਜਿਵੇਂ ਫੰਡਸ ਕੈਮਰਾ ਜਾਂ OCT]"
+         "x": "ਪਰਦੇ ਦੀਆਂ ਫ਼ੋਟੋਆਂ ਜਾਂ ਸਕੈਨ ਸੋਜ ਅਤੇ ਰਿਸਾਅ ਨੂੰ ਵੱਧ ਸਾਫ਼ ਵਿਖਾਉਂਦੇ ਹਨ ਅਤੇ ਤਬਦੀਲੀਆਂ ਤੇ ਨਜ਼ਰ ਰੱਖਣ ਵਿੱਚ ਮਦਦ ਕਰਦੇ ਹਨ। ਪਰਦੇ ਦੀਆਂ ਫ਼ੋਟੋਆਂ (ਫੰਡਸ ਕੈਮਰਾ) ਅਤੇ OCT ਸਕੈਨ ਦੋਵੇਂ ਹਸਪਤਾਲ ਵਿੱਚ ਹੁੰਦੇ ਹਨ।"
         }
        ]
       },
@@ -2148,7 +2158,7 @@
       },
       {
        "t": "p",
-       "x": "ਡਾ. ਪਾਰੁਲ ਦੱਸਣਗੇ ਕਿ ਤੁਹਾਡੀਆਂ ਅੱਖਾਂ ਨੂੰ ਕਿਹੜਾ ਇਲਾਜ ਚਾਹੀਦਾ ਹੈ ਅਤੇ ਉਹ ਗੁਪਤਾ ਹਸਪਤਾਲ ਵਿੱਚ ਹੁੰਦਾ ਹੈ ਜਾਂ ਉਨ੍ਹਾਂ ਨਾਲ ਕੰਮ ਕਰਨ ਵਾਲੇ ਪਰਦਾ ਮਾਹਰ ਕੋਲ। [CONFIRM: ਪਰਦੇ ਦੇ ਕਿਹੜੇ ਇਲਾਜ ਹਸਪਤਾਲ ਵਿੱਚ ਹੁੰਦੇ ਹਨ: ਲੇਜ਼ਰ, ਟੀਕੇ, ਵਿਟ੍ਰੈਕਟੋਮੀ]"
+       "x": "ਅੱਖ ਦੇ ਟੀਕੇ ਗੁਪਤਾ ਹਸਪਤਾਲ ਵਿੱਚ ਲੱਗਦੇ ਹਨ। ਜੇ ਅੱਖ ਨੂੰ ਪਰਦੇ ਦੇ ਲੇਜ਼ਰ ਜਾਂ ਵਿਟ੍ਰੈਕਟੋਮੀ ਸਰਜਰੀ ਦੀ ਲੋੜ ਹੋਵੇ, ਤਾਂ ਡਾ. ਪਾਰੁਲ ਤੁਹਾਨੂੰ ਪਰਦਾ ਮਾਹਰ ਕੋਲ ਭੇਜਦੇ ਹਨ ਅਤੇ ਬਾਅਦ ਦੀ ਦੇਖਭਾਲ ਵਿੱਚ ਨਾਲ ਰਹਿੰਦੇ ਹਨ।"
       }
      ],
      "items": [],
@@ -2361,7 +2371,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "A machine maps your side vision to find blind spots you may not notice. [CONFIRM: visual field analyser available at the hospital]"
+         "x": "A machine maps your side vision to find blind spots you may not notice. This test is done at the hospital."
         }
        ]
       },
@@ -2370,7 +2380,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "A scan of the optic nerve fibre layer helps detect early damage and track changes. [CONFIRM: OCT available at the hospital]"
+         "x": "A scan of the optic nerve fibre layer helps detect early damage and track changes. OCT is done at the hospital."
         }
        ]
       }
@@ -2399,7 +2409,7 @@
       },
       {
        "t": "p",
-       "x": "Some types of glaucoma are treated with laser. For narrow angles, a small laser opening (iridotomy) can prevent a sudden attack. Other lasers improve drainage. [CONFIRM: glaucoma lasers available in-house]"
+       "x": "Some types of glaucoma are treated with laser. For narrow angles, a small opening made with the YAG laser (iridotomy) can prevent a sudden attack. This laser is available at the hospital."
       },
       {
        "t": "h3",
@@ -2407,7 +2417,7 @@
       },
       {
        "t": "p",
-       "x": "If drops and laser do not control the pressure, an operation creates a new drainage path for fluid from the eye. [CONFIRM: glaucoma surgery done at the hospital]"
+       "x": "If drops and laser do not control the pressure, an operation creates a new drainage path for fluid from the eye. Dr. Parul refers patients who need glaucoma surgery to a glaucoma specialist."
       }
      ],
      "items": [],
@@ -2610,7 +2620,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "ਇੱਕ ਮਸ਼ੀਨ ਤੁਹਾਡੀ ਪਾਸਿਆਂ ਦੀ ਨਜ਼ਰ ਦਾ ਨਕਸ਼ਾ ਬਣਾਉਂਦੀ ਹੈ ਤਾਂ ਜੋ ਉਹ ਅੰਨ੍ਹੇ ਹਿੱਸੇ ਲੱਭੇ ਜਾਣ ਜਿਨ੍ਹਾਂ ਦਾ ਤੁਹਾਨੂੰ ਪਤਾ ਨਹੀਂ ਲੱਗਦਾ। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ ਵਿਜ਼ੁਅਲ ਫੀਲਡ ਮਸ਼ੀਨ ਉਪਲਬਧ ਹੈ]"
+         "x": "ਇੱਕ ਮਸ਼ੀਨ ਤੁਹਾਡੀ ਪਾਸਿਆਂ ਦੀ ਨਜ਼ਰ ਦਾ ਨਕਸ਼ਾ ਬਣਾਉਂਦੀ ਹੈ ਤਾਂ ਜੋ ਉਹ ਅੰਨ੍ਹੇ ਹਿੱਸੇ ਲੱਭੇ ਜਾਣ ਜਿਨ੍ਹਾਂ ਦਾ ਤੁਹਾਨੂੰ ਪਤਾ ਨਹੀਂ ਲੱਗਦਾ। ਇਹ ਟੈਸਟ ਹਸਪਤਾਲ ਵਿੱਚ ਹੁੰਦਾ ਹੈ।"
         }
        ]
       },
@@ -2619,7 +2629,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "ਨਜ਼ਰ ਦੀ ਨਸ ਦੀ ਪਰਤ ਦਾ ਸਕੈਨ ਸ਼ੁਰੂਆਤੀ ਨੁਕਸਾਨ ਫੜਨ ਅਤੇ ਤਬਦੀਲੀਆਂ ਤੇ ਨਜ਼ਰ ਰੱਖਣ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ OCT ਉਪਲਬਧ ਹੈ]"
+         "x": "ਨਜ਼ਰ ਦੀ ਨਸ ਦੀ ਪਰਤ ਦਾ ਸਕੈਨ ਸ਼ੁਰੂਆਤੀ ਨੁਕਸਾਨ ਫੜਨ ਅਤੇ ਤਬਦੀਲੀਆਂ ਤੇ ਨਜ਼ਰ ਰੱਖਣ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ। OCT ਹਸਪਤਾਲ ਵਿੱਚ ਹੁੰਦਾ ਹੈ।"
         }
        ]
       }
@@ -2648,7 +2658,7 @@
       },
       {
        "t": "p",
-       "x": "ਗਲੂਕੋਮਾ ਦੀਆਂ ਕੁਝ ਕਿਸਮਾਂ ਦਾ ਇਲਾਜ ਲੇਜ਼ਰ ਨਾਲ ਹੁੰਦਾ ਹੈ। ਤੰਗ ਰਾਹ ਵਿੱਚ ਛੋਟਾ ਲੇਜ਼ਰ ਸੁਰਾਖ਼ (ਇਰੀਡੋਟੋਮੀ) ਅਚਾਨਕ ਹਮਲੇ ਤੋਂ ਬਚਾ ਸਕਦਾ ਹੈ। ਹੋਰ ਲੇਜ਼ਰ ਪਾਣੀ ਦੀ ਨਿਕਾਸੀ ਸੁਧਾਰਦੇ ਹਨ। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ ਗਲੂਕੋਮਾ ਲੇਜ਼ਰ ਉਪਲਬਧ ਹਨ]"
+       "x": "ਗਲੂਕੋਮਾ ਦੀਆਂ ਕੁਝ ਕਿਸਮਾਂ ਦਾ ਇਲਾਜ ਲੇਜ਼ਰ ਨਾਲ ਹੁੰਦਾ ਹੈ। ਤੰਗ ਰਾਹ ਵਿੱਚ YAG ਲੇਜ਼ਰ ਨਾਲ ਬਣਿਆ ਛੋਟਾ ਸੁਰਾਖ਼ (ਇਰੀਡੋਟੋਮੀ) ਅਚਾਨਕ ਹਮਲੇ ਤੋਂ ਬਚਾ ਸਕਦਾ ਹੈ। ਇਹ ਲੇਜ਼ਰ ਹਸਪਤਾਲ ਵਿੱਚ ਉਪਲਬਧ ਹੈ।"
       },
       {
        "t": "h3",
@@ -2656,7 +2666,7 @@
       },
       {
        "t": "p",
-       "x": "ਜੇ ਬੂੰਦਾਂ ਅਤੇ ਲੇਜ਼ਰ ਨਾਲ ਦਬਾਅ ਕਾਬੂ ਨਾ ਹੋਵੇ, ਤਾਂ ਆਪਰੇਸ਼ਨ ਨਾਲ ਅੱਖ ਦੇ ਪਾਣੀ ਲਈ ਨਵਾਂ ਨਿਕਾਸੀ ਰਾਹ ਬਣਾਇਆ ਜਾਂਦਾ ਹੈ। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ ਗਲੂਕੋਮਾ ਸਰਜਰੀ ਹੁੰਦੀ ਹੈ]"
+       "x": "ਜੇ ਬੂੰਦਾਂ ਅਤੇ ਲੇਜ਼ਰ ਨਾਲ ਦਬਾਅ ਕਾਬੂ ਨਾ ਹੋਵੇ, ਤਾਂ ਆਪਰੇਸ਼ਨ ਨਾਲ ਅੱਖ ਦੇ ਪਾਣੀ ਲਈ ਨਵਾਂ ਨਿਕਾਸੀ ਰਾਹ ਬਣਾਇਆ ਜਾਂਦਾ ਹੈ। ਗਲੂਕੋਮਾ ਸਰਜਰੀ ਦੀ ਲੋੜ ਵਾਲੇ ਮਰੀਜ਼ਾਂ ਨੂੰ ਡਾ. ਪਾਰੁਲ ਗਲੂਕੋਮਾ ਮਾਹਰ ਕੋਲ ਭੇਜਦੇ ਹਨ।"
       }
      ],
      "items": [],
@@ -3779,7 +3789,7 @@
      "blocks": [
       {
        "t": "p",
-       "x": "LASIK is not suitable for everyone. It is usually not advised if the cornea is thin or irregular (for example keratoconus), if the number is still changing, if you have severe dry eye, or if other eye disease is present. In such cases Dr. Parul will explain the alternatives that may suit you, such as a surface laser treatment, an implantable lens or simply better glasses or contact lenses. [CONFIRM: which alternatives to LASIK are offered at the hospital]"
+       "x": "LASIK is not suitable for everyone. It is usually not advised if the cornea is thin or irregular (for example keratoconus), if the number is still changing, if you have severe dry eye, or if other eye disease is present. In such cases Dr. Parul will explain the alternatives that may suit you, such as a surface laser treatment, an implantable lens or simply better glasses or contact lenses. Gupta Hospital offers LASIK, Contoura (topography-guided) LASIK, PRK, SMILE and ICL, so the choice is made for your eye rather than for one machine."
       }
      ],
      "items": [],
@@ -3813,7 +3823,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "Topography and pachymetry map the shape and thickness of the cornea. These two tests decide whether LASIK is safe for you. [CONFIRM: corneal topography and pachymetry machines available]"
+         "x": "Topography and pachymetry map the shape and thickness of the cornea. These tests decide whether LASIK is safe for you, and corneal topography is done at the hospital."
         }
        ]
       },
@@ -4188,7 +4198,7 @@
      "blocks": [
       {
        "t": "p",
-       "x": "ਲੇਸਿਕ ਹਰ ਕਿਸੇ ਲਈ ਠੀਕ ਨਹੀਂ। ਜੇ ਕੋਰਨੀਆ ਪਤਲਾ ਜਾਂ ਟੇਢਾ ਹੋਵੇ (ਜਿਵੇਂ ਕੇਰਾਟੋਕੋਨਸ), ਨੰਬਰ ਹਾਲੇ ਬਦਲ ਰਿਹਾ ਹੋਵੇ, ਅੱਖਾਂ ਬਹੁਤ ਖੁਸ਼ਕ ਹੋਣ, ਜਾਂ ਅੱਖ ਦੀ ਕੋਈ ਹੋਰ ਬਿਮਾਰੀ ਹੋਵੇ, ਤਾਂ ਆਮ ਤੌਰ ਤੇ ਇਸ ਦੀ ਸਲਾਹ ਨਹੀਂ ਦਿੱਤੀ ਜਾਂਦੀ। ਅਜਿਹੀ ਹਾਲਤ ਵਿੱਚ ਡਾ. ਪਾਰੁਲ ਤੁਹਾਡੇ ਲਈ ਢੁਕਵੇਂ ਹੋਰ ਵਿਕਲਪ ਸਮਝਾਉਣਗੇ, ਜਿਵੇਂ ਸਤ੍ਹਾ ਵਾਲਾ ਲੇਜ਼ਰ ਇਲਾਜ, ਅੱਖ ਵਿੱਚ ਪਾਇਆ ਜਾਣ ਵਾਲਾ ਲੈਂਜ਼, ਜਾਂ ਸਿਰਫ਼ ਵਧੀਆ ਐਨਕ ਜਾਂ ਕਾਂਟੈਕਟ ਲੈਂਜ਼। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ ਲੇਸਿਕ ਦੇ ਕਿਹੜੇ ਵਿਕਲਪ ਉਪਲਬਧ ਹਨ]"
+       "x": "ਲੇਸਿਕ ਹਰ ਕਿਸੇ ਲਈ ਠੀਕ ਨਹੀਂ। ਜੇ ਕੋਰਨੀਆ ਪਤਲਾ ਜਾਂ ਟੇਢਾ ਹੋਵੇ (ਜਿਵੇਂ ਕੇਰਾਟੋਕੋਨਸ), ਨੰਬਰ ਹਾਲੇ ਬਦਲ ਰਿਹਾ ਹੋਵੇ, ਅੱਖਾਂ ਬਹੁਤ ਖੁਸ਼ਕ ਹੋਣ, ਜਾਂ ਅੱਖ ਦੀ ਕੋਈ ਹੋਰ ਬਿਮਾਰੀ ਹੋਵੇ, ਤਾਂ ਆਮ ਤੌਰ ਤੇ ਇਸ ਦੀ ਸਲਾਹ ਨਹੀਂ ਦਿੱਤੀ ਜਾਂਦੀ। ਅਜਿਹੀ ਹਾਲਤ ਵਿੱਚ ਡਾ. ਪਾਰੁਲ ਤੁਹਾਡੇ ਲਈ ਢੁਕਵੇਂ ਹੋਰ ਵਿਕਲਪ ਸਮਝਾਉਣਗੇ, ਜਿਵੇਂ ਸਤ੍ਹਾ ਵਾਲਾ ਲੇਜ਼ਰ ਇਲਾਜ, ਅੱਖ ਵਿੱਚ ਪਾਇਆ ਜਾਣ ਵਾਲਾ ਲੈਂਜ਼, ਜਾਂ ਸਿਰਫ਼ ਵਧੀਆ ਐਨਕ ਜਾਂ ਕਾਂਟੈਕਟ ਲੈਂਜ਼। ਗੁਪਤਾ ਹਸਪਤਾਲ ਵਿੱਚ ਲੇਸਿਕ, ਕੰਟੂਰਾ (ਟੋਪੋਗ੍ਰਾਫੀ-ਗਾਈਡਡ) ਲੇਸਿਕ, PRK, SMILE ਅਤੇ ICL ਸਭ ਹੁੰਦੇ ਹਨ, ਇਸ ਲਈ ਚੋਣ ਕਿਸੇ ਇੱਕ ਮਸ਼ੀਨ ਮੁਤਾਬਕ ਨਹੀਂ, ਤੁਹਾਡੀ ਅੱਖ ਮੁਤਾਬਕ ਹੁੰਦੀ ਹੈ।"
       }
      ],
      "items": [],
@@ -4222,7 +4232,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "ਟੋਪੋਗ੍ਰਾਫੀ ਅਤੇ ਪੈਕੀਮੈਟ੍ਰੀ ਨਾਲ ਕੋਰਨੀਆ ਦੀ ਸ਼ਕਲ ਅਤੇ ਮੋਟਾਈ ਦਾ ਨਕਸ਼ਾ ਬਣਦਾ ਹੈ। ਇਹ ਦੋ ਟੈਸਟ ਤੈਅ ਕਰਦੇ ਹਨ ਕਿ ਲੇਸਿਕ ਤੁਹਾਡੇ ਲਈ ਸੁਰੱਖਿਅਤ ਹੈ ਜਾਂ ਨਹੀਂ। [CONFIRM: ਕੋਰਨੀਆ ਟੋਪੋਗ੍ਰਾਫੀ ਅਤੇ ਪੈਕੀਮੈਟ੍ਰੀ ਮਸ਼ੀਨਾਂ ਉਪਲਬਧ ਹਨ]"
+         "x": "ਟੋਪੋਗ੍ਰਾਫੀ ਅਤੇ ਪੈਕੀਮੈਟ੍ਰੀ ਨਾਲ ਕੋਰਨੀਆ ਦੀ ਸ਼ਕਲ ਅਤੇ ਮੋਟਾਈ ਦਾ ਨਕਸ਼ਾ ਬਣਦਾ ਹੈ। ਇਹ ਟੈਸਟ ਤੈਅ ਕਰਦੇ ਹਨ ਕਿ ਲੇਸਿਕ ਤੁਹਾਡੇ ਲਈ ਸੁਰੱਖਿਅਤ ਹੈ ਜਾਂ ਨਹੀਂ, ਅਤੇ ਕੋਰਨੀਆ ਟੋਪੋਗ੍ਰਾਫੀ ਹਸਪਤਾਲ ਵਿੱਚ ਹੀ ਹੁੰਦੀ ਹੈ।"
         }
        ]
       },
@@ -4617,7 +4627,7 @@
       },
       {
        "t": "p",
-       "x": "Misaligned eyes. Treatment can include glasses, patching, eye exercises in some cases and surgery to straighten the eyes. [CONFIRM: squint surgery done at the hospital]"
+       "x": "Misaligned eyes. Treatment can include glasses, patching, eye exercises in some cases and surgery to straighten the eyes. If your child needs squint surgery, Dr. Parul refers you to a squint specialist."
       },
       {
        "t": "h3",
@@ -4889,7 +4899,7 @@
       },
       {
        "t": "p",
-       "x": "ਅੱਖਾਂ ਦਾ ਇੱਕ ਸੇਧ ਵਿੱਚ ਨਾ ਹੋਣਾ। ਇਲਾਜ ਵਿੱਚ ਐਨਕ, ਪੈਚਿੰਗ, ਕੁਝ ਹਾਲਤਾਂ ਵਿੱਚ ਅੱਖਾਂ ਦੀਆਂ ਕਸਰਤਾਂ ਅਤੇ ਅੱਖਾਂ ਸਿੱਧੀਆਂ ਕਰਨ ਲਈ ਆਪਰੇਸ਼ਨ ਸ਼ਾਮਲ ਹੋ ਸਕਦੇ ਹਨ। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ ਟੀਰ ਦਾ ਆਪਰੇਸ਼ਨ ਹੁੰਦਾ ਹੈ]"
+       "x": "ਅੱਖਾਂ ਦਾ ਇੱਕ ਸੇਧ ਵਿੱਚ ਨਾ ਹੋਣਾ। ਇਲਾਜ ਵਿੱਚ ਐਨਕ, ਪੈਚਿੰਗ, ਕੁਝ ਹਾਲਤਾਂ ਵਿੱਚ ਅੱਖਾਂ ਦੀਆਂ ਕਸਰਤਾਂ ਅਤੇ ਅੱਖਾਂ ਸਿੱਧੀਆਂ ਕਰਨ ਲਈ ਆਪਰੇਸ਼ਨ ਸ਼ਾਮਲ ਹੋ ਸਕਦੇ ਹਨ। ਜੇ ਬੱਚੇ ਨੂੰ ਟੀਰ ਦੇ ਆਪਰੇਸ਼ਨ ਦੀ ਲੋੜ ਹੋਵੇ, ਤਾਂ ਡਾ. ਪਾਰੁਲ ਤੁਹਾਨੂੰ ਟੀਰ ਮਾਹਰ ਕੋਲ ਭੇਜਦੇ ਹਨ।"
       },
       {
        "t": "h3",

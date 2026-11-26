@@ -45,10 +45,10 @@ The doctor looks at the optic nerve at the back of the eye for signs of damage, 
 A special lens shows whether the drainage angle is open or narrow.
 
 ### Field of vision test
-A machine maps your side vision to find blind spots you may not notice. [CONFIRM: visual field analyser available at the hospital]
+A machine maps your side vision to find blind spots you may not notice. This test is done at the hospital.
 
 ### Nerve scan, if needed
-A scan of the optic nerve fibre layer helps detect early damage and track changes. [CONFIRM: OCT available at the hospital]
+A scan of the optic nerve fibre layer helps detect early damage and track changes. OCT is done at the hospital.
 
 ## Treatment {text}
 The aim of treatment is to lower the eye pressure enough to protect the optic nerve.
@@ -57,10 +57,10 @@ The aim of treatment is to lower the eye pressure enough to protect the optic ne
 Most people start with daily drops. They work only if used every day, at the right time, for life. Do not stop them because your eyes feel fine. If a drop stings or makes your eyes red, tell the doctor rather than stopping it.
 
 ### Laser
-Some types of glaucoma are treated with laser. For narrow angles, a small laser opening (iridotomy) can prevent a sudden attack. Other lasers improve drainage. [CONFIRM: glaucoma lasers available in-house]
+Some types of glaucoma are treated with laser. For narrow angles, a small opening made with the YAG laser (iridotomy) can prevent a sudden attack. This laser is available at the hospital.
 
 ### Surgery
-If drops and laser do not control the pressure, an operation creates a new drainage path for fluid from the eye. [CONFIRM: glaucoma surgery done at the hospital]
+If drops and laser do not control the pressure, an operation creates a new drainage path for fluid from the eye. Dr. Parul refers patients who need glaucoma surgery to a glaucoma specialist.
 
 ## Come straight to the hospital if {urgent}
 - Sudden severe pain in one eye, with redness
@@ -128,10 +128,10 @@ Label: ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਕਾਲਾ ਮੋਤੀਆ
 ਇੱਕ ਖ਼ਾਸ ਲੈਂਜ਼ ਨਾਲ ਵੇਖਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਰਾਹ ਖੁੱਲ੍ਹਾ ਹੈ ਜਾਂ ਤੰਗ।
 
 ### ਨਜ਼ਰ ਦੇ ਦਾਇਰੇ ਦਾ ਟੈਸਟ
-ਇੱਕ ਮਸ਼ੀਨ ਤੁਹਾਡੀ ਪਾਸਿਆਂ ਦੀ ਨਜ਼ਰ ਦਾ ਨਕਸ਼ਾ ਬਣਾਉਂਦੀ ਹੈ ਤਾਂ ਜੋ ਉਹ ਅੰਨ੍ਹੇ ਹਿੱਸੇ ਲੱਭੇ ਜਾਣ ਜਿਨ੍ਹਾਂ ਦਾ ਤੁਹਾਨੂੰ ਪਤਾ ਨਹੀਂ ਲੱਗਦਾ। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ ਵਿਜ਼ੁਅਲ ਫੀਲਡ ਮਸ਼ੀਨ ਉਪਲਬਧ ਹੈ]
+ਇੱਕ ਮਸ਼ੀਨ ਤੁਹਾਡੀ ਪਾਸਿਆਂ ਦੀ ਨਜ਼ਰ ਦਾ ਨਕਸ਼ਾ ਬਣਾਉਂਦੀ ਹੈ ਤਾਂ ਜੋ ਉਹ ਅੰਨ੍ਹੇ ਹਿੱਸੇ ਲੱਭੇ ਜਾਣ ਜਿਨ੍ਹਾਂ ਦਾ ਤੁਹਾਨੂੰ ਪਤਾ ਨਹੀਂ ਲੱਗਦਾ। ਇਹ ਟੈਸਟ ਹਸਪਤਾਲ ਵਿੱਚ ਹੁੰਦਾ ਹੈ।
 
 ### ਲੋੜ ਹੋਵੇ ਤਾਂ ਨਸ ਦਾ ਸਕੈਨ
-ਨਜ਼ਰ ਦੀ ਨਸ ਦੀ ਪਰਤ ਦਾ ਸਕੈਨ ਸ਼ੁਰੂਆਤੀ ਨੁਕਸਾਨ ਫੜਨ ਅਤੇ ਤਬਦੀਲੀਆਂ ਤੇ ਨਜ਼ਰ ਰੱਖਣ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ OCT ਉਪਲਬਧ ਹੈ]
+ਨਜ਼ਰ ਦੀ ਨਸ ਦੀ ਪਰਤ ਦਾ ਸਕੈਨ ਸ਼ੁਰੂਆਤੀ ਨੁਕਸਾਨ ਫੜਨ ਅਤੇ ਤਬਦੀਲੀਆਂ ਤੇ ਨਜ਼ਰ ਰੱਖਣ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ। OCT ਹਸਪਤਾਲ ਵਿੱਚ ਹੁੰਦਾ ਹੈ।
 
 ## ਇਲਾਜ {text}
 ਇਲਾਜ ਦਾ ਮਕਸਦ ਅੱਖ ਦਾ ਦਬਾਅ ਇੰਨਾ ਘਟਾਉਣਾ ਹੈ ਕਿ ਨਜ਼ਰ ਦੀ ਨਸ ਬਚੀ ਰਹੇ।
@@ -140,10 +140,10 @@ Label: ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਕਾਲਾ ਮੋਤੀਆ
 ਜ਼ਿਆਦਾਤਰ ਲੋਕ ਰੋਜ਼ਾਨਾ ਬੂੰਦਾਂ ਨਾਲ ਸ਼ੁਰੂ ਕਰਦੇ ਹਨ। ਇਹ ਤਾਂ ਹੀ ਕੰਮ ਕਰਦੀਆਂ ਹਨ ਜੇ ਹਰ ਰੋਜ਼, ਸਹੀ ਸਮੇਂ, ਸਾਰੀ ਉਮਰ ਪਾਈਆਂ ਜਾਣ। ਅੱਖਾਂ ਠੀਕ ਲੱਗਣ ਤੇ ਇਨ੍ਹਾਂ ਨੂੰ ਬੰਦ ਨਾ ਕਰੋ। ਜੇ ਕੋਈ ਬੂੰਦ ਚੁਭਦੀ ਹੈ ਜਾਂ ਅੱਖਾਂ ਲਾਲ ਕਰਦੀ ਹੈ, ਤਾਂ ਬੰਦ ਕਰਨ ਦੀ ਬਜਾਏ ਡਾਕਟਰ ਨੂੰ ਦੱਸੋ।
 
 ### ਲੇਜ਼ਰ
-ਗਲੂਕੋਮਾ ਦੀਆਂ ਕੁਝ ਕਿਸਮਾਂ ਦਾ ਇਲਾਜ ਲੇਜ਼ਰ ਨਾਲ ਹੁੰਦਾ ਹੈ। ਤੰਗ ਰਾਹ ਵਿੱਚ ਛੋਟਾ ਲੇਜ਼ਰ ਸੁਰਾਖ਼ (ਇਰੀਡੋਟੋਮੀ) ਅਚਾਨਕ ਹਮਲੇ ਤੋਂ ਬਚਾ ਸਕਦਾ ਹੈ। ਹੋਰ ਲੇਜ਼ਰ ਪਾਣੀ ਦੀ ਨਿਕਾਸੀ ਸੁਧਾਰਦੇ ਹਨ। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ ਗਲੂਕੋਮਾ ਲੇਜ਼ਰ ਉਪਲਬਧ ਹਨ]
+ਗਲੂਕੋਮਾ ਦੀਆਂ ਕੁਝ ਕਿਸਮਾਂ ਦਾ ਇਲਾਜ ਲੇਜ਼ਰ ਨਾਲ ਹੁੰਦਾ ਹੈ। ਤੰਗ ਰਾਹ ਵਿੱਚ YAG ਲੇਜ਼ਰ ਨਾਲ ਬਣਿਆ ਛੋਟਾ ਸੁਰਾਖ਼ (ਇਰੀਡੋਟੋਮੀ) ਅਚਾਨਕ ਹਮਲੇ ਤੋਂ ਬਚਾ ਸਕਦਾ ਹੈ। ਇਹ ਲੇਜ਼ਰ ਹਸਪਤਾਲ ਵਿੱਚ ਉਪਲਬਧ ਹੈ।
 
 ### ਸਰਜਰੀ
-ਜੇ ਬੂੰਦਾਂ ਅਤੇ ਲੇਜ਼ਰ ਨਾਲ ਦਬਾਅ ਕਾਬੂ ਨਾ ਹੋਵੇ, ਤਾਂ ਆਪਰੇਸ਼ਨ ਨਾਲ ਅੱਖ ਦੇ ਪਾਣੀ ਲਈ ਨਵਾਂ ਨਿਕਾਸੀ ਰਾਹ ਬਣਾਇਆ ਜਾਂਦਾ ਹੈ। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ ਗਲੂਕੋਮਾ ਸਰਜਰੀ ਹੁੰਦੀ ਹੈ]
+ਜੇ ਬੂੰਦਾਂ ਅਤੇ ਲੇਜ਼ਰ ਨਾਲ ਦਬਾਅ ਕਾਬੂ ਨਾ ਹੋਵੇ, ਤਾਂ ਆਪਰੇਸ਼ਨ ਨਾਲ ਅੱਖ ਦੇ ਪਾਣੀ ਲਈ ਨਵਾਂ ਨਿਕਾਸੀ ਰਾਹ ਬਣਾਇਆ ਜਾਂਦਾ ਹੈ। ਗਲੂਕੋਮਾ ਸਰਜਰੀ ਦੀ ਲੋੜ ਵਾਲੇ ਮਰੀਜ਼ਾਂ ਨੂੰ ਡਾ. ਪਾਰੁਲ ਗਲੂਕੋਮਾ ਮਾਹਰ ਕੋਲ ਭੇਜਦੇ ਹਨ।
 
 ## ਇਨ੍ਹਾਂ ਹਾਲਤਾਂ ਵਿੱਚ ਸਿੱਧੇ ਹਸਪਤਾਲ ਆਓ {urgent}
 - ਇੱਕ ਅੱਖ ਵਿੱਚ ਅਚਾਨਕ ਤੇਜ਼ ਦਰਦ ਅਤੇ ਲਾਲੀ
