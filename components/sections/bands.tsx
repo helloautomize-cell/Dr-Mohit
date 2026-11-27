@@ -360,7 +360,7 @@ export function FacilitiesBand({ locale }: { locale: L }) {
   const fac: { icon: IconName; h: string; key: string; p: string }[] = [
     { icon: 'ot', h: c('home', 'Modular operation theatres', locale), key: 'Modular operation theatres', p: c('home', 'Separate theatres for bone and eye surgery', locale) },
     { icon: 'icu', h: c('home', 'Critical care', locale), key: 'Critical care', p: c('home', 'Close monitoring after major surgery', locale) },
-    { icon: 'blood', h: c('home', 'Blood bank', locale), key: 'Blood bank', p: c('home', 'Blood is arranged on site', locale) },
+    { icon: 'heart', h: c('home', '24x7 emergency', locale), key: '24x7 emergency', p: c('home', 'Emergency and casualty care, day and night', locale) },
     { icon: 'xray', h: c('home', 'Digital X-ray', locale), key: 'Digital X-ray', p: c('home', 'Images are taken and read during the same visit', locale) },
     { icon: 'lab', h: c('home', 'Laboratory', locale), key: 'Laboratory', p: c('home', 'Routine blood tests before surgery', locale) },
     { icon: 'pill', h: c('home', 'Pharmacy', locale), key: 'Pharmacy', p: c('home', 'Prescribed medicines are available inside', locale) },
@@ -377,7 +377,7 @@ export function FacilitiesBand({ locale }: { locale: L }) {
               <RichText text={c('home', 'Everything your treatment needs, <span class="em">in one building.</span>', locale)} />
             </h2>
             <p className="lede" style={{ marginTop: 20 }}>
-              <RichText text={c('home', 'Tests, surgery, blood, medicines and rehab happen here', locale)} />
+              <RichText text={c('home', 'Tests, surgery, medicines and rehab happen here', locale)} />
             </p>
           </div>
           <div className="trio rv">

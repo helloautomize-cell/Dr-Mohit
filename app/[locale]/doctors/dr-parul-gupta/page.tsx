@@ -17,8 +17,10 @@ const D: DoctorFacts = {
   "slot": "doctors.parul",
   "qualifications": [
     {
-      "text": "MBBS, MS",
-      "confirmId": "parul-degrees"
+      "text": "MBBS, MS (Ophthalmology)"
+    },
+    {
+      "text": "Punjab Medical Council reg. no. 36757"
     },
     {
       "text": "Specialised training in phacoemulsification cataract surgery"
@@ -90,7 +92,8 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
             credentials: D.qualifications.filter((q) => !q.confirmId).map((q) => q.text),
             jobTitle: 'Eye surgeon (ophthalmologist)',
             description: 'Eye surgeon who leads the eye department at Gupta Hospital, Bathinda, with its own modular operation theatre. Specially trained in phacoemulsification cataract surgery.',
-            knowsAbout: ['Cataract surgery', 'Phacoemulsification', 'Glaucoma', 'Retina', 'Cornea', "Children's eye problems", 'Refraction'],
+            knowsAbout: ['Cataract surgery', 'Phacoemulsification', 'LASIK', 'Contoura vision', 'SMILE', 'ICL', 'Glaucoma', 'Retina', 'Cornea', 'Keratoconus cross-linking', "Children's eye problems", 'Refraction'],
+            identifier: { council: 'Punjab Medical Council', number: '36757' },
           }),
         )}
       />

@@ -48,7 +48,7 @@ Uncontrolled diabetes and some autoimmune conditions slow healing. Tell the doct
 Hormone changes can alter the number for a while. LASIK is usually planned after this period.
 
 ## When LASIK may not be right {note}
-LASIK is not suitable for everyone. It is usually not advised if the cornea is thin or irregular (for example keratoconus), if the number is still changing, if you have severe dry eye, or if other eye disease is present. In such cases Dr. Parul will explain the alternatives that may suit you, such as a surface laser treatment, an implantable lens or simply better glasses or contact lenses. [CONFIRM: which alternatives to LASIK are offered at the hospital]
+LASIK is not suitable for everyone. It is usually not advised if the cornea is thin or irregular (for example keratoconus), if the number is still changing, if you have severe dry eye, or if other eye disease is present. In such cases Dr. Parul will explain the alternatives that may suit you, such as a surface laser treatment, an implantable lens or simply better glasses or contact lenses. Gupta Hospital offers LASIK, Contoura (topography-guided) LASIK, PRK, SMILE and ICL, so the choice is made for your eye rather than for one machine.
 
 ## The LASIK check before surgery {steps}
 ### Stop contact lenses first
@@ -58,7 +58,7 @@ Soft lenses change the shape of the cornea. Stop wearing them for the period the
 Your glasses number is measured carefully, often with and without dilating drops, to find the true number.
 
 ### Corneal mapping and thickness
-Topography and pachymetry map the shape and thickness of the cornea. These two tests decide whether LASIK is safe for you. [CONFIRM: corneal topography and pachymetry machines available]
+Topography and pachymetry map the shape and thickness of the cornea. These tests decide whether LASIK is safe for you, and corneal topography is done at the hospital.
 
 ### Full eye examination
 The front of the eye, tear film, eye pressure and the retina are checked, so no hidden problem is missed.
@@ -185,7 +185,7 @@ Label: ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਲੇਸਿਕ
 ਹਾਰਮੋਨ ਦੀਆਂ ਤਬਦੀਲੀਆਂ ਨਾਲ ਕੁਝ ਸਮੇਂ ਲਈ ਨੰਬਰ ਬਦਲ ਸਕਦਾ ਹੈ। ਲੇਸਿਕ ਆਮ ਤੌਰ ਤੇ ਇਸ ਸਮੇਂ ਤੋਂ ਬਾਅਦ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।
 
 ## ਜਦੋਂ ਲੇਸਿਕ ਠੀਕ ਨਾ ਹੋਵੇ {note}
-ਲੇਸਿਕ ਹਰ ਕਿਸੇ ਲਈ ਠੀਕ ਨਹੀਂ। ਜੇ ਕੋਰਨੀਆ ਪਤਲਾ ਜਾਂ ਟੇਢਾ ਹੋਵੇ (ਜਿਵੇਂ ਕੇਰਾਟੋਕੋਨਸ), ਨੰਬਰ ਹਾਲੇ ਬਦਲ ਰਿਹਾ ਹੋਵੇ, ਅੱਖਾਂ ਬਹੁਤ ਖੁਸ਼ਕ ਹੋਣ, ਜਾਂ ਅੱਖ ਦੀ ਕੋਈ ਹੋਰ ਬਿਮਾਰੀ ਹੋਵੇ, ਤਾਂ ਆਮ ਤੌਰ ਤੇ ਇਸ ਦੀ ਸਲਾਹ ਨਹੀਂ ਦਿੱਤੀ ਜਾਂਦੀ। ਅਜਿਹੀ ਹਾਲਤ ਵਿੱਚ ਡਾ. ਪਾਰੁਲ ਤੁਹਾਡੇ ਲਈ ਢੁਕਵੇਂ ਹੋਰ ਵਿਕਲਪ ਸਮਝਾਉਣਗੇ, ਜਿਵੇਂ ਸਤ੍ਹਾ ਵਾਲਾ ਲੇਜ਼ਰ ਇਲਾਜ, ਅੱਖ ਵਿੱਚ ਪਾਇਆ ਜਾਣ ਵਾਲਾ ਲੈਂਜ਼, ਜਾਂ ਸਿਰਫ਼ ਵਧੀਆ ਐਨਕ ਜਾਂ ਕਾਂਟੈਕਟ ਲੈਂਜ਼। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ ਲੇਸਿਕ ਦੇ ਕਿਹੜੇ ਵਿਕਲਪ ਉਪਲਬਧ ਹਨ]
+ਲੇਸਿਕ ਹਰ ਕਿਸੇ ਲਈ ਠੀਕ ਨਹੀਂ। ਜੇ ਕੋਰਨੀਆ ਪਤਲਾ ਜਾਂ ਟੇਢਾ ਹੋਵੇ (ਜਿਵੇਂ ਕੇਰਾਟੋਕੋਨਸ), ਨੰਬਰ ਹਾਲੇ ਬਦਲ ਰਿਹਾ ਹੋਵੇ, ਅੱਖਾਂ ਬਹੁਤ ਖੁਸ਼ਕ ਹੋਣ, ਜਾਂ ਅੱਖ ਦੀ ਕੋਈ ਹੋਰ ਬਿਮਾਰੀ ਹੋਵੇ, ਤਾਂ ਆਮ ਤੌਰ ਤੇ ਇਸ ਦੀ ਸਲਾਹ ਨਹੀਂ ਦਿੱਤੀ ਜਾਂਦੀ। ਅਜਿਹੀ ਹਾਲਤ ਵਿੱਚ ਡਾ. ਪਾਰੁਲ ਤੁਹਾਡੇ ਲਈ ਢੁਕਵੇਂ ਹੋਰ ਵਿਕਲਪ ਸਮਝਾਉਣਗੇ, ਜਿਵੇਂ ਸਤ੍ਹਾ ਵਾਲਾ ਲੇਜ਼ਰ ਇਲਾਜ, ਅੱਖ ਵਿੱਚ ਪਾਇਆ ਜਾਣ ਵਾਲਾ ਲੈਂਜ਼, ਜਾਂ ਸਿਰਫ਼ ਵਧੀਆ ਐਨਕ ਜਾਂ ਕਾਂਟੈਕਟ ਲੈਂਜ਼। ਗੁਪਤਾ ਹਸਪਤਾਲ ਵਿੱਚ ਲੇਸਿਕ, ਕੰਟੂਰਾ (ਟੋਪੋਗ੍ਰਾਫੀ-ਗਾਈਡਡ) ਲੇਸਿਕ, PRK, SMILE ਅਤੇ ICL ਸਭ ਹੁੰਦੇ ਹਨ, ਇਸ ਲਈ ਚੋਣ ਕਿਸੇ ਇੱਕ ਮਸ਼ੀਨ ਮੁਤਾਬਕ ਨਹੀਂ, ਤੁਹਾਡੀ ਅੱਖ ਮੁਤਾਬਕ ਹੁੰਦੀ ਹੈ।
 
 ## ਸਰਜਰੀ ਤੋਂ ਪਹਿਲਾਂ ਲੇਸਿਕ ਜਾਂਚ {steps}
 ### ਪਹਿਲਾਂ ਕਾਂਟੈਕਟ ਲੈਂਜ਼ ਬੰਦ ਕਰੋ
@@ -195,7 +195,7 @@ Label: ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਲੇਸਿਕ
 ਐਨਕ ਦਾ ਨੰਬਰ ਧਿਆਨ ਨਾਲ ਮਾਪਿਆ ਜਾਂਦਾ ਹੈ, ਅਕਸਰ ਪੁਤਲੀ ਖੋਲ੍ਹਣ ਵਾਲੀਆਂ ਬੂੰਦਾਂ ਨਾਲ ਅਤੇ ਬਿਨਾਂ, ਤਾਂ ਜੋ ਅਸਲ ਨੰਬਰ ਪਤਾ ਲੱਗੇ।
 
 ### ਕੋਰਨੀਆ ਦੀ ਮੈਪਿੰਗ ਅਤੇ ਮੋਟਾਈ
-ਟੋਪੋਗ੍ਰਾਫੀ ਅਤੇ ਪੈਕੀਮੈਟ੍ਰੀ ਨਾਲ ਕੋਰਨੀਆ ਦੀ ਸ਼ਕਲ ਅਤੇ ਮੋਟਾਈ ਦਾ ਨਕਸ਼ਾ ਬਣਦਾ ਹੈ। ਇਹ ਦੋ ਟੈਸਟ ਤੈਅ ਕਰਦੇ ਹਨ ਕਿ ਲੇਸਿਕ ਤੁਹਾਡੇ ਲਈ ਸੁਰੱਖਿਅਤ ਹੈ ਜਾਂ ਨਹੀਂ। [CONFIRM: ਕੋਰਨੀਆ ਟੋਪੋਗ੍ਰਾਫੀ ਅਤੇ ਪੈਕੀਮੈਟ੍ਰੀ ਮਸ਼ੀਨਾਂ ਉਪਲਬਧ ਹਨ]
+ਟੋਪੋਗ੍ਰਾਫੀ ਅਤੇ ਪੈਕੀਮੈਟ੍ਰੀ ਨਾਲ ਕੋਰਨੀਆ ਦੀ ਸ਼ਕਲ ਅਤੇ ਮੋਟਾਈ ਦਾ ਨਕਸ਼ਾ ਬਣਦਾ ਹੈ। ਇਹ ਟੈਸਟ ਤੈਅ ਕਰਦੇ ਹਨ ਕਿ ਲੇਸਿਕ ਤੁਹਾਡੇ ਲਈ ਸੁਰੱਖਿਅਤ ਹੈ ਜਾਂ ਨਹੀਂ, ਅਤੇ ਕੋਰਨੀਆ ਟੋਪੋਗ੍ਰਾਫੀ ਹਸਪਤਾਲ ਵਿੱਚ ਹੀ ਹੁੰਦੀ ਹੈ।
 
 ### ਅੱਖ ਦੀ ਪੂਰੀ ਜਾਂਚ
 ਅੱਖ ਦਾ ਅਗਲਾ ਹਿੱਸਾ, ਅੱਥਰੂਆਂ ਦੀ ਪਰਤ, ਅੱਖ ਦਾ ਦਬਾਅ ਅਤੇ ਪਰਦਾ ਜਾਂਚਿਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਜੋ ਕੋਈ ਲੁਕੀ ਸਮੱਸਿਆ ਨਾ ਰਹਿ ਜਾਵੇ।

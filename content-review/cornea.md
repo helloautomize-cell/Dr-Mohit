@@ -52,18 +52,18 @@ Tell the doctor what went into the eye, when, and what you have put in the eye s
 The microscope shows scratches, ulcers, swelling or scars. A yellow dye (fluorescein) lights up damaged areas.
 
 ### Scraping for the germ, if needed
-For an ulcer, a tiny sample may be taken from the surface to find the germ and choose the right medicine. [CONFIRM: corneal scraping and microbiology done at the hospital lab]
+For an ulcer, a tiny sample may be taken from the surface to find the germ and choose the right medicine. This test is done at the hospital.
 
 ### Corneal mapping, if needed
-For keratoconus, topography maps the shape and thickness of the cornea. [CONFIRM: corneal topography available]
+For keratoconus, topography maps the shape and thickness of the cornea. This is done at the hospital.
 
 ## Treatment {text}
 - **Ulcers:** frequent antibiotic or antifungal drops, sometimes every hour at first. Follow-up visits are essential until it heals.
 - **Foreign bodies:** removed in the clinic under numbing drops, followed by drops to prevent infection.
 - **Scratches:** drops and sometimes a pad or bandage contact lens while the surface heals.
-- **Keratoconus:** glasses or special contact lenses in early stages. A treatment called corneal cross-linking can slow or stop the bulging. [CONFIRM: cross-linking offered at the hospital]
+- **Keratoconus:** glasses or special contact lenses in early stages. A treatment called corneal cross-linking can slow or stop the bulging, and it is done at Gupta Hospital.
 - **Dry eye:** lubricating drops, warm compresses and screen breaks, with treatment of any cause found.
-- **Severe scarring:** a corneal transplant (keratoplasty) may be needed. Dr. Parul will explain where and how this can be done. [CONFIRM: corneal transplant done at the hospital or referred]
+- **Severe scarring:** a corneal transplant (keratoplasty) may be needed. Dr. Parul refers patients who need a transplant to a cornea specialist.
 
 ## Common questions {faq}
 ### Something went into my eye during harvest. Can I wait and see?
@@ -128,18 +128,18 @@ Label: ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਕੋਰਨੀਆ
 ਮਾਈਕ੍ਰੋਸਕੋਪ ਨਾਲ ਝਰੀਟਾਂ, ਜ਼ਖ਼ਮ, ਸੋਜ ਜਾਂ ਨਿਸ਼ਾਨ ਦਿਸਦੇ ਹਨ। ਇੱਕ ਪੀਲਾ ਰੰਗ (ਫਲੋਰੈਸੀਨ) ਖ਼ਰਾਬ ਹਿੱਸਿਆਂ ਨੂੰ ਚਮਕਾ ਦਿੰਦਾ ਹੈ।
 
 ### ਲੋੜ ਹੋਵੇ ਤਾਂ ਕੀਟਾਣੂ ਲਈ ਨਮੂਨਾ
-ਜ਼ਖ਼ਮ ਵਿੱਚ ਕੀਟਾਣੂ ਲੱਭਣ ਅਤੇ ਸਹੀ ਦਵਾਈ ਚੁਣਨ ਲਈ ਸਤ੍ਹਾ ਤੋਂ ਬਹੁਤ ਛੋਟਾ ਨਮੂਨਾ ਲਿਆ ਜਾ ਸਕਦਾ ਹੈ। [CONFIRM: ਕੋਰਨੀਆ ਦਾ ਨਮੂਨਾ ਅਤੇ ਮਾਈਕ੍ਰੋਬਾਇਓਲੋਜੀ ਹਸਪਤਾਲ ਦੀ ਲੈਬ ਵਿੱਚ ਹੁੰਦੀ ਹੈ]
+ਜ਼ਖ਼ਮ ਵਿੱਚ ਕੀਟਾਣੂ ਲੱਭਣ ਅਤੇ ਸਹੀ ਦਵਾਈ ਚੁਣਨ ਲਈ ਸਤ੍ਹਾ ਤੋਂ ਬਹੁਤ ਛੋਟਾ ਨਮੂਨਾ ਲਿਆ ਜਾ ਸਕਦਾ ਹੈ। ਇਹ ਟੈਸਟ ਹਸਪਤਾਲ ਵਿੱਚ ਹੁੰਦਾ ਹੈ।
 
 ### ਲੋੜ ਹੋਵੇ ਤਾਂ ਕੋਰਨੀਆ ਦੀ ਮੈਪਿੰਗ
-ਕੇਰਾਟੋਕੋਨਸ ਵਿੱਚ ਟੋਪੋਗ੍ਰਾਫੀ ਕੋਰਨੀਆ ਦੀ ਸ਼ਕਲ ਅਤੇ ਮੋਟਾਈ ਦਾ ਨਕਸ਼ਾ ਬਣਾਉਂਦੀ ਹੈ। [CONFIRM: ਕੋਰਨੀਆ ਟੋਪੋਗ੍ਰਾਫੀ ਉਪਲਬਧ ਹੈ]
+ਕੇਰਾਟੋਕੋਨਸ ਵਿੱਚ ਟੋਪੋਗ੍ਰਾਫੀ ਕੋਰਨੀਆ ਦੀ ਸ਼ਕਲ ਅਤੇ ਮੋਟਾਈ ਦਾ ਨਕਸ਼ਾ ਬਣਾਉਂਦੀ ਹੈ। ਇਹ ਹਸਪਤਾਲ ਵਿੱਚ ਹੁੰਦੀ ਹੈ।
 
 ## ਇਲਾਜ {text}
 - **ਜ਼ਖ਼ਮ:** ਵਾਰ-ਵਾਰ ਐਂਟੀਬਾਇਓਟਿਕ ਜਾਂ ਉੱਲੀ-ਰੋਧੀ ਬੂੰਦਾਂ, ਸ਼ੁਰੂ ਵਿੱਚ ਕਈ ਵਾਰ ਹਰ ਘੰਟੇ। ਠੀਕ ਹੋਣ ਤੱਕ ਮੁੜ ਜਾਂਚ ਜ਼ਰੂਰੀ ਹੈ।
 - **ਫਸੀ ਚੀਜ਼:** ਸੁੰਨ ਕਰਨ ਵਾਲੀਆਂ ਬੂੰਦਾਂ ਪਾ ਕੇ ਕਲੀਨਿਕ ਵਿੱਚ ਕੱਢੀ ਜਾਂਦੀ ਹੈ, ਫਿਰ ਇਨਫੈਕਸ਼ਨ ਤੋਂ ਬਚਾਅ ਲਈ ਬੂੰਦਾਂ।
 - **ਝਰੀਟਾਂ:** ਬੂੰਦਾਂ, ਅਤੇ ਕਦੇ ਸਤ੍ਹਾ ਭਰਨ ਤੱਕ ਪੈਡ ਜਾਂ ਪੱਟੀ ਵਾਲਾ ਕਾਂਟੈਕਟ ਲੈਂਜ਼।
-- **ਕੇਰਾਟੋਕੋਨਸ:** ਸ਼ੁਰੂ ਵਿੱਚ ਐਨਕ ਜਾਂ ਖ਼ਾਸ ਕਾਂਟੈਕਟ ਲੈਂਜ਼। ਕੋਰਨੀਅਲ ਕ੍ਰਾਸ-ਲਿੰਕਿੰਗ ਨਾਂ ਦਾ ਇਲਾਜ ਉਭਾਰ ਨੂੰ ਹੌਲੀ ਜਾਂ ਬੰਦ ਕਰ ਸਕਦਾ ਹੈ। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ ਕ੍ਰਾਸ-ਲਿੰਕਿੰਗ ਉਪਲਬਧ ਹੈ]
+- **ਕੇਰਾਟੋਕੋਨਸ:** ਸ਼ੁਰੂ ਵਿੱਚ ਐਨਕ ਜਾਂ ਖ਼ਾਸ ਕਾਂਟੈਕਟ ਲੈਂਜ਼। ਕੋਰਨੀਅਲ ਕ੍ਰਾਸ-ਲਿੰਕਿੰਗ ਨਾਂ ਦਾ ਇਲਾਜ ਉਭਾਰ ਨੂੰ ਹੌਲੀ ਜਾਂ ਬੰਦ ਕਰ ਸਕਦਾ ਹੈ, ਅਤੇ ਇਹ ਗੁਪਤਾ ਹਸਪਤਾਲ ਵਿੱਚ ਹੁੰਦਾ ਹੈ।
 - **ਖੁਸ਼ਕ ਅੱਖਾਂ:** ਨਮੀ ਵਾਲੀਆਂ ਬੂੰਦਾਂ, ਗਰਮ ਸੇਕ ਅਤੇ ਸਕਰੀਨ ਤੋਂ ਵਕਫ਼ਾ, ਨਾਲ ਹੀ ਮਿਲੇ ਕਾਰਨ ਦਾ ਇਲਾਜ।
-- **ਗੰਭੀਰ ਨਿਸ਼ਾਨ:** ਕੋਰਨੀਆ ਬਦਲਣ (ਕੇਰਾਟੋਪਲਾਸਟੀ) ਦੀ ਲੋੜ ਪੈ ਸਕਦੀ ਹੈ। ਡਾ. ਪਾਰੁਲ ਦੱਸਣਗੇ ਕਿ ਇਹ ਕਿੱਥੇ ਅਤੇ ਕਿਵੇਂ ਹੋ ਸਕਦਾ ਹੈ। [CONFIRM: ਕੋਰਨੀਆ ਟਰਾਂਸਪਲਾਂਟ ਹਸਪਤਾਲ ਵਿੱਚ ਹੁੰਦਾ ਹੈ ਜਾਂ ਰੈਫਰ ਕੀਤਾ ਜਾਂਦਾ ਹੈ]
+- **ਗੰਭੀਰ ਨਿਸ਼ਾਨ:** ਕੋਰਨੀਆ ਬਦਲਣ (ਕੇਰਾਟੋਪਲਾਸਟੀ) ਦੀ ਲੋੜ ਪੈ ਸਕਦੀ ਹੈ। ਟਰਾਂਸਪਲਾਂਟ ਦੀ ਲੋੜ ਵਾਲੇ ਮਰੀਜ਼ਾਂ ਨੂੰ ਡਾ. ਪਾਰੁਲ ਕੋਰਨੀਆ ਮਾਹਰ ਕੋਲ ਭੇਜਦੇ ਹਨ।
 
 ## ਆਮ ਸਵਾਲ {faq}
 ### ਵਾਢੀ ਦੌਰਾਨ ਅੱਖ ਵਿੱਚ ਕੁਝ ਪੈ ਗਿਆ। ਕੀ ਉਡੀਕ ਕਰ ਸਕਦਾ ਹਾਂ?

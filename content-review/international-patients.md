@@ -27,8 +27,8 @@ Fill in the form on this page or message us on WhatsApp with your problem, count
 ### Medical opinion
 The concerned specialist reviews your reports and replies with an opinion, the treatment plan, the expected length of stay and an estimate of costs. We usually reply within 24 hours of receiving your enquiry.
 
-### Visa and travel planning
-If you need a medical visa or other help to plan the trip, mention it in your enquiry. Our team will talk it through with you and help arrange what can be arranged for your treatment.
+### Visa invitation letter
+If you need a medical visa, we issue an invitation letter on hospital letterhead stating the planned treatment, for you and the family member travelling with you. Mention it in your enquiry along with a copy of your passport.
 
 ### Travel
 Book your flights once the visa is granted. Tell us your arrival date so the consultation, tests and operation date can be fixed in advance.
@@ -44,7 +44,7 @@ People who are not citizens of India need a valid visa for treatment. India offe
 
 - Apply only through the official government website or the Indian embassy or consulate in your country.
 - Keep your passport valid for at least six months beyond your travel dates.
-- Carry copies of your medical reports and the doctor's opinion we send you.
+- Carry the hospital's invitation letter and copies of your medical reports.
 
 Indian citizens living abroad and OCI cardholders usually do not need a visa. Confirm your own status with the embassy.
 
@@ -96,7 +96,7 @@ It depends on the condition, the treatment chosen and the room. After seeing you
 Some overseas policies reimburse treatment abroad. Ask your insurer before you travel and get the bills and reports you need from us at discharge. [CONFIRM: any direct tie-ups with international insurers]
 
 ### How long will I need to stay?
-For a knee replacement, plan on about two to three weeks in Bathinda, including the first checks after surgery. Cataract and LASIK need a few days. The doctor will tell you exactly once your reports are seen. [CONFIRM: stay durations]
+For a knee replacement, plan on about two to three weeks in Bathinda, including the first checks after surgery. The hospital stay itself is usually about six days. Cataract and LASIK need a few days in Bathinda. The doctor will tell you exactly once your reports are seen. [CONFIRM: overall stay for cataract and LASIK]
 
 ### Can a family member stay with me?
 Yes, one attendant can stay with the patient in the room. [CONFIRM: attendant stay rules by room type]
@@ -123,8 +123,8 @@ Label: ਵਿਦੇਸ਼ੀ ਮਰੀਜ਼
 ### ਡਾਕਟਰ ਦੀ ਰਾਇ
 ਸਬੰਧਤ ਮਾਹਰ ਤੁਹਾਡੀਆਂ ਰਿਪੋਰਟਾਂ ਵੇਖ ਕੇ ਰਾਇ, ਇਲਾਜ ਦੀ ਯੋਜਨਾ, ਰੁਕਣ ਦਾ ਅੰਦਾਜ਼ਨ ਸਮਾਂ ਅਤੇ ਖ਼ਰਚੇ ਦਾ ਅਨੁਮਾਨ ਭੇਜਦੇ ਹਨ। ਪੁੱਛਗਿੱਛ ਮਿਲਣ ਤੋਂ ਬਾਅਦ ਅਸੀਂ ਆਮ ਤੌਰ ਤੇ 24 ਘੰਟਿਆਂ ਵਿੱਚ ਜਵਾਬ ਦਿੰਦੇ ਹਾਂ।
 
-### ਵੀਜ਼ਾ ਅਤੇ ਸਫ਼ਰ ਦੀ ਯੋਜਨਾ
-ਜੇ ਮੈਡੀਕਲ ਵੀਜ਼ਾ ਜਾਂ ਸਫ਼ਰ ਦੀ ਯੋਜਨਾ ਲਈ ਕੋਈ ਹੋਰ ਮਦਦ ਚਾਹੀਦੀ ਹੈ, ਤਾਂ ਆਪਣੀ ਪੁੱਛਗਿੱਛ ਵਿੱਚ ਦੱਸੋ। ਸਾਡੀ ਟੀਮ ਤੁਹਾਡੇ ਨਾਲ ਗੱਲ ਕਰੇਗੀ ਅਤੇ ਤੁਹਾਡੇ ਇਲਾਜ ਲਈ ਜੋ ਪ੍ਰਬੰਧ ਹੋ ਸਕਦੇ ਹਨ ਉਹ ਕਰਨ ਵਿੱਚ ਮਦਦ ਕਰੇਗੀ।
+### ਵੀਜ਼ਾ ਸੱਦਾ ਪੱਤਰ
+ਜੇ ਮੈਡੀਕਲ ਵੀਜ਼ਾ ਚਾਹੀਦਾ ਹੈ, ਤਾਂ ਅਸੀਂ ਤੁਹਾਡੇ ਅਤੇ ਨਾਲ ਆਉਣ ਵਾਲੇ ਪਰਿਵਾਰਕ ਮੈਂਬਰ ਲਈ ਹਸਪਤਾਲ ਦੇ ਲੈਟਰਹੈੱਡ ਤੇ ਯੋਜਨਾਬੱਧ ਇਲਾਜ ਵਾਲਾ ਸੱਦਾ ਪੱਤਰ ਦਿੰਦੇ ਹਾਂ। ਆਪਣੀ ਪੁੱਛਗਿੱਛ ਵਿੱਚ ਪਾਸਪੋਰਟ ਦੀ ਕਾਪੀ ਨਾਲ ਇਸ ਦਾ ਜ਼ਿਕਰ ਕਰੋ।
 
 ### ਸਫ਼ਰ
 ਵੀਜ਼ਾ ਮਿਲਣ ਤੋਂ ਬਾਅਦ ਟਿਕਟ ਬੁੱਕ ਕਰੋ। ਆਪਣੀ ਪਹੁੰਚਣ ਦੀ ਤਾਰੀਖ਼ ਦੱਸੋ ਤਾਂ ਜੋ ਮੁਲਾਕਾਤ, ਟੈਸਟ ਅਤੇ ਆਪਰੇਸ਼ਨ ਦੀ ਤਾਰੀਖ਼ ਪਹਿਲਾਂ ਹੀ ਪੱਕੀ ਹੋ ਸਕੇ।
@@ -140,7 +140,7 @@ Label: ਵਿਦੇਸ਼ੀ ਮਰੀਜ਼
 
 - ਅਰਜ਼ੀ ਸਿਰਫ਼ ਅਧਿਕਾਰਤ ਸਰਕਾਰੀ ਵੈੱਬਸਾਈਟ ਜਾਂ ਆਪਣੇ ਦੇਸ਼ ਵਿੱਚ ਭਾਰਤੀ ਦੂਤਾਵਾਸ ਜਾਂ ਕੌਂਸਲੇਟ ਰਾਹੀਂ ਦਿਓ।
 - ਪਾਸਪੋਰਟ ਸਫ਼ਰ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ ਤੋਂ ਘੱਟੋ-ਘੱਟ ਛੇ ਮਹੀਨੇ ਅੱਗੇ ਤੱਕ ਜਾਇਜ਼ ਹੋਵੇ।
-- ਆਪਣੀਆਂ ਮੈਡੀਕਲ ਰਿਪੋਰਟਾਂ ਅਤੇ ਸਾਡੇ ਵੱਲੋਂ ਭੇਜੀ ਡਾਕਟਰ ਦੀ ਰਾਇ ਦੀਆਂ ਕਾਪੀਆਂ ਨਾਲ ਰੱਖੋ।
+- ਹਸਪਤਾਲ ਦਾ ਸੱਦਾ ਪੱਤਰ ਅਤੇ ਮੈਡੀਕਲ ਰਿਪੋਰਟਾਂ ਦੀਆਂ ਕਾਪੀਆਂ ਨਾਲ ਰੱਖੋ।
 
 ਵਿਦੇਸ਼ ਵਿੱਚ ਰਹਿੰਦੇ ਭਾਰਤੀ ਨਾਗਰਿਕਾਂ ਅਤੇ OCI ਕਾਰਡ ਵਾਲਿਆਂ ਨੂੰ ਆਮ ਤੌਰ ਤੇ ਵੀਜ਼ੇ ਦੀ ਲੋੜ ਨਹੀਂ ਹੁੰਦੀ। ਆਪਣੀ ਸਥਿਤੀ ਦੂਤਾਵਾਸ ਤੋਂ ਪੱਕੀ ਕਰੋ।
 
@@ -192,7 +192,7 @@ Label: ਵਿਦੇਸ਼ੀ ਮਰੀਜ਼
 ਕੁਝ ਵਿਦੇਸ਼ੀ ਪਾਲਿਸੀਆਂ ਬਾਹਰ ਹੋਏ ਇਲਾਜ ਦਾ ਖ਼ਰਚਾ ਵਾਪਸ ਕਰਦੀਆਂ ਹਨ। ਸਫ਼ਰ ਤੋਂ ਪਹਿਲਾਂ ਆਪਣੀ ਬੀਮਾ ਕੰਪਨੀ ਤੋਂ ਪੁੱਛੋ ਅਤੇ ਡਿਸਚਾਰਜ ਵੇਲੇ ਲੋੜੀਂਦੇ ਬਿੱਲ ਅਤੇ ਰਿਪੋਰਟਾਂ ਸਾਡੇ ਤੋਂ ਲਓ। [CONFIRM: ਵਿਦੇਸ਼ੀ ਬੀਮਾ ਕੰਪਨੀਆਂ ਨਾਲ ਕੋਈ ਸਿੱਧਾ ਸਮਝੌਤਾ]
 
 ### ਮੈਨੂੰ ਕਿੰਨਾ ਸਮਾਂ ਰੁਕਣਾ ਪਵੇਗਾ?
-ਗੋਡਾ ਬਦਲਣ ਲਈ ਬਠਿੰਡਾ ਵਿੱਚ ਲਗਭਗ ਦੋ ਤੋਂ ਤਿੰਨ ਹਫ਼ਤੇ ਦੀ ਯੋਜਨਾ ਬਣਾਓ, ਸਰਜਰੀ ਤੋਂ ਬਾਅਦ ਦੀਆਂ ਪਹਿਲੀਆਂ ਜਾਂਚਾਂ ਸਮੇਤ। ਮੋਤੀਆਬਿੰਦ ਅਤੇ ਲੇਸਿਕ ਲਈ ਕੁਝ ਦਿਨ ਕਾਫ਼ੀ ਹਨ। ਰਿਪੋਰਟਾਂ ਵੇਖ ਕੇ ਡਾਕਟਰ ਪੱਕਾ ਦੱਸਣਗੇ। [CONFIRM: ਠਹਿਰ ਦਾ ਸਮਾਂ]
+ਗੋਡਾ ਬਦਲਣ ਲਈ ਬਠਿੰਡਾ ਵਿੱਚ ਲਗਭਗ ਦੋ ਤੋਂ ਤਿੰਨ ਹਫ਼ਤੇ ਦੀ ਯੋਜਨਾ ਬਣਾਓ, ਸਰਜਰੀ ਤੋਂ ਬਾਅਦ ਦੀਆਂ ਪਹਿਲੀਆਂ ਜਾਂਚਾਂ ਸਮੇਤ। ਹਸਪਤਾਲ ਵਿੱਚ ਦਾਖ਼ਲਾ ਆਮ ਤੌਰ ਤੇ ਲਗਭਗ ਛੇ ਦਿਨ ਦਾ ਹੁੰਦਾ ਹੈ। ਮੋਤੀਆਬਿੰਦ ਅਤੇ ਲੇਸਿਕ ਲਈ ਬਠਿੰਡਾ ਵਿੱਚ ਕੁਝ ਦਿਨ ਕਾਫ਼ੀ ਹਨ। ਰਿਪੋਰਟਾਂ ਵੇਖ ਕੇ ਡਾਕਟਰ ਪੱਕਾ ਦੱਸਣਗੇ। [CONFIRM: ਮੋਤੀਆਬਿੰਦ ਅਤੇ ਲੇਸਿਕ ਲਈ ਕੁੱਲ ਠਹਿਰ]
 
 ### ਕੀ ਪਰਿਵਾਰ ਦਾ ਕੋਈ ਮੈਂਬਰ ਮੇਰੇ ਨਾਲ ਰਹਿ ਸਕਦਾ ਹੈ?
 ਹਾਂ, ਇੱਕ ਸਾਥੀ ਮਰੀਜ਼ ਨਾਲ ਕਮਰੇ ਵਿੱਚ ਰਹਿ ਸਕਦਾ ਹੈ। [CONFIRM: ਕਮਰੇ ਦੀ ਕਿਸਮ ਮੁਤਾਬਕ ਸਾਥੀ ਦੇ ਰਹਿਣ ਦੇ ਨਿਯਮ]

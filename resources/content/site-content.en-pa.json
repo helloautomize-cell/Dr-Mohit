@@ -731,8 +731,8 @@
       },
       {
         "tag": "p",
-        "en": "Tests, surgery, blood, medicines and rehab happen here. For families travelling from villages and other districts, that means fewer trips and less waiting.",
-        "pa": "ਜਾਂਚ, ਸਰਜਰੀ, ਖ਼ੂਨ, ਦਵਾਈਆਂ ਅਤੇ ਕਸਰਤ ਸਭ ਇੱਥੇ। ਪਿੰਡਾਂ ਅਤੇ ਦੂਜੇ ਜ਼ਿਲ੍ਹਿਆਂ ਤੋਂ ਆਉਣ ਵਾਲੇ ਪਰਿਵਾਰਾਂ ਲਈ ਘੱਟ ਚੱਕਰ ਅਤੇ ਘੱਟ ਉਡੀਕ।"
+        "en": "Tests, surgery, medicines and rehab happen here. For families travelling from villages and other districts, that means fewer trips and less waiting.",
+        "pa": "ਜਾਂਚ, ਸਰਜਰੀ, ਦਵਾਈਆਂ ਅਤੇ ਕਸਰਤ ਸਭ ਇੱਥੇ। ਪਿੰਡਾਂ ਅਤੇ ਦੂਜੇ ਜ਼ਿਲ੍ਹਿਆਂ ਤੋਂ ਆਉਣ ਵਾਲੇ ਪਰਿਵਾਰਾਂ ਲਈ ਘੱਟ ਚੱਕਰ ਅਤੇ ਘੱਟ ਉਡੀਕ।"
       },
       {
         "tag": "figcaption",
@@ -771,13 +771,13 @@
       },
       {
         "tag": "h3",
-        "en": "Blood bank",
-        "pa": "ਬਲੱਡ ਬੈਂਕ"
+        "en": "24x7 emergency",
+        "pa": "24x7 ਐਮਰਜੈਂਸੀ"
       },
       {
         "tag": "p",
-        "en": "Blood is arranged on site, so families do not have to run to another city during surgery.",
-        "pa": "ਖ਼ੂਨ ਦਾ ਪ੍ਰਬੰਧ ਇੱਥੇ ਹੀ, ਤਾਂ ਜੋ ਸਰਜਰੀ ਸਮੇਂ ਪਰਿਵਾਰ ਨੂੰ ਦੂਜੇ ਸ਼ਹਿਰ ਨਾ ਭੱਜਣਾ ਪਵੇ।"
+        "en": "Emergency and casualty care, day and night, all seven days.",
+        "pa": "ਹਫ਼ਤੇ ਦੇ ਸੱਤੇ ਦਿਨ, ਦਿਨ-ਰਾਤ ਐਮਰਜੈਂਸੀ ਅਤੇ ਕੈਜ਼ੁਅਲਟੀ ਦੇਖਭਾਲ।"
       },
       {
         "tag": "h3",
@@ -3046,6 +3046,16 @@
       },
       {
         "tag": "span",
+        "en": "MS Ophthalmology",
+        "pa": "MS Ophthalmology"
+      },
+      {
+        "tag": "span",
+        "en": "Reg. no. 36757",
+        "pa": "Reg. no. 36757"
+      },
+      {
+        "tag": "span",
         "en": "MD Psychiatry",
         "pa": "MD Psychiatry"
       },
@@ -3246,8 +3256,8 @@
       },
       {
         "tag": "p",
-        "en": "Gupta Hospital began in 1980 as a small orthopaedic clinic opened by Dr. Amrit Gupta. It has grown into a tertiary-care orthopaedic surgical centre, with departments for psychiatry and ophthalmology, a 24x7 emergency, a High Dependency Unit and a blood bank. X-rays, lab tests and medicines are all done or dispensed inside the building.",
-        "pa": "ਗੁਪਤਾ ਹਸਪਤਾਲ ਦੀ ਸ਼ੁਰੂਆਤ 1980 ਵਿੱਚ ਡਾ. ਅੰਮ੍ਰਿਤ ਗੁਪਤਾ ਵੱਲੋਂ ਖੋਲ੍ਹੇ ਗਏ ਹੱਡੀਆਂ ਦੇ ਛੋਟੇ ਕਲੀਨਿਕ ਨਾਲ ਹੋਈ। ਹੁਣ ਇਹ ਹੱਡੀਆਂ ਦੀ ਸਰਜਰੀ ਦਾ ਤੀਜੇ ਪੱਧਰ ਦਾ ਕੇਂਦਰ ਹੈ, ਜਿਸ ਵਿੱਚ ਮਨੋਰੋਗ ਤੇ ਅੱਖਾਂ ਦੇ ਵਿਭਾਗ, 24x7 ਐਮਰਜੈਂਸੀ, ਹਾਈ ਡਿਪੈਂਡੈਂਸੀ ਯੂਨਿਟ ਅਤੇ ਬਲੱਡ ਬੈਂਕ ਹਨ। ਐਕਸ-ਰੇ, ਲੈਬ ਟੈਸਟ ਅਤੇ ਦਵਾਈਆਂ ਸਭ ਹਸਪਤਾਲ ਦੀ ਇਮਾਰਤ ਵਿੱਚ ਹੀ ਮਿਲਦੀਆਂ ਹਨ।"
+        "en": "Gupta Hospital began in 1980 as a small orthopaedic clinic opened by Dr. Amrit Gupta. It has grown into a tertiary-care orthopaedic surgical centre, with departments for psychiatry and ophthalmology, a 24x7 emergency and a High Dependency Unit. X-rays, lab tests and medicines are all done or dispensed inside the building.",
+        "pa": "ਗੁਪਤਾ ਹਸਪਤਾਲ ਦੀ ਸ਼ੁਰੂਆਤ 1980 ਵਿੱਚ ਡਾ. ਅੰਮ੍ਰਿਤ ਗੁਪਤਾ ਵੱਲੋਂ ਖੋਲ੍ਹੇ ਗਏ ਹੱਡੀਆਂ ਦੇ ਛੋਟੇ ਕਲੀਨਿਕ ਨਾਲ ਹੋਈ। ਹੁਣ ਇਹ ਹੱਡੀਆਂ ਦੀ ਸਰਜਰੀ ਦਾ ਤੀਜੇ ਪੱਧਰ ਦਾ ਕੇਂਦਰ ਹੈ, ਜਿਸ ਵਿੱਚ ਮਨੋਰੋਗ ਤੇ ਅੱਖਾਂ ਦੇ ਵਿਭਾਗ, 24x7 ਐਮਰਜੈਂਸੀ ਅਤੇ ਹਾਈ ਡਿਪੈਂਡੈਂਸੀ ਯੂਨਿਟ ਹਨ। ਐਕਸ-ਰੇ, ਲੈਬ ਟੈਸਟ ਅਤੇ ਦਵਾਈਆਂ ਸਭ ਹਸਪਤਾਲ ਦੀ ਇਮਾਰਤ ਵਿੱਚ ਹੀ ਮਿਲਦੀਆਂ ਹਨ।"
       },
       {
         "tag": "p",
@@ -3286,13 +3296,13 @@
       },
       {
         "tag": "h3",
-        "en": "Blood bank",
-        "pa": "ਬਲੱਡ ਬੈਂਕ"
+        "en": "In-house digital X-ray",
+        "pa": "ਹਸਪਤਾਲ ਵਿੱਚ ਹੀ ਡਿਜੀਟਲ ਐਕਸ-ਰੇ"
       },
       {
         "tag": "p",
-        "en": "On-site blood bank.",
-        "pa": "ਹਸਪਤਾਲ ਵਿੱਚ ਹੀ ਬਲੱਡ ਬੈਂਕ।"
+        "en": "X-rays are taken and read in the building.",
+        "pa": "ਐਕਸ-ਰੇ ਇਮਾਰਤ ਵਿੱਚ ਹੀ ਖਿੱਚੇ ਅਤੇ ਵੇਖੇ ਜਾਂਦੇ ਹਨ।"
       },
       {
         "tag": "h3",

@@ -76,12 +76,17 @@ const DOCTORS: Doctor[] = [
     labelKey: 'Ophthalmology',
     ledeKey: 'Specialised training in cataract surgery',
     chips: [
-      { key: 'MBBS', confirmId: 'parul-degrees' },
-      { key: 'MS', confirmId: 'parul-degrees' },
+      { key: 'MBBS' },
+      { key: 'MS Ophthalmology' },
+      { key: 'Reg. no. 36757' },
       { key: 'Phaco cataract surgery' },
     ],
     specialty: 'Ophthalmology',
-    credentials: ['Specialised training in phacoemulsification cataract surgery'],
+    credentials: [
+      'MBBS, MS (Ophthalmology)',
+      'Punjab Medical Council registration no. 36757',
+      'Specialised training in phacoemulsification cataract surgery',
+    ],
   },
   {
     name: 'Dr. Amit Gupta',

@@ -51,7 +51,7 @@ Short sight, long sight and astigmatism are common in children. Correct glasses 
 One eye sees less because it was not used properly in early childhood, often due to a squint or a large difference in number between the eyes. Treatment with glasses and patching the better eye works best when started young.
 
 ### Squint (strabismus)
-Misaligned eyes. Treatment can include glasses, patching, eye exercises in some cases and surgery to straighten the eyes. [CONFIRM: squint surgery done at the hospital]
+Misaligned eyes. Treatment can include glasses, patching, eye exercises in some cases and surgery to straighten the eyes. If your child needs squint surgery, Dr. Parul refers you to a squint specialist.
 
 ### Watering eye in babies
 Often a blocked tear duct. Many open up on their own in the first year with gentle massage taught by the doctor. Some need a small procedure.
@@ -142,7 +142,7 @@ Label: ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਬੱਚਿਆਂ ਦੀਆ
 ਬਚਪਨ ਵਿੱਚ ਠੀਕ ਤਰ੍ਹਾਂ ਨਾ ਵਰਤੀ ਜਾਣ ਕਾਰਨ ਇੱਕ ਅੱਖ ਘੱਟ ਵੇਖਦੀ ਹੈ, ਅਕਸਰ ਟੀਰ ਜਾਂ ਦੋਵਾਂ ਅੱਖਾਂ ਦੇ ਨੰਬਰ ਵਿੱਚ ਵੱਡੇ ਫ਼ਰਕ ਕਾਰਨ। ਐਨਕ ਅਤੇ ਚੰਗੀ ਅੱਖ ਤੇ ਪੱਟੀ (ਪੈਚਿੰਗ) ਵਾਲਾ ਇਲਾਜ ਛੋਟੀ ਉਮਰ ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਵੇ ਤਾਂ ਸਭ ਤੋਂ ਵਧੀਆ ਕੰਮ ਕਰਦਾ ਹੈ।
 
 ### ਟੀਰ (ਸਕੁਇੰਟ)
-ਅੱਖਾਂ ਦਾ ਇੱਕ ਸੇਧ ਵਿੱਚ ਨਾ ਹੋਣਾ। ਇਲਾਜ ਵਿੱਚ ਐਨਕ, ਪੈਚਿੰਗ, ਕੁਝ ਹਾਲਤਾਂ ਵਿੱਚ ਅੱਖਾਂ ਦੀਆਂ ਕਸਰਤਾਂ ਅਤੇ ਅੱਖਾਂ ਸਿੱਧੀਆਂ ਕਰਨ ਲਈ ਆਪਰੇਸ਼ਨ ਸ਼ਾਮਲ ਹੋ ਸਕਦੇ ਹਨ। [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ ਟੀਰ ਦਾ ਆਪਰੇਸ਼ਨ ਹੁੰਦਾ ਹੈ]
+ਅੱਖਾਂ ਦਾ ਇੱਕ ਸੇਧ ਵਿੱਚ ਨਾ ਹੋਣਾ। ਇਲਾਜ ਵਿੱਚ ਐਨਕ, ਪੈਚਿੰਗ, ਕੁਝ ਹਾਲਤਾਂ ਵਿੱਚ ਅੱਖਾਂ ਦੀਆਂ ਕਸਰਤਾਂ ਅਤੇ ਅੱਖਾਂ ਸਿੱਧੀਆਂ ਕਰਨ ਲਈ ਆਪਰੇਸ਼ਨ ਸ਼ਾਮਲ ਹੋ ਸਕਦੇ ਹਨ। ਜੇ ਬੱਚੇ ਨੂੰ ਟੀਰ ਦੇ ਆਪਰੇਸ਼ਨ ਦੀ ਲੋੜ ਹੋਵੇ, ਤਾਂ ਡਾ. ਪਾਰੁਲ ਤੁਹਾਨੂੰ ਟੀਰ ਮਾਹਰ ਕੋਲ ਭੇਜਦੇ ਹਨ।
 
 ### ਛੋਟੇ ਬੱਚਿਆਂ ਦੀ ਅੱਖ ਵਿੱਚੋਂ ਪਾਣੀ ਵਗਣਾ
 ਅਕਸਰ ਅੱਥਰੂਆਂ ਦੀ ਨਾਲੀ ਬੰਦ ਹੁੰਦੀ ਹੈ। ਬਹੁਤ ਸਾਰੀਆਂ ਪਹਿਲੇ ਸਾਲ ਵਿੱਚ ਡਾਕਟਰ ਵੱਲੋਂ ਸਿਖਾਈ ਹਲਕੀ ਮਾਲਿਸ਼ ਨਾਲ ਆਪ ਖੁੱਲ੍ਹ ਜਾਂਦੀਆਂ ਹਨ। ਕੁਝ ਨੂੰ ਛੋਟੀ ਪ੍ਰਕਿਰਿਆ ਦੀ ਲੋੜ ਪੈਂਦੀ ਹੈ।
