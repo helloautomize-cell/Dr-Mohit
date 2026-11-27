@@ -3,6 +3,7 @@
 import { copy } from '@/lib/copy';
 import type { Locale } from '@/i18n/routing';
 import { RichText } from '../RichText';
+import { RoboticFacts } from './RoboticFacts';
 import { WaveDivider } from '../WaveDivider';
 import { DeptHero } from './DeptHero';
 import { ImageSlot } from '../ImageSlot';
@@ -55,6 +56,7 @@ export function RoboticKneePage({ locale }: { locale: Locale }) {
         imStyle={{ background: '#fff', border: '1px solid var(--line)' }}
       />
       <WaveDivider from="sky" to="white" />
+      <RoboticFacts locale={locale} />
 
       <section className="sec">
         <div className="wrap">

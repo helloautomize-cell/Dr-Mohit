@@ -1154,7 +1154,7 @@
    },
    {
     "q": "Can partial knee replacement be done with a robot?",
-    "a": "Robotic assistance can be used for partial knee replacement with some systems, helping plan bone cuts and implant position. Whether robotic assistance is used for your partial knee at Gupta Hospital depends on the system and your knee. Ask Dr. Mohit Gupta at consultation which approach suits your case."
+    "a": "Some robotic systems are used for partial knee replacement. At Gupta Hospital, the VELYS robotic system is used for total knee replacement, and partial knee replacement is done without the robot. Dr. Mohit Gupta explains at consultation which operation suits your knee."
    }
   ],
   "related": [
@@ -1620,7 +1620,7 @@
    },
    {
     "q": "How long is the hospital stay for both knee replacement?",
-    "a": "The stay is usually a little longer than for one knee, often a few days, depending on how quickly you stand, walk with a walker and manage the toilet safely. Medical conditions such as diabetes or anaemia can extend it. You will be told what to expect at your consultation."
+    "a": "At Gupta Hospital the usual stay after knee replacement is about six days, and with both knees it can be a little longer, depending on how quickly you stand, walk with a walker and manage the toilet safely. Medical conditions such as diabetes or anaemia can extend it. You will be told what to expect at your consultation."
    },
    {
     "q": "Is both knee replacement painful?",
@@ -3004,7 +3004,7 @@
   "faqs": [
    {
     "q": "How do I know whether I need robotic or regular knee replacement?",
-    "a": "Your surgeon decides after examination and X-rays. Robotic assistance helps most when the knee has significant deformity or ligament imbalance, or for partial replacement. For a straightforward knee, regular knee replacement gives good results too. Cost and personal preference also count once both options are clinically suitable."
+    "a": "Your surgeon decides after examination and X-rays. Robotic assistance helps most when the knee has significant deformity or ligament imbalance. For a straightforward knee, regular knee replacement gives good results too. Cost and personal preference also count once both options are clinically suitable."
    },
    {
     "q": "Is there an age limit for robotic knee replacement?",
@@ -3016,7 +3016,7 @@
    },
    {
     "q": "Can robotic surgery be used for partial knee replacement?",
-    "a": "Robotic assistance can help position partial knee implants precisely, where small errors matter more. Whether it is used for your partial knee depends on the system and your knee's anatomy. Dr. Mohit Gupta discusses this at consultation after confirming that a partial replacement is suitable for you."
+    "a": "Some robotic systems are used for partial knee implants. At Gupta Hospital, robotic assistance with VELYS is used for total knee replacement only; partial knee replacement is done without the robot. Dr. Mohit Gupta first confirms whether a partial replacement suits you."
    },
    {
     "q": "Who should not have robotic knee replacement?",
@@ -3168,7 +3168,7 @@
     "blocks": [
      {
       "t": "p",
-      "x": "Gupta Hospital has been empanelled under Ayushman Bharat PM-JAY since 2019, and knee replacement is part of the PM-JAY benefit package. Whether the robotic component is covered depends on the scheme's package rules; ask our team to check your card and procedure. Private insurers vary: some cover robotic surgery fully, some cap it. Ask your insurer in writing before admission."
+      "x": "Robotic knee replacement is covered under cashless insurance and TPA at Gupta Hospital, subject to your policy terms. It is not covered under Ayushman Bharat PM-JAY; card holders can have conventional knee replacement under the scheme. Private insurers vary: some cover robotic surgery fully, some cap it. Ask your insurer in writing before admission."
      },
      {
       "t": "p",
@@ -3239,7 +3239,7 @@
    },
    {
     "q": "Is robotic knee replacement covered under Ayushman Bharat?",
-    "a": "Knee replacement is included in the PM-JAY benefit package, and Gupta Hospital is empanelled under the scheme. Whether the robotic component is covered depends on the package rules applying to your card and procedure. Bring your card so the hospital team can check eligibility before planning surgery."
+    "a": "No. Robotic knee replacement is not covered under Ayushman Bharat PM-JAY at Gupta Hospital. Conventional knee replacement is covered for eligible card holders, and robotic surgery is covered under cashless insurance and TPA, subject to your policy."
    },
    {
     "q": "Why is robotic knee replacement more expensive?",
@@ -3278,7 +3278,7 @@
    "**Itemised estimate:** you get a written estimate after consultation that shows the robotic charge separately, so you can compare it with conventional surgery.",
    "**Robotic surcharge:** covers technology use and single-use items; amount varies by hospital.",
    "**Same implant category:** robotic surgery uses standard knee implants, which are price-capped by NPPA.",
-   "**Insurance and PM-JAY:** coverage of the robotic component varies; ask before admission.",
+   "**Insurance and PM-JAY:** robotic surgery is covered by cashless insurance and TPA as per your policy, but not under Ayushman Bharat PM-JAY.",
    "**Final figure** depends on consultation, tests and the planned surgery."
   ],
   "consult": "For a clear estimate, start with a consultation and X-ray review. Dr. Mohit Gupta consults at Gupta Hospital, Power House Road, Bathinda. You can [book a robotic knee consultation with Dr. Mohit Gupta](/doctors/dr-mohit-gupta/) or call +91 98787 52241.",

@@ -14,7 +14,7 @@
    "lede": [
     {
      "t": "p",
-     "x": "Most of what a patient needs, from the first X-ray to the medicines at discharge, is inside the same building. Families do not have to run between labs and chemists while someone they love is admitted."
+     "x": "Gupta Hospital has 25 beds, two operation theatres and a High Dependency Unit. Most of what a patient needs, from the first X-ray to the medicines at discharge, is inside the same building. Families do not have to run between labs and chemists while someone they love is admitted."
     }
    ],
    "sections": [
@@ -28,7 +28,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "Private rooms with an attached bathroom and space for one attendant to stay with the patient. [CONFIRM: room features, for example AC, TV, attendant bed]"
+         "x": "Ten deluxe rooms with hotel-style comfort: AC, TV, a fridge, a bed for one attendant and an attached bathroom."
         }
        ]
       },
@@ -37,7 +37,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "Theatres built for orthopaedic and eye surgery, with clean air handling and sterile workflows."
+         "x": "Two modular operation theatres, one for orthopaedic surgery and one for eye surgery, with clean air handling and sterile workflows."
         }
        ]
       },
@@ -46,7 +46,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "Close monitoring for patients who need more care than a ward can give, after major surgery or in an emergency."
+         "x": "A two-bed unit for close monitoring of patients who need more care than a ward can give, after major surgery or in an emergency."
         }
        ]
       },
@@ -60,11 +60,11 @@
        ]
       },
       {
-       "h": "In-house X-ray {xray}",
+       "h": "In-house digital X-ray {xray}",
        "blocks": [
         {
          "t": "p",
-         "x": "X-rays are taken in the building, so fractures and joints can be checked quickly and the doctor sees the films the same day."
+         "x": "Digital X-rays are taken in the building, so fractures and joints can be checked quickly and the doctor sees the films the same day."
         }
        ]
       },
@@ -82,7 +82,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "Medicines, implants and surgical supplies are available inside the hospital. [CONFIRM: pharmacy hours, and whether it is open 24x7]"
+         "x": "Medicines, implants and surgical supplies are available inside the hospital. The pharmacy is open 9 am to 7 pm for walk-in patients, and round the clock for admitted patients."
         }
        ]
       }
@@ -99,7 +99,7 @@
    "lede": [
     {
      "t": "p",
-     "x": "ਮਰੀਜ਼ ਨੂੰ ਜੋ ਕੁਝ ਚਾਹੀਦਾ ਹੈ, ਪਹਿਲੇ ਐਕਸ-ਰੇ ਤੋਂ ਲੈ ਕੇ ਛੁੱਟੀ ਵੇਲੇ ਦੀਆਂ ਦਵਾਈਆਂ ਤੱਕ, ਜ਼ਿਆਦਾਤਰ ਇੱਕੋ ਇਮਾਰਤ ਵਿੱਚ ਹੈ। ਜਦੋਂ ਕੋਈ ਆਪਣਾ ਦਾਖ਼ਲ ਹੋਵੇ, ਤਾਂ ਪਰਿਵਾਰ ਨੂੰ ਲੈਬਾਂ ਅਤੇ ਕੈਮਿਸਟਾਂ ਵਿਚਕਾਰ ਭੱਜਣਾ ਨਹੀਂ ਪੈਂਦਾ।"
+     "x": "ਗੁਪਤਾ ਹਸਪਤਾਲ ਵਿੱਚ 25 ਬਿਸਤਰੇ, ਦੋ ਆਪਰੇਸ਼ਨ ਥੀਏਟਰ ਅਤੇ ਹਾਈ ਡਿਪੈਂਡੈਂਸੀ ਯੂਨਿਟ ਹੈ। ਮਰੀਜ਼ ਨੂੰ ਜੋ ਕੁਝ ਚਾਹੀਦਾ ਹੈ, ਪਹਿਲੇ ਐਕਸ-ਰੇ ਤੋਂ ਲੈ ਕੇ ਛੁੱਟੀ ਵੇਲੇ ਦੀਆਂ ਦਵਾਈਆਂ ਤੱਕ, ਜ਼ਿਆਦਾਤਰ ਇੱਕੋ ਇਮਾਰਤ ਵਿੱਚ ਹੈ। ਜਦੋਂ ਕੋਈ ਆਪਣਾ ਦਾਖ਼ਲ ਹੋਵੇ, ਤਾਂ ਪਰਿਵਾਰ ਨੂੰ ਲੈਬਾਂ ਅਤੇ ਕੈਮਿਸਟਾਂ ਵਿਚਕਾਰ ਭੱਜਣਾ ਨਹੀਂ ਪੈਂਦਾ।"
     }
    ],
    "sections": [
@@ -113,7 +113,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "ਨਾਲ ਲੱਗਦੇ ਬਾਥਰੂਮ ਵਾਲੇ ਨਿੱਜੀ ਕਮਰੇ, ਜਿੱਥੇ ਇੱਕ ਸਾਥੀ ਮਰੀਜ਼ ਨਾਲ ਰਹਿ ਸਕਦਾ ਹੈ। [CONFIRM: ਕਮਰੇ ਦੀਆਂ ਸਹੂਲਤਾਂ, ਜਿਵੇਂ AC, TV, ਸਾਥੀ ਲਈ ਬਿਸਤਰਾ]"
+         "x": "ਹੋਟਲ ਵਰਗੇ ਆਰਾਮ ਵਾਲੇ ਦਸ ਡੀਲਕਸ ਕਮਰੇ: AC, TV, ਫਰਿੱਜ, ਇੱਕ ਸਾਥੀ ਲਈ ਬਿਸਤਰਾ ਅਤੇ ਨਾਲ ਲੱਗਦਾ ਬਾਥਰੂਮ।"
         }
        ]
       },
@@ -122,7 +122,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "ਹੱਡੀਆਂ ਅਤੇ ਅੱਖਾਂ ਦੀ ਸਰਜਰੀ ਲਈ ਬਣੇ ਥੀਏਟਰ, ਸਾਫ਼ ਹਵਾ ਦੇ ਪ੍ਰਬੰਧ ਅਤੇ ਕੀਟਾਣੂ-ਰਹਿਤ ਕੰਮਕਾਜ ਨਾਲ।"
+         "x": "ਦੋ ਮਾਡਿਊਲਰ ਆਪਰੇਸ਼ਨ ਥੀਏਟਰ, ਇੱਕ ਹੱਡੀਆਂ ਦੀ ਅਤੇ ਇੱਕ ਅੱਖਾਂ ਦੀ ਸਰਜਰੀ ਲਈ, ਸਾਫ਼ ਹਵਾ ਦੇ ਪ੍ਰਬੰਧ ਅਤੇ ਕੀਟਾਣੂ-ਰਹਿਤ ਕੰਮਕਾਜ ਨਾਲ।"
         }
        ]
       },
@@ -131,7 +131,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "ਵੱਡੀ ਸਰਜਰੀ ਤੋਂ ਬਾਅਦ ਜਾਂ ਐਮਰਜੈਂਸੀ ਵਿੱਚ, ਉਨ੍ਹਾਂ ਮਰੀਜ਼ਾਂ ਦੀ ਨੇੜਿਓਂ ਨਿਗਰਾਨੀ ਜਿਨ੍ਹਾਂ ਨੂੰ ਵਾਰਡ ਤੋਂ ਵੱਧ ਦੇਖਭਾਲ ਚਾਹੀਦੀ ਹੈ।"
+         "x": "ਦੋ ਬਿਸਤਰਿਆਂ ਵਾਲੀ ਯੂਨਿਟ: ਵੱਡੀ ਸਰਜਰੀ ਤੋਂ ਬਾਅਦ ਜਾਂ ਐਮਰਜੈਂਸੀ ਵਿੱਚ, ਉਨ੍ਹਾਂ ਮਰੀਜ਼ਾਂ ਦੀ ਨੇੜਿਓਂ ਨਿਗਰਾਨੀ ਜਿਨ੍ਹਾਂ ਨੂੰ ਵਾਰਡ ਤੋਂ ਵੱਧ ਦੇਖਭਾਲ ਚਾਹੀਦੀ ਹੈ।"
         }
        ]
       },
@@ -145,11 +145,11 @@
        ]
       },
       {
-       "h": "ਅੰਦਰ ਹੀ ਐਕਸ-ਰੇ {xray}",
+       "h": "ਅੰਦਰ ਹੀ ਡਿਜੀਟਲ ਐਕਸ-ਰੇ {xray}",
        "blocks": [
         {
          "t": "p",
-         "x": "ਐਕਸ-ਰੇ ਇਮਾਰਤ ਵਿੱਚ ਹੀ ਹੁੰਦੇ ਹਨ, ਇਸ ਲਈ ਟੁੱਟੀਆਂ ਹੱਡੀਆਂ ਅਤੇ ਜੋੜਾਂ ਦੀ ਜਲਦੀ ਜਾਂਚ ਹੁੰਦੀ ਹੈ ਅਤੇ ਡਾਕਟਰ ਉਸੇ ਦਿਨ ਫ਼ਿਲਮਾਂ ਵੇਖ ਲੈਂਦੇ ਹਨ।"
+         "x": "ਡਿਜੀਟਲ ਐਕਸ-ਰੇ ਇਮਾਰਤ ਵਿੱਚ ਹੀ ਹੁੰਦੇ ਹਨ, ਇਸ ਲਈ ਟੁੱਟੀਆਂ ਹੱਡੀਆਂ ਅਤੇ ਜੋੜਾਂ ਦੀ ਜਲਦੀ ਜਾਂਚ ਹੁੰਦੀ ਹੈ ਅਤੇ ਡਾਕਟਰ ਉਸੇ ਦਿਨ ਫ਼ਿਲਮਾਂ ਵੇਖ ਲੈਂਦੇ ਹਨ।"
         }
        ]
       },
@@ -167,7 +167,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "ਦਵਾਈਆਂ, ਇੰਪਲਾਂਟ ਅਤੇ ਸਰਜਰੀ ਦਾ ਸਾਮਾਨ ਹਸਪਤਾਲ ਦੇ ਅੰਦਰ ਹੀ ਮਿਲਦਾ ਹੈ। [CONFIRM: ਫਾਰਮੇਸੀ ਦਾ ਸਮਾਂ, ਅਤੇ ਕੀ ਇਹ 24x7 ਖੁੱਲ੍ਹੀ ਹੈ]"
+         "x": "ਦਵਾਈਆਂ, ਇੰਪਲਾਂਟ ਅਤੇ ਸਰਜਰੀ ਦਾ ਸਾਮਾਨ ਹਸਪਤਾਲ ਦੇ ਅੰਦਰ ਹੀ ਮਿਲਦਾ ਹੈ। ਫਾਰਮੇਸੀ ਬਾਹਰਲੇ ਮਰੀਜ਼ਾਂ ਲਈ ਸਵੇਰੇ 9 ਤੋਂ ਸ਼ਾਮ 7 ਵਜੇ ਤੱਕ, ਅਤੇ ਦਾਖ਼ਲ ਮਰੀਜ਼ਾਂ ਲਈ ਦਿਨ-ਰਾਤ ਖੁੱਲ੍ਹੀ ਹੈ।"
         }
        ]
       }
@@ -1388,7 +1388,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "For an ulcer, a tiny sample may be taken from the surface to find the germ and choose the right medicine. [CONFIRM: corneal scraping and microbiology done at the hospital lab]"
+         "x": "For an ulcer, a tiny sample may be taken from the surface to find the germ and choose the right medicine. This test is done at the hospital."
         }
        ]
       },
@@ -1613,7 +1613,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "ਜ਼ਖ਼ਮ ਵਿੱਚ ਕੀਟਾਣੂ ਲੱਭਣ ਅਤੇ ਸਹੀ ਦਵਾਈ ਚੁਣਨ ਲਈ ਸਤ੍ਹਾ ਤੋਂ ਬਹੁਤ ਛੋਟਾ ਨਮੂਨਾ ਲਿਆ ਜਾ ਸਕਦਾ ਹੈ। [CONFIRM: ਕੋਰਨੀਆ ਦਾ ਨਮੂਨਾ ਅਤੇ ਮਾਈਕ੍ਰੋਬਾਇਓਲੋਜੀ ਹਸਪਤਾਲ ਦੀ ਲੈਬ ਵਿੱਚ ਹੁੰਦੀ ਹੈ]"
+         "x": "ਜ਼ਖ਼ਮ ਵਿੱਚ ਕੀਟਾਣੂ ਲੱਭਣ ਅਤੇ ਸਹੀ ਦਵਾਈ ਚੁਣਨ ਲਈ ਸਤ੍ਹਾ ਤੋਂ ਬਹੁਤ ਛੋਟਾ ਨਮੂਨਾ ਲਿਆ ਜਾ ਸਕਦਾ ਹੈ। ਇਹ ਟੈਸਟ ਹਸਪਤਾਲ ਵਿੱਚ ਹੁੰਦਾ ਹੈ।"
         }
        ]
       },
@@ -3203,11 +3203,11 @@
        ]
       },
       {
-       "h": "Visa and travel planning",
+       "h": "Visa invitation letter",
        "blocks": [
         {
          "t": "p",
-         "x": "If you need a medical visa or other help to plan the trip, mention it in your enquiry. Our team will talk it through with you and help arrange what can be arranged for your treatment."
+         "x": "If you need a medical visa, we issue an invitation letter on hospital letterhead stating the planned treatment, for you and the family member travelling with you. Mention it in your enquiry along with a copy of your passport."
         }
        ]
       },
@@ -3254,7 +3254,7 @@
        "items": [
         "Apply only through the official government website or the Indian embassy or consulate in your country.",
         "Keep your passport valid for at least six months beyond your travel dates.",
-        "Carry copies of your medical reports and the doctor's opinion we send you."
+        "Carry the hospital's invitation letter and copies of your medical reports."
        ]
       },
       {
@@ -3383,7 +3383,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "For a knee replacement, plan on about two to three weeks in Bathinda, including the first checks after surgery. Cataract and LASIK need a few days. The doctor will tell you exactly once your reports are seen. [CONFIRM: stay durations]"
+         "x": "For a knee replacement, plan on about two to three weeks in Bathinda, including the first checks after surgery. The hospital stay itself is usually about six days. Cataract and LASIK need a few days in Bathinda. The doctor will tell you exactly once your reports are seen. [CONFIRM: overall stay for cataract and LASIK]"
         }
        ]
       },
@@ -3461,11 +3461,11 @@
        ]
       },
       {
-       "h": "ਵੀਜ਼ਾ ਅਤੇ ਸਫ਼ਰ ਦੀ ਯੋਜਨਾ",
+       "h": "ਵੀਜ਼ਾ ਸੱਦਾ ਪੱਤਰ",
        "blocks": [
         {
          "t": "p",
-         "x": "ਜੇ ਮੈਡੀਕਲ ਵੀਜ਼ਾ ਜਾਂ ਸਫ਼ਰ ਦੀ ਯੋਜਨਾ ਲਈ ਕੋਈ ਹੋਰ ਮਦਦ ਚਾਹੀਦੀ ਹੈ, ਤਾਂ ਆਪਣੀ ਪੁੱਛਗਿੱਛ ਵਿੱਚ ਦੱਸੋ। ਸਾਡੀ ਟੀਮ ਤੁਹਾਡੇ ਨਾਲ ਗੱਲ ਕਰੇਗੀ ਅਤੇ ਤੁਹਾਡੇ ਇਲਾਜ ਲਈ ਜੋ ਪ੍ਰਬੰਧ ਹੋ ਸਕਦੇ ਹਨ ਉਹ ਕਰਨ ਵਿੱਚ ਮਦਦ ਕਰੇਗੀ।"
+         "x": "ਜੇ ਮੈਡੀਕਲ ਵੀਜ਼ਾ ਚਾਹੀਦਾ ਹੈ, ਤਾਂ ਅਸੀਂ ਤੁਹਾਡੇ ਅਤੇ ਨਾਲ ਆਉਣ ਵਾਲੇ ਪਰਿਵਾਰਕ ਮੈਂਬਰ ਲਈ ਹਸਪਤਾਲ ਦੇ ਲੈਟਰਹੈੱਡ ਤੇ ਯੋਜਨਾਬੱਧ ਇਲਾਜ ਵਾਲਾ ਸੱਦਾ ਪੱਤਰ ਦਿੰਦੇ ਹਾਂ। ਆਪਣੀ ਪੁੱਛਗਿੱਛ ਵਿੱਚ ਪਾਸਪੋਰਟ ਦੀ ਕਾਪੀ ਨਾਲ ਇਸ ਦਾ ਜ਼ਿਕਰ ਕਰੋ।"
         }
        ]
       },
@@ -3512,7 +3512,7 @@
        "items": [
         "ਅਰਜ਼ੀ ਸਿਰਫ਼ ਅਧਿਕਾਰਤ ਸਰਕਾਰੀ ਵੈੱਬਸਾਈਟ ਜਾਂ ਆਪਣੇ ਦੇਸ਼ ਵਿੱਚ ਭਾਰਤੀ ਦੂਤਾਵਾਸ ਜਾਂ ਕੌਂਸਲੇਟ ਰਾਹੀਂ ਦਿਓ।",
         "ਪਾਸਪੋਰਟ ਸਫ਼ਰ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ ਤੋਂ ਘੱਟੋ-ਘੱਟ ਛੇ ਮਹੀਨੇ ਅੱਗੇ ਤੱਕ ਜਾਇਜ਼ ਹੋਵੇ।",
-        "ਆਪਣੀਆਂ ਮੈਡੀਕਲ ਰਿਪੋਰਟਾਂ ਅਤੇ ਸਾਡੇ ਵੱਲੋਂ ਭੇਜੀ ਡਾਕਟਰ ਦੀ ਰਾਇ ਦੀਆਂ ਕਾਪੀਆਂ ਨਾਲ ਰੱਖੋ।"
+        "ਹਸਪਤਾਲ ਦਾ ਸੱਦਾ ਪੱਤਰ ਅਤੇ ਮੈਡੀਕਲ ਰਿਪੋਰਟਾਂ ਦੀਆਂ ਕਾਪੀਆਂ ਨਾਲ ਰੱਖੋ।"
        ]
       },
       {
@@ -3641,7 +3641,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "ਗੋਡਾ ਬਦਲਣ ਲਈ ਬਠਿੰਡਾ ਵਿੱਚ ਲਗਭਗ ਦੋ ਤੋਂ ਤਿੰਨ ਹਫ਼ਤੇ ਦੀ ਯੋਜਨਾ ਬਣਾਓ, ਸਰਜਰੀ ਤੋਂ ਬਾਅਦ ਦੀਆਂ ਪਹਿਲੀਆਂ ਜਾਂਚਾਂ ਸਮੇਤ। ਮੋਤੀਆਬਿੰਦ ਅਤੇ ਲੇਸਿਕ ਲਈ ਕੁਝ ਦਿਨ ਕਾਫ਼ੀ ਹਨ। ਰਿਪੋਰਟਾਂ ਵੇਖ ਕੇ ਡਾਕਟਰ ਪੱਕਾ ਦੱਸਣਗੇ। [CONFIRM: ਠਹਿਰ ਦਾ ਸਮਾਂ]"
+         "x": "ਗੋਡਾ ਬਦਲਣ ਲਈ ਬਠਿੰਡਾ ਵਿੱਚ ਲਗਭਗ ਦੋ ਤੋਂ ਤਿੰਨ ਹਫ਼ਤੇ ਦੀ ਯੋਜਨਾ ਬਣਾਓ, ਸਰਜਰੀ ਤੋਂ ਬਾਅਦ ਦੀਆਂ ਪਹਿਲੀਆਂ ਜਾਂਚਾਂ ਸਮੇਤ। ਹਸਪਤਾਲ ਵਿੱਚ ਦਾਖ਼ਲਾ ਆਮ ਤੌਰ ਤੇ ਲਗਭਗ ਛੇ ਦਿਨ ਦਾ ਹੁੰਦਾ ਹੈ। ਮੋਤੀਆਬਿੰਦ ਅਤੇ ਲੇਸਿਕ ਲਈ ਬਠਿੰਡਾ ਵਿੱਚ ਕੁਝ ਦਿਨ ਕਾਫ਼ੀ ਹਨ। ਰਿਪੋਰਟਾਂ ਵੇਖ ਕੇ ਡਾਕਟਰ ਪੱਕਾ ਦੱਸਣਗੇ। [CONFIRM: ਮੋਤੀਆਬਿੰਦ ਅਤੇ ਲੇਸਿਕ ਲਈ ਕੁੱਲ ਠਹਿਰ]"
         }
        ]
       },

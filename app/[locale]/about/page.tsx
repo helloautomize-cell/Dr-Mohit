@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 const FACILITIES: { icon: IconName; h: string; p: string }[] = [
   { icon: 'ot', h: 'Modular operation theatres', p: 'Separate theatres for orthopaedic and eye surgery' },
   { icon: 'icu', h: 'Critical care', p: 'Close monitoring after surgery and in emergencies' },
-  { icon: 'blood', h: 'Blood bank', p: 'On-site blood bank' },
+  { icon: 'xray', h: 'In-house digital X-ray', p: 'X-rays are taken and read in the building' },
   { icon: 'heart', h: '24x7 Emergency / Casualty', p: 'Emergency and casualty care, day and night' },
   { icon: 'physio', h: 'Physiotherapy', p: 'Rehabilitation after surgery and injury' },
   { icon: 'shield', h: 'Ayushman Bharat PM-JAY', p: 'Treatment for eligible card holders' },

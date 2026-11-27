@@ -52,7 +52,7 @@ Tell the doctor what went into the eye, when, and what you have put in the eye s
 The microscope shows scratches, ulcers, swelling or scars. A yellow dye (fluorescein) lights up damaged areas.
 
 ### Scraping for the germ, if needed
-For an ulcer, a tiny sample may be taken from the surface to find the germ and choose the right medicine. [CONFIRM: corneal scraping and microbiology done at the hospital lab]
+For an ulcer, a tiny sample may be taken from the surface to find the germ and choose the right medicine. This test is done at the hospital.
 
 ### Corneal mapping, if needed
 For keratoconus, topography maps the shape and thickness of the cornea. This is done at the hospital.
@@ -128,7 +128,7 @@ Label: ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਕੋਰਨੀਆ
 ਮਾਈਕ੍ਰੋਸਕੋਪ ਨਾਲ ਝਰੀਟਾਂ, ਜ਼ਖ਼ਮ, ਸੋਜ ਜਾਂ ਨਿਸ਼ਾਨ ਦਿਸਦੇ ਹਨ। ਇੱਕ ਪੀਲਾ ਰੰਗ (ਫਲੋਰੈਸੀਨ) ਖ਼ਰਾਬ ਹਿੱਸਿਆਂ ਨੂੰ ਚਮਕਾ ਦਿੰਦਾ ਹੈ।
 
 ### ਲੋੜ ਹੋਵੇ ਤਾਂ ਕੀਟਾਣੂ ਲਈ ਨਮੂਨਾ
-ਜ਼ਖ਼ਮ ਵਿੱਚ ਕੀਟਾਣੂ ਲੱਭਣ ਅਤੇ ਸਹੀ ਦਵਾਈ ਚੁਣਨ ਲਈ ਸਤ੍ਹਾ ਤੋਂ ਬਹੁਤ ਛੋਟਾ ਨਮੂਨਾ ਲਿਆ ਜਾ ਸਕਦਾ ਹੈ। [CONFIRM: ਕੋਰਨੀਆ ਦਾ ਨਮੂਨਾ ਅਤੇ ਮਾਈਕ੍ਰੋਬਾਇਓਲੋਜੀ ਹਸਪਤਾਲ ਦੀ ਲੈਬ ਵਿੱਚ ਹੁੰਦੀ ਹੈ]
+ਜ਼ਖ਼ਮ ਵਿੱਚ ਕੀਟਾਣੂ ਲੱਭਣ ਅਤੇ ਸਹੀ ਦਵਾਈ ਚੁਣਨ ਲਈ ਸਤ੍ਹਾ ਤੋਂ ਬਹੁਤ ਛੋਟਾ ਨਮੂਨਾ ਲਿਆ ਜਾ ਸਕਦਾ ਹੈ। ਇਹ ਟੈਸਟ ਹਸਪਤਾਲ ਵਿੱਚ ਹੁੰਦਾ ਹੈ।
 
 ### ਲੋੜ ਹੋਵੇ ਤਾਂ ਕੋਰਨੀਆ ਦੀ ਮੈਪਿੰਗ
 ਕੇਰਾਟੋਕੋਨਸ ਵਿੱਚ ਟੋਪੋਗ੍ਰਾਫੀ ਕੋਰਨੀਆ ਦੀ ਸ਼ਕਲ ਅਤੇ ਮੋਟਾਈ ਦਾ ਨਕਸ਼ਾ ਬਣਾਉਂਦੀ ਹੈ। ਇਹ ਹਸਪਤਾਲ ਵਿੱਚ ਹੁੰਦੀ ਹੈ।
