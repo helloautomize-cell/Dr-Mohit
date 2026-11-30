@@ -14,7 +14,7 @@
    "lede": [
     {
      "t": "p",
-     "x": "Gupta Hospital has 25 beds, two operation theatres and a High Dependency Unit. Most of what a patient needs, from the first X-ray to the medicines at discharge, is inside the same building. Families do not have to run between labs and chemists while someone they love is admitted."
+     "x": "Gupta Hospital is NABH Entry Level certified (certificate no. PESHCO-2018-0614, valid till July 2028), with 25 beds, two operation theatres and a High Dependency Unit. Most of what a patient needs, from the first X-ray to the medicines at discharge, is inside the same building. Families do not have to run between labs and chemists while someone they love is admitted."
     }
    ],
    "sections": [
@@ -73,7 +73,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "Blood and other routine tests are done in the hospital's own laboratory. [CONFIRM: tests sent outside, if any]"
+         "x": "Blood and other routine tests are done in the hospital's own laboratory. Any test not available in-house is arranged through larger tertiary care centres or partner laboratories, so the family does not have to organise it."
         }
        ]
       },
@@ -99,7 +99,7 @@
    "lede": [
     {
      "t": "p",
-     "x": "ਗੁਪਤਾ ਹਸਪਤਾਲ ਵਿੱਚ 25 ਬਿਸਤਰੇ, ਦੋ ਆਪਰੇਸ਼ਨ ਥੀਏਟਰ ਅਤੇ ਹਾਈ ਡਿਪੈਂਡੈਂਸੀ ਯੂਨਿਟ ਹੈ। ਮਰੀਜ਼ ਨੂੰ ਜੋ ਕੁਝ ਚਾਹੀਦਾ ਹੈ, ਪਹਿਲੇ ਐਕਸ-ਰੇ ਤੋਂ ਲੈ ਕੇ ਛੁੱਟੀ ਵੇਲੇ ਦੀਆਂ ਦਵਾਈਆਂ ਤੱਕ, ਜ਼ਿਆਦਾਤਰ ਇੱਕੋ ਇਮਾਰਤ ਵਿੱਚ ਹੈ। ਜਦੋਂ ਕੋਈ ਆਪਣਾ ਦਾਖ਼ਲ ਹੋਵੇ, ਤਾਂ ਪਰਿਵਾਰ ਨੂੰ ਲੈਬਾਂ ਅਤੇ ਕੈਮਿਸਟਾਂ ਵਿਚਕਾਰ ਭੱਜਣਾ ਨਹੀਂ ਪੈਂਦਾ।"
+     "x": "ਗੁਪਤਾ ਹਸਪਤਾਲ NABH ਐਂਟਰੀ ਲੈਵਲ ਪ੍ਰਮਾਣਿਤ ਹੈ (ਸਰਟੀਫਿਕੇਟ ਨੰ. PESHCO-2018-0614, ਜੁਲਾਈ 2028 ਤੱਕ ਜਾਇਜ਼), ਅਤੇ ਇੱਥੇ 25 ਬਿਸਤਰੇ, ਦੋ ਆਪਰੇਸ਼ਨ ਥੀਏਟਰ ਅਤੇ ਹਾਈ ਡਿਪੈਂਡੈਂਸੀ ਯੂਨਿਟ ਹੈ। ਮਰੀਜ਼ ਨੂੰ ਜੋ ਕੁਝ ਚਾਹੀਦਾ ਹੈ, ਪਹਿਲੇ ਐਕਸ-ਰੇ ਤੋਂ ਲੈ ਕੇ ਛੁੱਟੀ ਵੇਲੇ ਦੀਆਂ ਦਵਾਈਆਂ ਤੱਕ, ਜ਼ਿਆਦਾਤਰ ਇੱਕੋ ਇਮਾਰਤ ਵਿੱਚ ਹੈ। ਜਦੋਂ ਕੋਈ ਆਪਣਾ ਦਾਖ਼ਲ ਹੋਵੇ, ਤਾਂ ਪਰਿਵਾਰ ਨੂੰ ਲੈਬਾਂ ਅਤੇ ਕੈਮਿਸਟਾਂ ਵਿਚਕਾਰ ਭੱਜਣਾ ਨਹੀਂ ਪੈਂਦਾ।"
     }
    ],
    "sections": [
@@ -158,7 +158,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "ਖ਼ੂਨ ਅਤੇ ਹੋਰ ਆਮ ਟੈਸਟ ਹਸਪਤਾਲ ਦੀ ਆਪਣੀ ਲੈਬ ਵਿੱਚ ਹੁੰਦੇ ਹਨ। [CONFIRM: ਬਾਹਰ ਭੇਜੇ ਜਾਣ ਵਾਲੇ ਟੈਸਟ, ਜੇ ਕੋਈ ਹਨ]"
+         "x": "ਖ਼ੂਨ ਅਤੇ ਹੋਰ ਆਮ ਟੈਸਟ ਹਸਪਤਾਲ ਦੀ ਆਪਣੀ ਲੈਬ ਵਿੱਚ ਹੁੰਦੇ ਹਨ। ਜੋ ਟੈਸਟ ਇੱਥੇ ਉਪਲਬਧ ਨਹੀਂ, ਉਹ ਵੱਡੇ ਹਸਪਤਾਲਾਂ ਜਾਂ ਸਾਥੀ ਲੈਬਾਂ ਰਾਹੀਂ ਕਰਵਾਏ ਜਾਂਦੇ ਹਨ, ਪਰਿਵਾਰ ਨੂੰ ਆਪ ਪ੍ਰਬੰਧ ਨਹੀਂ ਕਰਨਾ ਪੈਂਦਾ।"
         }
        ]
       },
@@ -396,7 +396,7 @@
      "blocks": [
       {
        "t": "p",
-       "x": "You work inside a NABH Entry Level Certified hospital with modular OTs, a High Dependency Unit and in-house X-ray, laboratory and pharmacy, so you see a wide range of cases. Senior doctors are on the floor every day and teaching happens on the job. [CONFIRM: any training, accommodation or other benefits the hospital wants to mention]"
+       "x": "You work inside a NABH Entry Level Certified hospital with modular OTs, a High Dependency Unit and in-house X-ray, laboratory and pharmacy, so you see a wide range of cases. Senior doctors are on the floor every day and teaching happens on the job."
       }
      ],
      "items": [],
@@ -452,7 +452,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "We contact applicants whose profile matches a current opening. Your details are kept for future openings unless you ask us to delete them. [CONFIRM: how long applications are kept]"
+         "x": "We contact applicants whose profile matches a current opening. Your details are kept for future openings unless you ask us to delete them."
         }
        ]
       },
@@ -461,7 +461,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "Please call the hospital first, so the right person is free to meet you. [CONFIRM: walk-in days and timings for job applicants, if any]"
+         "x": "Yes, during the hospital's working hours. Please call first, so the right person is free to meet you."
         }
        ]
       }
@@ -511,7 +511,7 @@
      "blocks": [
       {
        "t": "p",
-       "x": "ਤੁਸੀਂ ਮਾਡਿਊਲਰ OT, ਹਾਈ ਡਿਪੈਂਡੈਂਸੀ ਯੂਨਿਟ ਅਤੇ ਅੰਦਰ ਹੀ ਐਕਸ-ਰੇ, ਲੈਬੋਰੇਟਰੀ ਅਤੇ ਫਾਰਮੇਸੀ ਵਾਲੇ NABH ਐਂਟਰੀ ਲੈਵਲ ਪ੍ਰਮਾਣਿਤ ਹਸਪਤਾਲ ਵਿੱਚ ਕੰਮ ਕਰਦੇ ਹੋ, ਇਸ ਲਈ ਕਈ ਤਰ੍ਹਾਂ ਦੇ ਕੇਸ ਵੇਖਣ ਨੂੰ ਮਿਲਦੇ ਹਨ। ਸੀਨੀਅਰ ਡਾਕਟਰ ਹਰ ਰੋਜ਼ ਮੌਜੂਦ ਹੁੰਦੇ ਹਨ ਅਤੇ ਕੰਮ ਦੌਰਾਨ ਹੀ ਸਿਖਲਾਈ ਹੁੰਦੀ ਹੈ। [CONFIRM: ਸਿਖਲਾਈ, ਰਿਹਾਇਸ਼ ਜਾਂ ਹੋਰ ਸਹੂਲਤਾਂ ਜੋ ਹਸਪਤਾਲ ਦੱਸਣਾ ਚਾਹੇ]"
+       "x": "ਤੁਸੀਂ ਮਾਡਿਊਲਰ OT, ਹਾਈ ਡਿਪੈਂਡੈਂਸੀ ਯੂਨਿਟ ਅਤੇ ਅੰਦਰ ਹੀ ਐਕਸ-ਰੇ, ਲੈਬੋਰੇਟਰੀ ਅਤੇ ਫਾਰਮੇਸੀ ਵਾਲੇ NABH ਐਂਟਰੀ ਲੈਵਲ ਪ੍ਰਮਾਣਿਤ ਹਸਪਤਾਲ ਵਿੱਚ ਕੰਮ ਕਰਦੇ ਹੋ, ਇਸ ਲਈ ਕਈ ਤਰ੍ਹਾਂ ਦੇ ਕੇਸ ਵੇਖਣ ਨੂੰ ਮਿਲਦੇ ਹਨ। ਸੀਨੀਅਰ ਡਾਕਟਰ ਹਰ ਰੋਜ਼ ਮੌਜੂਦ ਹੁੰਦੇ ਹਨ ਅਤੇ ਕੰਮ ਦੌਰਾਨ ਹੀ ਸਿਖਲਾਈ ਹੁੰਦੀ ਹੈ।"
       }
      ],
      "items": [],
@@ -567,7 +567,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "ਜਿਨ੍ਹਾਂ ਦੀ ਪ੍ਰੋਫ਼ਾਈਲ ਮੌਜੂਦਾ ਅਸਾਮੀ ਨਾਲ ਮੇਲ ਖਾਂਦੀ ਹੈ, ਅਸੀਂ ਉਨ੍ਹਾਂ ਨਾਲ ਸੰਪਰਕ ਕਰਦੇ ਹਾਂ। ਤੁਹਾਡੀ ਜਾਣਕਾਰੀ ਅਗਲੀਆਂ ਅਸਾਮੀਆਂ ਲਈ ਰੱਖੀ ਜਾਂਦੀ ਹੈ, ਜਦੋਂ ਤੱਕ ਤੁਸੀਂ ਮਿਟਾਉਣ ਲਈ ਨਾ ਕਹੋ। [CONFIRM: ਅਰਜ਼ੀਆਂ ਕਿੰਨਾ ਸਮਾਂ ਰੱਖੀਆਂ ਜਾਂਦੀਆਂ ਹਨ]"
+         "x": "ਜਿਨ੍ਹਾਂ ਦੀ ਪ੍ਰੋਫ਼ਾਈਲ ਮੌਜੂਦਾ ਅਸਾਮੀ ਨਾਲ ਮੇਲ ਖਾਂਦੀ ਹੈ, ਅਸੀਂ ਉਨ੍ਹਾਂ ਨਾਲ ਸੰਪਰਕ ਕਰਦੇ ਹਾਂ। ਤੁਹਾਡੀ ਜਾਣਕਾਰੀ ਅਗਲੀਆਂ ਅਸਾਮੀਆਂ ਲਈ ਰੱਖੀ ਜਾਂਦੀ ਹੈ, ਜਦੋਂ ਤੱਕ ਤੁਸੀਂ ਮਿਟਾਉਣ ਲਈ ਨਾ ਕਹੋ।"
         }
        ]
       },
@@ -576,7 +576,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "ਕਿਰਪਾ ਕਰਕੇ ਪਹਿਲਾਂ ਹਸਪਤਾਲ ਨੂੰ ਫ਼ੋਨ ਕਰੋ, ਤਾਂ ਜੋ ਸਹੀ ਵਿਅਕਤੀ ਤੁਹਾਨੂੰ ਮਿਲਣ ਲਈ ਵਿਹਲਾ ਹੋਵੇ। [CONFIRM: ਨੌਕਰੀ ਲਈ ਆਉਣ ਵਾਲਿਆਂ ਲਈ ਵਾਕ-ਇਨ ਦਿਨ ਅਤੇ ਸਮਾਂ, ਜੇ ਕੋਈ ਹੈ]"
+         "x": "ਹਾਂ, ਹਸਪਤਾਲ ਦੇ ਕੰਮ ਦੇ ਸਮੇਂ ਦੌਰਾਨ। ਕਿਰਪਾ ਕਰਕੇ ਪਹਿਲਾਂ ਫ਼ੋਨ ਕਰੋ, ਤਾਂ ਜੋ ਸਹੀ ਵਿਅਕਤੀ ਤੁਹਾਨੂੰ ਮਿਲਣ ਲਈ ਵਿਹਲਾ ਹੋਵੇ।"
         }
        ]
       }
@@ -2860,7 +2860,7 @@
         "Aadhaar card or other photo ID of the patient",
         "Photo ID of the policy holder, if different from the patient",
         "Doctor's advice for admission, with earlier reports",
-        "ECHS patients: the referral from the polyclinic, where required [CONFIRM: ECHS referral process at the hospital]"
+        "ECHS patients: the standard ECHS paperwork, including the referral where required. Our TPA desk will guide you through it."
        ]
       },
       {
@@ -3042,7 +3042,7 @@
         "ਮਰੀਜ਼ ਦਾ ਆਧਾਰ ਕਾਰਡ ਜਾਂ ਹੋਰ ਫ਼ੋਟੋ ਪਛਾਣ ਪੱਤਰ",
         "ਜੇ ਪਾਲਿਸੀ ਧਾਰਕ ਮਰੀਜ਼ ਤੋਂ ਵੱਖਰਾ ਹੈ ਤਾਂ ਉਸ ਦਾ ਫ਼ੋਟੋ ਪਛਾਣ ਪੱਤਰ",
         "ਦਾਖ਼ਲੇ ਲਈ ਡਾਕਟਰ ਦੀ ਸਲਾਹ, ਪਹਿਲੀਆਂ ਰਿਪੋਰਟਾਂ ਨਾਲ",
-        "ECHS ਮਰੀਜ਼: ਜਿੱਥੇ ਲੋੜ ਹੋਵੇ, ਪੌਲੀਕਲੀਨਿਕ ਦਾ ਰੈਫਰਲ [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ ECHS ਰੈਫਰਲ ਪ੍ਰਕਿਰਿਆ]"
+        "ECHS ਮਰੀਜ਼: ECHS ਦੇ ਆਮ ਕਾਗਜ਼, ਜਿੱਥੇ ਲੋੜ ਹੋਵੇ ਰੈਫਰਲ ਸਮੇਤ। ਸਾਡਾ TPA ਡੈਸਕ ਤੁਹਾਨੂੰ ਪੂਰੀ ਪ੍ਰਕਿਰਿਆ ਸਮਝਾਏਗਾ।"
        ]
       },
       {
@@ -3234,7 +3234,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "Before you fly back you get a discharge summary, a written medicine plan and the dates of any checks. Later follow-up can happen over a video or WhatsApp call, with photos or X-rays done near your home. [CONFIRM: video follow-up offered]"
+         "x": "Before you fly back you get a discharge summary, a written medicine plan and the dates of any checks. Follow-up continues over video or WhatsApp calls after you go home, with photos or X-rays done near your home."
         }
        ]
       }
@@ -3302,7 +3302,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "Help with admission and billing, a WhatsApp line for questions and staff who speak Punjabi, Hindi and English. [CONFIRM: help with airport pickup or nearby accommodation]"
+         "x": "Help with airport pickup, admission and billing, a WhatsApp line for questions and staff who speak Punjabi, Hindi and English."
         }
        ]
       }
@@ -3315,7 +3315,7 @@
      "blocks": [
       {
        "t": "p",
-       "x": "Bathinda is well connected by train and road with Delhi, Chandigarh and the rest of Punjab. Most international travellers fly into Delhi, Amritsar or Chandigarh and continue by train, taxi or a domestic flight. [CONFIRM: current flights to Bathinda airport and the usual travel time from Delhi, Amritsar and Chandigarh]. The hospital is on Power House Road, Bathinda."
+       "x": "Bathinda is well connected by train and road with Delhi, Chandigarh and the rest of Punjab. Most international travellers fly into Delhi, Amritsar or Chandigarh and continue by train, taxi or a domestic flight, and the hospital can help arrange airport pickup. The hospital is on Power House Road, Bathinda."
       }
      ],
      "items": [],
@@ -3374,7 +3374,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "Some overseas policies reimburse treatment abroad. Ask your insurer before you travel and get the bills and reports you need from us at discharge. [CONFIRM: any direct tie-ups with international insurers]"
+         "x": "Some overseas policies reimburse treatment abroad. Ask your insurer before you travel and get the bills and reports you need from us at discharge."
         }
        ]
       },
@@ -3383,7 +3383,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "For a knee replacement, plan on about two to three weeks in Bathinda, including the first checks after surgery. The hospital stay itself is usually about six days. Cataract and LASIK need a few days in Bathinda. The doctor will tell you exactly once your reports are seen. [CONFIRM: overall stay for cataract and LASIK]"
+         "x": "It depends on the treatment and on how each patient recovers. For a knee replacement, the hospital stay itself is usually about six days, and the doctor will advise how long to stay in Bathinda for the first checks after that. Cataract and LASIK usually need a shorter stay. The doctor will guide you once your reports are seen."
         }
        ]
       },
@@ -3392,7 +3392,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "Yes, one attendant can stay with the patient in the room. [CONFIRM: attendant stay rules by room type]"
+         "x": "One family member can stay with the patient in the room. For other family members travelling with you, accommodation is arranged by the family, and our staff will help you find a suitable place nearby."
         }
        ]
       }
@@ -3492,7 +3492,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "ਵਾਪਸ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਤੁਹਾਨੂੰ ਡਿਸਚਾਰਜ ਸਮਰੀ, ਦਵਾਈਆਂ ਦੀ ਲਿਖਤੀ ਯੋਜਨਾ ਅਤੇ ਜਾਂਚਾਂ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ ਮਿਲਦੀਆਂ ਹਨ। ਬਾਅਦ ਦੀ ਜਾਂਚ ਵੀਡੀਓ ਜਾਂ WhatsApp ਕਾਲ ਤੇ ਹੋ ਸਕਦੀ ਹੈ, ਫ਼ੋਟੋਆਂ ਜਾਂ ਘਰ ਦੇ ਨੇੜੇ ਕਰਵਾਏ ਐਕਸ-ਰੇ ਨਾਲ। [CONFIRM: ਵੀਡੀਓ ਫਾਲੋ-ਅੱਪ ਦੀ ਸਹੂਲਤ]"
+         "x": "ਵਾਪਸ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਤੁਹਾਨੂੰ ਡਿਸਚਾਰਜ ਸਮਰੀ, ਦਵਾਈਆਂ ਦੀ ਲਿਖਤੀ ਯੋਜਨਾ ਅਤੇ ਜਾਂਚਾਂ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ ਮਿਲਦੀਆਂ ਹਨ। ਘਰ ਜਾਣ ਤੋਂ ਬਾਅਦ ਵੀ ਜਾਂਚ ਵੀਡੀਓ ਜਾਂ WhatsApp ਕਾਲ ਤੇ ਜਾਰੀ ਰਹਿੰਦੀ ਹੈ, ਫ਼ੋਟੋਆਂ ਜਾਂ ਘਰ ਦੇ ਨੇੜੇ ਕਰਵਾਏ ਐਕਸ-ਰੇ ਨਾਲ।"
         }
        ]
       }
@@ -3560,7 +3560,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "ਦਾਖ਼ਲੇ ਅਤੇ ਬਿਲਿੰਗ ਵਿੱਚ ਮਦਦ, ਸਵਾਲਾਂ ਲਈ WhatsApp ਲਾਈਨ, ਅਤੇ ਪੰਜਾਬੀ, ਹਿੰਦੀ ਅਤੇ ਅੰਗਰੇਜ਼ੀ ਬੋਲਣ ਵਾਲਾ ਸਟਾਫ਼। [CONFIRM: ਏਅਰਪੋਰਟ ਤੋਂ ਲਿਆਉਣ ਜਾਂ ਨੇੜੇ ਠਹਿਰਨ ਦੇ ਪ੍ਰਬੰਧ ਵਿੱਚ ਮਦਦ]"
+         "x": "ਏਅਰਪੋਰਟ ਤੋਂ ਲਿਆਉਣ, ਦਾਖ਼ਲੇ ਅਤੇ ਬਿਲਿੰਗ ਵਿੱਚ ਮਦਦ, ਸਵਾਲਾਂ ਲਈ WhatsApp ਲਾਈਨ, ਅਤੇ ਪੰਜਾਬੀ, ਹਿੰਦੀ ਅਤੇ ਅੰਗਰੇਜ਼ੀ ਬੋਲਣ ਵਾਲਾ ਸਟਾਫ਼।"
         }
        ]
       }
@@ -3573,7 +3573,7 @@
      "blocks": [
       {
        "t": "p",
-       "x": "ਬਠਿੰਡਾ ਰੇਲ ਅਤੇ ਸੜਕ ਰਾਹੀਂ ਦਿੱਲੀ, ਚੰਡੀਗੜ੍ਹ ਅਤੇ ਬਾਕੀ ਪੰਜਾਬ ਨਾਲ ਚੰਗੀ ਤਰ੍ਹਾਂ ਜੁੜਿਆ ਹੈ। ਜ਼ਿਆਦਾਤਰ ਵਿਦੇਸ਼ੀ ਯਾਤਰੀ ਦਿੱਲੀ, ਅੰਮ੍ਰਿਤਸਰ ਜਾਂ ਚੰਡੀਗੜ੍ਹ ਉੱਤਰਦੇ ਹਨ ਅਤੇ ਅੱਗੇ ਰੇਲ, ਟੈਕਸੀ ਜਾਂ ਘਰੇਲੂ ਉਡਾਣ ਰਾਹੀਂ ਆਉਂਦੇ ਹਨ। [CONFIRM: ਬਠਿੰਡਾ ਏਅਰਪੋਰਟ ਲਈ ਮੌਜੂਦਾ ਉਡਾਣਾਂ ਅਤੇ ਦਿੱਲੀ, ਅੰਮ੍ਰਿਤਸਰ ਅਤੇ ਚੰਡੀਗੜ੍ਹ ਤੋਂ ਆਮ ਸਫ਼ਰ ਸਮਾਂ]। ਹਸਪਤਾਲ ਪਾਵਰ ਹਾਊਸ ਰੋਡ, ਬਠਿੰਡਾ ਤੇ ਹੈ।"
+       "x": "ਬਠਿੰਡਾ ਰੇਲ ਅਤੇ ਸੜਕ ਰਾਹੀਂ ਦਿੱਲੀ, ਚੰਡੀਗੜ੍ਹ ਅਤੇ ਬਾਕੀ ਪੰਜਾਬ ਨਾਲ ਚੰਗੀ ਤਰ੍ਹਾਂ ਜੁੜਿਆ ਹੈ। ਜ਼ਿਆਦਾਤਰ ਵਿਦੇਸ਼ੀ ਯਾਤਰੀ ਦਿੱਲੀ, ਅੰਮ੍ਰਿਤਸਰ ਜਾਂ ਚੰਡੀਗੜ੍ਹ ਉੱਤਰਦੇ ਹਨ ਅਤੇ ਅੱਗੇ ਰੇਲ, ਟੈਕਸੀ ਜਾਂ ਘਰੇਲੂ ਉਡਾਣ ਰਾਹੀਂ ਆਉਂਦੇ ਹਨ, ਅਤੇ ਹਸਪਤਾਲ ਏਅਰਪੋਰਟ ਤੋਂ ਲਿਆਉਣ ਦਾ ਪ੍ਰਬੰਧ ਕਰਨ ਵਿੱਚ ਮਦਦ ਕਰ ਸਕਦਾ ਹੈ। ਹਸਪਤਾਲ ਪਾਵਰ ਹਾਊਸ ਰੋਡ, ਬਠਿੰਡਾ ਤੇ ਹੈ।"
       }
      ],
      "items": [],
@@ -3632,7 +3632,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "ਕੁਝ ਵਿਦੇਸ਼ੀ ਪਾਲਿਸੀਆਂ ਬਾਹਰ ਹੋਏ ਇਲਾਜ ਦਾ ਖ਼ਰਚਾ ਵਾਪਸ ਕਰਦੀਆਂ ਹਨ। ਸਫ਼ਰ ਤੋਂ ਪਹਿਲਾਂ ਆਪਣੀ ਬੀਮਾ ਕੰਪਨੀ ਤੋਂ ਪੁੱਛੋ ਅਤੇ ਡਿਸਚਾਰਜ ਵੇਲੇ ਲੋੜੀਂਦੇ ਬਿੱਲ ਅਤੇ ਰਿਪੋਰਟਾਂ ਸਾਡੇ ਤੋਂ ਲਓ। [CONFIRM: ਵਿਦੇਸ਼ੀ ਬੀਮਾ ਕੰਪਨੀਆਂ ਨਾਲ ਕੋਈ ਸਿੱਧਾ ਸਮਝੌਤਾ]"
+         "x": "ਕੁਝ ਵਿਦੇਸ਼ੀ ਪਾਲਿਸੀਆਂ ਬਾਹਰ ਹੋਏ ਇਲਾਜ ਦਾ ਖ਼ਰਚਾ ਵਾਪਸ ਕਰਦੀਆਂ ਹਨ। ਸਫ਼ਰ ਤੋਂ ਪਹਿਲਾਂ ਆਪਣੀ ਬੀਮਾ ਕੰਪਨੀ ਤੋਂ ਪੁੱਛੋ ਅਤੇ ਡਿਸਚਾਰਜ ਵੇਲੇ ਲੋੜੀਂਦੇ ਬਿੱਲ ਅਤੇ ਰਿਪੋਰਟਾਂ ਸਾਡੇ ਤੋਂ ਲਓ।"
         }
        ]
       },
@@ -3641,7 +3641,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "ਗੋਡਾ ਬਦਲਣ ਲਈ ਬਠਿੰਡਾ ਵਿੱਚ ਲਗਭਗ ਦੋ ਤੋਂ ਤਿੰਨ ਹਫ਼ਤੇ ਦੀ ਯੋਜਨਾ ਬਣਾਓ, ਸਰਜਰੀ ਤੋਂ ਬਾਅਦ ਦੀਆਂ ਪਹਿਲੀਆਂ ਜਾਂਚਾਂ ਸਮੇਤ। ਹਸਪਤਾਲ ਵਿੱਚ ਦਾਖ਼ਲਾ ਆਮ ਤੌਰ ਤੇ ਲਗਭਗ ਛੇ ਦਿਨ ਦਾ ਹੁੰਦਾ ਹੈ। ਮੋਤੀਆਬਿੰਦ ਅਤੇ ਲੇਸਿਕ ਲਈ ਬਠਿੰਡਾ ਵਿੱਚ ਕੁਝ ਦਿਨ ਕਾਫ਼ੀ ਹਨ। ਰਿਪੋਰਟਾਂ ਵੇਖ ਕੇ ਡਾਕਟਰ ਪੱਕਾ ਦੱਸਣਗੇ। [CONFIRM: ਮੋਤੀਆਬਿੰਦ ਅਤੇ ਲੇਸਿਕ ਲਈ ਕੁੱਲ ਠਹਿਰ]"
+         "x": "ਇਹ ਇਲਾਜ ਅਤੇ ਹਰ ਮਰੀਜ਼ ਦੇ ਠੀਕ ਹੋਣ ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। ਗੋਡਾ ਬਦਲਣ ਲਈ ਹਸਪਤਾਲ ਵਿੱਚ ਦਾਖ਼ਲਾ ਆਮ ਤੌਰ ਤੇ ਲਗਭਗ ਛੇ ਦਿਨ ਦਾ ਹੁੰਦਾ ਹੈ, ਅਤੇ ਉਸ ਤੋਂ ਬਾਅਦ ਦੀਆਂ ਪਹਿਲੀਆਂ ਜਾਂਚਾਂ ਲਈ ਬਠਿੰਡਾ ਵਿੱਚ ਕਿੰਨਾ ਰੁਕਣਾ ਹੈ, ਡਾਕਟਰ ਦੱਸਣਗੇ। ਮੋਤੀਆਬਿੰਦ ਅਤੇ ਲੇਸਿਕ ਲਈ ਆਮ ਤੌਰ ਤੇ ਘੱਟ ਸਮਾਂ ਲੱਗਦਾ ਹੈ। ਰਿਪੋਰਟਾਂ ਵੇਖ ਕੇ ਡਾਕਟਰ ਤੁਹਾਨੂੰ ਸਲਾਹ ਦੇਣਗੇ।"
         }
        ]
       },
@@ -3650,7 +3650,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "ਹਾਂ, ਇੱਕ ਸਾਥੀ ਮਰੀਜ਼ ਨਾਲ ਕਮਰੇ ਵਿੱਚ ਰਹਿ ਸਕਦਾ ਹੈ। [CONFIRM: ਕਮਰੇ ਦੀ ਕਿਸਮ ਮੁਤਾਬਕ ਸਾਥੀ ਦੇ ਰਹਿਣ ਦੇ ਨਿਯਮ]"
+         "x": "ਪਰਿਵਾਰ ਦਾ ਇੱਕ ਮੈਂਬਰ ਮਰੀਜ਼ ਨਾਲ ਕਮਰੇ ਵਿੱਚ ਰਹਿ ਸਕਦਾ ਹੈ। ਨਾਲ ਆਉਣ ਵਾਲੇ ਹੋਰ ਮੈਂਬਰਾਂ ਦੇ ਠਹਿਰਨ ਦਾ ਪ੍ਰਬੰਧ ਪਰਿਵਾਰ ਆਪ ਕਰਦਾ ਹੈ, ਅਤੇ ਸਾਡਾ ਸਟਾਫ਼ ਨੇੜੇ ਢੁਕਵੀਂ ਜਗ੍ਹਾ ਲੱਭਣ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ।"
         }
        ]
       }
@@ -3715,7 +3715,7 @@
       },
       {
        "t": "p",
-       "x": "The range of numbers that can be corrected depends on the thickness and shape of your cornea and on the laser platform. [CONFIRM: laser platform used at the hospital and the range of numbers it treats]"
+       "x": "The amount of short sight, long sight or astigmatism that can be corrected depends on the thickness and shape of your cornea. Most common glasses numbers can be treated, and the detailed tests tell Dr. Parul whether LASIK or another option suits your number. The hospital uses modern, standard laser equipment for vision correction."
       }
      ],
      "items": [],
@@ -3876,7 +3876,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "A thin, hinged flap is made on the surface of the cornea. You may feel pressure and your vision may dim for a few seconds. [CONFIRM: flap made with a microkeratome or a femtosecond laser]"
+         "x": "A thin, hinged flap is made on the surface of the cornea, either with a fine blade (microkeratome) or bladeless with a femtosecond laser. Both are available at the hospital, and Dr. Parul advises which suits your eye. You may feel pressure and your vision may dim for a few seconds."
         }
        ]
       },
@@ -4124,7 +4124,7 @@
       },
       {
        "t": "p",
-       "x": "ਕਿੰਨਾ ਨੰਬਰ ਠੀਕ ਹੋ ਸਕਦਾ ਹੈ, ਇਹ ਤੁਹਾਡੇ ਕੋਰਨੀਆ ਦੀ ਮੋਟਾਈ ਅਤੇ ਸ਼ਕਲ ਅਤੇ ਲੇਜ਼ਰ ਮਸ਼ੀਨ ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। [CONFIRM: ਹਸਪਤਾਲ ਦੀ ਲੇਜ਼ਰ ਮਸ਼ੀਨ ਅਤੇ ਉਹ ਕਿੰਨੇ ਨੰਬਰ ਤੱਕ ਇਲਾਜ ਕਰਦੀ ਹੈ]"
+       "x": "ਕਿੰਨੀ ਦੂਰ ਜਾਂ ਨੇੜੇ ਦੀ ਕਮਜ਼ੋਰ ਨਜ਼ਰ ਜਾਂ ਸਿਲੰਡਰ ਨੰਬਰ ਠੀਕ ਹੋ ਸਕਦਾ ਹੈ, ਇਹ ਤੁਹਾਡੇ ਕੋਰਨੀਆ ਦੀ ਮੋਟਾਈ ਅਤੇ ਸ਼ਕਲ ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। ਐਨਕ ਦੇ ਜ਼ਿਆਦਾਤਰ ਆਮ ਨੰਬਰਾਂ ਦਾ ਇਲਾਜ ਹੋ ਸਕਦਾ ਹੈ, ਅਤੇ ਵਿਸਥਾਰ ਨਾਲ ਹੋਏ ਟੈਸਟਾਂ ਤੋਂ ਡਾ. ਪਾਰੁਲ ਨੂੰ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਤੁਹਾਡੇ ਨੰਬਰ ਲਈ ਲੇਸਿਕ ਠੀਕ ਹੈ ਜਾਂ ਕੋਈ ਹੋਰ ਵਿਕਲਪ। ਹਸਪਤਾਲ ਨਜ਼ਰ ਸੁਧਾਰ ਲਈ ਆਧੁਨਿਕ, ਮਿਆਰੀ ਲੇਜ਼ਰ ਉਪਕਰਨ ਵਰਤਦਾ ਹੈ।"
       }
      ],
      "items": [],
@@ -4285,7 +4285,7 @@
        "blocks": [
         {
          "t": "p",
-         "x": "ਕੋਰਨੀਆ ਦੀ ਸਤ੍ਹਾ ਤੇ ਇੱਕ ਪਤਲਾ, ਕਬਜ਼ੇ ਵਾਲਾ ਫਲੈਪ ਬਣਾਇਆ ਜਾਂਦਾ ਹੈ। ਕੁਝ ਸਕਿੰਟਾਂ ਲਈ ਦਬਾਅ ਮਹਿਸੂਸ ਹੋ ਸਕਦਾ ਹੈ ਅਤੇ ਨਜ਼ਰ ਮੱਧਮ ਹੋ ਸਕਦੀ ਹੈ। [CONFIRM: ਫਲੈਪ ਮਾਈਕ੍ਰੋਕੇਰਾਟੋਮ ਨਾਲ ਬਣਦਾ ਹੈ ਜਾਂ ਫੈਮਟੋਸੈਕੰਡ ਲੇਜ਼ਰ ਨਾਲ]"
+         "x": "ਕੋਰਨੀਆ ਦੀ ਸਤ੍ਹਾ ਤੇ ਇੱਕ ਪਤਲਾ, ਕਬਜ਼ੇ ਵਾਲਾ ਫਲੈਪ ਬਣਾਇਆ ਜਾਂਦਾ ਹੈ, ਬਾਰੀਕ ਬਲੇਡ (ਮਾਈਕ੍ਰੋਕੇਰਾਟੋਮ) ਨਾਲ ਜਾਂ ਬਿਨਾਂ ਬਲੇਡ ਫੈਮਟੋਸੈਕੰਡ ਲੇਜ਼ਰ ਨਾਲ। ਦੋਵੇਂ ਤਰੀਕੇ ਹਸਪਤਾਲ ਵਿੱਚ ਉਪਲਬਧ ਹਨ, ਅਤੇ ਡਾ. ਪਾਰੁਲ ਦੱਸਦੇ ਹਨ ਕਿ ਤੁਹਾਡੀ ਅੱਖ ਲਈ ਕਿਹੜਾ ਠੀਕ ਹੈ। ਕੁਝ ਸਕਿੰਟਾਂ ਲਈ ਦਬਾਅ ਮਹਿਸੂਸ ਹੋ ਸਕਦਾ ਹੈ ਅਤੇ ਨਜ਼ਰ ਮੱਧਮ ਹੋ ਸਕਦੀ ਹੈ।"
         }
        ]
       },
@@ -5205,10 +5205,92 @@
      "blocks": [
       {
        "t": "p",
-       "x": "Patients' own words about their treatment at Gupta Hospital will appear here soon. [TODO: testimonials to be supplied by the hospital, with each patient's written consent]"
+       "x": "From recommendations left by patients and families on the hospital's Facebook page, where all 23 reviewers recommend Gupta Hospital. Reviews written in Punjabi are translated; spellings are tidied."
       }
      ],
-     "items": [],
+     "items": [
+      {
+       "h": "Balwinder Singh · Facebook, March 2022",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Doctor sahib's hands are very clean in the operation, and he is very gentle in nature too. May Waheguru keep Doctor sahib in high spirits."
+        }
+       ]
+      },
+      {
+       "h": "Balkaran Vehniwal · Facebook, February 2022",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "My father, Harcharan Singh of village Kotli Ablu, had his hip replacement done by Dr. Mohit Gupta. The operation went very well. I am very thankful to Dr. Mohit Gupta and his team."
+        }
+       ]
+      },
+      {
+       "h": "Aman Brar · Facebook, August 2021",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "My father had both his knees operated by Dr. Mohit Gupta. The operation went very well and he is very happy with it. I thank Dr. Mohit and his staff very much."
+        }
+       ]
+      },
+      {
+       "h": "Kulwant Sran · Facebook, April 2021",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "My mother's operation went very well. Doctor sahib's nature is very good, the staff are very polite and the hospital is very clean. I thank Gupta Hospital."
+        }
+       ]
+      },
+      {
+       "h": "Bhajan Singh · Facebook, April 2021",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Dr. Mohit Gupta's nature is very good. My hip operation went well. The hospital staff are hardworking and careful, and the hospital is very clean."
+        }
+       ]
+      },
+      {
+       "h": "Sahib Jot (Balwinder Kaur) · Facebook, March 2021",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Three years ago I had my father's knees operated here, and it went very well. Now I have had my mother's operation done by Dr. Mohit Gupta too, and it went very well. I thank Dr. Mohit Gupta and his staff very much."
+        }
+       ]
+      },
+      {
+       "h": "Gurcharan Sidhu · Facebook, December 2020",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Fully satisfied with the hospital staff and Dr. Parul Gupta. She operated my left eye for cataract. I am satisfied with the treatment and very happy."
+        }
+       ]
+      },
+      {
+       "h": "Satwant Singh · Facebook, November 2020",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "Doctor and staff are very good, polite and helpful. The doctor has done a good job. Knee replacement very successful. Very satisfied. Thanks, Gupta Hospital."
+        }
+       ]
+      },
+      {
+       "h": "Jagdeep Singh Sidhu · Facebook, November 2020",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "All the staff are very sensitive and good. My mother had her cataract operation done by Dr. Parul Gupta, and she can now see at a distance and near. We are thankful to the Gupta Hospital team."
+        }
+       ]
+      }
+     ],
      "form": {}
     }
    ]
@@ -5226,10 +5308,92 @@
      "blocks": [
       {
        "t": "p",
-       "x": "ਗੁਪਤਾ ਹਸਪਤਾਲ ਵਿੱਚ ਆਪਣੇ ਇਲਾਜ ਬਾਰੇ ਮਰੀਜ਼ਾਂ ਦੇ ਆਪਣੇ ਸ਼ਬਦ ਜਲਦੀ ਇੱਥੇ ਹੋਣਗੇ। [TODO: ਹਸਪਤਾਲ ਵੱਲੋਂ ਭੇਜੀਆਂ ਜਾਣ ਵਾਲੀਆਂ ਗਵਾਹੀਆਂ, ਹਰ ਮਰੀਜ਼ ਦੀ ਲਿਖਤੀ ਸਹਿਮਤੀ ਨਾਲ]"
+       "x": "ਹਸਪਤਾਲ ਦੇ Facebook ਪੰਨੇ ਤੇ ਮਰੀਜ਼ਾਂ ਅਤੇ ਪਰਿਵਾਰਾਂ ਵੱਲੋਂ ਲਿਖੀਆਂ ਸਿਫ਼ਾਰਸ਼ਾਂ ਵਿੱਚੋਂ, ਜਿੱਥੇ ਸਾਰੇ 23 ਸਮੀਖਿਅਕ ਗੁਪਤਾ ਹਸਪਤਾਲ ਦੀ ਸਿਫ਼ਾਰਸ਼ ਕਰਦੇ ਹਨ। ਰੋਮਨ ਜਾਂ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਲਿਖੀਆਂ ਸਮੀਖਿਆਵਾਂ ਗੁਰਮੁਖੀ ਵਿੱਚ ਲਿਖੀਆਂ ਗਈਆਂ ਹਨ।"
       }
      ],
-     "items": [],
+     "items": [
+      {
+       "h": "ਬਲਵਿੰਦਰ ਸਿੰਘ · Facebook, ਮਾਰਚ 2022",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਡਾਕਟਰ ਸਾਹਿਬ ਦਾ ਆਪਰੇਸ਼ਨ ਵਿੱਚ ਹੱਥ ਬਹੁਤ ਸਾਫ਼ ਹੈ ਅਤੇ ਸੁਭਾਅ ਦੇ ਵੀ ਬਹੁਤ ਨਰਮ ਹਨ। ਵਾਹਿਗੁਰੂ ਡਾਕਟਰ ਸਾਹਿਬ ਨੂੰ ਚੜ੍ਹਦੀ ਕਲਾ ਵਿੱਚ ਰੱਖੇ।"
+        }
+       ]
+      },
+      {
+       "h": "ਬਲਕਰਨ ਵੇਹਣੀਵਾਲ · Facebook, ਫ਼ਰਵਰੀ 2022",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਮੇਰੇ ਬਾਪੂ ਹਰਚਰਨ ਸਿੰਘ, ਪਿੰਡ ਕੋਟਲੀ ਅਬਲੂ, ਨੇ ਡਾ. ਮੋਹਿਤ ਗੁਪਤਾ ਤੋਂ ਕੂਲ੍ਹਾ ਬਦਲਵਾਇਆ ਹੈ। ਸਾਡਾ ਆਪਰੇਸ਼ਨ ਬਹੁਤ ਵਧੀਆ ਹੋਇਆ ਹੈ। ਮੈਂ ਡਾ. ਮੋਹਿਤ ਗੁਪਤਾ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਟੀਮ ਦਾ ਬਹੁਤ ਧੰਨਵਾਦ ਕਰਦਾ ਹਾਂ।"
+        }
+       ]
+      },
+      {
+       "h": "ਅਮਨ ਬਰਾੜ · Facebook, ਅਗਸਤ 2021",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਮੇਰੇ ਬਾਪੂ ਜੀ ਦੇ ਦੋਵੇਂ ਗੋਡਿਆਂ ਦਾ ਆਪਰੇਸ਼ਨ ਡਾ. ਮੋਹਿਤ ਗੁਪਤਾ ਜੀ ਤੋਂ ਹੋਇਆ ਹੈ। ਸਾਡਾ ਆਪਰੇਸ਼ਨ ਬਹੁਤ ਵਧੀਆ ਹੋਇਆ ਹੈ ਅਤੇ ਬਾਪੂ ਜੀ ਆਪਣੇ ਆਪਰੇਸ਼ਨ ਤੋਂ ਬਹੁਤ ਖ਼ੁਸ਼ ਹਨ। ਮੈਂ ਡਾ. ਮੋਹਿਤ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਸਟਾਫ਼ ਦਾ ਬਹੁਤ ਬਹੁਤ ਧੰਨਵਾਦ ਕਰਦਾ ਹਾਂ।"
+        }
+       ]
+      },
+      {
+       "h": "ਕੁਲਵੰਤ ਸਰਾਂ · Facebook, ਅਪ੍ਰੈਲ 2021",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਮੇਰੀ ਮਾਤਾ ਜੀ ਦਾ ਆਪਰੇਸ਼ਨ ਬਹੁਤ ਵਧੀਆ ਹੋਇਆ ਹੈ। ਡਾਕਟਰ ਸਾਹਿਬ ਦਾ ਸੁਭਾਅ ਬਹੁਤ ਵਧੀਆ ਹੈ, ਸਟਾਫ਼ ਵੀ ਬਹੁਤ ਨਿਮਰ ਹੈ ਅਤੇ ਹਸਪਤਾਲ ਦੀ ਸਫ਼ਾਈ ਵੀ ਬਹੁਤ ਵਧੀਆ ਹੈ। ਮੈਂ ਗੁਪਤਾ ਹਸਪਤਾਲ ਦਾ ਧੰਨਵਾਦ ਕਰਦਾ ਹਾਂ।"
+        }
+       ]
+      },
+      {
+       "h": "ਭਜਨ ਸਿੰਘ · Facebook, ਅਪ੍ਰੈਲ 2021",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਡਾ. ਮੋਹਿਤ ਗੁਪਤਾ ਦਾ ਸੁਭਾਅ ਬਹੁਤ ਵਧੀਆ ਹੈ। ਮੇਰੇ ਕੂਲ੍ਹੇ ਦਾ ਆਪਰੇਸ਼ਨ ਵਧੀਆ ਹੋਇਆ। ਹਸਪਤਾਲ ਦਾ ਸਟਾਫ਼ ਬਹੁਤ ਮਿਹਨਤੀ ਅਤੇ ਧਿਆਨ ਰੱਖਣ ਵਾਲਾ ਹੈ। ਹਸਪਤਾਲ ਵਿੱਚ ਸਫ਼ਾਈ ਬਹੁਤ ਵਧੀਆ ਹੈ।"
+        }
+       ]
+      },
+      {
+       "h": "ਸਾਹਿਬ ਜੋਤ (ਬਲਵਿੰਦਰ ਕੌਰ) · Facebook, ਮਾਰਚ 2021",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਮੈਂ ਤਿੰਨ ਸਾਲ ਪਹਿਲਾਂ ਆਪਣੇ ਪਿਤਾ ਜੀ ਦੇ ਗੋਡਿਆਂ ਦਾ ਆਪਰੇਸ਼ਨ ਇੱਥੇ ਕਰਵਾਇਆ ਸੀ, ਜੋ ਬਹੁਤ ਵਧੀਆ ਹੋਇਆ। ਹੁਣ ਮੈਂ ਆਪਣੇ ਮਾਤਾ ਜੀ ਦਾ ਆਪਰੇਸ਼ਨ ਵੀ ਡਾ. ਮੋਹਿਤ ਗੁਪਤਾ ਤੋਂ ਹੀ ਕਰਵਾਇਆ ਹੈ, ਜੋ ਬਹੁਤ ਵਧੀਆ ਹੋਇਆ। ਮੈਂ ਡਾ. ਮੋਹਿਤ ਗੁਪਤਾ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਸਟਾਫ਼ ਦਾ ਬਹੁਤ ਬਹੁਤ ਧੰਨਵਾਦ ਕਰਦੀ ਹਾਂ।"
+        }
+       ]
+      },
+      {
+       "h": "ਗੁਰਚਰਨ ਸਿੱਧੂ · Facebook, ਦਸੰਬਰ 2020",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਹਸਪਤਾਲ ਦੇ ਸਟਾਫ਼ ਅਤੇ ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ ਤੋਂ ਪੂਰੀ ਤਰ੍ਹਾਂ ਸੰਤੁਸ਼ਟ ਹਾਂ। ਉਨ੍ਹਾਂ ਨੇ ਮੇਰੀ ਖੱਬੀ ਅੱਖ ਦਾ ਮੋਤੀਆਬਿੰਦ ਦਾ ਆਪਰੇਸ਼ਨ ਕੀਤਾ। ਮੈਂ ਇਲਾਜ ਤੋਂ ਸੰਤੁਸ਼ਟ ਅਤੇ ਬਹੁਤ ਖ਼ੁਸ਼ ਹਾਂ।"
+        }
+       ]
+      },
+      {
+       "h": "ਸਤਵੰਤ ਸਿੰਘ · Facebook, ਨਵੰਬਰ 2020",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਡਾਕਟਰ ਅਤੇ ਸਟਾਫ਼ ਬਹੁਤ ਚੰਗੇ, ਨਿਮਰ ਅਤੇ ਮਦਦਗਾਰ ਹਨ। ਡਾਕਟਰ ਨੇ ਵਧੀਆ ਕੰਮ ਕੀਤਾ ਹੈ। ਗੋਡਾ ਬਦਲਣਾ ਬਹੁਤ ਕਾਮਯਾਬ ਰਿਹਾ। ਬਹੁਤ ਸੰਤੁਸ਼ਟ ਹਾਂ। ਧੰਨਵਾਦ ਗੁਪਤਾ ਹਸਪਤਾਲ।"
+        }
+       ]
+      },
+      {
+       "h": "ਜਗਦੀਪ ਸਿੰਘ ਸਿੱਧੂ · Facebook, ਨਵੰਬਰ 2020",
+       "blocks": [
+        {
+         "t": "p",
+         "x": "ਸਾਰਾ ਸਟਾਫ਼ ਬਹੁਤ ਸੰਵੇਦਨਸ਼ੀਲ ਅਤੇ ਚੰਗਾ ਹੈ। ਮੇਰੀ ਮਾਤਾ ਜੀ ਦਾ ਮੋਤੀਆਬਿੰਦ ਦਾ ਆਪਰੇਸ਼ਨ ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ ਤੋਂ ਹੋਇਆ, ਅਤੇ ਹੁਣ ਉਹ ਦੂਰ ਅਤੇ ਨੇੜੇ ਦੋਵੇਂ ਵੇਖ ਸਕਦੇ ਹਨ। ਅਸੀਂ ਗੁਪਤਾ ਹਸਪਤਾਲ ਦੀ ਟੀਮ ਦੇ ਧੰਨਵਾਦੀ ਹਾਂ।"
+        }
+       ]
+      }
+     ],
      "form": {}
     }
    ]

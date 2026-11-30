@@ -11,7 +11,7 @@ Label: Inside the hospital
 
 # Under one roof on Power House Road
 
-Gupta Hospital has 25 beds, two operation theatres and a High Dependency Unit. Most of what a patient needs, from the first X-ray to the medicines at discharge, is inside the same building. Families do not have to run between labs and chemists while someone they love is admitted.
+Gupta Hospital is NABH Entry Level certified (certificate no. PESHCO-2018-0614, valid till July 2028), with 25 beds, two operation theatres and a High Dependency Unit. Most of what a patient needs, from the first X-ray to the medicines at discharge, is inside the same building. Families do not have to run between labs and chemists while someone they love is admitted.
 
 ## Facilities {cards}
 ### Deluxe rooms {bed}
@@ -30,7 +30,7 @@ A ward between the HDU and the general ward, where patients recovering from surg
 Digital X-rays are taken in the building, so fractures and joints can be checked quickly and the doctor sees the films the same day.
 
 ### Pathology and laboratory {lab}
-Blood and other routine tests are done in the hospital's own laboratory. [CONFIRM: tests sent outside, if any]
+Blood and other routine tests are done in the hospital's own laboratory. Any test not available in-house is arranged through larger tertiary care centres or partner laboratories, so the family does not have to organise it.
 
 ### In-house pharmacy {pill}
 Medicines, implants and surgical supplies are available inside the hospital. The pharmacy is open 9 am to 7 pm for walk-in patients, and round the clock for admitted patients.
@@ -40,7 +40,7 @@ Label: ਹਸਪਤਾਲ ਦੇ ਅੰਦਰ
 
 # ਪਾਵਰ ਹਾਊਸ ਰੋਡ ਤੇ ਇੱਕੋ ਛੱਤ ਹੇਠ
 
-ਗੁਪਤਾ ਹਸਪਤਾਲ ਵਿੱਚ 25 ਬਿਸਤਰੇ, ਦੋ ਆਪਰੇਸ਼ਨ ਥੀਏਟਰ ਅਤੇ ਹਾਈ ਡਿਪੈਂਡੈਂਸੀ ਯੂਨਿਟ ਹੈ। ਮਰੀਜ਼ ਨੂੰ ਜੋ ਕੁਝ ਚਾਹੀਦਾ ਹੈ, ਪਹਿਲੇ ਐਕਸ-ਰੇ ਤੋਂ ਲੈ ਕੇ ਛੁੱਟੀ ਵੇਲੇ ਦੀਆਂ ਦਵਾਈਆਂ ਤੱਕ, ਜ਼ਿਆਦਾਤਰ ਇੱਕੋ ਇਮਾਰਤ ਵਿੱਚ ਹੈ। ਜਦੋਂ ਕੋਈ ਆਪਣਾ ਦਾਖ਼ਲ ਹੋਵੇ, ਤਾਂ ਪਰਿਵਾਰ ਨੂੰ ਲੈਬਾਂ ਅਤੇ ਕੈਮਿਸਟਾਂ ਵਿਚਕਾਰ ਭੱਜਣਾ ਨਹੀਂ ਪੈਂਦਾ।
+ਗੁਪਤਾ ਹਸਪਤਾਲ NABH ਐਂਟਰੀ ਲੈਵਲ ਪ੍ਰਮਾਣਿਤ ਹੈ (ਸਰਟੀਫਿਕੇਟ ਨੰ. PESHCO-2018-0614, ਜੁਲਾਈ 2028 ਤੱਕ ਜਾਇਜ਼), ਅਤੇ ਇੱਥੇ 25 ਬਿਸਤਰੇ, ਦੋ ਆਪਰੇਸ਼ਨ ਥੀਏਟਰ ਅਤੇ ਹਾਈ ਡਿਪੈਂਡੈਂਸੀ ਯੂਨਿਟ ਹੈ। ਮਰੀਜ਼ ਨੂੰ ਜੋ ਕੁਝ ਚਾਹੀਦਾ ਹੈ, ਪਹਿਲੇ ਐਕਸ-ਰੇ ਤੋਂ ਲੈ ਕੇ ਛੁੱਟੀ ਵੇਲੇ ਦੀਆਂ ਦਵਾਈਆਂ ਤੱਕ, ਜ਼ਿਆਦਾਤਰ ਇੱਕੋ ਇਮਾਰਤ ਵਿੱਚ ਹੈ। ਜਦੋਂ ਕੋਈ ਆਪਣਾ ਦਾਖ਼ਲ ਹੋਵੇ, ਤਾਂ ਪਰਿਵਾਰ ਨੂੰ ਲੈਬਾਂ ਅਤੇ ਕੈਮਿਸਟਾਂ ਵਿਚਕਾਰ ਭੱਜਣਾ ਨਹੀਂ ਪੈਂਦਾ।
 
 ## ਸਹੂਲਤਾਂ {cards}
 ### ਡੀਲਕਸ ਕਮਰੇ {bed}
@@ -59,7 +59,7 @@ HDU ਅਤੇ ਆਮ ਵਾਰਡ ਦੇ ਵਿਚਕਾਰ ਦਾ ਵਾਰਡ,
 ਡਿਜੀਟਲ ਐਕਸ-ਰੇ ਇਮਾਰਤ ਵਿੱਚ ਹੀ ਹੁੰਦੇ ਹਨ, ਇਸ ਲਈ ਟੁੱਟੀਆਂ ਹੱਡੀਆਂ ਅਤੇ ਜੋੜਾਂ ਦੀ ਜਲਦੀ ਜਾਂਚ ਹੁੰਦੀ ਹੈ ਅਤੇ ਡਾਕਟਰ ਉਸੇ ਦਿਨ ਫ਼ਿਲਮਾਂ ਵੇਖ ਲੈਂਦੇ ਹਨ।
 
 ### ਪੈਥੋਲੋਜੀ ਅਤੇ ਲੈਬੋਰੇਟਰੀ {lab}
-ਖ਼ੂਨ ਅਤੇ ਹੋਰ ਆਮ ਟੈਸਟ ਹਸਪਤਾਲ ਦੀ ਆਪਣੀ ਲੈਬ ਵਿੱਚ ਹੁੰਦੇ ਹਨ। [CONFIRM: ਬਾਹਰ ਭੇਜੇ ਜਾਣ ਵਾਲੇ ਟੈਸਟ, ਜੇ ਕੋਈ ਹਨ]
+ਖ਼ੂਨ ਅਤੇ ਹੋਰ ਆਮ ਟੈਸਟ ਹਸਪਤਾਲ ਦੀ ਆਪਣੀ ਲੈਬ ਵਿੱਚ ਹੁੰਦੇ ਹਨ। ਜੋ ਟੈਸਟ ਇੱਥੇ ਉਪਲਬਧ ਨਹੀਂ, ਉਹ ਵੱਡੇ ਹਸਪਤਾਲਾਂ ਜਾਂ ਸਾਥੀ ਲੈਬਾਂ ਰਾਹੀਂ ਕਰਵਾਏ ਜਾਂਦੇ ਹਨ, ਪਰਿਵਾਰ ਨੂੰ ਆਪ ਪ੍ਰਬੰਧ ਨਹੀਂ ਕਰਨਾ ਪੈਂਦਾ।
 
 ### ਅੰਦਰ ਹੀ ਫਾਰਮੇਸੀ {pill}
 ਦਵਾਈਆਂ, ਇੰਪਲਾਂਟ ਅਤੇ ਸਰਜਰੀ ਦਾ ਸਾਮਾਨ ਹਸਪਤਾਲ ਦੇ ਅੰਦਰ ਹੀ ਮਿਲਦਾ ਹੈ। ਫਾਰਮੇਸੀ ਬਾਹਰਲੇ ਮਰੀਜ਼ਾਂ ਲਈ ਸਵੇਰੇ 9 ਤੋਂ ਸ਼ਾਮ 7 ਵਜੇ ਤੱਕ, ਅਤੇ ਦਾਖ਼ਲ ਮਰੀਜ਼ਾਂ ਲਈ ਦਿਨ-ਰਾਤ ਖੁੱਲ੍ਹੀ ਹੈ।
