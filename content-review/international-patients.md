@@ -37,7 +37,7 @@ Book your flights once the visa is granted. Tell us your arrival date so the con
 You meet the doctor in person, tests are repeated if needed, and treatment goes ahead as planned. Our staff help with admission, billing and medicines.
 
 ### Follow-up
-Before you fly back you get a discharge summary, a written medicine plan and the dates of any checks. Later follow-up can happen over a video or WhatsApp call, with photos or X-rays done near your home. [CONFIRM: video follow-up offered]
+Before you fly back you get a discharge summary, a written medicine plan and the dates of any checks. Follow-up continues over video or WhatsApp calls after you go home, with photos or X-rays done near your home.
 
 ## The Indian medical visa in brief {text}
 People who are not citizens of India need a valid visa for treatment. India offers a medical visa, and an e-Medical visa can be applied for online for nationals of many countries. A separate medical attendant visa is available for family members travelling with the patient. Rules, fees and the number of attendants allowed change from time to time, so please check the current details on the official Government of India visa website before you apply.
@@ -59,10 +59,10 @@ Knee and hip replacement, robotic-assisted knee replacement, fracture and trauma
 Modular operation theatres, a High Dependency Unit, deluxe rooms, a step-down ward after surgery, in-house X-ray, pathology laboratory and pharmacy.
 
 ### Help through your stay {hands}
-Help with admission and billing, a WhatsApp line for questions and staff who speak Punjabi, Hindi and English. [CONFIRM: help with airport pickup or nearby accommodation]
+Help with airport pickup, admission and billing, a WhatsApp line for questions and staff who speak Punjabi, Hindi and English.
 
 ## Getting to Bathinda {text}
-Bathinda is well connected by train and road with Delhi, Chandigarh and the rest of Punjab. Most international travellers fly into Delhi, Amritsar or Chandigarh and continue by train, taxi or a domestic flight. [CONFIRM: current flights to Bathinda airport and the usual travel time from Delhi, Amritsar and Chandigarh]. The hospital is on Power House Road, Bathinda.
+Bathinda is well connected by train and road with Delhi, Chandigarh and the rest of Punjab. Most international travellers fly into Delhi, Amritsar or Chandigarh and continue by train, taxi or a domestic flight, and the hospital can help arrange airport pickup. The hospital is on Power House Road, Bathinda.
 
 ## Send an enquiry {form}
 Tell us about the problem and when you would like to come. The message opens in WhatsApp, already filled in, and goes to our team.
@@ -93,13 +93,13 @@ Tell us about the problem and when you would like to come. The message opens in 
 It depends on the condition, the treatment chosen and the room. After seeing your reports we send an estimate in writing. We do not quote prices without reports.
 
 ### Can I use my foreign health insurance?
-Some overseas policies reimburse treatment abroad. Ask your insurer before you travel and get the bills and reports you need from us at discharge. [CONFIRM: any direct tie-ups with international insurers]
+Some overseas policies reimburse treatment abroad. Ask your insurer before you travel and get the bills and reports you need from us at discharge.
 
 ### How long will I need to stay?
-For a knee replacement, plan on about two to three weeks in Bathinda, including the first checks after surgery. The hospital stay itself is usually about six days. Cataract and LASIK need a few days in Bathinda. The doctor will tell you exactly once your reports are seen. [CONFIRM: overall stay for cataract and LASIK]
+It depends on the treatment and on how each patient recovers. For a knee replacement, the hospital stay itself is usually about six days, and the doctor will advise how long to stay in Bathinda for the first checks after that. Cataract and LASIK usually need a shorter stay. The doctor will guide you once your reports are seen.
 
 ### Can a family member stay with me?
-Yes, one attendant can stay with the patient in the room. [CONFIRM: attendant stay rules by room type]
+One family member can stay with the patient in the room. For other family members travelling with you, accommodation is arranged by the family, and our staff will help you find a suitable place nearby.
 
 ## Plan your treatment with us {cta}
 Send your reports on WhatsApp and we will reply with a doctor's opinion and a plan.
@@ -133,7 +133,7 @@ Label: ਵਿਦੇਸ਼ੀ ਮਰੀਜ਼
 ਤੁਸੀਂ ਡਾਕਟਰ ਨੂੰ ਖ਼ੁਦ ਮਿਲਦੇ ਹੋ, ਲੋੜ ਹੋਵੇ ਤਾਂ ਟੈਸਟ ਦੁਬਾਰਾ ਹੁੰਦੇ ਹਨ, ਅਤੇ ਇਲਾਜ ਯੋਜਨਾ ਮੁਤਾਬਕ ਹੁੰਦਾ ਹੈ। ਸਾਡਾ ਸਟਾਫ਼ ਦਾਖ਼ਲੇ, ਬਿਲਿੰਗ ਅਤੇ ਦਵਾਈਆਂ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ।
 
 ### ਬਾਅਦ ਦੀ ਜਾਂਚ
-ਵਾਪਸ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਤੁਹਾਨੂੰ ਡਿਸਚਾਰਜ ਸਮਰੀ, ਦਵਾਈਆਂ ਦੀ ਲਿਖਤੀ ਯੋਜਨਾ ਅਤੇ ਜਾਂਚਾਂ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ ਮਿਲਦੀਆਂ ਹਨ। ਬਾਅਦ ਦੀ ਜਾਂਚ ਵੀਡੀਓ ਜਾਂ WhatsApp ਕਾਲ ਤੇ ਹੋ ਸਕਦੀ ਹੈ, ਫ਼ੋਟੋਆਂ ਜਾਂ ਘਰ ਦੇ ਨੇੜੇ ਕਰਵਾਏ ਐਕਸ-ਰੇ ਨਾਲ। [CONFIRM: ਵੀਡੀਓ ਫਾਲੋ-ਅੱਪ ਦੀ ਸਹੂਲਤ]
+ਵਾਪਸ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਤੁਹਾਨੂੰ ਡਿਸਚਾਰਜ ਸਮਰੀ, ਦਵਾਈਆਂ ਦੀ ਲਿਖਤੀ ਯੋਜਨਾ ਅਤੇ ਜਾਂਚਾਂ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ ਮਿਲਦੀਆਂ ਹਨ। ਘਰ ਜਾਣ ਤੋਂ ਬਾਅਦ ਵੀ ਜਾਂਚ ਵੀਡੀਓ ਜਾਂ WhatsApp ਕਾਲ ਤੇ ਜਾਰੀ ਰਹਿੰਦੀ ਹੈ, ਫ਼ੋਟੋਆਂ ਜਾਂ ਘਰ ਦੇ ਨੇੜੇ ਕਰਵਾਏ ਐਕਸ-ਰੇ ਨਾਲ।
 
 ## ਭਾਰਤੀ ਮੈਡੀਕਲ ਵੀਜ਼ਾ ਸੰਖੇਪ ਵਿੱਚ {text}
 ਜੋ ਲੋਕ ਭਾਰਤ ਦੇ ਨਾਗਰਿਕ ਨਹੀਂ ਹਨ, ਉਨ੍ਹਾਂ ਨੂੰ ਇਲਾਜ ਲਈ ਜਾਇਜ਼ ਵੀਜ਼ਾ ਚਾਹੀਦਾ ਹੈ। ਭਾਰਤ ਮੈਡੀਕਲ ਵੀਜ਼ਾ ਦਿੰਦਾ ਹੈ, ਅਤੇ ਕਈ ਦੇਸ਼ਾਂ ਦੇ ਨਾਗਰਿਕ ਈ-ਮੈਡੀਕਲ ਵੀਜ਼ਾ ਲਈ ਔਨਲਾਈਨ ਅਰਜ਼ੀ ਦੇ ਸਕਦੇ ਹਨ। ਮਰੀਜ਼ ਨਾਲ ਆਉਣ ਵਾਲੇ ਪਰਿਵਾਰਕ ਮੈਂਬਰਾਂ ਲਈ ਵੱਖਰਾ ਮੈਡੀਕਲ ਅਟੈਂਡੈਂਟ ਵੀਜ਼ਾ ਮਿਲਦਾ ਹੈ। ਨਿਯਮ, ਫ਼ੀਸ ਅਤੇ ਨਾਲ ਆਉਣ ਵਾਲਿਆਂ ਦੀ ਗਿਣਤੀ ਸਮੇਂ-ਸਮੇਂ ਬਦਲਦੀ ਹੈ, ਇਸ ਲਈ ਅਰਜ਼ੀ ਤੋਂ ਪਹਿਲਾਂ ਭਾਰਤ ਸਰਕਾਰ ਦੀ ਅਧਿਕਾਰਤ ਵੀਜ਼ਾ ਵੈੱਬਸਾਈਟ ਤੇ ਤਾਜ਼ਾ ਜਾਣਕਾਰੀ ਜ਼ਰੂਰ ਵੇਖੋ।
@@ -155,10 +155,10 @@ Label: ਵਿਦੇਸ਼ੀ ਮਰੀਜ਼
 ਮਾਡਿਊਲਰ ਆਪਰੇਸ਼ਨ ਥੀਏਟਰ, ਹਾਈ ਡਿਪੈਂਡੈਂਸੀ ਯੂਨਿਟ, ਡੀਲਕਸ ਕਮਰੇ, ਸਰਜਰੀ ਤੋਂ ਬਾਅਦ ਸਟੈੱਪ-ਡਾਊਨ ਵਾਰਡ, ਅੰਦਰ ਹੀ ਐਕਸ-ਰੇ, ਪੈਥੋਲੋਜੀ ਲੈਬ ਅਤੇ ਫਾਰਮੇਸੀ।
 
 ### ਠਹਿਰ ਦੌਰਾਨ ਮਦਦ {hands}
-ਦਾਖ਼ਲੇ ਅਤੇ ਬਿਲਿੰਗ ਵਿੱਚ ਮਦਦ, ਸਵਾਲਾਂ ਲਈ WhatsApp ਲਾਈਨ, ਅਤੇ ਪੰਜਾਬੀ, ਹਿੰਦੀ ਅਤੇ ਅੰਗਰੇਜ਼ੀ ਬੋਲਣ ਵਾਲਾ ਸਟਾਫ਼। [CONFIRM: ਏਅਰਪੋਰਟ ਤੋਂ ਲਿਆਉਣ ਜਾਂ ਨੇੜੇ ਠਹਿਰਨ ਦੇ ਪ੍ਰਬੰਧ ਵਿੱਚ ਮਦਦ]
+ਏਅਰਪੋਰਟ ਤੋਂ ਲਿਆਉਣ, ਦਾਖ਼ਲੇ ਅਤੇ ਬਿਲਿੰਗ ਵਿੱਚ ਮਦਦ, ਸਵਾਲਾਂ ਲਈ WhatsApp ਲਾਈਨ, ਅਤੇ ਪੰਜਾਬੀ, ਹਿੰਦੀ ਅਤੇ ਅੰਗਰੇਜ਼ੀ ਬੋਲਣ ਵਾਲਾ ਸਟਾਫ਼।
 
 ## ਬਠਿੰਡਾ ਕਿਵੇਂ ਪਹੁੰਚੀਏ {text}
-ਬਠਿੰਡਾ ਰੇਲ ਅਤੇ ਸੜਕ ਰਾਹੀਂ ਦਿੱਲੀ, ਚੰਡੀਗੜ੍ਹ ਅਤੇ ਬਾਕੀ ਪੰਜਾਬ ਨਾਲ ਚੰਗੀ ਤਰ੍ਹਾਂ ਜੁੜਿਆ ਹੈ। ਜ਼ਿਆਦਾਤਰ ਵਿਦੇਸ਼ੀ ਯਾਤਰੀ ਦਿੱਲੀ, ਅੰਮ੍ਰਿਤਸਰ ਜਾਂ ਚੰਡੀਗੜ੍ਹ ਉੱਤਰਦੇ ਹਨ ਅਤੇ ਅੱਗੇ ਰੇਲ, ਟੈਕਸੀ ਜਾਂ ਘਰੇਲੂ ਉਡਾਣ ਰਾਹੀਂ ਆਉਂਦੇ ਹਨ। [CONFIRM: ਬਠਿੰਡਾ ਏਅਰਪੋਰਟ ਲਈ ਮੌਜੂਦਾ ਉਡਾਣਾਂ ਅਤੇ ਦਿੱਲੀ, ਅੰਮ੍ਰਿਤਸਰ ਅਤੇ ਚੰਡੀਗੜ੍ਹ ਤੋਂ ਆਮ ਸਫ਼ਰ ਸਮਾਂ]। ਹਸਪਤਾਲ ਪਾਵਰ ਹਾਊਸ ਰੋਡ, ਬਠਿੰਡਾ ਤੇ ਹੈ।
+ਬਠਿੰਡਾ ਰੇਲ ਅਤੇ ਸੜਕ ਰਾਹੀਂ ਦਿੱਲੀ, ਚੰਡੀਗੜ੍ਹ ਅਤੇ ਬਾਕੀ ਪੰਜਾਬ ਨਾਲ ਚੰਗੀ ਤਰ੍ਹਾਂ ਜੁੜਿਆ ਹੈ। ਜ਼ਿਆਦਾਤਰ ਵਿਦੇਸ਼ੀ ਯਾਤਰੀ ਦਿੱਲੀ, ਅੰਮ੍ਰਿਤਸਰ ਜਾਂ ਚੰਡੀਗੜ੍ਹ ਉੱਤਰਦੇ ਹਨ ਅਤੇ ਅੱਗੇ ਰੇਲ, ਟੈਕਸੀ ਜਾਂ ਘਰੇਲੂ ਉਡਾਣ ਰਾਹੀਂ ਆਉਂਦੇ ਹਨ, ਅਤੇ ਹਸਪਤਾਲ ਏਅਰਪੋਰਟ ਤੋਂ ਲਿਆਉਣ ਦਾ ਪ੍ਰਬੰਧ ਕਰਨ ਵਿੱਚ ਮਦਦ ਕਰ ਸਕਦਾ ਹੈ। ਹਸਪਤਾਲ ਪਾਵਰ ਹਾਊਸ ਰੋਡ, ਬਠਿੰਡਾ ਤੇ ਹੈ।
 
 ## ਪੁੱਛਗਿੱਛ ਭੇਜੋ {form}
 ਸਮੱਸਿਆ ਅਤੇ ਆਉਣ ਦਾ ਸਮਾਂ ਦੱਸੋ। ਸੁਨੇਹਾ ਪਹਿਲਾਂ ਤੋਂ ਭਰਿਆ WhatsApp ਵਿੱਚ ਖੁੱਲ੍ਹਦਾ ਹੈ ਅਤੇ ਸਾਡੀ ਟੀਮ ਕੋਲ ਜਾਂਦਾ ਹੈ।
@@ -189,13 +189,13 @@ Label: ਵਿਦੇਸ਼ੀ ਮਰੀਜ਼
 ਇਹ ਬਿਮਾਰੀ, ਚੁਣੇ ਗਏ ਇਲਾਜ ਅਤੇ ਕਮਰੇ ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। ਰਿਪੋਰਟਾਂ ਵੇਖ ਕੇ ਅਸੀਂ ਲਿਖਤੀ ਅਨੁਮਾਨ ਭੇਜਦੇ ਹਾਂ। ਰਿਪੋਰਟਾਂ ਤੋਂ ਬਿਨਾਂ ਅਸੀਂ ਕੀਮਤ ਨਹੀਂ ਦੱਸਦੇ।
 
 ### ਕੀ ਮੈਂ ਆਪਣਾ ਵਿਦੇਸ਼ੀ ਸਿਹਤ ਬੀਮਾ ਵਰਤ ਸਕਦਾ ਹਾਂ?
-ਕੁਝ ਵਿਦੇਸ਼ੀ ਪਾਲਿਸੀਆਂ ਬਾਹਰ ਹੋਏ ਇਲਾਜ ਦਾ ਖ਼ਰਚਾ ਵਾਪਸ ਕਰਦੀਆਂ ਹਨ। ਸਫ਼ਰ ਤੋਂ ਪਹਿਲਾਂ ਆਪਣੀ ਬੀਮਾ ਕੰਪਨੀ ਤੋਂ ਪੁੱਛੋ ਅਤੇ ਡਿਸਚਾਰਜ ਵੇਲੇ ਲੋੜੀਂਦੇ ਬਿੱਲ ਅਤੇ ਰਿਪੋਰਟਾਂ ਸਾਡੇ ਤੋਂ ਲਓ। [CONFIRM: ਵਿਦੇਸ਼ੀ ਬੀਮਾ ਕੰਪਨੀਆਂ ਨਾਲ ਕੋਈ ਸਿੱਧਾ ਸਮਝੌਤਾ]
+ਕੁਝ ਵਿਦੇਸ਼ੀ ਪਾਲਿਸੀਆਂ ਬਾਹਰ ਹੋਏ ਇਲਾਜ ਦਾ ਖ਼ਰਚਾ ਵਾਪਸ ਕਰਦੀਆਂ ਹਨ। ਸਫ਼ਰ ਤੋਂ ਪਹਿਲਾਂ ਆਪਣੀ ਬੀਮਾ ਕੰਪਨੀ ਤੋਂ ਪੁੱਛੋ ਅਤੇ ਡਿਸਚਾਰਜ ਵੇਲੇ ਲੋੜੀਂਦੇ ਬਿੱਲ ਅਤੇ ਰਿਪੋਰਟਾਂ ਸਾਡੇ ਤੋਂ ਲਓ।
 
 ### ਮੈਨੂੰ ਕਿੰਨਾ ਸਮਾਂ ਰੁਕਣਾ ਪਵੇਗਾ?
-ਗੋਡਾ ਬਦਲਣ ਲਈ ਬਠਿੰਡਾ ਵਿੱਚ ਲਗਭਗ ਦੋ ਤੋਂ ਤਿੰਨ ਹਫ਼ਤੇ ਦੀ ਯੋਜਨਾ ਬਣਾਓ, ਸਰਜਰੀ ਤੋਂ ਬਾਅਦ ਦੀਆਂ ਪਹਿਲੀਆਂ ਜਾਂਚਾਂ ਸਮੇਤ। ਹਸਪਤਾਲ ਵਿੱਚ ਦਾਖ਼ਲਾ ਆਮ ਤੌਰ ਤੇ ਲਗਭਗ ਛੇ ਦਿਨ ਦਾ ਹੁੰਦਾ ਹੈ। ਮੋਤੀਆਬਿੰਦ ਅਤੇ ਲੇਸਿਕ ਲਈ ਬਠਿੰਡਾ ਵਿੱਚ ਕੁਝ ਦਿਨ ਕਾਫ਼ੀ ਹਨ। ਰਿਪੋਰਟਾਂ ਵੇਖ ਕੇ ਡਾਕਟਰ ਪੱਕਾ ਦੱਸਣਗੇ। [CONFIRM: ਮੋਤੀਆਬਿੰਦ ਅਤੇ ਲੇਸਿਕ ਲਈ ਕੁੱਲ ਠਹਿਰ]
+ਇਹ ਇਲਾਜ ਅਤੇ ਹਰ ਮਰੀਜ਼ ਦੇ ਠੀਕ ਹੋਣ ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। ਗੋਡਾ ਬਦਲਣ ਲਈ ਹਸਪਤਾਲ ਵਿੱਚ ਦਾਖ਼ਲਾ ਆਮ ਤੌਰ ਤੇ ਲਗਭਗ ਛੇ ਦਿਨ ਦਾ ਹੁੰਦਾ ਹੈ, ਅਤੇ ਉਸ ਤੋਂ ਬਾਅਦ ਦੀਆਂ ਪਹਿਲੀਆਂ ਜਾਂਚਾਂ ਲਈ ਬਠਿੰਡਾ ਵਿੱਚ ਕਿੰਨਾ ਰੁਕਣਾ ਹੈ, ਡਾਕਟਰ ਦੱਸਣਗੇ। ਮੋਤੀਆਬਿੰਦ ਅਤੇ ਲੇਸਿਕ ਲਈ ਆਮ ਤੌਰ ਤੇ ਘੱਟ ਸਮਾਂ ਲੱਗਦਾ ਹੈ। ਰਿਪੋਰਟਾਂ ਵੇਖ ਕੇ ਡਾਕਟਰ ਤੁਹਾਨੂੰ ਸਲਾਹ ਦੇਣਗੇ।
 
 ### ਕੀ ਪਰਿਵਾਰ ਦਾ ਕੋਈ ਮੈਂਬਰ ਮੇਰੇ ਨਾਲ ਰਹਿ ਸਕਦਾ ਹੈ?
-ਹਾਂ, ਇੱਕ ਸਾਥੀ ਮਰੀਜ਼ ਨਾਲ ਕਮਰੇ ਵਿੱਚ ਰਹਿ ਸਕਦਾ ਹੈ। [CONFIRM: ਕਮਰੇ ਦੀ ਕਿਸਮ ਮੁਤਾਬਕ ਸਾਥੀ ਦੇ ਰਹਿਣ ਦੇ ਨਿਯਮ]
+ਪਰਿਵਾਰ ਦਾ ਇੱਕ ਮੈਂਬਰ ਮਰੀਜ਼ ਨਾਲ ਕਮਰੇ ਵਿੱਚ ਰਹਿ ਸਕਦਾ ਹੈ। ਨਾਲ ਆਉਣ ਵਾਲੇ ਹੋਰ ਮੈਂਬਰਾਂ ਦੇ ਠਹਿਰਨ ਦਾ ਪ੍ਰਬੰਧ ਪਰਿਵਾਰ ਆਪ ਕਰਦਾ ਹੈ, ਅਤੇ ਸਾਡਾ ਸਟਾਫ਼ ਨੇੜੇ ਢੁਕਵੀਂ ਜਗ੍ਹਾ ਲੱਭਣ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ।
 
 ## ਸਾਡੇ ਨਾਲ ਆਪਣੇ ਇਲਾਜ ਦੀ ਯੋਜਨਾ ਬਣਾਓ {cta}
 ਆਪਣੀਆਂ ਰਿਪੋਰਟਾਂ WhatsApp ਤੇ ਭੇਜੋ, ਅਸੀਂ ਡਾਕਟਰ ਦੀ ਰਾਇ ਅਤੇ ਯੋਜਨਾ ਨਾਲ ਜਵਾਬ ਦੇਵਾਂਗੇ।

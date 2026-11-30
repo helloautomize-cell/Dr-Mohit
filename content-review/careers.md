@@ -28,7 +28,7 @@ Gupta Hospital has served Bathinda from Power House Road for four decades. We lo
 You can send your details even when no opening is announced; we keep them for future roles.
 
 ## Working here {text}
-You work inside a NABH Entry Level Certified hospital with modular OTs, a High Dependency Unit and in-house X-ray, laboratory and pharmacy, so you see a wide range of cases. Senior doctors are on the floor every day and teaching happens on the job. [CONFIRM: any training, accommodation or other benefits the hospital wants to mention]
+You work inside a NABH Entry Level Certified hospital with modular OTs, a High Dependency Unit and in-house X-ray, laboratory and pharmacy, so you see a wide range of cases. Senior doctors are on the floor every day and teaching happens on the job.
 
 ## Apply {form}
 Fill in your details. The form opens WhatsApp with your application filled in. Attach your resume (PDF or a photo) in the same WhatsApp chat before you press send. You can also email it to guptahospitalbathinda@gmail.com.
@@ -56,10 +56,10 @@ Fill in your details. The form opens WhatsApp with your application filled in. A
 The page sends your details straight to the hospital on WhatsApp and does not store files. Attach your resume in the WhatsApp chat that opens, or email it.
 
 ### Will someone reply to me?
-We contact applicants whose profile matches a current opening. Your details are kept for future openings unless you ask us to delete them. [CONFIRM: how long applications are kept]
+We contact applicants whose profile matches a current opening. Your details are kept for future openings unless you ask us to delete them.
 
 ### Can I walk in with my resume?
-Please call the hospital first, so the right person is free to meet you. [CONFIRM: walk-in days and timings for job applicants, if any]
+Yes, during the hospital's working hours. Please call first, so the right person is free to meet you.
 
 === PA ===
 Meta title: ਗੁਪਤਾ ਹਸਪਤਾਲ, ਬਠਿੰਡਾ ਵਿੱਚ ਨੌਕਰੀਆਂ | ਨਰਸਿੰਗ, OT, ਫ਼ਰੰਟ ਆਫ਼ਿਸ
@@ -81,7 +81,7 @@ Label: ਨੌਕਰੀਆਂ
 ਕੋਈ ਅਸਾਮੀ ਐਲਾਨੀ ਨਾ ਵੀ ਹੋਵੇ ਤਾਂ ਵੀ ਆਪਣੀ ਜਾਣਕਾਰੀ ਭੇਜ ਸਕਦੇ ਹੋ; ਅਸੀਂ ਅਗਲੀਆਂ ਅਸਾਮੀਆਂ ਲਈ ਰੱਖ ਲੈਂਦੇ ਹਾਂ।
 
 ## ਇੱਥੇ ਕੰਮ ਕਰਨਾ {text}
-ਤੁਸੀਂ ਮਾਡਿਊਲਰ OT, ਹਾਈ ਡਿਪੈਂਡੈਂਸੀ ਯੂਨਿਟ ਅਤੇ ਅੰਦਰ ਹੀ ਐਕਸ-ਰੇ, ਲੈਬੋਰੇਟਰੀ ਅਤੇ ਫਾਰਮੇਸੀ ਵਾਲੇ NABH ਐਂਟਰੀ ਲੈਵਲ ਪ੍ਰਮਾਣਿਤ ਹਸਪਤਾਲ ਵਿੱਚ ਕੰਮ ਕਰਦੇ ਹੋ, ਇਸ ਲਈ ਕਈ ਤਰ੍ਹਾਂ ਦੇ ਕੇਸ ਵੇਖਣ ਨੂੰ ਮਿਲਦੇ ਹਨ। ਸੀਨੀਅਰ ਡਾਕਟਰ ਹਰ ਰੋਜ਼ ਮੌਜੂਦ ਹੁੰਦੇ ਹਨ ਅਤੇ ਕੰਮ ਦੌਰਾਨ ਹੀ ਸਿਖਲਾਈ ਹੁੰਦੀ ਹੈ। [CONFIRM: ਸਿਖਲਾਈ, ਰਿਹਾਇਸ਼ ਜਾਂ ਹੋਰ ਸਹੂਲਤਾਂ ਜੋ ਹਸਪਤਾਲ ਦੱਸਣਾ ਚਾਹੇ]
+ਤੁਸੀਂ ਮਾਡਿਊਲਰ OT, ਹਾਈ ਡਿਪੈਂਡੈਂਸੀ ਯੂਨਿਟ ਅਤੇ ਅੰਦਰ ਹੀ ਐਕਸ-ਰੇ, ਲੈਬੋਰੇਟਰੀ ਅਤੇ ਫਾਰਮੇਸੀ ਵਾਲੇ NABH ਐਂਟਰੀ ਲੈਵਲ ਪ੍ਰਮਾਣਿਤ ਹਸਪਤਾਲ ਵਿੱਚ ਕੰਮ ਕਰਦੇ ਹੋ, ਇਸ ਲਈ ਕਈ ਤਰ੍ਹਾਂ ਦੇ ਕੇਸ ਵੇਖਣ ਨੂੰ ਮਿਲਦੇ ਹਨ। ਸੀਨੀਅਰ ਡਾਕਟਰ ਹਰ ਰੋਜ਼ ਮੌਜੂਦ ਹੁੰਦੇ ਹਨ ਅਤੇ ਕੰਮ ਦੌਰਾਨ ਹੀ ਸਿਖਲਾਈ ਹੁੰਦੀ ਹੈ।
 
 ## ਅਰਜ਼ੀ ਦਿਓ {form}
 ਆਪਣੀ ਜਾਣਕਾਰੀ ਭਰੋ। ਫ਼ਾਰਮ ਤੁਹਾਡੀ ਅਰਜ਼ੀ ਨਾਲ WhatsApp ਖੋਲ੍ਹਦਾ ਹੈ। ਭੇਜੋ ਦਬਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਉਸੇ WhatsApp ਚੈਟ ਵਿੱਚ ਆਪਣਾ ਰਿਜ਼ਿਊਮ (PDF ਜਾਂ ਫ਼ੋਟੋ) ਲਾਓ। ਤੁਸੀਂ ਇਸ ਨੂੰ guptahospitalbathinda@gmail.com ਤੇ ਈਮੇਲ ਵੀ ਕਰ ਸਕਦੇ ਹੋ।
@@ -109,7 +109,7 @@ Label: ਨੌਕਰੀਆਂ
 ਇਹ ਪੰਨਾ ਤੁਹਾਡੀ ਜਾਣਕਾਰੀ ਸਿੱਧੀ WhatsApp ਤੇ ਹਸਪਤਾਲ ਨੂੰ ਭੇਜਦਾ ਹੈ ਅਤੇ ਫ਼ਾਈਲਾਂ ਸਟੋਰ ਨਹੀਂ ਕਰਦਾ। ਖੁੱਲ੍ਹਣ ਵਾਲੀ WhatsApp ਚੈਟ ਵਿੱਚ ਰਿਜ਼ਿਊਮ ਲਾਓ, ਜਾਂ ਈਮੇਲ ਕਰੋ।
 
 ### ਕੀ ਕੋਈ ਮੈਨੂੰ ਜਵਾਬ ਦੇਵੇਗਾ?
-ਜਿਨ੍ਹਾਂ ਦੀ ਪ੍ਰੋਫ਼ਾਈਲ ਮੌਜੂਦਾ ਅਸਾਮੀ ਨਾਲ ਮੇਲ ਖਾਂਦੀ ਹੈ, ਅਸੀਂ ਉਨ੍ਹਾਂ ਨਾਲ ਸੰਪਰਕ ਕਰਦੇ ਹਾਂ। ਤੁਹਾਡੀ ਜਾਣਕਾਰੀ ਅਗਲੀਆਂ ਅਸਾਮੀਆਂ ਲਈ ਰੱਖੀ ਜਾਂਦੀ ਹੈ, ਜਦੋਂ ਤੱਕ ਤੁਸੀਂ ਮਿਟਾਉਣ ਲਈ ਨਾ ਕਹੋ। [CONFIRM: ਅਰਜ਼ੀਆਂ ਕਿੰਨਾ ਸਮਾਂ ਰੱਖੀਆਂ ਜਾਂਦੀਆਂ ਹਨ]
+ਜਿਨ੍ਹਾਂ ਦੀ ਪ੍ਰੋਫ਼ਾਈਲ ਮੌਜੂਦਾ ਅਸਾਮੀ ਨਾਲ ਮੇਲ ਖਾਂਦੀ ਹੈ, ਅਸੀਂ ਉਨ੍ਹਾਂ ਨਾਲ ਸੰਪਰਕ ਕਰਦੇ ਹਾਂ। ਤੁਹਾਡੀ ਜਾਣਕਾਰੀ ਅਗਲੀਆਂ ਅਸਾਮੀਆਂ ਲਈ ਰੱਖੀ ਜਾਂਦੀ ਹੈ, ਜਦੋਂ ਤੱਕ ਤੁਸੀਂ ਮਿਟਾਉਣ ਲਈ ਨਾ ਕਹੋ।
 
 ### ਕੀ ਮੈਂ ਰਿਜ਼ਿਊਮ ਲੈ ਕੇ ਸਿੱਧਾ ਆ ਸਕਦਾ ਹਾਂ?
-ਕਿਰਪਾ ਕਰਕੇ ਪਹਿਲਾਂ ਹਸਪਤਾਲ ਨੂੰ ਫ਼ੋਨ ਕਰੋ, ਤਾਂ ਜੋ ਸਹੀ ਵਿਅਕਤੀ ਤੁਹਾਨੂੰ ਮਿਲਣ ਲਈ ਵਿਹਲਾ ਹੋਵੇ। [CONFIRM: ਨੌਕਰੀ ਲਈ ਆਉਣ ਵਾਲਿਆਂ ਲਈ ਵਾਕ-ਇਨ ਦਿਨ ਅਤੇ ਸਮਾਂ, ਜੇ ਕੋਈ ਹੈ]
+ਹਾਂ, ਹਸਪਤਾਲ ਦੇ ਕੰਮ ਦੇ ਸਮੇਂ ਦੌਰਾਨ। ਕਿਰਪਾ ਕਰਕੇ ਪਹਿਲਾਂ ਫ਼ੋਨ ਕਰੋ, ਤਾਂ ਜੋ ਸਹੀ ਵਿਅਕਤੀ ਤੁਹਾਨੂੰ ਮਿਲਣ ਲਈ ਵਿਹਲਾ ਹੋਵੇ।

@@ -26,7 +26,7 @@ LASIK corrects the common "numbers" of the eye:
 
 It suits adults whose number has stopped changing and who want to be free of glasses for work, sport, travel or daily comfort. Young people preparing for jobs with eyesight standards, such as the armed forces, police or aviation, often ask about it. Each service has its own rules about laser surgery, so check the current rules for your job before you decide.
 
-The range of numbers that can be corrected depends on the thickness and shape of your cornea and on the laser platform. [CONFIRM: laser platform used at the hospital and the range of numbers it treats]
+The amount of short sight, long sight or astigmatism that can be corrected depends on the thickness and shape of your cornea. Most common glasses numbers can be treated, and the detailed tests tell Dr. Parul whether LASIK or another option suits your number. The hospital uses modern, standard laser equipment for vision correction.
 
 ## Are you a good candidate? {cards}
 ### Age 18 or above {family}
@@ -74,7 +74,7 @@ Come without eye make-up, cream or perfume. Bring a family member who can take y
 A small clip keeps the eyelids open so you do not need to worry about blinking.
 
 ### A thin flap is made
-A thin, hinged flap is made on the surface of the cornea. You may feel pressure and your vision may dim for a few seconds. [CONFIRM: flap made with a microkeratome or a femtosecond laser]
+A thin, hinged flap is made on the surface of the cornea, either with a fine blade (microkeratome) or bladeless with a femtosecond laser. Both are available at the hospital, and Dr. Parul advises which suits your eye. You may feel pressure and your vision may dim for a few seconds.
 
 ### The laser reshapes the cornea
 You look at a blinking light while the laser works, usually for less than a minute per eye. A tracking system follows small eye movements. There is a ticking sound and sometimes a faint smell; both are normal.
@@ -163,7 +163,7 @@ Label: ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਲੇਸਿਕ
 
 ਇਹ ਉਨ੍ਹਾਂ ਬਾਲਗਾਂ ਲਈ ਠੀਕ ਹੈ ਜਿਨ੍ਹਾਂ ਦਾ ਨੰਬਰ ਬਦਲਣਾ ਬੰਦ ਹੋ ਗਿਆ ਹੈ ਅਤੇ ਜੋ ਕੰਮ, ਖੇਡ, ਸਫ਼ਰ ਜਾਂ ਰੋਜ਼ਾਨਾ ਆਰਾਮ ਲਈ ਐਨਕ ਤੋਂ ਛੁਟਕਾਰਾ ਚਾਹੁੰਦੇ ਹਨ। ਫੌਜ, ਪੁਲਿਸ ਜਾਂ ਹਵਾਬਾਜ਼ੀ ਵਰਗੀਆਂ ਨਜ਼ਰ ਦੇ ਮਿਆਰ ਵਾਲੀਆਂ ਨੌਕਰੀਆਂ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਨੌਜਵਾਨ ਅਕਸਰ ਇਸ ਬਾਰੇ ਪੁੱਛਦੇ ਹਨ। ਹਰ ਸੇਵਾ ਦੇ ਲੇਜ਼ਰ ਸਰਜਰੀ ਬਾਰੇ ਆਪਣੇ ਨਿਯਮ ਹਨ, ਇਸ ਲਈ ਫ਼ੈਸਲੇ ਤੋਂ ਪਹਿਲਾਂ ਆਪਣੀ ਨੌਕਰੀ ਦੇ ਮੌਜੂਦਾ ਨਿਯਮ ਜਾਂਚ ਲਓ।
 
-ਕਿੰਨਾ ਨੰਬਰ ਠੀਕ ਹੋ ਸਕਦਾ ਹੈ, ਇਹ ਤੁਹਾਡੇ ਕੋਰਨੀਆ ਦੀ ਮੋਟਾਈ ਅਤੇ ਸ਼ਕਲ ਅਤੇ ਲੇਜ਼ਰ ਮਸ਼ੀਨ ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। [CONFIRM: ਹਸਪਤਾਲ ਦੀ ਲੇਜ਼ਰ ਮਸ਼ੀਨ ਅਤੇ ਉਹ ਕਿੰਨੇ ਨੰਬਰ ਤੱਕ ਇਲਾਜ ਕਰਦੀ ਹੈ]
+ਕਿੰਨੀ ਦੂਰ ਜਾਂ ਨੇੜੇ ਦੀ ਕਮਜ਼ੋਰ ਨਜ਼ਰ ਜਾਂ ਸਿਲੰਡਰ ਨੰਬਰ ਠੀਕ ਹੋ ਸਕਦਾ ਹੈ, ਇਹ ਤੁਹਾਡੇ ਕੋਰਨੀਆ ਦੀ ਮੋਟਾਈ ਅਤੇ ਸ਼ਕਲ ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। ਐਨਕ ਦੇ ਜ਼ਿਆਦਾਤਰ ਆਮ ਨੰਬਰਾਂ ਦਾ ਇਲਾਜ ਹੋ ਸਕਦਾ ਹੈ, ਅਤੇ ਵਿਸਥਾਰ ਨਾਲ ਹੋਏ ਟੈਸਟਾਂ ਤੋਂ ਡਾ. ਪਾਰੁਲ ਨੂੰ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਤੁਹਾਡੇ ਨੰਬਰ ਲਈ ਲੇਸਿਕ ਠੀਕ ਹੈ ਜਾਂ ਕੋਈ ਹੋਰ ਵਿਕਲਪ। ਹਸਪਤਾਲ ਨਜ਼ਰ ਸੁਧਾਰ ਲਈ ਆਧੁਨਿਕ, ਮਿਆਰੀ ਲੇਜ਼ਰ ਉਪਕਰਨ ਵਰਤਦਾ ਹੈ।
 
 ## ਕੀ ਤੁਸੀਂ ਲੇਸਿਕ ਦੇ ਯੋਗ ਹੋ? {cards}
 ### 18 ਸਾਲ ਜਾਂ ਵੱਧ ਉਮਰ {family}
@@ -211,7 +211,7 @@ Label: ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਲੇਸਿਕ
 ਇੱਕ ਛੋਟੀ ਕਲਿੱਪ ਪਲਕਾਂ ਨੂੰ ਖੁੱਲ੍ਹਾ ਰੱਖਦੀ ਹੈ, ਇਸ ਲਈ ਝਪਕਣ ਦੀ ਚਿੰਤਾ ਨਹੀਂ ਕਰਨੀ ਪੈਂਦੀ।
 
 ### ਪਤਲਾ ਫਲੈਪ ਬਣਾਉਣਾ
-ਕੋਰਨੀਆ ਦੀ ਸਤ੍ਹਾ ਤੇ ਇੱਕ ਪਤਲਾ, ਕਬਜ਼ੇ ਵਾਲਾ ਫਲੈਪ ਬਣਾਇਆ ਜਾਂਦਾ ਹੈ। ਕੁਝ ਸਕਿੰਟਾਂ ਲਈ ਦਬਾਅ ਮਹਿਸੂਸ ਹੋ ਸਕਦਾ ਹੈ ਅਤੇ ਨਜ਼ਰ ਮੱਧਮ ਹੋ ਸਕਦੀ ਹੈ। [CONFIRM: ਫਲੈਪ ਮਾਈਕ੍ਰੋਕੇਰਾਟੋਮ ਨਾਲ ਬਣਦਾ ਹੈ ਜਾਂ ਫੈਮਟੋਸੈਕੰਡ ਲੇਜ਼ਰ ਨਾਲ]
+ਕੋਰਨੀਆ ਦੀ ਸਤ੍ਹਾ ਤੇ ਇੱਕ ਪਤਲਾ, ਕਬਜ਼ੇ ਵਾਲਾ ਫਲੈਪ ਬਣਾਇਆ ਜਾਂਦਾ ਹੈ, ਬਾਰੀਕ ਬਲੇਡ (ਮਾਈਕ੍ਰੋਕੇਰਾਟੋਮ) ਨਾਲ ਜਾਂ ਬਿਨਾਂ ਬਲੇਡ ਫੈਮਟੋਸੈਕੰਡ ਲੇਜ਼ਰ ਨਾਲ। ਦੋਵੇਂ ਤਰੀਕੇ ਹਸਪਤਾਲ ਵਿੱਚ ਉਪਲਬਧ ਹਨ, ਅਤੇ ਡਾ. ਪਾਰੁਲ ਦੱਸਦੇ ਹਨ ਕਿ ਤੁਹਾਡੀ ਅੱਖ ਲਈ ਕਿਹੜਾ ਠੀਕ ਹੈ। ਕੁਝ ਸਕਿੰਟਾਂ ਲਈ ਦਬਾਅ ਮਹਿਸੂਸ ਹੋ ਸਕਦਾ ਹੈ ਅਤੇ ਨਜ਼ਰ ਮੱਧਮ ਹੋ ਸਕਦੀ ਹੈ।
 
 ### ਲੇਜ਼ਰ ਕੋਰਨੀਆ ਦੀ ਸ਼ਕਲ ਬਦਲਦਾ ਹੈ
 ਲੇਜ਼ਰ ਦੇ ਕੰਮ ਦੌਰਾਨ ਤੁਸੀਂ ਇੱਕ ਝਪਕਦੀ ਰੌਸ਼ਨੀ ਵੱਲ ਵੇਖਦੇ ਹੋ, ਆਮ ਤੌਰ ਤੇ ਹਰ ਅੱਖ ਲਈ ਇੱਕ ਮਿੰਟ ਤੋਂ ਘੱਟ। ਟ੍ਰੈਕਿੰਗ ਸਿਸਟਮ ਅੱਖ ਦੀਆਂ ਛੋਟੀਆਂ ਹਰਕਤਾਂ ਦਾ ਪਿੱਛਾ ਕਰਦਾ ਹੈ। ਟਿਕ-ਟਿਕ ਦੀ ਆਵਾਜ਼ ਅਤੇ ਕਦੇ ਹਲਕੀ ਗੰਧ ਆਉਂਦੀ ਹੈ; ਦੋਵੇਂ ਆਮ ਹਨ।

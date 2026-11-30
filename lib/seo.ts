@@ -123,6 +123,19 @@ export function hospitalLd() {
     // No prices are published (Dr. Mohit's decision, 25 Nov). priceRange is
     // still set, as text, so local-business validators do not flag it missing.
     ...PRICE_FIELDS,
+    hasCredential: {
+      '@type': 'EducationalOccupationalCredential',
+      credentialCategory: 'Accreditation',
+      name: 'NABH Entry Level Certification (SHCO)',
+      identifier: 'PESHCO-2018-0614',
+      validFrom: '2026-07-21',
+      expires: '2028-07-20',
+      recognizedBy: {
+        '@type': 'Organization',
+        name: 'National Accreditation Board for Hospitals & Healthcare Providers',
+        url: 'https://www.nabh.co',
+      },
+    },
     address,
     geo: {
       '@type': 'GeoCoordinates',

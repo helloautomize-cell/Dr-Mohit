@@ -64,6 +64,7 @@ const DOCTORS: Doctor[] = [
     credentials: [
       'D.Ortho, MS Ortho, MCh Ortho',
       'Punjab Medical Council registration no. 43354',
+      'Trained in robotic-assisted knee replacement; performing VELYS robotic knee surgery since March 2024',
       'Fellowships: Asklepios Klinik Lindenlohe (Germany), Fribourg cantonal hospital (Switzerland)',
     ],
   },

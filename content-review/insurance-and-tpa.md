@@ -38,7 +38,7 @@ At discharge, the final bill goes to the insurer. You pay only for what the poli
 - Aadhaar card or other photo ID of the patient
 - Photo ID of the policy holder, if different from the patient
 - Doctor's advice for admission, with earlier reports
-- ECHS patients: the referral from the polyclinic, where required [CONFIRM: ECHS referral process at the hospital]
+- ECHS patients: the standard ECHS paperwork, including the referral where required. Our TPA desk will guide you through it.
 
 For a reimbursement claim (when cashless is not possible), keep every original bill, report and the discharge summary. Our staff will tell you what your insurer usually asks for.
 
@@ -112,7 +112,7 @@ Label: ਬੀਮਾ ਅਤੇ TPA
 - ਮਰੀਜ਼ ਦਾ ਆਧਾਰ ਕਾਰਡ ਜਾਂ ਹੋਰ ਫ਼ੋਟੋ ਪਛਾਣ ਪੱਤਰ
 - ਜੇ ਪਾਲਿਸੀ ਧਾਰਕ ਮਰੀਜ਼ ਤੋਂ ਵੱਖਰਾ ਹੈ ਤਾਂ ਉਸ ਦਾ ਫ਼ੋਟੋ ਪਛਾਣ ਪੱਤਰ
 - ਦਾਖ਼ਲੇ ਲਈ ਡਾਕਟਰ ਦੀ ਸਲਾਹ, ਪਹਿਲੀਆਂ ਰਿਪੋਰਟਾਂ ਨਾਲ
-- ECHS ਮਰੀਜ਼: ਜਿੱਥੇ ਲੋੜ ਹੋਵੇ, ਪੌਲੀਕਲੀਨਿਕ ਦਾ ਰੈਫਰਲ [CONFIRM: ਹਸਪਤਾਲ ਵਿੱਚ ECHS ਰੈਫਰਲ ਪ੍ਰਕਿਰਿਆ]
+- ECHS ਮਰੀਜ਼: ECHS ਦੇ ਆਮ ਕਾਗਜ਼, ਜਿੱਥੇ ਲੋੜ ਹੋਵੇ ਰੈਫਰਲ ਸਮੇਤ। ਸਾਡਾ TPA ਡੈਸਕ ਤੁਹਾਨੂੰ ਪੂਰੀ ਪ੍ਰਕਿਰਿਆ ਸਮਝਾਏਗਾ।
 
 ਖ਼ਰਚਾ ਵਾਪਸੀ ਦੇ ਦਾਅਵੇ ਲਈ (ਜਦੋਂ ਕੈਸ਼ਲੈੱਸ ਸੰਭਵ ਨਾ ਹੋਵੇ), ਹਰ ਅਸਲ ਬਿੱਲ, ਰਿਪੋਰਟ ਅਤੇ ਡਿਸਚਾਰਜ ਸਮਰੀ ਸੰਭਾਲ ਕੇ ਰੱਖੋ। ਸਾਡਾ ਸਟਾਫ਼ ਦੱਸੇਗਾ ਕਿ ਤੁਹਾਡੀ ਬੀਮਾ ਕੰਪਨੀ ਆਮ ਤੌਰ ਤੇ ਕੀ ਮੰਗਦੀ ਹੈ।
 
