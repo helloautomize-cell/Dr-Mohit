@@ -14,7 +14,7 @@ const ROUTE = '/orthopaedics/back-pain-clinic/';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  return orthoMeta(ORTHO_SUBPAGES.backPain, ROUTE, 'Most back pain gets better', 'Low back pain, sciatica', locale as Locale);
+  return orthoMeta(ORTHO_SUBPAGES.backPain, ROUTE, 'Back Pain Clinic', 'Low back pain, sciatica', locale as Locale);
 }
 
 export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
@@ -28,7 +28,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
       <JsonLd
         data={ldGraph(
           breadcrumbLd(crumbTrail(ROUTE, l), l),
-          orthoMedicalWebPageLd(ORTHO_SUBPAGES.backPain, ROUTE, 'Most back pain gets better', 'Low back pain, sciatica', l),
+          orthoMedicalWebPageLd(ORTHO_SUBPAGES.backPain, ROUTE, 'Back Pain Clinic', 'Low back pain, sciatica', l),
         )}
       />
     </>

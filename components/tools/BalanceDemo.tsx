@@ -1,5 +1,5 @@
 'use client';
-// "Bend the knee and watch the balance" demo (robotic knee page, navy .jr-sec
+// "How Ligament Balancing Works" demo (robotic knee page, navy .jr-sec
 // band). Ports drawBal(): the tibia group rotates about the knee point, the
 // camera ray follows a tibial marker, the inner/outer gap bars diverge in the
 // "before" state and stay equal "after". Verdict line is aria-live.

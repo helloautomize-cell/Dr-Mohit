@@ -41,7 +41,7 @@
     "eyeDept": "Eye department",
     "cancel": "Cancel",
     "quickActions": "Quick actions",
-    "contact": "Contact",
+    "contact": "Contact Us",
     "legal": "Legal",
     "cookieSettings": "Cookie settings",
     "directions": "Get directions",
@@ -330,7 +330,7 @@
     "newsAria": "Newspapers that covered Gupta Hospital",
     "fac": {
       "label": "Under one roof",
-      "h2": "Everything your treatment needs, <span class=\"em\">in one building.</span>",
+      "h2": "Hospital <span class=\"em\">Facilities</span>",
       "lede": "Tests, surgery, medicines and rehab happen here. For families travelling from villages and other districts, that means fewer trips and less waiting.",
       "inside": "Inside the hospital",
       "photosAria": "Photos of the hospital",
@@ -362,18 +362,18 @@
     "hero": {
       "eyebrow": "Gupta Hospital, Bathinda · Since 1980",
       "h1": {
-        "l1": "Care for bones,",
-        "l2": "eyes and the mind.",
-        "l3": "From one family."
+        "l1": "Orthopaedic, Eye and",
+        "l2": "Mental Health Care",
+        "l3": "in Bathinda"
       },
-      "lede": "Experienced specialists across three departments, under one roof on Power House Road. Now with robotic-assisted knee replacement.",
+      "lede": "Experienced specialists in orthopaedics, eye care and mental health at Power House Road, Bathinda, with robotic knee replacement using the J&J VELYS system.",
       "book": "Book a visit",
       "wa": "WhatsApp",
       "factYears": "years in Bathinda",
       "factPmjay": "Ayushman card accepted",
       "factAward": "Tribune Health Care Award",
-      "factOpd": "OPD patients served",
-      "factIpd": "IPD patients treated",
+      "factOpd": "OPD patients in the last decade",
+      "factIpd": "IPD patients in the last decade",
       "factNabh": "Entry Level Certified hospital",
       "panelsAria": "Our doctors",
       "panels": {
@@ -482,7 +482,7 @@
           ]
         }
       ],
-      "h2": "Six ways <acc>we help.</acc>"
+      "h2": "Our <acc>Services</acc>"
     },
     "inside": {
       "eyebrow": "Inside Gupta Hospital",
@@ -501,7 +501,7 @@
         "corridor": "OPD corridor at Gupta Hospital",
         "daycare": "Day-care chairs at Gupta Hospital"
       },
-      "h2": "A real hospital, <acc>as it is.</acc>"
+      "h2": "Inside <acc>Gupta Hospital</acc>"
     },
     "visit": {
       "eyebrow": "Visit us",
@@ -535,7 +535,7 @@
     },
     "statement": {
       "eyebrow": "Who we are",
-      "p": "For four decades, families from Punjab, Haryana and Rajasthan have come to one address for their bones, their eyes and their peace of mind. Today the second generation of the Gupta family runs three departments under one roof.",
+      "p": "Since 1980, patients from Punjab, Haryana and Rajasthan have been treated at Gupta Hospital for bone, joint, eye and mental health problems. Today the second generation of the Gupta family runs three departments: orthopaedics, eye care and mental health.",
       "sigName": "Founded by Dr. Amrit Gupta",
       "sigYear": "Since 1980"
     }
@@ -581,7 +581,7 @@
       }
     },
     "bento": {
-      "h2": "Four decades, <acc>one address.</acc>",
+      "h2": "Why Patients Choose <acc>Gupta Hospital</acc>",
       "lede": "From a small clinic to a hospital with three departments. Many patients today are the children and grandchildren of the first ones.",
       "b1label": "Years of care",
       "b1h3": "on Power House Road",
@@ -596,14 +596,14 @@
       "b4p": "For joint replacement and ortho robotic surgery.",
       "b5h3": "Families from three states",
       "b5p": "Patients travel to Bathinda from across Punjab, Haryana and Rajasthan.",
-      "b6h3": "Three departments, one roof",
-      "b6p": "Bones, eyes and the mind, in one family.",
+      "b6h3": "Three Departments in One Hospital",
+      "b6p": "Orthopaedics, eye care and mental health in one hospital.",
       "b7h3": "Send your reports before you travel",
       "b7p": "Send them on WhatsApp. The team will tell you which doctor to see."
     },
     "robotic": {
       "eyebrow": "Robotic knee replacement",
-      "h2": "A plan made for <acc>your own knee.</acc>",
+      "h2": "Robotic Knee Replacement <acc>with VELYS</acc>",
       "lede": "Dr. Mohit Gupta operates with the J&J VELYS™ system. Scroll to see the three things it helps with.",
       "cap": "The hospital’s Ortho Robotic Centre",
       "c1tag": "Map",
@@ -621,7 +621,7 @@
     },
     "waterfall": {
       "eyebrow": "Under one roof",
-      "h2": "Everything your treatment needs, <acc>in one building.</acc>",
+      "h2": "Hospital <acc>Facilities</acc>",
       "lede": "Tests, surgery, medicines and rehab happen here. For families travelling from far, that means fewer trips and less waiting.",
       "colsLabel": "Photos from the departments",
       "fac": [
@@ -673,7 +673,7 @@
     },
     "story": {
       "eyebrow": "Our story",
-      "h2": "Four decades on <acc>Power House Road.</acc>",
+      "h2": "Our <acc>History</acc>",
       "fig": "Dr. Amrit Gupta with today’s doctors",
       "items": [
         {
@@ -710,7 +710,7 @@
     },
     "faq": {
       "eyebrow": "Questions",
-      "h2": "Families <acc>often ask.</acc>",
+      "h2": "Frequently Asked <acc>Questions</acc>",
       "items": [
         {
           "q": "Do I need an appointment?",

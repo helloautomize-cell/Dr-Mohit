@@ -100,7 +100,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         <div className="wrap">
           <SecHead
             label={c('Find the right doctor')}
-            h2={c('Where is the <span class="em">trouble?</span>')}
+            h2={c('Find the Right Doctor')}
             lede={c('Tap a point on the body. We will show you which Gupta Hospital doctor')}
           />
           <DoctorFinder />
@@ -143,7 +143,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
           <div className="g12 rv" style={{ marginBottom: 40, alignItems: 'end' }}>
             <div className="c-6">
               <span className="label">{c('In the news')}</span>
-              <h2 style={{ marginTop: 18 }}>{c('Out in the community.')}</h2>
+              <h2 style={{ marginTop: 18 }}>{c('Hospital in the News')}</h2>
             </div>
             <p className="lede s-8">
               {c('Free camps, health talks and new services, as reported by local papers')}

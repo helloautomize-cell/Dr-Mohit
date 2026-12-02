@@ -87,7 +87,7 @@ export function Accordion({ items, openFirst = true }: { items: { q: string; a: 
   );
 }
 
-// The six "Questions families often ask" items from home.
+// The six "Frequently Asked Questions" items from home.
 export function HomeFaq({ locale }: { locale: L }) {
   const qa: [string, string][] = [
     ['Do I need an appointment?', 'Booking ahead by phone or WhatsApp'],
@@ -374,7 +374,7 @@ export function FacilitiesBand({ locale }: { locale: L }) {
           <div className="rv">
             <span className="label">{c('home', 'Under one roof', locale)}</span>
             <h2 style={{ marginTop: 18 }}>
-              <RichText text={c('home', 'Everything your treatment needs, <span class="em">in one building.</span>', locale)} />
+              <RichText text={c('home', 'Hospital Facilities', locale)} />
             </h2>
             <p className="lede" style={{ marginTop: 20 }}>
               <RichText text={c('home', 'Tests, surgery, medicines and rehab happen here', locale)} />

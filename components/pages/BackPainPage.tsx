@@ -58,7 +58,7 @@ export function BackPainPage({ locale }: { locale: Locale }) {
       <DeptHero
         page={PAGE}
         locale={locale}
-        h1Key="Most back pain gets better"
+        h1Key="Back Pain Clinic"
         ledeKey="Low back pain, sciatica"
         image="ortho.bp.hero"
         align="center"
@@ -93,7 +93,7 @@ export function BackPainPage({ locale }: { locale: Locale }) {
 
       <section className="sec" style={{ background: 'var(--sky)' }}>
         <div className="wrap">
-          <SecHead page={PAGE} locale={locale} label="Common causes" h2="Where back pain" />
+          <SecHead page={PAGE} locale={locale} label="Common causes" h2="Common Causes of Back Pain" />
           <CgGrid items={CAUSES.map((g) => ({ icon: g.icon, h3: c(g.h3), chips: g.chips.map(c) }))} label={c('Common causes')} />
         </div>
       </section>
@@ -101,7 +101,7 @@ export function BackPainPage({ locale }: { locale: Locale }) {
 
       <section className="sec">
         <div className="wrap">
-          <SecHead page={PAGE} locale={locale} label="How the clinic works" h2="Simple treatment first," margin={40} />
+          <SecHead page={PAGE} locale={locale} label="How the clinic works" h2="How We Treat Back Pain" margin={40} />
           <StepsTrail
             items={STEPS.map((it) => ({ icon: it.icon, h3: c(it.h3), p: c(it.p), confirmId: it.confirmId }))}
             label={c('How the clinic works')}
@@ -112,7 +112,7 @@ export function BackPainPage({ locale }: { locale: Locale }) {
 
       <section className="sec" style={{ background: 'var(--mint)' }}>
         <div className="wrap">
-          <SecHead page={PAGE} locale={locale} label="Everyday habits" h2="Small habits that" />
+          <SecHead page={PAGE} locale={locale} label="Everyday habits" h2="Daily Habits for a Healthy Back" />
           <BringGrid items={HABITS.map((it) => ({ icon: it.icon, h3: c(it.h3), p: c(it.p) }))} label={c('Everyday habits')} />
         </div>
       </section>
@@ -123,7 +123,7 @@ export function BackPainPage({ locale }: { locale: Locale }) {
           <div className="c-5 rv">
             <span className="label">{c('Physiotherapy')}</span>
             <h2 style={{ marginTop: 18 }}>
-              <RichText text={c('Exercise is often')} />
+              <RichText text={c('Physiotherapy for <span class="em">Back Pain</span>')} />
             </h2>
             <p className="lede" style={{ marginTop: 20 }}>
               {c('A physiotherapist teaches you exercises')}

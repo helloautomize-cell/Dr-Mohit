@@ -11,9 +11,9 @@ form: careers
 === EN ===
 Meta title: Careers at Gupta Hospital, Bathinda | Nursing, OT, Front Office
 Meta description: Work at a NABH Entry Level Certified hospital on Power House Road, Bathinda. Send your details and resume for nursing, OT, lab, pharmacy and front office roles.
-Label: Careers
+Label: Career with Us
 
-# Work with us
+# Career with Us
 
 Gupta Hospital has served Bathinda from Power House Road for four decades. We look for people who are good at their work and kind to patients: nurses, OT and lab technicians, pharmacists, front office and TPA staff, and doctors. If that sounds like you, send us your details.
 
@@ -64,9 +64,9 @@ Yes, during the hospital's working hours. Please call first, so the right person
 === PA ===
 Meta title: ਗੁਪਤਾ ਹਸਪਤਾਲ, ਬਠਿੰਡਾ ਵਿੱਚ ਨੌਕਰੀਆਂ | ਨਰਸਿੰਗ, OT, ਫ਼ਰੰਟ ਆਫ਼ਿਸ
 Meta description: ਪਾਵਰ ਹਾਊਸ ਰੋਡ, ਬਠਿੰਡਾ ਦੇ NABH ਐਂਟਰੀ ਲੈਵਲ ਪ੍ਰਮਾਣਿਤ ਹਸਪਤਾਲ ਵਿੱਚ ਕੰਮ ਕਰੋ। ਨਰਸਿੰਗ, OT, ਲੈਬ, ਫਾਰਮੇਸੀ ਅਤੇ ਫ਼ਰੰਟ ਆਫ਼ਿਸ ਲਈ ਆਪਣੀ ਜਾਣਕਾਰੀ ਅਤੇ ਰਿਜ਼ਿਊਮ ਭੇਜੋ।
-Label: ਨੌਕਰੀਆਂ
+Label: ਸਾਡੇ ਨਾਲ ਕਰੀਅਰ
 
-# ਸਾਡੇ ਨਾਲ ਕੰਮ ਕਰੋ
+# ਸਾਡੇ ਨਾਲ ਕਰੀਅਰ
 
 ਗੁਪਤਾ ਹਸਪਤਾਲ ਚਾਰ ਦਹਾਕਿਆਂ ਤੋਂ ਪਾਵਰ ਹਾਊਸ ਰੋਡ ਤੋਂ ਬਠਿੰਡਾ ਦੀ ਸੇਵਾ ਕਰ ਰਿਹਾ ਹੈ। ਸਾਨੂੰ ਅਜਿਹੇ ਲੋਕ ਚਾਹੀਦੇ ਹਨ ਜੋ ਆਪਣੇ ਕੰਮ ਵਿੱਚ ਚੰਗੇ ਹੋਣ ਅਤੇ ਮਰੀਜ਼ਾਂ ਨਾਲ ਨਰਮੀ ਨਾਲ ਪੇਸ਼ ਆਉਣ: ਨਰਸਾਂ, OT ਅਤੇ ਲੈਬ ਟੈਕਨੀਸ਼ੀਅਨ, ਫਾਰਮਾਸਿਸਟ, ਫ਼ਰੰਟ ਆਫ਼ਿਸ ਅਤੇ TPA ਸਟਾਫ਼, ਅਤੇ ਡਾਕਟਰ। ਜੇ ਤੁਸੀਂ ਅਜਿਹੇ ਹੋ, ਤਾਂ ਆਪਣੀ ਜਾਣਕਾਰੀ ਭੇਜੋ।
 

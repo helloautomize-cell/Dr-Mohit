@@ -63,7 +63,7 @@ export default async function PlanVisitPage({
           <div className="g12">
             <div className="c-8">
               <LabelText text={t('eyebrow')} />
-              <H1 text={c('Plan your visit.')} />
+              <H1 text={c('Plan Your Visit')} />
               <div style={{ marginTop: 24 }}>
                 <Lede text={c('A little planning makes the visit smoother')} />
               </div>
@@ -83,7 +83,7 @@ export default async function PlanVisitPage({
         <div className="wrap">
           <SecHead
             label={c('Out of town')}
-            h2={c('Coming from <span class="em">outside Bathinda?</span>')}
+            h2={c('Coming from outside Bathinda?')}
             lede={c('Patients visit daily from Mansa, Barnala, Moga')}
           />
           <ReachMap locale={l} />
@@ -96,7 +96,7 @@ export default async function PlanVisitPage({
         <div className="wrap">
           <SecHead
             label={c('Before you come')}
-            h2={c('What to <span class="em">bring with you.</span>')}
+            h2={c('What to Bring')}
             lede={c('A complete history helps the doctor decide faster')}
           />
           <Swipe className="bring" count={BRING.length} label={cc('Before you come')}>
@@ -119,7 +119,7 @@ export default async function PlanVisitPage({
         <div className="wrap g12">
           <div className="c-5 rv">
             <LabelText text={c('Visit')} />
-            <H2 text={c('Address and <span class="em">timings.</span>')} style={{ marginTop: 18 }} />
+            <H2 text={c('Address and <span class="em">Timings</span>')} style={{ marginTop: 18 }} />
             <div style={{ marginTop: 28 }}>
               <Lnk href={SITE.mapsUrl}>{c('Get directions')}</Lnk>
             </div>

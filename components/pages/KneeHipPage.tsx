@@ -56,7 +56,7 @@ export function KneeHipPage({ locale }: { locale: Locale }) {
       <DeptHero
         page={PAGE}
         locale={locale}
-        h1Key="Walk, sit and sleep"
+        h1Key="Knee and Hip Replacement"
         ledeKey="When arthritis has worn"
         image="ortho.kh.hero"
         align="center"
@@ -72,7 +72,7 @@ export function KneeHipPage({ locale }: { locale: Locale }) {
 
       <section className="sec">
         <div className="wrap">
-          <SecHead page={PAGE} locale={locale} label="Options" h2="Four ways to" lede="Which one suits you" margin={48} />
+          <SecHead page={PAGE} locale={locale} label="Options" h2="Types of Joint Replacement" lede="Which one suits you" margin={48} />
           <Swipe className="svc two" count={OPTIONS.length} label={c('Options')}>
             {OPTIONS.map((o) => {
               const full = c(o.p);
@@ -105,7 +105,7 @@ export function KneeHipPage({ locale }: { locale: Locale }) {
 
       <section className="sec" style={{ background: 'var(--mint)' }}>
         <div className="wrap">
-          <SecHead page={PAGE} locale={locale} label="Is it time?" h2="Signs it may be" />
+          <SecHead page={PAGE} locale={locale} label="Is it time?" h2="When to Consider Joint Replacement" />
           <FitBoxes
             yesTitle={c('Talk to us about replacement if')}
             yes={[
@@ -129,7 +129,7 @@ export function KneeHipPage({ locale }: { locale: Locale }) {
 
       <section className="sec">
         <div className="wrap">
-          <SecHead page={PAGE} locale={locale} label="Your journey" h2="From first visit" margin={40} />
+          <SecHead page={PAGE} locale={locale} label="Your journey" h2="Treatment Journey" margin={40} />
           <StepsTrail
             items={JOURNEY.map((it) => ({ icon: it.icon, h3: c(it.h3), p: c(it.p) }))}
             label={c('Your journey')}
@@ -143,7 +143,7 @@ export function KneeHipPage({ locale }: { locale: Locale }) {
           <div className="c-5 rv">
             <span className="label">{c('Getting home ready')}</span>
             <h2 style={{ marginTop: 18 }}>
-              <RichText text={c('Small changes that make')} />
+              <RichText text={c('Preparing Your Home After Surgery')} />
             </h2>
             <TickList items={HOME_TICKS.map(c)} />
           </div>

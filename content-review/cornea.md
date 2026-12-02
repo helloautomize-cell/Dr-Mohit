@@ -13,7 +13,7 @@ Meta title: Cornea Problems: Infection, Injury, Keratoconus | Bathinda
 Meta description: Red, painful eye after an injury? Corneal ulcers, foreign bodies, keratoconus and dry eye: when to come in and how they are treated, with Dr. Parul Gupta in Bathinda.
 Label: Eye care · Cornea
 
-# Cornea: the clear window of the eye
+# Cornea Problems: Infection, Injury and Keratoconus
 
 The cornea is the clear, dome-shaped front of the eye. It lets light in and does most of the focusing. Because it faces the outside world, it takes the hit from dust, crop husk, metal chips, chemicals and germs. Many cornea problems clear up fully if treated early, and some can scar the eye if left alone. In a farming district like ours, eye injuries during harvest are common, so please do not delay.
 
@@ -89,7 +89,7 @@ Meta title: ਕੋਰਨੀਆ ਦੀਆਂ ਸਮੱਸਿਆਵਾਂ: ਇਨ�
 Meta description: ਸੱਟ ਤੋਂ ਬਾਅਦ ਲਾਲ, ਦੁਖਦੀ ਅੱਖ? ਕੋਰਨੀਆ ਦਾ ਜ਼ਖ਼ਮ, ਅੱਖ ਵਿੱਚ ਕੁਝ ਪੈਣਾ, ਕੇਰਾਟੋਕੋਨਸ ਅਤੇ ਖੁਸ਼ਕ ਅੱਖਾਂ: ਕਦੋਂ ਆਉਣਾ ਹੈ ਅਤੇ ਇਲਾਜ ਕਿਵੇਂ ਹੁੰਦਾ ਹੈ, ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ, ਬਠਿੰਡਾ।
 Label: ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਕੋਰਨੀਆ
 
-# ਕੋਰਨੀਆ: ਅੱਖ ਦੀ ਸਾਫ਼ ਖਿੜਕੀ
+# ਕੋਰਨੀਆ ਦੀਆਂ ਸਮੱਸਿਆਵਾਂ: ਇਨਫੈਕਸ਼ਨ, ਸੱਟ ਅਤੇ ਕੇਰਾਟੋਕੋਨਸ
 
 ਕੋਰਨੀਆ ਅੱਖ ਦਾ ਸਾਫ਼, ਗੁੰਬਦ ਵਰਗਾ ਅਗਲਾ ਹਿੱਸਾ ਹੈ। ਇਹ ਰੌਸ਼ਨੀ ਅੰਦਰ ਆਉਣ ਦਿੰਦਾ ਹੈ ਅਤੇ ਜ਼ਿਆਦਾਤਰ ਫੋਕਸ ਕਰਦਾ ਹੈ। ਬਾਹਰ ਵੱਲ ਹੋਣ ਕਾਰਨ ਇਹ ਧੂੜ, ਫ਼ਸਲ ਦਾ ਤੂੜੀ-ਭੂਸਾ, ਲੋਹੇ ਦੇ ਕਣ, ਰਸਾਇਣ ਅਤੇ ਕੀਟਾਣੂਆਂ ਦੀ ਮਾਰ ਝੱਲਦਾ ਹੈ। ਕੋਰਨੀਆ ਦੀਆਂ ਬਹੁਤ ਸਮੱਸਿਆਵਾਂ ਜਲਦੀ ਇਲਾਜ ਨਾਲ ਪੂਰੀਆਂ ਠੀਕ ਹੋ ਜਾਂਦੀਆਂ ਹਨ, ਅਤੇ ਕੁਝ ਛੱਡ ਦੇਣ ਤੇ ਅੱਖ ਤੇ ਨਿਸ਼ਾਨ ਛੱਡ ਸਕਦੀਆਂ ਹਨ। ਸਾਡੇ ਵਰਗੇ ਖੇਤੀ ਵਾਲੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਵਾਢੀ ਦੌਰਾਨ ਅੱਖ ਦੀਆਂ ਸੱਟਾਂ ਆਮ ਹਨ, ਇਸ ਲਈ ਕਿਰਪਾ ਕਰਕੇ ਦੇਰ ਨਾ ਕਰੋ।
 

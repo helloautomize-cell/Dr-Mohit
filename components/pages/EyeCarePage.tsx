@@ -47,7 +47,7 @@ export function EyeCarePage({ locale }: { locale: Locale }) {
       <DeptHero
         page="eye-care"
         locale={locale}
-        h1Key="Complete eye care."
+        h1Key="Eye Care at Gupta Hospital"
         ledeKey="I am Dr. Parul Gupta, specially trained"
         image="eye.hero"
         fitViewport
@@ -80,7 +80,7 @@ export function EyeCarePage({ locale }: { locale: Locale }) {
             <div className="c-7">
               <span className="label">{c('How the eye works')}</span>
               <h2 style={{ marginTop: 18 }}>
-                <RichText text={c('Follow the')} />
+                <RichText text={c('How the Eye Works')} />
               </h2>
             </div>
             <p className="lede s-8">{c('Tap a part of the eye')}</p>
@@ -100,7 +100,7 @@ export function EyeCarePage({ locale }: { locale: Locale }) {
           <div className="g12 rv" style={{ marginBottom: 36, alignItems: 'end' }}>
             <div className="c-6">
               <span className="label">{c('Vision')}</span>
-              <h2 style={{ marginTop: 18 }}>{c('How cataract can change')}</h2>
+              <h2 style={{ marginTop: 18 }}>{c('How Cataract Affects Vision')}</h2>
             </div>
             <p className="lede s-8">{c('Drag the slider')}</p>
           </div>
@@ -153,7 +153,7 @@ export function EyeCarePage({ locale }: { locale: Locale }) {
             <div className="c-7">
               <span className="label">{c('Cataract surgery day')}</span>
               <h2 style={{ marginTop: 18 }}>
-                <RichText text={c('In by morning,')} />
+                <RichText text={c('Cataract Surgery as <span class="em">Day Care</span>')} />
               </h2>
             </div>
             <p className="lede s-8">{c('Cataract surgery is done as day care')}</p>
@@ -176,7 +176,7 @@ export function EyeCarePage({ locale }: { locale: Locale }) {
             <div className="c-7">
               <span className="label">{c('Choosing your lens')}</span>
               <h2 style={{ marginTop: 18 }}>
-                <RichText text={c('The new lens')} />
+                <RichText text={c('Choosing Your Lens (IOL)')} />
               </h2>
             </div>
             <p className="lede s-8">{c('Before surgery I measure')}</p>
@@ -211,7 +211,7 @@ export function EyeCarePage({ locale }: { locale: Locale }) {
           <div className="c-4 rv">
             <span className="label">{c('Myths &amp; facts')}</span>
             <h2 style={{ marginTop: 18 }}>
-              <RichText text={c('What people')} />
+              <RichText text={c('Myths and Facts')} />
             </h2>
             <div style={{ marginTop: 28 }}>
               <a className="lnk" href={SITE.phoneEyeHref}>

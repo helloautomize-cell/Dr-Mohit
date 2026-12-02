@@ -14,7 +14,7 @@ const ROUTE = '/orthopaedics/arthroscopy-and-sports-injuries/';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  return orthoMeta(ORTHO_SUBPAGES.sports, ROUTE, 'Back to the field', 'Twisted knees, torn ligaments', locale as Locale);
+  return orthoMeta(ORTHO_SUBPAGES.sports, ROUTE, 'Arthroscopy and Sports Injuries', 'Twisted knees, torn ligaments', locale as Locale);
 }
 
 export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
@@ -28,7 +28,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
       <JsonLd
         data={ldGraph(
           breadcrumbLd(crumbTrail(ROUTE, l), l),
-          orthoMedicalWebPageLd(ORTHO_SUBPAGES.sports, ROUTE, 'Back to the field', 'Twisted knees, torn ligaments', l),
+          orthoMedicalWebPageLd(ORTHO_SUBPAGES.sports, ROUTE, 'Arthroscopy and Sports Injuries', 'Twisted knees, torn ligaments', l),
         )}
       />
     </>

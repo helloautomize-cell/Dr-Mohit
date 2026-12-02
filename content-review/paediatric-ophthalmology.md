@@ -13,7 +13,7 @@ Meta title: Children's Eye Care in Bathinda: Squint, Lazy Eye, Glasses
 Meta description: Squint, lazy eye, a glasses number or a white reflex in photos? When to get your child's eyes checked and how it is done, with Dr. Parul Gupta at Gupta Hospital.
 Label: Eye care · Children's eyes
 
-# Children's eyes: catch problems while they can still be fixed
+# Children's Eye Care: Squint, Lazy Eye and Vision Tests
 
 A child's vision develops through the early years. If one eye does not see clearly during this time, the brain learns to ignore it, and that loss can become permanent. Children rarely complain, because they think everyone sees the way they do. That is why an eye check before school, and whenever something seems off, matters so much.
 
@@ -60,7 +60,7 @@ Often a blocked tear duct. Many open up on their own in the first year with gent
 Children's eyes get hurt in play. Any injury with pain, blood in the eye or reduced vision needs the same-day attention.
 
 ## What happens at the check {steps}
-### A friendly start
+### Vision Test for Children
 We use pictures, letters or matching games depending on the child's age. No reading skills are needed.
 
 ### Alignment and movement
@@ -69,7 +69,7 @@ Simple tests show whether both eyes are straight and work together.
 ### Number check with drops
 Drops relax the focusing muscles so the true glasses number can be found. They also widen the pupil for a retina check. The effect lasts some hours, so plan a quiet afternoon.
 
-### A plan you understand
+### Treatment Plan
 Dr. Parul explains what was found, how to use glasses or patches at home and when to come back.
 
 ## Come in the same day if {urgent}
@@ -104,7 +104,7 @@ Meta title: ਬਠਿੰਡਾ ਵਿੱਚ ਬੱਚਿਆਂ ਦੀਆਂ ਅ�
 Meta description: ਟੀਰ, ਆਲਸੀ ਅੱਖ, ਐਨਕ ਦਾ ਨੰਬਰ ਜਾਂ ਫ਼ੋਟੋ ਵਿੱਚ ਚਿੱਟੀ ਚਮਕ? ਬੱਚੇ ਦੀਆਂ ਅੱਖਾਂ ਦੀ ਜਾਂਚ ਕਦੋਂ ਅਤੇ ਕਿਵੇਂ, ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ, ਗੁਪਤਾ ਹਸਪਤਾਲ।
 Label: ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਬੱਚਿਆਂ ਦੀਆਂ ਅੱਖਾਂ
 
-# ਬੱਚਿਆਂ ਦੀਆਂ ਅੱਖਾਂ: ਸਮੱਸਿਆ ਉਦੋਂ ਫੜੋ ਜਦੋਂ ਠੀਕ ਹੋ ਸਕਦੀ ਹੈ
+# ਬੱਚਿਆਂ ਦੀਆਂ ਅੱਖਾਂ ਦਾ ਇਲਾਜ: ਟੀਰ, ਆਲਸੀ ਅੱਖ ਅਤੇ ਨਜ਼ਰ ਦੇ ਟੈਸਟ
 
 ਬੱਚੇ ਦੀ ਨਜ਼ਰ ਸ਼ੁਰੂਆਤੀ ਸਾਲਾਂ ਵਿੱਚ ਵਿਕਸਿਤ ਹੁੰਦੀ ਹੈ। ਜੇ ਇਸ ਸਮੇਂ ਇੱਕ ਅੱਖ ਸਾਫ਼ ਨਾ ਵੇਖੇ, ਤਾਂ ਦਿਮਾਗ਼ ਉਸ ਨੂੰ ਨਜ਼ਰਅੰਦਾਜ਼ ਕਰਨਾ ਸਿੱਖ ਲੈਂਦਾ ਹੈ, ਅਤੇ ਇਹ ਨੁਕਸਾਨ ਪੱਕਾ ਹੋ ਸਕਦਾ ਹੈ। ਬੱਚੇ ਘੱਟ ਹੀ ਸ਼ਿਕਾਇਤ ਕਰਦੇ ਹਨ, ਕਿਉਂਕਿ ਉਹ ਸੋਚਦੇ ਹਨ ਕਿ ਸਾਰੇ ਇਸੇ ਤਰ੍ਹਾਂ ਵੇਖਦੇ ਹਨ। ਇਸੇ ਲਈ ਸਕੂਲ ਤੋਂ ਪਹਿਲਾਂ, ਅਤੇ ਜਦੋਂ ਵੀ ਕੁਝ ਠੀਕ ਨਾ ਲੱਗੇ, ਅੱਖਾਂ ਦੀ ਜਾਂਚ ਬਹੁਤ ਜ਼ਰੂਰੀ ਹੈ।
 
@@ -151,7 +151,7 @@ Label: ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਬੱਚਿਆਂ ਦੀਆ
 ਖੇਡਦਿਆਂ ਬੱਚਿਆਂ ਦੀਆਂ ਅੱਖਾਂ ਨੂੰ ਸੱਟ ਲੱਗ ਜਾਂਦੀ ਹੈ। ਦਰਦ, ਅੱਖ ਵਿੱਚ ਖ਼ੂਨ ਜਾਂ ਘੱਟ ਨਜ਼ਰ ਵਾਲੀ ਕਿਸੇ ਵੀ ਸੱਟ ਲਈ ਉਸੇ ਦਿਨ ਧਿਆਨ ਚਾਹੀਦਾ ਹੈ।
 
 ## ਜਾਂਚ ਵਿੱਚ ਕੀ ਹੁੰਦਾ ਹੈ {steps}
-### ਦੋਸਤਾਨਾ ਸ਼ੁਰੂਆਤ
+### ਬੱਚਿਆਂ ਦੀ ਨਜ਼ਰ ਦਾ ਟੈਸਟ
 ਬੱਚੇ ਦੀ ਉਮਰ ਮੁਤਾਬਕ ਤਸਵੀਰਾਂ, ਅੱਖਰ ਜਾਂ ਮਿਲਾਉਣ ਵਾਲੀਆਂ ਖੇਡਾਂ ਵਰਤਦੇ ਹਾਂ। ਪੜ੍ਹਨਾ ਆਉਣਾ ਜ਼ਰੂਰੀ ਨਹੀਂ।
 
 ### ਸੇਧ ਅਤੇ ਹਰਕਤ
@@ -160,7 +160,7 @@ Label: ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਬੱਚਿਆਂ ਦੀਆ
 ### ਬੂੰਦਾਂ ਨਾਲ ਨੰਬਰ ਦੀ ਜਾਂਚ
 ਬੂੰਦਾਂ ਫੋਕਸ ਕਰਨ ਵਾਲੀਆਂ ਮਾਸਪੇਸ਼ੀਆਂ ਨੂੰ ਢਿੱਲਾ ਕਰਦੀਆਂ ਹਨ ਤਾਂ ਜੋ ਅਸਲ ਨੰਬਰ ਪਤਾ ਲੱਗੇ। ਇਹ ਪਰਦੇ ਦੀ ਜਾਂਚ ਲਈ ਪੁਤਲੀ ਵੀ ਖੋਲ੍ਹਦੀਆਂ ਹਨ। ਅਸਰ ਕੁਝ ਘੰਟੇ ਰਹਿੰਦਾ ਹੈ, ਇਸ ਲਈ ਦੁਪਹਿਰ ਆਰਾਮ ਵਾਲੀ ਰੱਖੋ।
 
-### ਸਮਝ ਆਉਣ ਵਾਲੀ ਯੋਜਨਾ
+### ਇਲਾਜ ਦੀ ਯੋਜਨਾ
 ਡਾ. ਪਾਰੁਲ ਦੱਸਦੇ ਹਨ ਕਿ ਕੀ ਮਿਲਿਆ, ਘਰ ਵਿੱਚ ਐਨਕ ਜਾਂ ਪੱਟੀ ਕਿਵੇਂ ਵਰਤਣੀ ਹੈ ਅਤੇ ਮੁੜ ਕਦੋਂ ਆਉਣਾ ਹੈ।
 
 ## ਇਨ੍ਹਾਂ ਹਾਲਤਾਂ ਵਿੱਚ ਉਸੇ ਦਿਨ ਆਓ {urgent}

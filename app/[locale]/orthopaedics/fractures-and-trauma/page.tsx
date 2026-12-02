@@ -14,7 +14,7 @@ const ROUTE = '/orthopaedics/fractures-and-trauma/';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  return orthoMeta(ORTHO_SUBPAGES.fractures, ROUTE, 'Broken bones, set right', 'From a child’s wrist', locale as Locale);
+  return orthoMeta(ORTHO_SUBPAGES.fractures, ROUTE, 'Fracture and Trauma Care', 'From a child’s wrist', locale as Locale);
 }
 
 export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
@@ -28,7 +28,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
       <JsonLd
         data={ldGraph(
           breadcrumbLd(crumbTrail(ROUTE, l), l),
-          orthoMedicalWebPageLd(ORTHO_SUBPAGES.fractures, ROUTE, 'Broken bones, set right', 'From a child’s wrist', l),
+          orthoMedicalWebPageLd(ORTHO_SUBPAGES.fractures, ROUTE, 'Fracture and Trauma Care', 'From a child’s wrist', l),
         )}
       />
     </>

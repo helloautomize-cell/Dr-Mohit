@@ -13,7 +13,7 @@ Meta title: Diabetic Retinopathy Check in Bathinda | Gupta Hospital
 Meta description: Diabetes can damage the retina long before vision drops. Yearly retina checks, warning signs and treatment with Dr. Parul Gupta at Gupta Hospital, Bathinda.
 Label: Eye care · Diabetic retinopathy
 
-# Diabetic retinopathy: protect your sight before it is too late
+# Diabetic Retinopathy: Symptoms, Tests and Treatment
 
 High blood sugar slowly damages the tiny blood vessels of the retina, the light-sensing layer at the back of the eye. This is diabetic retinopathy. In its early stages you see perfectly well, which is exactly why so many people in Punjab find out late. A simple dilated eye check once a year can catch it early, when treatment works best.
 
@@ -104,7 +104,7 @@ Meta title: ਬਠਿੰਡਾ ਵਿੱਚ ਸ਼ੂਗਰ ਨਾਲ ਪਰਦ�
 Meta description: ਨਜ਼ਰ ਘਟਣ ਤੋਂ ਬਹੁਤ ਪਹਿਲਾਂ ਸ਼ੂਗਰ ਪਰਦੇ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾ ਸਕਦੀ ਹੈ। ਗੁਪਤਾ ਹਸਪਤਾਲ, ਬਠਿੰਡਾ ਵਿੱਚ ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ ਨਾਲ ਸਾਲਾਨਾ ਪਰਦੇ ਦੀ ਜਾਂਚ, ਚੇਤਾਵਨੀ ਲੱਛਣ ਅਤੇ ਇਲਾਜ।
 Label: ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਸ਼ੂਗਰ ਨਾਲ ਪਰਦੇ ਦਾ ਨੁਕਸਾਨ
 
-# ਡਾਇਬਟਿਕ ਰੈਟੀਨੋਪੈਥੀ: ਦੇਰ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਨਜ਼ਰ ਬਚਾਓ
+# ਡਾਇਬਟਿਕ ਰੈਟੀਨੋਪੈਥੀ: ਲੱਛਣ, ਜਾਂਚ ਅਤੇ ਇਲਾਜ
 
 ਵੱਧ ਬਲੱਡ ਸ਼ੂਗਰ ਹੌਲੀ-ਹੌਲੀ ਪਰਦੇ (ਰੈਟੀਨਾ) ਦੀਆਂ ਬਰੀਕ ਖ਼ੂਨ ਦੀਆਂ ਨਾੜੀਆਂ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾਉਂਦੀ ਹੈ। ਪਰਦਾ ਅੱਖ ਦੇ ਪਿਛਲੇ ਪਾਸੇ ਰੌਸ਼ਨੀ ਮਹਿਸੂਸ ਕਰਨ ਵਾਲੀ ਪਰਤ ਹੈ। ਇਸ ਨੂੰ ਡਾਇਬਟਿਕ ਰੈਟੀਨੋਪੈਥੀ ਕਹਿੰਦੇ ਹਨ। ਸ਼ੁਰੂ ਵਿੱਚ ਨਜ਼ਰ ਬਿਲਕੁਲ ਠੀਕ ਰਹਿੰਦੀ ਹੈ, ਇਸੇ ਕਰਕੇ ਪੰਜਾਬ ਵਿੱਚ ਬਹੁਤ ਲੋਕਾਂ ਨੂੰ ਦੇਰ ਨਾਲ ਪਤਾ ਲੱਗਦਾ ਹੈ। ਸਾਲ ਵਿੱਚ ਇੱਕ ਵਾਰ ਪੁਤਲੀ ਖੋਲ੍ਹ ਕੇ ਸਧਾਰਨ ਜਾਂਚ ਨਾਲ ਇਹ ਜਲਦੀ ਫੜੀ ਜਾ ਸਕਦੀ ਹੈ, ਜਦੋਂ ਇਲਾਜ ਸਭ ਤੋਂ ਵੱਧ ਅਸਰਦਾਰ ਹੁੰਦਾ ਹੈ।
 

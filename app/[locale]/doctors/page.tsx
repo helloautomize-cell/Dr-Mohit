@@ -138,7 +138,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
           <div className="g12">
             <div className="c-12">
               <LabelText text={t('eyebrow')} />
-              <H1 text={c('Our doctors.')} />
+              <H1 text={c('Our Doctors')} />
               <div style={{ marginTop: 24 }}>
                 <Lede text={c('The clinic Dr. Amrit Gupta opened')} />
               </div>

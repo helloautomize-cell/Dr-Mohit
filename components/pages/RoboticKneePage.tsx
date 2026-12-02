@@ -63,7 +63,7 @@ export function RoboticKneePage({ locale }: { locale: Locale }) {
           <div className="g12" style={{ marginBottom: 40, alignItems: 'end' }}>
             <div className="c-6">
               <span className="label">{c('The process')}</span>
-              <h2 style={{ marginTop: 18 }}>{c('Five steps, start to finish')}</h2>
+              <h2 style={{ marginTop: 18 }}>{c('Robotic Knee Replacement: Step by Step')}</h2>
             </div>
             <div className="s-8 rv" style={{ gridColumn: '8/-1' }}>
               <ImageSlot id="robotic.plan" locale={locale} />
@@ -80,7 +80,7 @@ export function RoboticKneePage({ locale }: { locale: Locale }) {
             <div className="c-7">
               <span className="label">{c('Balancing the knee')}</span>
               <h2 style={{ marginTop: 18 }}>
-                <RichText text={c('Bend the knee and watch the')} />
+                <RichText text={c('How Ligament Balancing Works')} />
               </h2>
             </div>
             <p className="lede s-8">{c('A camera follows markers')}</p>
@@ -131,7 +131,7 @@ export function RoboticKneePage({ locale }: { locale: Locale }) {
             <div className="c-7">
               <span className="label">{c('What is used')}</span>
               <h2 style={{ marginTop: 18 }}>
-                <RichText text={c('Two parts:')} />
+                <RichText text={c('Robotic System and Knee Implant')} />
               </h2>
             </div>
             <p className="lede s-8">{c('The robotic system helps place')}</p>

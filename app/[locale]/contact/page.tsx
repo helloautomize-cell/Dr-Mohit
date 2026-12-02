@@ -67,7 +67,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
         <div className="wrap g12">
           <div className="c-8">
             <LabelText text={t('eyebrow')} />
-            <H1 text={c('Book an appointment.')} />
+            <H1 text={c('Book an Appointment')} />
             <div style={{ marginTop: 24 }}>
               <Lede text={c('Fill in the form and send it on WhatsApp')} />
             </div>
@@ -160,7 +160,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
         <div className="wrap">
           <SecHead
             label={c('Before you come')}
-            h2={c('What to <span class="em">bring with you.</span>')}
+            h2={c('What to Bring')}
             lede={c('A complete history helps the doctor decide faster')}
           />
           <Swipe className="bring" count={BRING.length} label={c('Before you come')}>
@@ -195,7 +195,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
         <div className="wrap g12">
           <div className="c-4 rv">
             <LabelText text={c('Questions')} />
-            <H2 text={c('Questions families <span class="em">often ask.</span>')} style={{ marginTop: 18 }} />
+            <H2 text={c('Frequently Asked Questions')} style={{ marginTop: 18 }} />
             <div className="faq-call">
               <p className="muted" style={{ margin: 0 }}>
                 {c('Still unsure? Call +91 98787 52241')}

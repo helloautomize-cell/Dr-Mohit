@@ -12,7 +12,7 @@ Meta title: Patient Feedback | Gupta Hospital, Bathinda
 Meta description: Tell us about your visit to Gupta Hospital, Bathinda. Rate your experience, our staff, cleanliness and waiting time. Your feedback goes straight to the hospital.
 Label: Patient feedback
 
-# Tell us how your visit went
+# Patient Feedback
 
 Whether you came for an OPD visit, an operation or an emergency, we want to hear what went well and what did not. The management reads every response. It takes about a minute.
 
@@ -49,7 +49,7 @@ Meta title: ਮਰੀਜ਼ਾਂ ਦੀ ਰਾਇ | ਗੁਪਤਾ ਹਸਪ�
 Meta description: ਗੁਪਤਾ ਹਸਪਤਾਲ, ਬਠਿੰਡਾ ਵਿੱਚ ਆਪਣੀ ਫੇਰੀ ਬਾਰੇ ਦੱਸੋ। ਆਪਣੇ ਤਜਰਬੇ, ਸਟਾਫ਼, ਸਫ਼ਾਈ ਅਤੇ ਉਡੀਕ ਸਮੇਂ ਨੂੰ ਰੇਟ ਕਰੋ। ਤੁਹਾਡੀ ਰਾਇ ਸਿੱਧੀ ਹਸਪਤਾਲ ਕੋਲ ਜਾਂਦੀ ਹੈ।
 Label: ਮਰੀਜ਼ਾਂ ਦੀ ਰਾਇ
 
-# ਦੱਸੋ ਤੁਹਾਡੀ ਫੇਰੀ ਕਿਵੇਂ ਰਹੀ
+# ਮਰੀਜ਼ਾਂ ਦੀ ਰਾਇ
 
 ਭਾਵੇਂ ਤੁਸੀਂ OPD, ਆਪਰੇਸ਼ਨ ਜਾਂ ਐਮਰਜੈਂਸੀ ਲਈ ਆਏ, ਅਸੀਂ ਜਾਣਨਾ ਚਾਹੁੰਦੇ ਹਾਂ ਕਿ ਕੀ ਚੰਗਾ ਰਿਹਾ ਅਤੇ ਕੀ ਨਹੀਂ। ਪ੍ਰਬੰਧਕ ਹਰ ਜਵਾਬ ਪੜ੍ਹਦੇ ਹਨ। ਇਸ ਵਿੱਚ ਲਗਭਗ ਇੱਕ ਮਿੰਟ ਲੱਗਦਾ ਹੈ।
 
