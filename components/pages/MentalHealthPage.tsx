@@ -70,7 +70,7 @@ export function MentalHealthPage({ locale }: { locale: Locale }) {
       <DeptHero
         page="mental-health"
         locale={locale}
-        h1Key="Mental health and de-addiction."
+        h1Key="Mental Health and De-addiction"
         ledeKey="I am Dr. Amit Gupta. Since 2000"
         image="mind.hero"
         fitViewport
@@ -129,7 +129,7 @@ export function MentalHealthPage({ locale }: { locale: Locale }) {
             <div className="c-7">
               <span className="label">{c('What we help with')}</span>
               <h2 style={{ marginTop: 18 }}>
-                <RichText text={c('More than')} />
+                <RichText text={c('Conditions We Treat')} />
               </h2>
             </div>
             <p className="lede s-8">{c('Many people do not know')}</p>
@@ -145,7 +145,7 @@ export function MentalHealthPage({ locale }: { locale: Locale }) {
             <div className="c-7">
               <span className="label">{c('Understanding stress')}</span>
               <h2 style={{ marginTop: 18 }}>
-                <RichText text={c('Stress shows up in')} />
+                <RichText text={c('Signs of Stress')} />
               </h2>
             </div>
             <p className="lede s-8">{c('Some stress is a normal')}</p>
@@ -160,7 +160,7 @@ export function MentalHealthPage({ locale }: { locale: Locale }) {
           <div className="c-4 rv">
             <span className="label">{c('Questions')}</span>
             <h2 style={{ marginTop: 18 }}>
-              <RichText text={c('Questions families')} />
+              <RichText text={c('Frequently Asked Questions')} />
             </h2>
             <div className="faq-arts" style={{ marginTop: 24 }}>
               <ImageSlot id="mind.faq" locale={locale} caption={c('Psychiatry clinic')} />
@@ -179,7 +179,7 @@ export function MentalHealthPage({ locale }: { locale: Locale }) {
           <div className="copy">
             <span className="label">{c('A moment for you')}</span>
             <h2 style={{ marginTop: 16 }}>
-              <RichText text={c('Breathe slowly with the')} />
+              <RichText text={c('Breathing Exercise')} />
             </h2>
             <p className="lede" style={{ marginTop: 20 }}>
               {c('Asking for help is not weakness')}

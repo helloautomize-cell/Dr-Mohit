@@ -12,7 +12,7 @@ const ROUTE = '/orthopaedics/robotic-knee-replacement/';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  return pageMeta('robotic-knee', ROUTE, 'Robotic-assisted knee replacement.', 'Gupta Hospital uses the Johnson', locale as Locale);
+  return pageMeta('robotic-knee', ROUTE, 'Robotic-Assisted Knee Replacement', 'Gupta Hospital uses the Johnson', locale as Locale);
 }
 
 export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
@@ -29,7 +29,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
           medicalWebPageLd({
             page: 'robotic-knee',
             route: ROUTE,
-            h1Key: 'Robotic-assisted knee replacement.',
+            h1Key: 'Robotic-Assisted Knee Replacement',
             ledeKey: 'Gupta Hospital uses the Johnson',
             locale: l,
             reviewer: { name: 'Dr. Mohit Gupta', specialty: 'Orthopedic' },

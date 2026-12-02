@@ -64,7 +64,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
         <div className="wrap g12">
           <div className="c-8">
             <LabelText text={t('eyebrow')} />
-            <H1 text={c('In the news.')} />
+            <H1 text={c('Media and News')} />
             <div style={{ marginTop: 24 }}>
               <Lede text={c('Coverage from local newspapers')} />
             </div>
@@ -84,7 +84,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
             clips={MEDIA_CLIPS}
             big
             hint={pa ? 'ਖਿੱਚੋ · ਪੜ੍ਹਨ ਲਈ ਕਲਿੱਕ ਕਰੋ' : 'Drag · Click to read'}
-            label={c('In the news.')}
+            label={c('Media and News')}
           />
         </div>
       </section>
@@ -119,7 +119,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
         <div className="wrap">
           <SecHead
             label={c('Follow along')}
-            h2={c('Camp dates and health talks, <span class="em">as they happen.</span>')}
+            h2={c('Follow Us on Social Media')}
             lede={c('Newspaper reports come after the event')}
           />
           <Swipe className="soc" count={socials.length} label={c('Follow along')}>

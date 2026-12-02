@@ -10,7 +10,7 @@
    "metaTitle": "",
    "metaDescription": "",
    "label": "Inside the hospital",
-   "h1": "Under one roof on Power House Road",
+   "h1": "Hospital Facilities",
    "lede": [
     {
      "t": "p",
@@ -95,7 +95,7 @@
    "metaTitle": "",
    "metaDescription": "",
    "label": "ਹਸਪਤਾਲ ਦੇ ਅੰਦਰ",
-   "h1": "ਪਾਵਰ ਹਾਊਸ ਰੋਡ ਤੇ ਇੱਕੋ ਛੱਤ ਹੇਠ",
+   "h1": "ਹਸਪਤਾਲ ਦੀਆਂ ਸਹੂਲਤਾਂ",
    "lede": [
     {
      "t": "p",
@@ -358,8 +358,8 @@
   "en": {
    "metaTitle": "Careers at Gupta Hospital, Bathinda | Nursing, OT, Front Office",
    "metaDescription": "Work at a NABH Entry Level Certified hospital on Power House Road, Bathinda. Send your details and resume for nursing, OT, lab, pharmacy and front office roles.",
-   "label": "Careers",
-   "h1": "Work with us",
+   "label": "Career with Us",
+   "h1": "Career with Us",
    "lede": [
     {
      "t": "p",
@@ -473,8 +473,8 @@
   "pa": {
    "metaTitle": "ਗੁਪਤਾ ਹਸਪਤਾਲ, ਬਠਿੰਡਾ ਵਿੱਚ ਨੌਕਰੀਆਂ | ਨਰਸਿੰਗ, OT, ਫ਼ਰੰਟ ਆਫ਼ਿਸ",
    "metaDescription": "ਪਾਵਰ ਹਾਊਸ ਰੋਡ, ਬਠਿੰਡਾ ਦੇ NABH ਐਂਟਰੀ ਲੈਵਲ ਪ੍ਰਮਾਣਿਤ ਹਸਪਤਾਲ ਵਿੱਚ ਕੰਮ ਕਰੋ। ਨਰਸਿੰਗ, OT, ਲੈਬ, ਫਾਰਮੇਸੀ ਅਤੇ ਫ਼ਰੰਟ ਆਫ਼ਿਸ ਲਈ ਆਪਣੀ ਜਾਣਕਾਰੀ ਅਤੇ ਰਿਜ਼ਿਊਮ ਭੇਜੋ।",
-   "label": "ਨੌਕਰੀਆਂ",
-   "h1": "ਸਾਡੇ ਨਾਲ ਕੰਮ ਕਰੋ",
+   "label": "ਸਾਡੇ ਨਾਲ ਕਰੀਅਰ",
+   "h1": "ਸਾਡੇ ਨਾਲ ਕਰੀਅਰ",
    "lede": [
     {
      "t": "p",
@@ -599,7 +599,7 @@
    "metaTitle": "Cataract Surgery in Bathinda | Gupta Hospital",
    "metaDescription": "Cloudy or dim vision? Phaco cataract surgery as day care at Gupta Hospital, Bathinda, with Dr. Parul Gupta. Lens choices, the surgery day and recovery.",
    "label": "Eye care · Cataract",
-   "h1": "Cataract: when the lens of the eye turns cloudy",
+   "h1": "Cataract: Symptoms, Tests and Surgery",
    "lede": [
     {
      "t": "p",
@@ -929,7 +929,7 @@
    "metaTitle": "ਬਠਿੰਡਾ ਵਿੱਚ ਮੋਤੀਆਬਿੰਦ ਦਾ ਆਪਰੇਸ਼ਨ | ਗੁਪਤਾ ਹਸਪਤਾਲ",
    "metaDescription": "ਧੁੰਦਲੀ ਨਜ਼ਰ? ਗੁਪਤਾ ਹਸਪਤਾਲ, ਬਠਿੰਡਾ ਵਿੱਚ ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ ਨਾਲ ਫੇਕੋ ਮੋਤੀਆਬਿੰਦ ਆਪਰੇਸ਼ਨ, ਉਸੇ ਦਿਨ ਘਰ। ਲੈਂਜ਼ ਦੀ ਚੋਣ, ਆਪਰੇਸ਼ਨ ਦਾ ਦਿਨ ਅਤੇ ਠੀਕ ਹੋਣਾ।",
    "label": "ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਮੋਤੀਆਬਿੰਦ",
-   "h1": "ਮੋਤੀਆਬਿੰਦ: ਜਦੋਂ ਅੱਖ ਦਾ ਲੈਂਜ਼ ਧੁੰਦਲਾ ਹੋ ਜਾਵੇ",
+   "h1": "ਮੋਤੀਆਬਿੰਦ: ਲੱਛਣ, ਜਾਂਚ ਅਤੇ ਆਪਰੇਸ਼ਨ",
    "lede": [
     {
      "t": "p",
@@ -1269,7 +1269,7 @@
    "metaTitle": "Cornea Problems: Infection, Injury, Keratoconus | Bathinda",
    "metaDescription": "Red, painful eye after an injury? Corneal ulcers, foreign bodies, keratoconus and dry eye: when to come in and how they are treated, with Dr. Parul Gupta in Bathinda.",
    "label": "Eye care · Cornea",
-   "h1": "Cornea: the clear window of the eye",
+   "h1": "Cornea Problems: Infection, Injury and Keratoconus",
    "lede": [
     {
      "t": "p",
@@ -1494,7 +1494,7 @@
    "metaTitle": "ਕੋਰਨੀਆ ਦੀਆਂ ਸਮੱਸਿਆਵਾਂ: ਇਨਫੈਕਸ਼ਨ, ਸੱਟ, ਕੇਰਾਟੋਕੋਨਸ | ਬਠਿੰਡਾ",
    "metaDescription": "ਸੱਟ ਤੋਂ ਬਾਅਦ ਲਾਲ, ਦੁਖਦੀ ਅੱਖ? ਕੋਰਨੀਆ ਦਾ ਜ਼ਖ਼ਮ, ਅੱਖ ਵਿੱਚ ਕੁਝ ਪੈਣਾ, ਕੇਰਾਟੋਕੋਨਸ ਅਤੇ ਖੁਸ਼ਕ ਅੱਖਾਂ: ਕਦੋਂ ਆਉਣਾ ਹੈ ਅਤੇ ਇਲਾਜ ਕਿਵੇਂ ਹੁੰਦਾ ਹੈ, ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ, ਬਠਿੰਡਾ।",
    "label": "ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਕੋਰਨੀਆ",
-   "h1": "ਕੋਰਨੀਆ: ਅੱਖ ਦੀ ਸਾਫ਼ ਖਿੜਕੀ",
+   "h1": "ਕੋਰਨੀਆ ਦੀਆਂ ਸਮੱਸਿਆਵਾਂ: ਇਨਫੈਕਸ਼ਨ, ਸੱਟ ਅਤੇ ਕੇਰਾਟੋਕੋਨਸ",
    "lede": [
     {
      "t": "p",
@@ -1729,7 +1729,7 @@
    "metaTitle": "Diabetic Retinopathy Check in Bathinda | Gupta Hospital",
    "metaDescription": "Diabetes can damage the retina long before vision drops. Yearly retina checks, warning signs and treatment with Dr. Parul Gupta at Gupta Hospital, Bathinda.",
    "label": "Eye care · Diabetic retinopathy",
-   "h1": "Diabetic retinopathy: protect your sight before it is too late",
+   "h1": "Diabetic Retinopathy: Symptoms, Tests and Treatment",
    "lede": [
     {
      "t": "p",
@@ -1998,7 +1998,7 @@
    "metaTitle": "ਬਠਿੰਡਾ ਵਿੱਚ ਸ਼ੂਗਰ ਨਾਲ ਪਰਦੇ ਦੀ ਜਾਂਚ | ਗੁਪਤਾ ਹਸਪਤਾਲ",
    "metaDescription": "ਨਜ਼ਰ ਘਟਣ ਤੋਂ ਬਹੁਤ ਪਹਿਲਾਂ ਸ਼ੂਗਰ ਪਰਦੇ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾ ਸਕਦੀ ਹੈ। ਗੁਪਤਾ ਹਸਪਤਾਲ, ਬਠਿੰਡਾ ਵਿੱਚ ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ ਨਾਲ ਸਾਲਾਨਾ ਪਰਦੇ ਦੀ ਜਾਂਚ, ਚੇਤਾਵਨੀ ਲੱਛਣ ਅਤੇ ਇਲਾਜ।",
    "label": "ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਸ਼ੂਗਰ ਨਾਲ ਪਰਦੇ ਦਾ ਨੁਕਸਾਨ",
-   "h1": "ਡਾਇਬਟਿਕ ਰੈਟੀਨੋਪੈਥੀ: ਦੇਰ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਨਜ਼ਰ ਬਚਾਓ",
+   "h1": "ਡਾਇਬਟਿਕ ਰੈਟੀਨੋਪੈਥੀ: ਲੱਛਣ, ਜਾਂਚ ਅਤੇ ਇਲਾਜ",
    "lede": [
     {
      "t": "p",
@@ -2277,7 +2277,7 @@
    "metaTitle": "Glaucoma Check and Treatment in Bathinda | Gupta Hospital",
    "metaDescription": "Glaucoma damages the optic nerve silently. Who should get checked, the tests and treatment with drops, laser or surgery with Dr. Parul Gupta, Gupta Hospital, Bathinda.",
    "label": "Eye care · Glaucoma",
-   "h1": "Glaucoma: the silent thief of sight",
+   "h1": "Glaucoma (Kala Motia): Symptoms, Tests and Treatment",
    "lede": [
     {
      "t": "p",
@@ -2526,7 +2526,7 @@
    "metaTitle": "ਬਠਿੰਡਾ ਵਿੱਚ ਕਾਲਾ ਮੋਤੀਆ (ਗਲੂਕੋਮਾ) ਦੀ ਜਾਂਚ ਅਤੇ ਇਲਾਜ",
    "metaDescription": "ਗਲੂਕੋਮਾ ਚੁੱਪ-ਚਾਪ ਨਜ਼ਰ ਦੀ ਨਸ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾਉਂਦਾ ਹੈ। ਕਿਸ ਨੂੰ ਜਾਂਚ ਚਾਹੀਦੀ ਹੈ, ਟੈਸਟ, ਅਤੇ ਬੂੰਦਾਂ, ਲੇਜ਼ਰ ਜਾਂ ਸਰਜਰੀ ਨਾਲ ਇਲਾਜ, ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ, ਗੁਪਤਾ ਹਸਪਤਾਲ, ਬਠਿੰਡਾ।",
    "label": "ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਕਾਲਾ ਮੋਤੀਆ",
-   "h1": "ਗਲੂਕੋਮਾ (ਕਾਲਾ ਮੋਤੀਆ): ਨਜ਼ਰ ਦਾ ਚੁੱਪ ਚੋਰ",
+   "h1": "ਗਲੂਕੋਮਾ (ਕਾਲਾ ਮੋਤੀਆ): ਲੱਛਣ, ਜਾਂਚ ਅਤੇ ਇਲਾਜ",
    "lede": [
     {
      "t": "p",
@@ -3280,7 +3280,7 @@
        ]
       },
       {
-       "h": "Specialists you can name {talk}",
+       "h": "Experienced Specialists {talk}",
        "blocks": [
         {
          "t": "p",
@@ -3289,7 +3289,7 @@
        ]
       },
       {
-       "h": "Everything in one building {ot}",
+       "h": "Facilities in One Building {ot}",
        "blocks": [
         {
          "t": "p",
@@ -3538,7 +3538,7 @@
        ]
       },
       {
-       "h": "ਨਾਂ ਨਾਲ ਜਾਣੇ ਜਾਂਦੇ ਮਾਹਰ {talk}",
+       "h": "ਤਜਰਬੇਕਾਰ ਮਾਹਰ {talk}",
        "blocks": [
         {
          "t": "p",
@@ -3547,7 +3547,7 @@
        ]
       },
       {
-       "h": "ਸਭ ਕੁਝ ਇੱਕੋ ਇਮਾਰਤ ਵਿੱਚ {ot}",
+       "h": "ਇੱਕੋ ਇਮਾਰਤ ਵਿੱਚ ਸਹੂਲਤਾਂ {ot}",
        "blocks": [
         {
          "t": "p",
@@ -3685,7 +3685,7 @@
    "metaTitle": "LASIK Surgery in Bathinda: Eligibility and Recovery",
    "metaDescription": "LASIK at Gupta Hospital, Bathinda: who can have it, the tests before surgery, what happens on the day and recovery. Book a LASIK check with Dr. Parul Gupta.",
    "label": "Eye care · LASIK",
-   "h1": "LASIK surgery: freedom from glasses, if your eyes are suitable",
+   "h1": "LASIK Surgery: Eligibility, Procedure and Recovery",
    "lede": [
     {
      "t": "p",
@@ -3951,7 +3951,7 @@
      "form": {}
     },
     {
-     "h": "Benefits and limits, honestly",
+     "h": "Benefits and Limitations",
      "kind": "text",
      "blocks": [
       {
@@ -4094,7 +4094,7 @@
    "metaTitle": "ਬਠਿੰਡਾ ਵਿੱਚ ਲੇਸਿਕ ਸਰਜਰੀ: ਯੋਗਤਾ ਅਤੇ ਠੀਕ ਹੋਣਾ",
    "metaDescription": "ਗੁਪਤਾ ਹਸਪਤਾਲ, ਬਠਿੰਡਾ ਵਿੱਚ ਲੇਸਿਕ: ਕੌਣ ਕਰਵਾ ਸਕਦਾ ਹੈ, ਸਰਜਰੀ ਤੋਂ ਪਹਿਲਾਂ ਦੇ ਟੈਸਟ, ਉਸ ਦਿਨ ਕੀ ਹੁੰਦਾ ਹੈ ਅਤੇ ਠੀਕ ਹੋਣਾ। ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ ਨਾਲ ਲੇਸਿਕ ਜਾਂਚ ਬੁੱਕ ਕਰੋ।",
    "label": "ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਲੇਸਿਕ",
-   "h1": "ਲੇਸਿਕ ਸਰਜਰੀ: ਐਨਕ ਤੋਂ ਛੁਟਕਾਰਾ, ਜੇ ਤੁਹਾਡੀਆਂ ਅੱਖਾਂ ਇਸ ਦੇ ਯੋਗ ਹਨ",
+   "h1": "ਲੇਸਿਕ ਸਰਜਰੀ: ਯੋਗਤਾ, ਪ੍ਰਕਿਰਿਆ ਅਤੇ ਰਿਕਵਰੀ",
    "lede": [
     {
      "t": "p",
@@ -4360,7 +4360,7 @@
      "form": {}
     },
     {
-     "h": "ਫ਼ਾਇਦੇ ਅਤੇ ਹੱਦਾਂ, ਸਾਫ਼-ਸਾਫ਼",
+     "h": "ਫ਼ਾਇਦੇ ਅਤੇ ਹੱਦਾਂ",
      "kind": "text",
      "blocks": [
       {
@@ -4513,7 +4513,7 @@
    "metaTitle": "Children's Eye Care in Bathinda: Squint, Lazy Eye, Glasses",
    "metaDescription": "Squint, lazy eye, a glasses number or a white reflex in photos? When to get your child's eyes checked and how it is done, with Dr. Parul Gupta at Gupta Hospital.",
    "label": "Eye care · Children's eyes",
-   "h1": "Children's eyes: catch problems while they can still be fixed",
+   "h1": "Children's Eye Care: Squint, Lazy Eye and Vision Tests",
    "lede": [
     {
      "t": "p",
@@ -4655,7 +4655,7 @@
      "blocks": [],
      "items": [
       {
-       "h": "A friendly start",
+       "h": "Vision Test for Children",
        "blocks": [
         {
          "t": "p",
@@ -4682,7 +4682,7 @@
        ]
       },
       {
-       "h": "A plan you understand",
+       "h": "Treatment Plan",
        "blocks": [
         {
          "t": "p",
@@ -4785,7 +4785,7 @@
    "metaTitle": "ਬਠਿੰਡਾ ਵਿੱਚ ਬੱਚਿਆਂ ਦੀਆਂ ਅੱਖਾਂ: ਟੀਰ, ਆਲਸੀ ਅੱਖ, ਐਨਕ",
    "metaDescription": "ਟੀਰ, ਆਲਸੀ ਅੱਖ, ਐਨਕ ਦਾ ਨੰਬਰ ਜਾਂ ਫ਼ੋਟੋ ਵਿੱਚ ਚਿੱਟੀ ਚਮਕ? ਬੱਚੇ ਦੀਆਂ ਅੱਖਾਂ ਦੀ ਜਾਂਚ ਕਦੋਂ ਅਤੇ ਕਿਵੇਂ, ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ, ਗੁਪਤਾ ਹਸਪਤਾਲ।",
    "label": "ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਬੱਚਿਆਂ ਦੀਆਂ ਅੱਖਾਂ",
-   "h1": "ਬੱਚਿਆਂ ਦੀਆਂ ਅੱਖਾਂ: ਸਮੱਸਿਆ ਉਦੋਂ ਫੜੋ ਜਦੋਂ ਠੀਕ ਹੋ ਸਕਦੀ ਹੈ",
+   "h1": "ਬੱਚਿਆਂ ਦੀਆਂ ਅੱਖਾਂ ਦਾ ਇਲਾਜ: ਟੀਰ, ਆਲਸੀ ਅੱਖ ਅਤੇ ਨਜ਼ਰ ਦੇ ਟੈਸਟ",
    "lede": [
     {
      "t": "p",
@@ -4927,7 +4927,7 @@
      "blocks": [],
      "items": [
       {
-       "h": "ਦੋਸਤਾਨਾ ਸ਼ੁਰੂਆਤ",
+       "h": "ਬੱਚਿਆਂ ਦੀ ਨਜ਼ਰ ਦਾ ਟੈਸਟ",
        "blocks": [
         {
          "t": "p",
@@ -4954,7 +4954,7 @@
        ]
       },
       {
-       "h": "ਸਮਝ ਆਉਣ ਵਾਲੀ ਯੋਜਨਾ",
+       "h": "ਇਲਾਜ ਦੀ ਯੋਜਨਾ",
        "blocks": [
         {
          "t": "p",
@@ -5066,7 +5066,7 @@
    "metaTitle": "Patient Feedback | Gupta Hospital, Bathinda",
    "metaDescription": "Tell us about your visit to Gupta Hospital, Bathinda. Rate your experience, our staff, cleanliness and waiting time. Your feedback goes straight to the hospital.",
    "label": "Patient feedback",
-   "h1": "Tell us how your visit went",
+   "h1": "Patient Feedback",
    "lede": [
     {
      "t": "p",
@@ -5127,7 +5127,7 @@
    "metaTitle": "ਮਰੀਜ਼ਾਂ ਦੀ ਰਾਇ | ਗੁਪਤਾ ਹਸਪਤਾਲ, ਬਠਿੰਡਾ",
    "metaDescription": "ਗੁਪਤਾ ਹਸਪਤਾਲ, ਬਠਿੰਡਾ ਵਿੱਚ ਆਪਣੀ ਫੇਰੀ ਬਾਰੇ ਦੱਸੋ। ਆਪਣੇ ਤਜਰਬੇ, ਸਟਾਫ਼, ਸਫ਼ਾਈ ਅਤੇ ਉਡੀਕ ਸਮੇਂ ਨੂੰ ਰੇਟ ਕਰੋ। ਤੁਹਾਡੀ ਰਾਇ ਸਿੱਧੀ ਹਸਪਤਾਲ ਕੋਲ ਜਾਂਦੀ ਹੈ।",
    "label": "ਮਰੀਜ਼ਾਂ ਦੀ ਰਾਇ",
-   "h1": "ਦੱਸੋ ਤੁਹਾਡੀ ਫੇਰੀ ਕਿਵੇਂ ਰਹੀ",
+   "h1": "ਮਰੀਜ਼ਾਂ ਦੀ ਰਾਇ",
    "lede": [
     {
      "t": "p",

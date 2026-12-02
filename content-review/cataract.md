@@ -13,7 +13,7 @@ Meta title: Cataract Surgery in Bathinda | Gupta Hospital
 Meta description: Cloudy or dim vision? Phaco cataract surgery as day care at Gupta Hospital, Bathinda, with Dr. Parul Gupta. Lens choices, the surgery day and recovery.
 Label: Eye care · Cataract
 
-# Cataract: when the lens of the eye turns cloudy
+# Cataract: Symptoms, Tests and Surgery
 
 A cataract is the slow clouding of the natural lens inside your eye. It is the most common reason older people in Punjab lose clear sight, and it is fully treatable. At Gupta Hospital, Dr. Parul Gupta removes cataracts by phaco surgery as day care, so most patients go home the same day.
 
@@ -122,7 +122,7 @@ Meta title: ਬਠਿੰਡਾ ਵਿੱਚ ਮੋਤੀਆਬਿੰਦ ਦਾ �
 Meta description: ਧੁੰਦਲੀ ਨਜ਼ਰ? ਗੁਪਤਾ ਹਸਪਤਾਲ, ਬਠਿੰਡਾ ਵਿੱਚ ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ ਨਾਲ ਫੇਕੋ ਮੋਤੀਆਬਿੰਦ ਆਪਰੇਸ਼ਨ, ਉਸੇ ਦਿਨ ਘਰ। ਲੈਂਜ਼ ਦੀ ਚੋਣ, ਆਪਰੇਸ਼ਨ ਦਾ ਦਿਨ ਅਤੇ ਠੀਕ ਹੋਣਾ।
 Label: ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਮੋਤੀਆਬਿੰਦ
 
-# ਮੋਤੀਆਬਿੰਦ: ਜਦੋਂ ਅੱਖ ਦਾ ਲੈਂਜ਼ ਧੁੰਦਲਾ ਹੋ ਜਾਵੇ
+# ਮੋਤੀਆਬਿੰਦ: ਲੱਛਣ, ਜਾਂਚ ਅਤੇ ਆਪਰੇਸ਼ਨ
 
 ਮੋਤੀਆਬਿੰਦ ਅੱਖ ਦੇ ਅੰਦਰਲੇ ਕੁਦਰਤੀ ਲੈਂਜ਼ ਦਾ ਹੌਲੀ-ਹੌਲੀ ਧੁੰਦਲਾ ਹੋਣਾ ਹੈ। ਪੰਜਾਬ ਵਿੱਚ ਵੱਡੀ ਉਮਰ ਦੇ ਲੋਕਾਂ ਦੀ ਨਜ਼ਰ ਘਟਣ ਦਾ ਇਹ ਸਭ ਤੋਂ ਆਮ ਕਾਰਨ ਹੈ, ਅਤੇ ਇਸ ਦਾ ਪੂਰਾ ਇਲਾਜ ਹੈ। ਗੁਪਤਾ ਹਸਪਤਾਲ ਵਿੱਚ ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ ਫੇਕੋ ਸਰਜਰੀ ਨਾਲ ਮੋਤੀਆਬਿੰਦ ਕੱਢਦੇ ਹਨ, ਡੇ-ਕੇਅਰ ਵਜੋਂ, ਇਸ ਲਈ ਜ਼ਿਆਦਾਤਰ ਮਰੀਜ਼ ਉਸੇ ਦਿਨ ਘਰ ਚਲੇ ਜਾਂਦੇ ਹਨ।
 

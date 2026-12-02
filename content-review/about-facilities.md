@@ -9,7 +9,7 @@ approved: yes
 === EN ===
 Label: Inside the hospital
 
-# Under one roof on Power House Road
+# Hospital Facilities
 
 Gupta Hospital is NABH Entry Level certified (certificate no. PESHCO-2018-0614, valid till July 2028), with 25 beds, two operation theatres and a High Dependency Unit. Most of what a patient needs, from the first X-ray to the medicines at discharge, is inside the same building. Families do not have to run between labs and chemists while someone they love is admitted.
 
@@ -38,7 +38,7 @@ Medicines, implants and surgical supplies are available inside the hospital. The
 === PA ===
 Label: ਹਸਪਤਾਲ ਦੇ ਅੰਦਰ
 
-# ਪਾਵਰ ਹਾਊਸ ਰੋਡ ਤੇ ਇੱਕੋ ਛੱਤ ਹੇਠ
+# ਹਸਪਤਾਲ ਦੀਆਂ ਸਹੂਲਤਾਂ
 
 ਗੁਪਤਾ ਹਸਪਤਾਲ NABH ਐਂਟਰੀ ਲੈਵਲ ਪ੍ਰਮਾਣਿਤ ਹੈ (ਸਰਟੀਫਿਕੇਟ ਨੰ. PESHCO-2018-0614, ਜੁਲਾਈ 2028 ਤੱਕ ਜਾਇਜ਼), ਅਤੇ ਇੱਥੇ 25 ਬਿਸਤਰੇ, ਦੋ ਆਪਰੇਸ਼ਨ ਥੀਏਟਰ ਅਤੇ ਹਾਈ ਡਿਪੈਂਡੈਂਸੀ ਯੂਨਿਟ ਹੈ। ਮਰੀਜ਼ ਨੂੰ ਜੋ ਕੁਝ ਚਾਹੀਦਾ ਹੈ, ਪਹਿਲੇ ਐਕਸ-ਰੇ ਤੋਂ ਲੈ ਕੇ ਛੁੱਟੀ ਵੇਲੇ ਦੀਆਂ ਦਵਾਈਆਂ ਤੱਕ, ਜ਼ਿਆਦਾਤਰ ਇੱਕੋ ਇਮਾਰਤ ਵਿੱਚ ਹੈ। ਜਦੋਂ ਕੋਈ ਆਪਣਾ ਦਾਖ਼ਲ ਹੋਵੇ, ਤਾਂ ਪਰਿਵਾਰ ਨੂੰ ਲੈਬਾਂ ਅਤੇ ਕੈਮਿਸਟਾਂ ਵਿਚਕਾਰ ਭੱਜਣਾ ਨਹੀਂ ਪੈਂਦਾ।
 

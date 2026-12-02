@@ -14,7 +14,7 @@ const ROUTE = '/orthopaedics/knee-and-hip-replacement/';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  return orthoMeta(ORTHO_SUBPAGES.kneeHip, ROUTE, 'Walk, sit and sleep', 'When arthritis has worn', locale as Locale);
+  return orthoMeta(ORTHO_SUBPAGES.kneeHip, ROUTE, 'Knee and Hip Replacement', 'When arthritis has worn', locale as Locale);
 }
 
 export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
@@ -28,7 +28,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
       <JsonLd
         data={ldGraph(
           breadcrumbLd(crumbTrail(ROUTE, l), l),
-          orthoMedicalWebPageLd(ORTHO_SUBPAGES.kneeHip, ROUTE, 'Walk, sit and sleep', 'When arthritis has worn', l),
+          orthoMedicalWebPageLd(ORTHO_SUBPAGES.kneeHip, ROUTE, 'Knee and Hip Replacement', 'When arthritis has worn', l),
           conditionLd({
             id: 'osteoarthritis',
             name: 'Osteoarthritis',

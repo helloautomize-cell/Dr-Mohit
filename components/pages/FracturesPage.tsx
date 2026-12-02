@@ -58,7 +58,7 @@ export function FracturesPage({ locale }: { locale: Locale }) {
       <DeptHero
         page={PAGE}
         locale={locale}
-        h1Key="Broken bones, set right"
+        h1Key="Fracture and Trauma Care"
         ledeKey="From a child’s wrist"
         image="ortho.fr.hero"
         align="center"
@@ -81,7 +81,7 @@ export function FracturesPage({ locale }: { locale: Locale }) {
 
       <section className="sec" style={{ background: 'var(--sky)' }}>
         <div className="wrap">
-          <SecHead page={PAGE} locale={locale} label="What we treat" h2="Fractures of every" />
+          <SecHead page={PAGE} locale={locale} label="What we treat" h2="Fractures We Treat" />
           <CgGrid items={GROUPS.map((g) => ({ icon: g.icon, h3: c(g.h3), chips: g.chips.map(c) }))} label={c('What we treat')} />
         </div>
       </section>
@@ -89,7 +89,7 @@ export function FracturesPage({ locale }: { locale: Locale }) {
 
       <section className="sec">
         <div className="wrap">
-          <SecHead page={PAGE} locale={locale} label="How a fracture heals" h2="Five steps to a" margin={40} />
+          <SecHead page={PAGE} locale={locale} label="How a fracture heals" h2="How Fractures Are Treated" margin={40} />
           <StepsTrail
             items={STEPS.map((it) => ({ icon: it.icon, h3: c(it.h3), p: c(it.p) }))}
             label={c('How a fracture heals')}
@@ -100,7 +100,7 @@ export function FracturesPage({ locale }: { locale: Locale }) {
 
       <section className="sec" style={{ background: 'var(--mint)' }}>
         <div className="wrap">
-          <SecHead page={PAGE} locale={locale} label="First aid" h2="Before you reach" />
+          <SecHead page={PAGE} locale={locale} label="First aid" h2="First Aid for Fractures" />
           <FitBoxes
             yesTitle={c('Do')}
             yes={DO_LIST.map(c)}
@@ -124,7 +124,7 @@ export function FracturesPage({ locale }: { locale: Locale }) {
           <div className="c-5 rv">
             <span className="label">{c('Older parents')}</span>
             <h2 style={{ marginTop: 18 }}>
-              <RichText text={c('A fall at home is')} />
+              <RichText text={c('Falls and Fractures in Elderly Parents')} />
             </h2>
             <p className="lede" style={{ marginTop: 20 }}>
               {c('After a fall, an older person who cannot stand')}

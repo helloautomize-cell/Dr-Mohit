@@ -1,5 +1,5 @@
 'use client';
-// "Follow the light" eye explorer (eye care) — the preview's eyesvg with four
+// "How the Eye Works" eye explorer (eye care) — the preview's eyesvg with four
 // tappable part groups synced to the #etabs chip group and the info panel.
 // Same interaction contract as KneeExplorer; the panel is aria-live.
 import { useState } from 'react';

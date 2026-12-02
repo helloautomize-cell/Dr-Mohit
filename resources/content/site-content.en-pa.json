@@ -126,8 +126,8 @@
       },
       {
         "tag": "h1",
-        "en": "Bone, eye and mental health care for <span class=\"em\">Bathinda.</span>",
-        "pa": "<span class=\"em\">ਬਠਿੰਡਾ</span> ਲਈ ਹੱਡੀਆਂ, ਅੱਖਾਂ ਅਤੇ ਮਾਨਸਿਕ ਸਿਹਤ ਦਾ ਇਲਾਜ।"
+        "en": "Orthopaedic, Eye and Mental Health Care in <span class=\"em\">Bathinda</span>",
+        "pa": "<span class=\"em\">ਬਠਿੰਡਾ</span> ਵਿੱਚ ਹੱਡੀਆਂ, ਅੱਖਾਂ ਅਤੇ ਮਾਨਸਿਕ ਸਿਹਤ ਦਾ ਇਲਾਜ"
       },
       {
         "tag": "p",
@@ -171,8 +171,8 @@
       },
       {
         "tag": "h2",
-        "en": "Every treatment starts with <span class=\"em\">listening.</span>",
-        "pa": "ਹਰ ਇਲਾਜ <span class=\"em\">ਸੁਣਨ</span> ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ।"
+        "en": "Your <span class=\"em\">First Visit</span>",
+        "pa": "ਤੁਹਾਡੀ <span class=\"em\">ਪਹਿਲੀ ਮੁਲਾਕਾਤ</span>"
       },
       {
         "tag": "p",
@@ -191,8 +191,8 @@
       },
       {
         "tag": "h3",
-        "en": "The doctor listens first.",
-        "pa": "ਡਾਕਟਰ ਪਹਿਲਾਂ ਤੁਹਾਡੀ ਗੱਲ ਸੁਣਦੇ ਹਨ।"
+        "en": "Consultation",
+        "pa": "ਸਲਾਹ-ਮਸ਼ਵਰਾ"
       },
       {
         "tag": "p",
@@ -221,8 +221,8 @@
       },
       {
         "tag": "h3",
-        "en": "Then a careful examination.",
-        "pa": "ਫਿਰ ਧਿਆਨ ਨਾਲ ਜਾਂਚ।"
+        "en": "Examination and X-ray",
+        "pa": "ਜਾਂਚ ਅਤੇ ਐਕਸ-ਰੇ"
       },
       {
         "tag": "p",
@@ -256,8 +256,8 @@
       },
       {
         "tag": "h3",
-        "en": "You plan together.",
-        "pa": "ਤੁਸੀਂ ਮਿਲ ਕੇ ਯੋਜਨਾ ਬਣਾਉਂਦੇ ਹੋ।"
+        "en": "Treatment Plan",
+        "pa": "ਇਲਾਜ ਦੀ ਯੋਜਨਾ"
       },
       {
         "tag": "p",
@@ -536,8 +536,8 @@
       },
       {
         "tag": "h2",
-        "en": "Four decades on <span class=\"em\">Power House Road.</span>",
-        "pa": "ਪਾਵਰ ਹਾਊਸ ਰੋਡ ਤੇ <span class=\"em\">ਚਾਰ ਦਹਾਕੇ।</span>"
+        "en": "Our <span class=\"em\">History</span>",
+        "pa": "ਸਾਡਾ <span class=\"em\">ਇਤਿਹਾਸ</span>"
       },
       {
         "tag": "span",
@@ -631,8 +631,8 @@
       },
       {
         "tag": "h2",
-        "en": "Where is the <span class=\"em\">trouble?</span>",
-        "pa": "ਤਕਲੀਫ਼ <span class=\"em\">ਕਿੱਥੇ</span> ਹੈ?"
+        "en": "Find the <span class=\"em\">Right Doctor</span>",
+        "pa": "<span class=\"em\">ਸਹੀ ਡਾਕਟਰ</span> ਲੱਭੋ"
       },
       {
         "tag": "p",
@@ -726,8 +726,8 @@
       },
       {
         "tag": "h2",
-        "en": "Everything your treatment needs, <span class=\"em\">in one building.</span>",
-        "pa": "ਤੁਹਾਡੇ ਇਲਾਜ ਲਈ ਸਭ ਕੁਝ, <span class=\"em\">ਇੱਕੋ ਇਮਾਰਤ ਵਿੱਚ।</span>"
+        "en": "Hospital <span class=\"em\">Facilities</span>",
+        "pa": "ਹਸਪਤਾਲ ਦੀਆਂ <span class=\"em\">ਸਹੂਲਤਾਂ</span>"
       },
       {
         "tag": "p",
@@ -866,8 +866,8 @@
       },
       {
         "tag": "h2",
-        "en": "Out in the community.",
-        "pa": "ਹਸਪਤਾਲ ਤੋਂ ਬਾਹਰ, ਲੋਕਾਂ ਵਿੱਚ।"
+        "en": "Hospital in the News",
+        "pa": "ਖ਼ਬਰਾਂ ਵਿੱਚ ਗੁਪਤਾ ਹਸਪਤਾਲ"
       },
       {
         "tag": "p",
@@ -1041,8 +1041,8 @@
       },
       {
         "tag": "h2",
-        "en": "Questions families <span class=\"em\">often ask.</span>",
-        "pa": "ਪਰਿਵਾਰ <span class=\"em\">ਅਕਸਰ ਪੁੱਛਦੇ ਹਨ।</span>"
+        "en": "Frequently Asked <span class=\"em\">Questions</span>",
+        "pa": "ਅਕਸਰ ਪੁੱਛੇ ਜਾਣ ਵਾਲੇ <span class=\"em\">ਸਵਾਲ</span>"
       },
       {
         "tag": "span",
@@ -1166,8 +1166,8 @@
       },
       {
         "tag": "h1",
-        "en": "Bones, joints <span class=\"em\">and injuries.</span>",
-        "pa": "ਹੱਡੀਆਂ, ਜੋੜ <span class=\"em\">ਅਤੇ ਸੱਟਾਂ।</span>"
+        "en": "Orthopaedics and <span class=\"em\">Joint Replacement</span>",
+        "pa": "ਹੱਡੀਆਂ ਦਾ ਇਲਾਜ ਅਤੇ <span class=\"em\">ਜੋੜ ਬਦਲਣਾ</span>"
       },
       {
         "tag": "p",
@@ -1211,8 +1211,8 @@
       },
       {
         "tag": "h2",
-        "en": "From knee to spine, <span class=\"em\">under one roof.</span>",
-        "pa": "ਗੋਡੇ ਤੋਂ ਰੀੜ੍ਹ ਤੱਕ, <span class=\"em\">ਇੱਕੋ ਥਾਂ।</span>"
+        "en": "Orthopaedic <span class=\"em\">Services</span>",
+        "pa": "ਹੱਡੀਆਂ ਦੇ ਵਿਭਾਗ ਦੀਆਂ <span class=\"em\">ਸੇਵਾਵਾਂ</span>"
       },
       {
         "tag": "p",
@@ -1386,8 +1386,8 @@
       },
       {
         "tag": "h2",
-        "en": "Every part of the knee, and <span class=\"em-g\">what can go wrong.</span>",
-        "pa": "ਗੋਡੇ ਦਾ ਹਰ ਹਿੱਸਾ, ਅਤੇ <span class=\"em-g\">ਕੀ ਖ਼ਰਾਬ ਹੋ ਸਕਦਾ ਹੈ।</span>"
+        "en": "Parts of the Knee and <span class=\"em-g\">Common Problems</span>",
+        "pa": "ਗੋਡੇ ਦੇ ਹਿੱਸੇ ਅਤੇ <span class=\"em-g\">ਆਮ ਸਮੱਸਿਆਵਾਂ</span>"
       },
       {
         "tag": "p",
@@ -1431,8 +1431,8 @@
       },
       {
         "tag": "h2",
-        "en": "A healthy knee next to a worn one.",
-        "pa": "ਸਿਹਤਮੰਦ ਗੋਡਾ ਬਨਾਮ ਘਸਿਆ ਗੋਡਾ।"
+        "en": "Healthy Knee vs Arthritic Knee",
+        "pa": "ਸਿਹਤਮੰਦ ਗੋਡਾ ਬਨਾਮ ਗਠੀਏ ਵਾਲਾ ਗੋਡਾ"
       },
       {
         "tag": "p",
@@ -1476,8 +1476,8 @@
       },
       {
         "tag": "h2",
-        "en": "What do you <span class=\"em\">feel?</span>",
-        "pa": "ਤੁਸੀਂ ਕੀ <span class=\"em\">ਮਹਿਸੂਸ</span> ਕਰਦੇ ਹੋ?"
+        "en": "Check Your <span class=\"em\">Symptoms</span>",
+        "pa": "ਆਪਣੇ <span class=\"em\">ਲੱਛਣ</span> ਜਾਂਚੋ"
       },
       {
         "tag": "p",
@@ -1526,8 +1526,8 @@
       },
       {
         "tag": "h2",
-        "en": "The road back to <span class=\"em\">walking.</span>",
-        "pa": "ਮੁੜ <span class=\"em\">ਤੁਰਨ</span> ਦਾ ਰਾਹ।"
+        "en": "Recovery After <span class=\"em\">Joint Replacement</span>",
+        "pa": "<span class=\"em\">ਜੋੜ ਬਦਲਣ</span> ਤੋਂ ਬਾਅਦ ਰਿਕਵਰੀ"
       },
       {
         "tag": "p",
@@ -1651,8 +1651,8 @@
       },
       {
         "tag": "h2",
-        "en": "Keyhole surgery, <span class=\"em\">when it is needed.</span>",
-        "pa": "ਕੀ-ਹੋਲ ਸਰਜਰੀ, <span class=\"em\">ਜਦੋਂ ਲੋੜ ਹੋਵੇ।</span>"
+        "en": "Arthroscopy <span class=\"em\">(Keyhole Surgery)</span>",
+        "pa": "ਆਰਥਰੋਸਕੋਪੀ <span class=\"em\">(ਦੂਰਬੀਨ ਸਰਜਰੀ)</span>"
       },
       {
         "tag": "p",
@@ -1756,8 +1756,8 @@
       },
       {
         "tag": "h2",
-        "en": "What people <span class=\"em\">often believe.</span>",
-        "pa": "ਲੋਕ <span class=\"em\">ਅਕਸਰ ਕੀ ਮੰਨਦੇ ਹਨ।</span>"
+        "en": "Myths and <span class=\"em\">Facts</span>",
+        "pa": "ਗ਼ਲਤਫ਼ਹਿਮੀਆਂ ਅਤੇ <span class=\"em\">ਸੱਚ</span>"
       },
       {
         "tag": "p",
@@ -1846,8 +1846,8 @@
       },
       {
         "tag": "h1",
-        "en": "Robotic-assisted knee replacement.",
-        "pa": "ਰੋਬੋਟ-ਸਹਾਇਤਾ ਗੋਡਾ ਬਦਲਣਾ।"
+        "en": "Robotic-Assisted Knee Replacement",
+        "pa": "ਰੋਬੋਟ-ਸਹਾਇਤਾ ਨਾਲ ਗੋਡਾ ਬਦਲਣਾ"
       },
       {
         "tag": "p",
@@ -1861,8 +1861,8 @@
       },
       {
         "tag": "h2",
-        "en": "Five steps, start to finish",
-        "pa": "ਪੰਜ ਕਦਮ"
+        "en": "Robotic Knee Replacement: Step by Step",
+        "pa": "ਰੋਬੋਟਿਕ ਗੋਡਾ ਬਦਲਣਾ: ਕਦਮ-ਦਰ-ਕਦਮ"
       },
       {
         "tag": "h3",
@@ -1921,8 +1921,8 @@
       },
       {
         "tag": "h2",
-        "en": "Bend the knee and watch the <span class=\"em\">balance.</span>",
-        "pa": "ਗੋਡੇ ਨੂੰ ਮੋੜੋ ਅਤੇ <span class=\"em\">ਸੰਤੁਲਨ</span> ਦੇਖੋ।"
+        "en": "How Ligament <span class=\"em\">Balancing Works</span>",
+        "pa": "ਲਿਗਾਮੈਂਟ <span class=\"em\">ਸੰਤੁਲਨ</span> ਕਿਵੇਂ ਹੁੰਦਾ ਹੈ"
       },
       {
         "tag": "p",
@@ -2006,8 +2006,8 @@
       },
       {
         "tag": "h2",
-        "en": "Two parts: <span class=\"em\">the system and the implant.</span>",
-        "pa": "ਦੋ ਹਿੱਸੇ: <span class=\"em\">ਸਿਸਟਮ ਅਤੇ ਇੰਪਲਾਂਟ।</span>"
+        "en": "Robotic System and <span class=\"em\">Knee Implant</span>",
+        "pa": "ਰੋਬੋਟਿਕ ਸਿਸਟਮ ਅਤੇ <span class=\"em\">ਗੋਡੇ ਦਾ ਇੰਪਲਾਂਟ</span>"
       },
       {
         "tag": "p",
@@ -2126,8 +2126,8 @@
       },
       {
         "tag": "h1",
-        "en": "Complete eye care.",
-        "pa": "ਅੱਖਾਂ ਦਾ ਪੂਰਾ ਇਲਾਜ।"
+        "en": "Eye Care at Gupta Hospital",
+        "pa": "ਗੁਪਤਾ ਹਸਪਤਾਲ ਵਿੱਚ ਅੱਖਾਂ ਦਾ ਇਲਾਜ"
       },
       {
         "tag": "p",
@@ -2156,8 +2156,8 @@
       },
       {
         "tag": "h2",
-        "en": "Follow the <span class=\"em-g\">light</span>, and see where things go wrong.",
-        "pa": "ਰੋਸ਼ਨੀ ਦਾ <span class=\"em-g\">ਸਫ਼ਰ</span>, ਅਤੇ ਕਿੱਥੇ ਗੜਬੜ ਹੋ ਸਕਦੀ ਹੈ।"
+        "en": "How the <span class=\"em-g\">Eye Works</span>",
+        "pa": "ਅੱਖ <span class=\"em-g\">ਕਿਵੇਂ ਕੰਮ</span> ਕਰਦੀ ਹੈ"
       },
       {
         "tag": "p",
@@ -2171,8 +2171,8 @@
       },
       {
         "tag": "h2",
-        "en": "How cataract can change what you see.",
-        "pa": "ਮੋਤੀਏ ਨਾਲ ਦੁਨੀਆ ਕਿਵੇਂ ਦਿਸਦੀ ਹੈ।"
+        "en": "How Cataract Affects Vision",
+        "pa": "ਮੋਤੀਆਬਿੰਦ ਨਜ਼ਰ ਤੇ ਕਿਵੇਂ ਅਸਰ ਕਰਦਾ ਹੈ"
       },
       {
         "tag": "p",
@@ -2236,8 +2236,8 @@
       },
       {
         "tag": "h2",
-        "en": "In by morning, <span class=\"em\">home the same day.</span>",
-        "pa": "ਸਵੇਰੇ ਆਓ, <span class=\"em\">ਉਸੇ ਦਿਨ ਘਰ।</span>"
+        "en": "Cataract Surgery as <span class=\"em\">Day Care</span>",
+        "pa": "ਮੋਤੀਆਬਿੰਦ ਦਾ ਆਪਰੇਸ਼ਨ <span class=\"em\">ਡੇ-ਕੇਅਰ</span> ਵਜੋਂ"
       },
       {
         "tag": "p",
@@ -2331,8 +2331,8 @@
       },
       {
         "tag": "h2",
-        "en": "The new lens <span class=\"em\">stays for life.</span>",
-        "pa": "ਨਵਾਂ ਲੈਂਜ਼ <span class=\"em\">ਸਾਰੀ ਉਮਰ ਰਹਿੰਦਾ ਹੈ।</span>"
+        "en": "Choosing Your <span class=\"em\">Lens (IOL)</span>",
+        "pa": "ਆਪਣਾ <span class=\"em\">ਲੈਂਜ਼ (IOL)</span> ਚੁਣਨਾ"
       },
       {
         "tag": "p",
@@ -2396,8 +2396,8 @@
       },
       {
         "tag": "h2",
-        "en": "What people <span class=\"em\">often believe.</span>",
-        "pa": "ਲੋਕ <span class=\"em\">ਅਕਸਰ ਕੀ ਮੰਨਦੇ ਹਨ।</span>"
+        "en": "Myths and <span class=\"em\">Facts</span>",
+        "pa": "ਗ਼ਲਤਫ਼ਹਿਮੀਆਂ ਅਤੇ <span class=\"em\">ਸੱਚ</span>"
       },
       {
         "tag": "span",
@@ -2471,8 +2471,8 @@
       },
       {
         "tag": "h1",
-        "en": "Mental health and de-addiction.",
-        "pa": "ਮਾਨਸਿਕ ਸਿਹਤ ਅਤੇ ਨਸ਼ਾ ਛੁਡਾਊ।"
+        "en": "Mental Health and De-addiction",
+        "pa": "ਮਾਨਸਿਕ ਸਿਹਤ ਅਤੇ ਨਸ਼ਾ ਛੁਡਾਊ"
       },
       {
         "tag": "p",
@@ -2521,8 +2521,8 @@
       },
       {
         "tag": "h2",
-        "en": "More than <span class=\"em\">depression and addiction.</span>",
-        "pa": "ਸਿਰਫ਼ ਉਦਾਸੀ ਅਤੇ ਨਸ਼ੇ ਤੋਂ <span class=\"em\">ਵੱਧ।</span>"
+        "en": "Conditions <span class=\"em\">We Treat</span>",
+        "pa": "ਬਿਮਾਰੀਆਂ <span class=\"em\">ਜਿਨ੍ਹਾਂ ਦਾ ਅਸੀਂ ਇਲਾਜ ਕਰਦੇ ਹਾਂ</span>"
       },
       {
         "tag": "p",
@@ -2716,8 +2716,8 @@
       },
       {
         "tag": "h2",
-        "en": "Stress shows up in <span class=\"em\">four places.</span>",
-        "pa": "ਤਣਾਅ <span class=\"em\">ਚਾਰ ਥਾਵਾਂ</span> ਤੇ ਦਿਸਦਾ ਹੈ।"
+        "en": "Signs of <span class=\"em\">Stress</span>",
+        "pa": "<span class=\"em\">ਤਣਾਅ</span> ਦੇ ਲੱਛਣ"
       },
       {
         "tag": "p",
@@ -2811,8 +2811,8 @@
       },
       {
         "tag": "h2",
-        "en": "Questions families <span class=\"em\">often ask.</span>",
-        "pa": "ਪਰਿਵਾਰ <span class=\"em\">ਅਕਸਰ ਪੁੱਛਦੇ ਹਨ।</span>"
+        "en": "Frequently Asked <span class=\"em\">Questions</span>",
+        "pa": "ਅਕਸਰ ਪੁੱਛੇ ਜਾਣ ਵਾਲੇ <span class=\"em\">ਸਵਾਲ</span>"
       },
       {
         "tag": "figcaption",
@@ -2886,8 +2886,8 @@
       },
       {
         "tag": "h2",
-        "en": "Breathe slowly with the <span class=\"em\">circle.</span>",
-        "pa": "ਗੋਲੇ ਨਾਲ ਹੌਲੀ-ਹੌਲੀ <span class=\"em\">ਸਾਹ ਲਓ।</span>"
+        "en": "Breathing <span class=\"em\">Exercise</span>",
+        "pa": "<span class=\"em\">ਸਾਹ ਦੀ</span> ਕਸਰਤ"
       },
       {
         "tag": "p",
@@ -2931,8 +2931,8 @@
       },
       {
         "tag": "h1",
-        "en": "Our doctors.",
-        "pa": "ਸਾਡੇ ਡਾਕਟਰ।"
+        "en": "Our Doctors",
+        "pa": "ਸਾਡੇ ਡਾਕਟਰ"
       },
       {
         "tag": "p",
@@ -3081,8 +3081,8 @@
       },
       {
         "tag": "h1",
-        "en": "On Power House Road since 1980.",
-        "pa": "1980 ਤੋਂ ਪਾਵਰ ਹਾਊਸ ਰੋਡ ਤੇ।"
+        "en": "About Gupta Hospital",
+        "pa": "ਗੁਪਤਾ ਹਸਪਤਾਲ ਬਾਰੇ"
       },
       {
         "tag": "span",
@@ -3111,8 +3111,8 @@
       },
       {
         "tag": "h2",
-        "en": "Dr. Amrit Gupta, <span class=\"em\">founder.</span>",
-        "pa": "ਡਾ. ਅੰਮ੍ਰਿਤ ਗੁਪਤਾ, <span class=\"em\">ਸੰਸਥਾਪਕ।</span>"
+        "en": "Our Founder: <span class=\"em\">Dr. Amrit Gupta</span>",
+        "pa": "ਸਾਡੇ ਸੰਸਥਾਪਕ: <span class=\"em\">ਡਾ. ਅੰਮ੍ਰਿਤ ਗੁਪਤਾ</span>"
       },
       {
         "tag": "p",
@@ -3176,8 +3176,8 @@
       },
       {
         "tag": "h2",
-        "en": "Three ideas we have <span class=\"em\">kept since 1980.</span>",
-        "pa": "ਤਿੰਨ ਗੱਲਾਂ ਜੋ <span class=\"em\">1980 ਤੋਂ ਨਹੀਂ ਬਦਲੀਆਂ।</span>"
+        "en": "Our <span class=\"em\">Values</span>",
+        "pa": "ਸਾਡੇ <span class=\"em\">ਮੁੱਲ</span>"
       },
       {
         "tag": "h3",
@@ -3216,8 +3216,8 @@
       },
       {
         "tag": "h2",
-        "en": "Free camps in <span class=\"em\">villages and colleges.</span>",
-        "pa": "ਪਿੰਡਾਂ ਅਤੇ ਕਾਲਜਾਂ ਵਿੱਚ <span class=\"em\">ਮੁਫ਼ਤ ਕੈਂਪ।</span>"
+        "en": "Free <span class=\"em\">Health Camps</span>",
+        "pa": "<span class=\"em\">ਮੁਫ਼ਤ</span> ਸਿਹਤ ਕੈਂਪ"
       },
       {
         "tag": "p",
@@ -3351,8 +3351,8 @@
       },
       {
         "tag": "h1",
-        "en": "In the news.",
-        "pa": "ਖ਼ਬਰਾਂ ਵਿੱਚ।"
+        "en": "Media and News",
+        "pa": "ਮੀਡੀਆ ਅਤੇ ਖ਼ਬਰਾਂ"
       },
       {
         "tag": "p",
@@ -3381,8 +3381,8 @@
       },
       {
         "tag": "h2",
-        "en": "Camp dates and health talks, <span class=\"em\">as they happen.</span>",
-        "pa": "ਕੈਂਪਾਂ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ ਅਤੇ ਸਿਹਤ ਗੱਲਬਾਤ, <span class=\"em\">ਸਭ ਤੋਂ ਪਹਿਲਾਂ।</span>"
+        "en": "Follow Us on <span class=\"em\">Social Media</span>",
+        "pa": "ਸੋਸ਼ਲ ਮੀਡੀਆ ਤੇ <span class=\"em\">ਸਾਨੂੰ ਫਾਲੋ ਕਰੋ</span>"
       },
       {
         "tag": "p",
@@ -3466,8 +3466,8 @@
       },
       {
         "tag": "h1",
-        "en": "Book an appointment.",
-        "pa": "ਅਪੌਇੰਟਮੈਂਟ ਬੁੱਕ ਕਰੋ।"
+        "en": "Book an Appointment",
+        "pa": "ਅਪੌਇੰਟਮੈਂਟ ਬੁੱਕ ਕਰੋ"
       },
       {
         "tag": "p",
@@ -3571,8 +3571,8 @@
       },
       {
         "tag": "h2",
-        "en": "What to <span class=\"em\">bring with you.</span>",
-        "pa": "ਨਾਲ <span class=\"em\">ਕੀ ਲਿਆਉਣਾ ਹੈ।</span>"
+        "en": "What to <span class=\"em\">Bring</span>",
+        "pa": "ਨਾਲ <span class=\"em\">ਕੀ ਲਿਆਉਣਾ ਹੈ</span>"
       },
       {
         "tag": "p",
@@ -3671,8 +3671,8 @@
       },
       {
         "tag": "h2",
-        "en": "Questions families <span class=\"em\">often ask.</span>",
-        "pa": "ਪਰਿਵਾਰ <span class=\"em\">ਅਕਸਰ ਪੁੱਛਦੇ ਹਨ।</span>"
+        "en": "Frequently Asked <span class=\"em\">Questions</span>",
+        "pa": "ਅਕਸਰ ਪੁੱਛੇ ਜਾਣ ਵਾਲੇ <span class=\"em\">ਸਵਾਲ</span>"
       },
       {
         "tag": "p",
@@ -3771,8 +3771,8 @@
       },
       {
         "tag": "h1",
-        "en": "Plan your visit.",
-        "pa": "ਆਪਣਾ ਦੌਰਾ ਸੋਝੋ।"
+        "en": "Plan Your Visit",
+        "pa": "ਆਪਣੀ ਫੇਰੀ ਦੀ ਯੋਜਨਾ ਬਣਾਓ"
       },
       {
         "tag": "p",
@@ -3816,8 +3816,8 @@
       },
       {
         "tag": "h2",
-        "en": "What to <span class=\"em\">bring with you.</span>",
-        "pa": "ਨਾਲ <span class=\"em\">ਕੀ ਲਿਆਉਣਾ ਹੈ।</span>"
+        "en": "What to <span class=\"em\">Bring</span>",
+        "pa": "ਨਾਲ <span class=\"em\">ਕੀ ਲਿਆਉਣਾ ਹੈ</span>"
       },
       {
         "tag": "p",
@@ -3841,8 +3841,8 @@
       },
       {
         "tag": "h2",
-        "en": "Address and <span class=\"em\">timings.</span>",
-        "pa": "ਪਤਾ ਤੇ <span class=\"em\">ਸਮਾਂ।</span>"
+        "en": "Address and <span class=\"em\">Timings</span>",
+        "pa": "ਪਤਾ ਅਤੇ <span class=\"em\">ਸਮਾਂ</span>"
       },
       {
         "tag": "dt",

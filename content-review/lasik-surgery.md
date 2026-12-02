@@ -13,7 +13,7 @@ Meta title: LASIK Surgery in Bathinda: Eligibility and Recovery
 Meta description: LASIK at Gupta Hospital, Bathinda: who can have it, the tests before surgery, what happens on the day and recovery. Book a LASIK check with Dr. Parul Gupta.
 Label: Eye care · LASIK
 
-# LASIK surgery: freedom from glasses, if your eyes are suitable
+# LASIK Surgery: Eligibility, Procedure and Recovery
 
 LASIK is a laser treatment that reshapes the front surface of the eye, the cornea, so that light focuses correctly without glasses or contact lenses. At Gupta Hospital, every LASIK journey starts with a detailed suitability check by Dr. Parul Gupta. Many people are good candidates. Some are not, and we will tell you plainly if that is the case.
 
@@ -101,7 +101,7 @@ Expect watering, mild burning or a gritty feeling for a few hours. Vision is haz
 ### The first months
 Vision keeps settling for a few weeks. Dry eye, glare or halos around lights at night are common early and usually fade. Lubricating drops help. Follow-up visits are fixed so the doctor can confirm the eye is healing well.
 
-## Benefits and limits, honestly {text}
+## Benefits and Limitations {text}
 LASIK can free most suitable patients from daily glasses or contact lenses for distance vision. Recovery is quick, and both eyes are usually treated on the same day.
 
 It has limits. LASIK does not prevent age-related changes: most people still need reading glasses after about 40, when the eye's focusing power for near work naturally weakens. A small number of people need a second laser touch-up. Like any surgery, LASIK has risks, including dry eye, night glare, under- or over-correction and, rarely, flap problems or infection. Your doctor goes through these with you before you decide.
@@ -150,7 +150,7 @@ Meta title: ਬਠਿੰਡਾ ਵਿੱਚ ਲੇਸਿਕ ਸਰਜਰੀ: ਯ
 Meta description: ਗੁਪਤਾ ਹਸਪਤਾਲ, ਬਠਿੰਡਾ ਵਿੱਚ ਲੇਸਿਕ: ਕੌਣ ਕਰਵਾ ਸਕਦਾ ਹੈ, ਸਰਜਰੀ ਤੋਂ ਪਹਿਲਾਂ ਦੇ ਟੈਸਟ, ਉਸ ਦਿਨ ਕੀ ਹੁੰਦਾ ਹੈ ਅਤੇ ਠੀਕ ਹੋਣਾ। ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ ਨਾਲ ਲੇਸਿਕ ਜਾਂਚ ਬੁੱਕ ਕਰੋ।
 Label: ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਲੇਸਿਕ
 
-# ਲੇਸਿਕ ਸਰਜਰੀ: ਐਨਕ ਤੋਂ ਛੁਟਕਾਰਾ, ਜੇ ਤੁਹਾਡੀਆਂ ਅੱਖਾਂ ਇਸ ਦੇ ਯੋਗ ਹਨ
+# ਲੇਸਿਕ ਸਰਜਰੀ: ਯੋਗਤਾ, ਪ੍ਰਕਿਰਿਆ ਅਤੇ ਰਿਕਵਰੀ
 
 ਲੇਸਿਕ ਇੱਕ ਲੇਜ਼ਰ ਇਲਾਜ ਹੈ ਜੋ ਅੱਖ ਦੀ ਅਗਲੀ ਸਤ੍ਹਾ, ਯਾਨੀ ਕੋਰਨੀਆ, ਦੀ ਸ਼ਕਲ ਬਦਲਦਾ ਹੈ, ਤਾਂ ਜੋ ਐਨਕ ਜਾਂ ਕਾਂਟੈਕਟ ਲੈਂਜ਼ ਤੋਂ ਬਿਨਾਂ ਰੌਸ਼ਨੀ ਸਹੀ ਫੋਕਸ ਹੋਵੇ। ਗੁਪਤਾ ਹਸਪਤਾਲ ਵਿੱਚ ਹਰ ਲੇਸਿਕ ਦੀ ਸ਼ੁਰੂਆਤ ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ ਦੀ ਵਿਸਥਾਰਤ ਯੋਗਤਾ ਜਾਂਚ ਨਾਲ ਹੁੰਦੀ ਹੈ। ਬਹੁਤ ਲੋਕ ਇਸ ਦੇ ਯੋਗ ਹੁੰਦੇ ਹਨ। ਕੁਝ ਨਹੀਂ ਹੁੰਦੇ, ਅਤੇ ਜੇ ਅਜਿਹਾ ਹੋਵੇ ਤਾਂ ਅਸੀਂ ਤੁਹਾਨੂੰ ਸਾਫ਼ ਦੱਸਾਂਗੇ।
 
@@ -238,7 +238,7 @@ Label: ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਲੇਸਿਕ
 ### ਪਹਿਲੇ ਕੁਝ ਮਹੀਨੇ
 ਨਜ਼ਰ ਕੁਝ ਹਫ਼ਤਿਆਂ ਤੱਕ ਟਿਕਦੀ ਰਹਿੰਦੀ ਹੈ। ਸ਼ੁਰੂ ਵਿੱਚ ਅੱਖਾਂ ਦੀ ਖੁਸ਼ਕੀ, ਚੁੰਧਿਆਹਟ ਜਾਂ ਰਾਤ ਨੂੰ ਲਾਈਟਾਂ ਦੁਆਲੇ ਗੋਲੇ ਆਮ ਹਨ ਅਤੇ ਆਮ ਤੌਰ ਤੇ ਘਟ ਜਾਂਦੇ ਹਨ। ਨਮੀ ਵਾਲੀਆਂ ਬੂੰਦਾਂ ਮਦਦ ਕਰਦੀਆਂ ਹਨ। ਫਾਲੋ-ਅੱਪ ਮੁਲਾਕਾਤਾਂ ਤੈਅ ਕੀਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ ਤਾਂ ਜੋ ਡਾਕਟਰ ਯਕੀਨੀ ਬਣਾ ਸਕਣ ਕਿ ਅੱਖ ਠੀਕ ਤਰ੍ਹਾਂ ਭਰ ਰਹੀ ਹੈ।
 
-## ਫ਼ਾਇਦੇ ਅਤੇ ਹੱਦਾਂ, ਸਾਫ਼-ਸਾਫ਼ {text}
+## ਫ਼ਾਇਦੇ ਅਤੇ ਹੱਦਾਂ {text}
 ਲੇਸਿਕ ਨਾਲ ਜ਼ਿਆਦਾਤਰ ਯੋਗ ਮਰੀਜ਼ ਦੂਰ ਦੀ ਨਜ਼ਰ ਲਈ ਰੋਜ਼ਾਨਾ ਐਨਕ ਜਾਂ ਕਾਂਟੈਕਟ ਲੈਂਜ਼ ਤੋਂ ਛੁਟਕਾਰਾ ਪਾ ਸਕਦੇ ਹਨ। ਠੀਕ ਹੋਣਾ ਜਲਦੀ ਹੁੰਦਾ ਹੈ, ਅਤੇ ਆਮ ਤੌਰ ਤੇ ਦੋਵੇਂ ਅੱਖਾਂ ਇੱਕੋ ਦਿਨ ਕੀਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।
 
 ਇਸ ਦੀਆਂ ਹੱਦਾਂ ਵੀ ਹਨ। ਲੇਸਿਕ ਉਮਰ ਨਾਲ ਆਉਣ ਵਾਲੀਆਂ ਤਬਦੀਲੀਆਂ ਨਹੀਂ ਰੋਕਦਾ: ਲਗਭਗ 40 ਸਾਲ ਤੋਂ ਬਾਅਦ, ਜਦੋਂ ਨੇੜੇ ਵੇਖਣ ਦੀ ਤਾਕਤ ਕੁਦਰਤੀ ਤੌਰ ਤੇ ਘਟਦੀ ਹੈ, ਜ਼ਿਆਦਾਤਰ ਲੋਕਾਂ ਨੂੰ ਪੜ੍ਹਨ ਵਾਲੀ ਐਨਕ ਚਾਹੀਦੀ ਹੈ। ਥੋੜ੍ਹੇ ਲੋਕਾਂ ਨੂੰ ਦੁਬਾਰਾ ਹਲਕਾ ਲੇਜ਼ਰ ਕਰਵਾਉਣਾ ਪੈਂਦਾ ਹੈ। ਹਰ ਸਰਜਰੀ ਵਾਂਗ ਲੇਸਿਕ ਦੇ ਵੀ ਖ਼ਤਰੇ ਹਨ, ਜਿਵੇਂ ਅੱਖਾਂ ਦੀ ਖੁਸ਼ਕੀ, ਰਾਤ ਨੂੰ ਚੁੰਧਿਆਹਟ, ਨੰਬਰ ਦਾ ਘੱਟ ਜਾਂ ਵੱਧ ਠੀਕ ਹੋਣਾ, ਅਤੇ ਕਦੇ-ਕਦਾਈਂ ਫਲੈਪ ਦੀ ਸਮੱਸਿਆ ਜਾਂ ਇਨਫੈਕਸ਼ਨ। ਫ਼ੈਸਲੇ ਤੋਂ ਪਹਿਲਾਂ ਡਾਕਟਰ ਇਹ ਸਭ ਤੁਹਾਡੇ ਨਾਲ ਵਿਚਾਰਦੇ ਹਨ।

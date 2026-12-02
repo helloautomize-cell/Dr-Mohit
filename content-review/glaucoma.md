@@ -13,7 +13,7 @@ Meta title: Glaucoma Check and Treatment in Bathinda | Gupta Hospital
 Meta description: Glaucoma damages the optic nerve silently. Who should get checked, the tests and treatment with drops, laser or surgery with Dr. Parul Gupta, Gupta Hospital, Bathinda.
 Label: Eye care · Glaucoma
 
-# Glaucoma: the silent thief of sight
+# Glaucoma (Kala Motia): Symptoms, Tests and Treatment
 
 Glaucoma is damage to the optic nerve, the cable that carries pictures from the eye to the brain. Most often it is linked with raised pressure inside the eye. The most common type gives no pain and no warning: side vision fades so slowly that people notice only when a large part is gone. In Punjab it is often called kala motia. Lost sight cannot be brought back, but further loss can usually be stopped if glaucoma is found in time.
 
@@ -96,7 +96,7 @@ Meta title: ਬਠਿੰਡਾ ਵਿੱਚ ਕਾਲਾ ਮੋਤੀਆ (ਗਲ
 Meta description: ਗਲੂਕੋਮਾ ਚੁੱਪ-ਚਾਪ ਨਜ਼ਰ ਦੀ ਨਸ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾਉਂਦਾ ਹੈ। ਕਿਸ ਨੂੰ ਜਾਂਚ ਚਾਹੀਦੀ ਹੈ, ਟੈਸਟ, ਅਤੇ ਬੂੰਦਾਂ, ਲੇਜ਼ਰ ਜਾਂ ਸਰਜਰੀ ਨਾਲ ਇਲਾਜ, ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ, ਗੁਪਤਾ ਹਸਪਤਾਲ, ਬਠਿੰਡਾ।
 Label: ਅੱਖਾਂ ਦੀ ਦੇਖਭਾਲ · ਕਾਲਾ ਮੋਤੀਆ
 
-# ਗਲੂਕੋਮਾ (ਕਾਲਾ ਮੋਤੀਆ): ਨਜ਼ਰ ਦਾ ਚੁੱਪ ਚੋਰ
+# ਗਲੂਕੋਮਾ (ਕਾਲਾ ਮੋਤੀਆ): ਲੱਛਣ, ਜਾਂਚ ਅਤੇ ਇਲਾਜ
 
 ਗਲੂਕੋਮਾ ਨਜ਼ਰ ਦੀ ਨਸ ਦਾ ਨੁਕਸਾਨ ਹੈ, ਉਹ ਤਾਰ ਜੋ ਅੱਖ ਤੋਂ ਦਿਮਾਗ਼ ਤੱਕ ਤਸਵੀਰਾਂ ਲੈ ਕੇ ਜਾਂਦੀ ਹੈ। ਜ਼ਿਆਦਾਤਰ ਇਹ ਅੱਖ ਦੇ ਅੰਦਰ ਵਧੇ ਦਬਾਅ ਨਾਲ ਜੁੜਿਆ ਹੁੰਦਾ ਹੈ। ਸਭ ਤੋਂ ਆਮ ਕਿਸਮ ਵਿੱਚ ਨਾ ਦਰਦ ਹੁੰਦਾ ਹੈ ਨਾ ਕੋਈ ਚੇਤਾਵਨੀ: ਪਾਸਿਆਂ ਦੀ ਨਜ਼ਰ ਇੰਨੀ ਹੌਲੀ ਘਟਦੀ ਹੈ ਕਿ ਲੋਕਾਂ ਨੂੰ ਉਦੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ ਜਦੋਂ ਵੱਡਾ ਹਿੱਸਾ ਜਾ ਚੁੱਕਾ ਹੁੰਦਾ ਹੈ। ਗਈ ਨਜ਼ਰ ਵਾਪਸ ਨਹੀਂ ਆਉਂਦੀ, ਪਰ ਸਮੇਂ ਸਿਰ ਪਤਾ ਲੱਗੇ ਤਾਂ ਅੱਗੇ ਦਾ ਨੁਕਸਾਨ ਆਮ ਤੌਰ ਤੇ ਰੋਕਿਆ ਜਾ ਸਕਦਾ ਹੈ।
 

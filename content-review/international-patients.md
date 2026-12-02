@@ -52,10 +52,10 @@ Indian citizens living abroad and OCI cardholders usually do not need a visa. Co
 ### NABH Entry Level Certified {shield}
 The hospital is NABH Entry Level Certified, with infection control practices and documented care processes.
 
-### Specialists you can name {talk}
+### Experienced Specialists {talk}
 Knee and hip replacement, robotic-assisted knee replacement, fracture and trauma care with Dr. Mohit Gupta. Cataract, LASIK and other eye care with Dr. Parul Gupta.
 
-### Everything in one building {ot}
+### Facilities in One Building {ot}
 Modular operation theatres, a High Dependency Unit, deluxe rooms, a step-down ward after surgery, in-house X-ray, pathology laboratory and pharmacy.
 
 ### Help through your stay {hands}
@@ -148,10 +148,10 @@ Label: ਵਿਦੇਸ਼ੀ ਮਰੀਜ਼
 ### NABH ਐਂਟਰੀ ਲੈਵਲ ਪ੍ਰਮਾਣਿਤ {shield}
 ਹਸਪਤਾਲ NABH ਐਂਟਰੀ ਲੈਵਲ ਪ੍ਰਮਾਣਿਤ ਹੈ, ਇਨਫੈਕਸ਼ਨ ਕੰਟਰੋਲ ਦੇ ਤਰੀਕਿਆਂ ਅਤੇ ਲਿਖਤੀ ਦੇਖਭਾਲ ਪ੍ਰਕਿਰਿਆਵਾਂ ਨਾਲ।
 
-### ਨਾਂ ਨਾਲ ਜਾਣੇ ਜਾਂਦੇ ਮਾਹਰ {talk}
+### ਤਜਰਬੇਕਾਰ ਮਾਹਰ {talk}
 ਗੋਡਾ ਅਤੇ ਕੂਲ੍ਹਾ ਬਦਲਣਾ, ਰੋਬੋਟਿਕ ਮਦਦ ਨਾਲ ਗੋਡਾ ਬਦਲਣਾ, ਹੱਡੀ ਟੁੱਟਣ ਅਤੇ ਸੱਟਾਂ ਦਾ ਇਲਾਜ ਡਾ. ਮੋਹਿਤ ਗੁਪਤਾ ਨਾਲ। ਮੋਤੀਆਬਿੰਦ, ਲੇਸਿਕ ਅਤੇ ਅੱਖਾਂ ਦੀ ਹੋਰ ਦੇਖਭਾਲ ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ ਨਾਲ।
 
-### ਸਭ ਕੁਝ ਇੱਕੋ ਇਮਾਰਤ ਵਿੱਚ {ot}
+### ਇੱਕੋ ਇਮਾਰਤ ਵਿੱਚ ਸਹੂਲਤਾਂ {ot}
 ਮਾਡਿਊਲਰ ਆਪਰੇਸ਼ਨ ਥੀਏਟਰ, ਹਾਈ ਡਿਪੈਂਡੈਂਸੀ ਯੂਨਿਟ, ਡੀਲਕਸ ਕਮਰੇ, ਸਰਜਰੀ ਤੋਂ ਬਾਅਦ ਸਟੈੱਪ-ਡਾਊਨ ਵਾਰਡ, ਅੰਦਰ ਹੀ ਐਕਸ-ਰੇ, ਪੈਥੋਲੋਜੀ ਲੈਬ ਅਤੇ ਫਾਰਮੇਸੀ।
 
 ### ਠਹਿਰ ਦੌਰਾਨ ਮਦਦ {hands}

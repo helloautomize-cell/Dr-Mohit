@@ -43,7 +43,7 @@ export function OrthopaedicsPage({ locale }: { locale: Locale }) {
       <DeptHero
         page="orthopaedics"
         locale={locale}
-        h1Key="Bones, joints"
+        h1Key={'Orthopaedics and <span class="em">Joint Replacement</span>'}
         ledeKey="I am Dr. Mohit Gupta, fellowship-trained"
         image="ortho.hero"
         fitViewport
@@ -64,7 +64,7 @@ export function OrthopaedicsPage({ locale }: { locale: Locale }) {
             <div className="c-7">
               <span className="label">{copy('ortho-explore', 'Treatments', locale)}</span>
               <h2 style={{ marginTop: 18 }}>
-                <RichText text={copy('ortho-explore', 'Explore by', locale)} />
+                <RichText text={copy('ortho-explore', 'Treatments', locale)} />
               </h2>
             </div>
           </div>
@@ -81,7 +81,7 @@ export function OrthopaedicsPage({ locale }: { locale: Locale }) {
             <div className="c-7">
               <span className="label">{c('Services')}</span>
               <h2 style={{ marginTop: 18 }}>
-                <RichText text={c('From knee to spine,')} />
+                <RichText text={c('Orthopaedic Services')} />
               </h2>
             </div>
             <p className="lede s-8">{c('Tap a card to ask')}</p>
@@ -97,7 +97,7 @@ export function OrthopaedicsPage({ locale }: { locale: Locale }) {
             <div className="c-7">
               <span className="label">{c('Inside the knee')}</span>
               <h2 style={{ marginTop: 18 }}>
-                <RichText text={c('Every part of the knee')} />
+                <RichText text={c('Parts of the Knee and Common Problems')} />
               </h2>
             </div>
             <p className="lede s-8">{c('Tap a part of the knee')}</p>
@@ -113,7 +113,7 @@ export function OrthopaedicsPage({ locale }: { locale: Locale }) {
             <div className="c-6">
               <span className="label">{c('Arthritis')}</span>
               <h2 style={{ marginTop: 18 }}>
-                <RichText text={c('A healthy knee next to a worn one.')} />
+                <RichText text={c('Healthy Knee vs Arthritic Knee')} />
               </h2>
             </div>
             <p className="lede s-8">{c('Drag the slider')}</p>
@@ -172,7 +172,7 @@ export function OrthopaedicsPage({ locale }: { locale: Locale }) {
           <div className="c-5 rv">
             <span className="label">{c('Check yourself')}</span>
             <h2 style={{ marginTop: 18 }}>
-              <RichText text={c('What do you')} />
+              <RichText text={c('Check Your Symptoms')} />
             </h2>
             <p className="lede" style={{ marginTop: 20 }}>
               {c('Tap the ones that sound like you')}
@@ -194,7 +194,7 @@ export function OrthopaedicsPage({ locale }: { locale: Locale }) {
             <div className="c-7">
               <span className="label">{c('After joint replacement')}</span>
               <h2 style={{ marginTop: 18 }}>
-                <RichText text={c('The road back to')} />
+                <RichText text={c('Recovery After Joint Replacement')} />
               </h2>
             </div>
             <p className="lede s-8">{c('Every recovery is different')}</p>
@@ -236,7 +236,7 @@ export function OrthopaedicsPage({ locale }: { locale: Locale }) {
             <div className="c-7">
               <span className="label">{c('Arthroscopy &amp; sports injuries')}</span>
               <h2 style={{ marginTop: 18 }}>
-                <RichText text={c('Keyhole surgery,')} />
+                <RichText text={c('Arthroscopy (Keyhole Surgery)')} />
               </h2>
             </div>
             <p className="lede s-8">{c('Many injuries heal with rest')}</p>
@@ -258,7 +258,7 @@ export function OrthopaedicsPage({ locale }: { locale: Locale }) {
           <div className="c-4 rv">
             <span className="label">{c('Myths &amp; facts')}</span>
             <h2 style={{ marginTop: 18 }}>
-              <RichText text={c('What people')} />
+              <RichText text={c('Myths and Facts')} />
             </h2>
             <p className="muted" style={{ marginTop: 20 }}>
               {c('These come up often')}

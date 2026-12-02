@@ -157,19 +157,19 @@ export function FirstVisit({ locale }: { locale: Locale }) {
   const steps = [
     {
       tag: c('Listen'),
-      h3: c('The doctor listens first.'),
+      h3: c('Consultation'),
       p: c('How long it has hurt, what makes it worse'),
       Art: <ChatArt l={locale} />,
     },
     {
       tag: c('Examine'),
-      h3: c('Then a careful examination.'),
+      h3: c('Examination and X-ray'),
       p: c('The doctor checks how the joint moves, reads your X-ray'),
       Art: <KneeArt l={locale} />,
     },
     {
       tag: c('Plan'),
-      h3: c('You plan together.'),
+      h3: c('Treatment Plan'),
       p: c('The likely cause, your options from exercise to surgery'),
       Art: <PlanArt l={locale} />,
     },
@@ -181,7 +181,7 @@ export function FirstVisit({ locale }: { locale: Locale }) {
           <div className="c-7">
             <span className="label">{c('Your first visit')}</span>
             <h2 style={{ marginTop: 18 }}>
-              <RichText text={c('Every treatment starts with <span class="em">listening.</span>')} />
+              <RichText text={c('Your First Visit')} />
             </h2>
           </div>
           <div className="s-8">

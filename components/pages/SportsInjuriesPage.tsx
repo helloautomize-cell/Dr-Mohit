@@ -68,7 +68,7 @@ export function SportsInjuriesPage({ locale }: { locale: Locale }) {
       <DeptHero
         page={PAGE}
         locale={locale}
-        h1Key="Back to the field"
+        h1Key="Arthroscopy and Sports Injuries"
         ledeKey="Twisted knees, torn ligaments"
         image="ortho.sp.hero"
         align="center"
@@ -87,7 +87,7 @@ export function SportsInjuriesPage({ locale }: { locale: Locale }) {
           <div className="c-5 rv">
             <span className="label">{c('What is arthroscopy?')}</span>
             <h2 style={{ marginTop: 18 }}>
-              <RichText text={c('Surgery through')} />
+              <RichText text={c('What Is Arthroscopy?')} />
             </h2>
             <p className="lede" style={{ marginTop: 20 }}>
               {c('A thin camera goes into the joint')}
@@ -105,7 +105,7 @@ export function SportsInjuriesPage({ locale }: { locale: Locale }) {
 
       <section className="sec" style={{ background: 'var(--sky)' }}>
         <div className="wrap">
-          <SecHead page={PAGE} locale={locale} label="Common injuries" h2="Injuries we see" />
+          <SecHead page={PAGE} locale={locale} label="Common injuries" h2="Common Sports Injuries" />
           <CgGrid items={GROUPS.map((g) => ({ icon: g.icon, h3: c(g.h3), chips: g.chips.map(c) }))} label={c('Common injuries')} />
         </div>
       </section>
@@ -113,7 +113,7 @@ export function SportsInjuriesPage({ locale }: { locale: Locale }) {
 
       <section className="sec">
         <div className="wrap">
-          <SecHead page={PAGE} locale={locale} label="When to see a doctor" h2="Rest it, or" />
+          <SecHead page={PAGE} locale={locale} label="When to see a doctor" h2="When to See a Doctor" />
           <FitBoxes
             yesTitle={c('Often settles with rest and ice if')}
             yes={REST_OK.map(c)}
@@ -127,7 +127,7 @@ export function SportsInjuriesPage({ locale }: { locale: Locale }) {
 
       <section className="sec" style={{ background: 'var(--mint)' }}>
         <div className="wrap">
-          <SecHead page={PAGE} locale={locale} label="Return to sport" h2="Five stages," margin={40} />
+          <SecHead page={PAGE} locale={locale} label="Return to sport" h2="Return to Sport" margin={40} />
           <StepsTrail
             items={STAGES.map((it) => ({ icon: it.icon, h3: c(it.h3), p: c(it.p) }))}
             label={c('Return to sport')}
@@ -149,7 +149,7 @@ export function SportsInjuriesPage({ locale }: { locale: Locale }) {
           <div className="c-5 rv">
             <span className="label">{c('Procedures')}</span>
             <h2 style={{ marginTop: 18 }}>
-              <RichText text={c('Keyhole repairs')} />
+              <RichText text={c('Arthroscopic Procedures')} />
             </h2>
             <TickList items={REPAIRS.map(c)} />
           </div>

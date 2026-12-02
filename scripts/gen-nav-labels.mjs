@@ -70,7 +70,7 @@ const EXTRA = {
   'View all answers': { en: 'View all answers', pa: 'ਸਾਰੇ ਜਵਾਬ ਵੇਖੋ' },
   'International patients': { en: 'International patients', pa: 'ਵਿਦੇਸ਼ੀ ਮਰੀਜ਼' },
   'Insurance and TPA': { en: 'Insurance and TPA', pa: 'ਬੀਮਾ ਅਤੇ TPA' },
-  'Careers': { en: 'Careers', pa: 'ਨੌਕਰੀਆਂ' },
+  'Careers': { en: 'Career with Us', pa: 'ਸਾਡੇ ਨਾਲ ਕਰੀਅਰ' },
   'Patient feedback': { en: 'Patient feedback', pa: 'ਮਰੀਜ਼ ਫੀਡਬੈਕ' },
   'BMI calculator': { en: 'BMI calculator', pa: 'BMI ਕੈਲਕੁਲੇਟਰ' },
   'Follow us': { en: 'Follow us', pa: 'ਸਾਡੇ ਨਾਲ ਜੁੜੋ' },

@@ -45,7 +45,7 @@ export const ORTHO_LINKS: Record<OrthoLinkId, { href: string; icon: IconName; ti
 const EXPLORE_ORDER: OrthoLinkId[] = ['robotic', 'kneeHip', 'fractures', 'sports', 'backPain'];
 const TAIL_ORDER: OrthoLinkId[] = ['kneeHip', 'robotic', 'fractures', 'sports', 'backPain'];
 
-/** "Explore by treatment" 5-card row on /orthopaedics/ (.olinks.big). */
+/** "Treatments" 5-card row on /orthopaedics/ (.olinks.big). */
 export function ExploreLinks({ locale }: { locale: L }) {
   return (
     <Swipe className="olinks big" count={EXPLORE_ORDER.length} label={c('ortho-explore', 'Treatments', locale)}>

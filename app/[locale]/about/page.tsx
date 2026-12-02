@@ -77,7 +77,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
         <div className="wrap g12">
           <div className="c-8">
             <LabelText text={t('eyebrow')} />
-            <H1 text={c('On Power House Road since 1980.')} />
+            <H1 text={c('About Gupta Hospital')} />
             <div className="ctas" style={{ marginTop: 24 }}>
               <BookButton href="/contact/">
                 <RichText text={copy('global', 'Book appointment', l)} />
@@ -119,7 +119,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
           <ImageSlot id="about.founder" locale={l} className="rv" />
           <div className="rv">
             <LabelText text={c('Where it began')} />
-            <H2 text={c('Dr. Amrit Gupta, founder.')} style={{ marginTop: 18 }} />
+            <H2 text={c('Our Founder: <span class="em">Dr. Amrit Gupta</span>')} style={{ marginTop: 18 }} />
             <div style={{ marginTop: 20 }}>
               <Lede text={c('In 1980 Dr. Amrit Gupta opened')} />
             </div>
@@ -198,7 +198,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
       {/* 7. Values (sky) */}
       <section className="sec" style={{ background: 'var(--sky)' }}>
         <div className="wrap">
-          <SecHead label={c('What we stand for')} h2={c('Three ideas we have kept since 1980.')} />
+          <SecHead label={c('What we stand for')} h2={c('Our Values')} />
           <div className="vals" style={{ marginTop: 0 }}>
             {VALUES.map((v) => (
               <div className="rv" key={v.h}>
@@ -219,7 +219,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
         <div className="wrap g12" style={{ alignItems: 'center' }}>
           <div className="c-6 rv">
             <LabelText text={c('In the community')} />
-            <H2 text={c('Free camps in villages and colleges.')} style={{ marginTop: 18 }} />
+            <H2 text={c('Free Health Camps')} style={{ marginTop: 18 }} />
             <div style={{ marginTop: 20 }}>
               <Lede text={c('The hospital regularly holds free bone and eye screening camps')} />
             </div>
