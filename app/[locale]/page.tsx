@@ -47,7 +47,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale } = await params;
   const l = locale as Locale;
   return {
-    title: copy('home', 'Bone, eye and mental health care', l).replace(/<[^>]+>/g, ''),
+    title: copy('home', 'Orthopaedic, Eye and Mental Health Care in', l).replace(/<[^>]+>/g, ''),
     description: copy('home', 'One family of doctors on Power House Road', l),
     alternates: alternates('/', l),
   };

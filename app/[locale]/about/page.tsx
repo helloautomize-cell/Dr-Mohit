@@ -119,7 +119,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
           <ImageSlot id="about.founder" locale={l} className="rv" />
           <div className="rv">
             <LabelText text={c('Where it began')} />
-            <H2 text={c('Dr. Amrit Gupta, founder.')} style={{ marginTop: 18 }} />
+            <H2 text={c('Our Founder: <span class="em">Dr. Amrit Gupta</span>')} style={{ marginTop: 18 }} />
             <div style={{ marginTop: 20 }}>
               <Lede text={c('In 1980 Dr. Amrit Gupta opened')} />
             </div>

@@ -50,7 +50,7 @@ export function RoboticKneePage({ locale }: { locale: Locale }) {
       <DeptHero
         page="robotic-knee"
         locale={locale}
-        h1Key="Robotic-assisted knee replacement."
+        h1Key="Robotic-Assisted Knee Replacement"
         ledeKey="Gupta Hospital uses"
         image="robotic.hero"
         imStyle={{ background: '#fff', border: '1px solid var(--line)' }}

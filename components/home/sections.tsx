@@ -57,7 +57,7 @@ export function HomeHero({ locale }: { locale: L }) {
           <div className="c-7">
             <span className="label">{c('Gupta Hospital · Bathinda · Since 1980')}</span>
             <h1>
-              <RichText text={c('Bone, eye and mental health care for <span class="em">Bathinda.</span>')} />
+              <RichText text={c('Orthopaedic, Eye and Mental Health Care in <span class="em">Bathinda</span>')} />
             </h1>
             <p className="lede" style={{ marginTop: 28 }}>
               {c('One family of doctors on Power House Road for over four decades')}
