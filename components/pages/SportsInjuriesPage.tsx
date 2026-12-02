@@ -113,7 +113,7 @@ export function SportsInjuriesPage({ locale }: { locale: Locale }) {
 
       <section className="sec">
         <div className="wrap">
-          <SecHead page={PAGE} locale={locale} label="When to see a doctor" h2="Rest it, or" />
+          <SecHead page={PAGE} locale={locale} label="When to see a doctor" h2="When to See a Doctor" />
           <FitBoxes
             yesTitle={c('Often settles with rest and ice if')}
             yes={REST_OK.map(c)}

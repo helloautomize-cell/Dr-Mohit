@@ -64,7 +64,7 @@ export function OrthopaedicsPage({ locale }: { locale: Locale }) {
             <div className="c-7">
               <span className="label">{copy('ortho-explore', 'Treatments', locale)}</span>
               <h2 style={{ marginTop: 18 }}>
-                <RichText text={copy('ortho-explore', 'Explore by', locale)} />
+                <RichText text={copy('ortho-explore', 'Treatments', locale)} />
               </h2>
             </div>
           </div>
