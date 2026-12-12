@@ -44,6 +44,7 @@ export default function SiteHeader({ onMenu }: { onMenu: () => void }) {
           <span>{t('hours', { v: SITE.hours[l] })}</span>
           <a className="ubar-phone" href={SITE.phoneMainHref}>{SITE.phoneMain}</a>
           <a className="ubar-emg" href="tel:112">{t('emergency')}</a>
+          <LocaleSwitch />
           <span className="ubar-aa" role="group" aria-label={t('textsize')}>
             <button type="button" onClick={() => bump(-1)} aria-pressed={scale < 1} aria-label={`A- ${t('smaller')}`}>A-</button>
             <button type="button" onClick={() => bump(1)} aria-pressed={scale > 1} aria-label={`A+ ${t('larger')}`}>A+</button>

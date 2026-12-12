@@ -106,6 +106,7 @@ html:lang(pa) .label{font-family:var(--f-pa);letter-spacing:0;text-transform:non
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:60;background:rgba(255,255,255,.9);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
 header.sc{border-bottom-color:var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+.logo{flex:0 0 auto}
 .logo svg{height:42px;width:auto;display:block}
 nav.main{display:flex;gap:28px}
 nav.main a{position:relative;font-size:.92rem;color:var(--ink-2);padding:6px 0;transition:color .2s}
@@ -1026,6 +1027,8 @@ header.sc .wrap{height:68px}
 .ubar-phone{color:var(--brand);font-weight:500}
 .ubar-emg{color:#C62828;font-weight:500;margin-left:auto}
 .ubar-aa{display:flex;gap:2px}
+.ubar .lang{align-items:center}
+@media (min-width:1121px){.hr .lang{display:none}}
 .ubar-aa button{border:1px solid var(--line);background:#fff;border-radius:6px;padding:2px 8px;cursor:pointer;font-size:.8rem;color:var(--ink-2)}
 .ubar-aa button[aria-pressed="true"]{border-color:var(--brand);color:var(--brand)}
 .navroot{position:relative}
