@@ -67,6 +67,8 @@ const LITERALS = ['Book appointment', 'Robotic knee', 'Plan your visit'];
 const EXTRA = {
   'Patient answers': { en: 'Patient answers', pa: 'ਮਰੀਜ਼ਾਂ ਦੇ ਸਵਾਲ-ਜਵਾਬ' },
   'Patient Answers': { en: 'Patient Answers', pa: 'ਮਰੀਜ਼ਾਂ ਦੇ ਸਵਾਲ-ਜਵਾਬ' },
+  'Patient Guide': { en: 'Patient Guide', pa: 'ਮਰੀਜ਼ਾਂ ਲਈ ਗਾਈਡ' },
+  'Patient guide': { en: 'Patient guide', pa: 'ਮਰੀਜ਼ਾਂ ਲਈ ਗਾਈਡ' },
   'View all answers': { en: 'View all answers', pa: 'ਸਾਰੇ ਜਵਾਬ ਵੇਖੋ' },
   'International patients': { en: 'International patients', pa: 'ਵਿਦੇਸ਼ੀ ਮਰੀਜ਼' },
   'Insurance and TPA': { en: 'Insurance and TPA', pa: 'ਬੀਮਾ ਅਤੇ TPA' },

@@ -1,0 +1,19 @@
+/* Patient guide (/patient-guide/): reuses the answers sheet (.ans-*) — only
+   additions live here: hero icon, h3 subheadings, hub card meta line. */
+
+.guide-hero-ic{flex:none}
+.guide-hero-ic .di{width:56px;height:56px}
+.guide-hero-top{display:flex;align-items:center;gap:18px}
+.guide-hero-top>div{min-width:0}
+
+.ans-intro{margin-bottom:26px}
+
+.ans-body h3{font-size:1.08rem;font-weight:500;line-height:1.4;color:var(--ink);margin:24px 0 10px}
+
+.guide-card{display:flex;gap:14px;align-items:flex-start}
+.guide-card .sic{flex:none;width:44px;height:44px}
+.guide-card .sic .di{width:44px;height:44px}
+.guide-card-txt{min-width:0}
+.guide-card-txt b{display:block;font-weight:500;font-size:1.05rem;color:var(--ink);line-height:1.35}
+.guide-card-txt>span{display:block;margin-top:4px;color:var(--mute);font-size:.9rem;line-height:1.5}
+.guide-meta{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:6px;font-size:.8rem;color:var(--mute)}

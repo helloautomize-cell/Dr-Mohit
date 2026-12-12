@@ -8,6 +8,7 @@ import { navLabel } from './nav';
 import en from '../messages/en.json';
 import pa from '../messages/pa.json';
 import ANSWER_CRUMBS from './answers-crumbs.json';
+import GUIDE_CRUMBS from './guide-crumbs.json';
 
 // segment -> copy key in `global` (content pages)
 const SEG_LABEL: Record<string, string> = {
@@ -26,6 +27,7 @@ const SEG_LABEL: Record<string, string> = {
   'back-pain-clinic': 'Back pain clinic',
   'plan-your-visit': 'Plan your visit',
   answers: 'Patient answers',
+  'patient-guide': 'Patient guide',
   'international-patients': 'International patients',
   'insurance-and-tpa': 'Insurance and TPA',
   careers: 'Careers',
@@ -41,6 +43,9 @@ const SEG_LABEL: Record<string, string> = {
 
 // /answers/<slug>/ leaf labels (short forms of the approved page titles).
 const SEG_ANSWER = ANSWER_CRUMBS as Record<string, string>;
+
+// /patient-guide/<slug>/ leaf labels (short forms of the guide titles).
+const SEG_GUIDE = GUIDE_CRUMBS as Record<string, string>;
 
 // doctor leaf segments -> display names (locale-aware)
 const SEG_DOCTOR: Record<string, { en: string; pa: string }> = {
@@ -85,7 +90,9 @@ export function crumbTrail(pathname: string, l: Locale): Crumb[] {
         ? SEG_DOCTOR[s][l === 'pa' ? 'pa' : 'en']
         : SEG_ANSWER[s] && segs[0] === 'answers'
           ? SEG_ANSWER[s]
-          : SEG_LP[s]
+          : SEG_GUIDE[s] && segs[0] === 'patient-guide'
+            ? SEG_GUIDE[s]
+            : SEG_LP[s]
           ? msg(l, `shell.lp.${SEG_LP[s]}`)
           : SEG_LABEL[s]
             ? navLabel(SEG_LABEL[s], l)

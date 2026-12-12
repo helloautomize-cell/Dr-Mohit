@@ -22,6 +22,7 @@ export const NAV_MAIN: NavItem[] = [
   { key: 'Mental health', href: '/mental-health/' },
   { key: 'Doctors', href: '/doctors/' },
   { key: 'Patient Answers', href: '/answers/', menu: 'answers' },
+  { key: 'Patient Guide', href: '/patient-guide/' },
   { key: 'International patients', href: '/international-patients/' },
   { key: 'About', href: '/about/' },
   { key: 'Media', href: '/media/' },
