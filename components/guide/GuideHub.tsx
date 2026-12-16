@@ -54,7 +54,7 @@ export function GuideHub() {
         {GUIDE_CLUSTERS.map((c) => {
           const list = guidesIn(c.id);
           return (
-            <section key={c.id} id={anchorId(c.name)} className="ans-group" aria-labelledby={`${anchorId(c.name)}-h`}>
+            <section key={c.id} id={anchorId(c.name)} className="ans-group guide-group" aria-labelledby={`${anchorId(c.name)}-h`}>
               <div className="ans-group-h">
                 <span className="sic">
                   <Icon name={c.icon} />
@@ -63,7 +63,7 @@ export function GuideHub() {
                   <h2 id={`${anchorId(c.name)}-h`}>{c.name}</h2>
                 </div>
               </div>
-              <ul className="ans-qlist">
+              <ul className="ans-qlist guide-qlist">
                 {list.map((g) => (
                   <li key={g.slug}>
                     <Link href={guideRoute(g.slug)} prefetch={false}>
