@@ -1,5 +1,5 @@
-// /patient-guide/ hub: the 12 guides grouped into their two clusters, pillar
-// first, each card with icon, title, description, date and read time.
+// /patient-guide/ hub: the guides grouped into their clusters, pillar first,
+// each card with icon, title, description, date and read time.
 import Link from 'next/link';
 import { SITE } from '@/lib/site-config';
 import { bookingHref } from '@/lib/booking-context';
@@ -23,11 +23,11 @@ export function GuideHub() {
       <section className="ph ph-c ans-hero">
         <div className="wrap">
           <span className="label">Patient guide</span>
-          <h1>Patient guides on shoulder pain and bone health</h1>
+          <h1>Patient guides on orthopaedic conditions and recovery</h1>
           <p className="lede">
-            Plain-language guides on shoulder pain, frozen shoulder, rotator cuff tears, dislocation, arthroscopy,
-            osteoporosis, bone density testing and fracture prevention. Each guide is prepared by the Gupta Hospital
-            team and medically reviewed by Dr. Mohit Gupta.
+            Plain-language guides on shoulder pain, bone health, foot, ankle and hand problems, arthritis and joint
+            replacement preparation. Each guide is prepared by the Gupta Hospital team and medically reviewed by
+            Dr. Mohit Gupta.
           </p>
           <div className="ctas">
             <a className="btn btn-brand" href={book}>

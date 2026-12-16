@@ -1,9 +1,10 @@
-// Patient guide: 12 doctor-approved articles under /patient-guide/ in two
-// clusters (shoulder pain and injuries; osteoporosis and bone health). Text
-// lives in resources/content/patient-guide.en.json (approved by Dr. Mohit
-// Gupta, 12 Dec 2026) and is rendered unchanged. Server-only: this module is
-// imported by server components and the sitemap; breadcrumb labels come from
-// the small lib/guide-crumbs.json instead.
+// Patient guide: 24 doctor-approved articles under /patient-guide/ in four
+// clusters (shoulder pain and injuries; osteoporosis and bone health; foot,
+// ankle and hand problems; arthritis and joint health). Text lives in
+// resources/content/patient-guide.en.json (batch 1 approved 12 Dec 2026,
+// batch 2 approved 15 Dec 2026) and is rendered unchanged. Server-only: this
+// module is imported by server components and the sitemap; breadcrumb labels
+// come from the small lib/guide-crumbs.json instead.
 import raw from '../resources/content/patient-guide.en.json';
 import type { IconName } from '@/components/icons';
 import { SITE_BASE, doctorId } from './seo';
@@ -21,6 +22,8 @@ export interface GuideSection {
   blocks: GuideBlock[];
 }
 
+export type GuideClusterId = 'shoulder' | 'bone' | 'foot-hand' | 'arthritis';
+
 export interface Guide {
   n: number;
   slug: string;
@@ -28,7 +31,7 @@ export interface Guide {
   description: string;
   h1: string;
   primaryKeyword: string;
-  cluster: 'shoulder' | 'bone';
+  cluster: GuideClusterId;
   pillar: boolean;
   icon: IconName;
   readMin: number;
@@ -57,7 +60,7 @@ export function getGuide(slug: string): Guide | undefined {
 }
 
 export interface GuideCluster {
-  id: 'shoulder' | 'bone';
+  id: GuideClusterId;
   name: string;
   icon: IconName;
 }
@@ -66,18 +69,26 @@ export interface GuideCluster {
 export const GUIDE_CLUSTERS: GuideCluster[] = [
   { id: 'shoulder', name: 'Shoulder Pain and Injuries', icon: 'arm' },
   { id: 'bone', name: 'Osteoporosis and Bone Health', icon: 'bone' },
+  { id: 'foot-hand', name: 'Foot, Ankle and Hand Problems', icon: 'walk' },
+  { id: 'arthritis', name: 'Arthritis Beyond the Knee and Joint Health', icon: 'body' },
 ];
 
-export const guidesIn = (id: 'shoulder' | 'bone') =>
-  GUIDES.filter((g) => g.cluster === id).sort((a, b) => a.n - b.n);
+export const guidesIn = (id: GuideClusterId) => GUIDES.filter((g) => g.cluster === id).sort((a, b) => a.n - b.n);
 
 export const pillarOf = (g: Guide) => GUIDES.find((x) => x.cluster === g.cluster && x.pillar);
 
+const CROSS_CLUSTER: Record<GuideClusterId, GuideClusterId> = {
+  shoulder: 'bone',
+  bone: 'shoulder',
+  'foot-hand': 'arthritis',
+  arthritis: 'foot-hand',
+};
+
 /** Related guides for one page: the rest of its cluster, pillar first, then
-    the other cluster's pillar. */
+    the closest related cluster's pillar. */
 export function relatedGuides(g: Guide, max = 6): Guide[] {
   const own = guidesIn(g.cluster).filter((x) => x.slug !== g.slug);
-  const other = GUIDES.find((x) => x.cluster !== g.cluster && x.pillar);
+  const other = GUIDES.find((x) => x.cluster === CROSS_CLUSTER[g.cluster] && x.pillar);
   return [...own, ...(other ? [other] : [])].slice(0, max);
 }
 
@@ -153,7 +164,7 @@ export function guideHubLd() {
     url,
     name: 'Patient guides from Gupta Hospital orthopaedics',
     description:
-      'Plain-language guides on shoulder pain and injuries and on osteoporosis and bone health, reviewed by Dr. Mohit Gupta.',
+      'Plain-language guides on shoulder pain, bone health, foot, ankle and hand problems, arthritis and joint replacement preparation, reviewed by Dr. Mohit Gupta.',
     inLanguage: 'en-IN',
     isPartOf: { '@id': `${SITE_BASE}/#website` },
     breadcrumb: { '@id': `${url}#breadcrumb` },

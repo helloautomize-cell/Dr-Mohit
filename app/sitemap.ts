@@ -72,9 +72,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }
   // Patient guide: English only (the /pa/ copies are noindex). Each article
   // carries its own publish date.
+  const latestGuide = GUIDES.reduce((latest, g) => (g.published > latest ? g.published : latest), GUIDES[0]?.published ?? '2026-12-01');
   out.push({
     url: `${base}${GUIDE_ROUTE}`,
-    lastModified: new Date('2026-12-01T00:00:00Z'),
+    lastModified: new Date(`${latestGuide}T00:00:00Z`),
     changeFrequency: 'monthly',
     priority: 0.7,
   });

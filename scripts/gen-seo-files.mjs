@@ -11,6 +11,8 @@ const site = JSON.parse(readFileSync(join(ROOT, 'resources/content/site-content.
 const ortho = JSON.parse(readFileSync(join(ROOT, 'resources/content/ortho-subpages.en-pa.json'), 'utf8'));
 // Patient answers (/answers/): doctor-approved question pages, English only.
 const answers = JSON.parse(readFileSync(join(ROOT, 'resources/content/answers.en.json'), 'utf8'));
+// Patient guides (/patient-guide/): longer doctor-approved guides, English only.
+const guides = JSON.parse(readFileSync(join(ROOT, 'resources/content/patient-guide.en.json'), 'utf8'));
 // Pages written for review (content-review/*.md -> review-pages.json, built
 // first at prebuild). Markers are stripped, so unconfirmed facts never appear.
 const review = JSON.parse(readFileSync(join(ROOT, 'resources/content/review-pages.json'), 'utf8'));
@@ -30,6 +32,20 @@ function reviewText(p, lang) {
 }
 const mdPlain = (s) => s.replace(/\*\*(.+?)\*\*/g, '$1').replace(/\[(.+?)\]\((.+?)\)/g, '$1');
 const ANSWER_GROUPS = [...new Set(answers.map((a) => a.cluster))];
+const GUIDE_GROUP_NAMES = {
+  shoulder: 'Shoulder pain and injuries',
+  bone: 'Bone and joint health',
+  'foot-hand': 'Foot, ankle and hand problems',
+  arthritis: 'Arthritis and joint health',
+};
+const GUIDE_GROUPS = [...new Set(guides.map((g) => g.cluster))];
+function textBlockLines(b) {
+  if (b.t === 'p') return [mdPlain(b.x)];
+  if (b.t === 'h3') return [`### ${mdPlain(b.x)}`];
+  if (b.t === 'ul') return b.items.map((i) => `- ${mdPlain(i)}`);
+  if (b.t === 'ol') return b.items.map((i, n) => `${n + 1}. ${mdPlain(i)}`);
+  return [b.head, ...b.rows].map((r) => r.map(mdPlain).join(' | '));
+}
 function answerText(a) {
   const out = [`# ${a.h1}`, '', `Short answer: ${mdPlain(a.quick)}`, '', 'Key points:', ...a.keyPoints.map((k) => `- ${mdPlain(k)}`)];
   for (const s of a.body) {
@@ -44,6 +60,18 @@ function answerText(a) {
   out.push('', '## Frequently asked questions');
   for (const f of a.faqs) out.push('', `Q: ${f.q}`, `A: ${mdPlain(f.a)}`);
   out.push('', `Medically reviewed by Dr. Mohit Gupta, last reviewed ${a.reviewed}.`, `Sources: ${a.refs.join(' / ')}`);
+  return out.join('\n');
+}
+
+function guideText(g) {
+  const out = [`# ${g.h1}`, '', `Short answer: ${mdPlain(g.quick)}`, '', ...g.intro.flatMap(textBlockLines), '', 'Key points:', ...g.keyPoints.map((k) => `- ${mdPlain(k)}`)];
+  for (const s of g.body) {
+    out.push('', `## ${mdPlain(s.h)}`, ...s.blocks.flatMap(textBlockLines));
+  }
+  out.push('', '## Final thoughts', ...g.finalThoughts.flatMap(textBlockLines));
+  out.push('', '## Frequently asked questions');
+  for (const f of g.faqs) out.push('', `Q: ${f.q}`, `A: ${mdPlain(f.a)}`);
+  out.push('', `Medically reviewed by Dr. Mohit Gupta. Published ${g.published}, last reviewed ${g.reviewed}.`);
   return out.join('\n');
 }
 
@@ -290,6 +318,15 @@ const llmsLines = [
     ...answers.filter((a) => a.cluster === g).map((a) => `- ${a.h1}: ${BASE}/answers/${a.slug}/`),
   ]),
   '',
+  '## Patient guides: detailed orthopaedic guides',
+  '',
+  `All guides, grouped by topic: ${BASE}/patient-guide/ (prepared by the Gupta Hospital team, medically reviewed by Dr. Mohit Gupta)`,
+  ...GUIDE_GROUPS.flatMap((group) => [
+    '',
+    `### ${GUIDE_GROUP_NAMES[group] ?? group}`,
+    ...guides.filter((guide) => guide.cluster === group).map((guide) => `- ${guide.h1}: ${BASE}/patient-guide/${guide.slug}/`),
+  ]),
+  '',
   '## Words patients use (English, Punjabi, Hindi)',
   '',
   '- Knee pain: goda dard (Punjabi), ghutne ka dard (Hindi)',
@@ -380,6 +417,11 @@ for (const lang of ['en', 'pa']) {
     for (const a of answers) {
       full.push(`\n${'#'.repeat(72)}\n# Patient answer: ${a.h1}\n# ${BASE}/answers/${a.slug}/\n${'#'.repeat(72)}\n`);
       full.push(answerText(a));
+      full.push('');
+    }
+    for (const guide of guides) {
+      full.push(`\n${'#'.repeat(72)}\n# Patient guide: ${guide.h1}\n# ${BASE}/patient-guide/${guide.slug}/\n${'#'.repeat(72)}\n`);
+      full.push(guideText(guide));
       full.push('');
     }
   }
