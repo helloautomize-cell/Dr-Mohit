@@ -1409,3 +1409,18 @@ header.sc .wrap{height:68px}
 .dqa{--dqa-book:var(--grad-brand)}
 
 @media print{.dqa{display:none!important}}
+/* ── Premium CTA kit (Dec 2026): glass arrow chip with launch, aurora shift on Book ── */
+@keyframes dm-launch{0%{transform:translateX(0)}45%{transform:translateX(20px)}45.1%{transform:translateX(-20px)}100%{transform:translateX(0)}}
+@keyframes dm-shift{0%{background-position:0% 50%}100%{background-position:200% 50%}}
+body .btn .ar{position:relative;width:32px;height:32px;margin-right:-4px;border-radius:50%;display:inline-grid;place-items:center;font-size:0;overflow:hidden;background:rgba(255,255,255,.2);transform:rotate(-45deg);transition:transform .4s var(--ease),background .3s}
+body .btn .ar::after{content:"";width:15px;height:15px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat}
+body .btn{padding-right:10px}
+body .btn:hover .ar{transform:rotate(-45deg) scale(1.08);background:rgba(255,255,255,.32)}
+body .btn:hover .ar::after{animation:dm-launch .6s cubic-bezier(.65,0,.35,1)}
+body .btn-line .ar,body .btn-ink .ar{background:color-mix(in srgb,currentColor 12%,transparent)}
+body .btn-book{background-size:200% 100%}
+body .btn-book:hover{animation:dm-shift 2s linear infinite;box-shadow:0 0 0 6px color-mix(in srgb,var(--brand) 16%,transparent),0 18px 34px -14px color-mix(in srgb,var(--brand) 80%,transparent)}
+body .btn-brand:hover{box-shadow:0 0 0 6px color-mix(in srgb,var(--brand) 16%,transparent),0 18px 34px -14px color-mix(in srgb,var(--brand) 80%,transparent)}
+body .v2-btn .v2-ic{overflow:hidden}
+body .v2-btn:hover .v2-ic{transform:none;animation:dm-launch .6s cubic-bezier(.65,0,.35,1)}
+@media (prefers-reduced-motion:reduce){body .btn:hover .ar::after,body .btn-book:hover,body .v2-btn:hover .v2-ic{animation:none}}
