@@ -1,0 +1,240 @@
+{
+ "n": 27,
+ "slug": "cataract-lens-options",
+ "title": "Cataract Lens Options: Monofocal, Toric or Multifocal",
+ "description": "Cataract lens options compared: monofocal, toric and multifocal IOLs, who each suits, glasses after surgery, night haloes and questions to ask your eye surgeon.",
+ "h1": "Monofocal vs Multifocal vs Toric Lens: Choosing the Right IOL",
+ "primaryKeyword": "cataract lens options",
+ "cluster": "cataract",
+ "pillar": false,
+ "icon": "lens",
+ "readMin": 5,
+ "published": "2026-12-11",
+ "reviewed": "2026-12-11",
+ "crumb": "Cataract lens options",
+ "doctor": "parul",
+ "about": {
+  "@type": "MedicalProcedure",
+  "name": "Intraocular lens implantation"
+ },
+ "intro": [
+  {
+   "t": "p",
+   "x": "Cataract lens options decide how you see at different distances after surgery and how much you may rely on glasses. During cataract surgery, the cloudy natural lens is replaced with a clear artificial lens called an intraocular lens (IOL). This article compares monofocal, toric and multifocal lenses, the three types listed at Gupta Hospital, Bathinda, and explains how the choice is usually made. For the whole process, from symptoms to recovery, see [Cataract Surgery Guide: Symptoms, Lens Options, Procedure and Recovery](/patient-guide/cataract-surgery-guide/)."
+  }
+ ],
+ "quick": "A monofocal lens gives clear vision at one distance, usually far, and most people still need reading glasses. A toric lens corrects significant astigmatism as well as replacing the cataract. A multifocal lens aims to give both far and near vision with less need for glasses, but can cause haloes or glare at night and does not suit every eye. The right choice depends on your eye measurements, eye health and daily habits.",
+ "body": [
+  {
+   "h": "What Is an Intraocular Lens?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "An IOL is a small, clear lens, usually made of acrylic or a similar material, that is placed inside the eye during cataract surgery. In phaco surgery it is folded and passed through a small opening into the capsule that held the natural lens, where it unfolds. It is meant to stay in place for life and is not felt once the eye has healed."
+    },
+    {
+     "t": "p",
+     "x": "Before surgery, measurements called biometry are taken to calculate the lens power. These include the length of the eye and the curve of the cornea."
+    }
+   ]
+  },
+  {
+   "h": "How Do the Three Lens Types Compare?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Monofocal",
+      "Toric",
+      "Multifocal"
+     ],
+     "rows": [
+      [
+       "Main purpose",
+       "Clear vision at one distance",
+       "Corrects significant astigmatism",
+       "Vision at more than one distance"
+      ],
+      [
+       "Glasses afterwards",
+       "Usually reading glasses",
+       "Reading glasses often still needed",
+       "Less dependence, not guaranteed"
+      ],
+      [
+       "Night haloes or glare",
+       "Less common",
+       "Similar to monofocal",
+       "More likely in some people"
+      ],
+      [
+       "Who it may not suit",
+       "Suits most eyes",
+       "Little benefit without significant astigmatism",
+       "Retinal disease, advanced glaucoma, significant dry eye"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What Does a Monofocal Lens Do?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A monofocal lens focuses at one distance. Most people have it set for distance, so that driving, walking and watching television are clear without glasses, and they wear reading glasses for close work such as reading, sewing or using a phone."
+    },
+    {
+     "t": "p",
+     "x": "Monofocal lenses are the most widely used type. They tend to give good contrast and fewer night-time light effects than multifocal lenses, and they suit many people well, including those with glaucoma or retinal disease."
+    },
+    {
+     "t": "p",
+     "x": "Some people choose monovision, where one eye is set for distance and the other for near. This does not suit everyone, and your surgeon can explain whether it is worth considering."
+    }
+   ]
+  },
+  {
+   "h": "When Is a Toric Lens Recommended?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Astigmatism is an uneven curve of the cornea, shaped more like a rugby ball than a football. It blurs vision at all distances. Standard lenses do not correct significant astigmatism, so a person may still need glasses for distance after surgery."
+    },
+    {
+     "t": "p",
+     "x": "A toric lens has correction built in and is placed at a planned angle to cancel out the astigmatism. It can reduce the need for distance glasses in people with significant corneal astigmatism. Reading glasses are usually still needed if the toric lens is monofocal. The pre-surgery measurements show whether you would benefit."
+    }
+   ]
+  },
+  {
+   "h": "What Are the Trade-Offs of a Multifocal Lens?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A multifocal lens has rings or zones that split light to focus at more than one distance. The aim is useful far and near vision, and sometimes intermediate vision for computer use, with less need for glasses."
+    },
+    {
+     "t": "p",
+     "x": "The trade-offs are worth understanding:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Some people see haloes, rings or glare around lights, especially at night",
+      "Contrast may be slightly lower, which can matter in dim light",
+      "The brain often takes a period to adapt",
+      "Not every eye is suitable, particularly with retinal disease, macular problems, advanced glaucoma or significant dry eye"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A multifocal lens can reduce dependence on glasses, but cannot guarantee you will never need them."
+    }
+   ]
+  },
+  {
+   "h": "Which Lens Is Best for Cataract Surgery?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "There is no best lens for everyone. Your eye surgeon will weigh:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "The health of your retina, optic nerve and cornea",
+      "How much astigmatism you have",
+      "Your work, hobbies and daily routine",
+      "How much you drive at night",
+      "Your expectations about glasses",
+      "Cost and your scheme or insurance cover"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "It helps to think about which tasks matter most. A farmer who drives a tractor at dawn, a retired teacher who reads all day and a shopkeeper who works on a computer may each prefer a different lens. If you have diabetes, [Cataract Surgery in Diabetics: Precautions and Timing](/patient-guide/cataract-surgery-diabetes/) explains why the retina affects lens choice."
+    }
+   ]
+  },
+  {
+   "h": "Does Lens Choice Affect Cost?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Yes. Lens type is one of the factors that affects the overall cost of cataract surgery, along with tests and medicines. Gupta Hospital is empanelled under Ayushman Bharat (PM-JAY) and also treats ECHS and CAPF beneficiaries, with cashless treatment through listed insurers. What is covered depends on the scheme or policy, so ask the help desk once your lens choice is discussed."
+    }
+   ]
+  },
+  {
+   "h": "What Should You Ask Your Eye Surgeon?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Do I have astigmatism, and would a toric lens help?",
+      "Is my eye suitable for a multifocal lens?",
+      "Which tasks will still need glasses with each option?",
+      "How might night driving be affected?",
+      "Does my scheme or insurance cover this lens?"
+     ]
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Monofocal lenses give clear vision at one distance; reading glasses are usually still needed.",
+  "Toric lenses correct significant astigmatism along with the cataract.",
+  "Multifocal lenses aim to reduce glasses use but may cause haloes and do not suit every eye.",
+  "The right lens depends on your eye health, measurements, habits and expectations."
+ ],
+ "finalThoughts": [
+  {
+   "t": "p",
+   "x": "Lens choice is a shared decision. Bring a list of what you do in a typical day, and be honest about how you feel about wearing glasses. Dr. Parul Gupta and the eye team at Gupta Hospital can explain which lenses suit your eyes after a full examination. Call the eye department on +91 99886 32241."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Which lens is best for cataract surgery?",
+   "a": "No single lens is best for everyone. A monofocal lens suits many people and usually means wearing reading glasses. A toric lens helps if you have significant astigmatism. A multifocal lens aims to reduce glasses use but may cause night haloes and does not suit every eye. Your eye surgeon will recommend options after checking your eye health and measurements."
+  },
+  {
+   "q": "Will I need glasses with a monofocal lens?",
+   "a": "Usually, yes, for some tasks. If a monofocal lens is set for distance, most people see well for driving and watching television but need reading glasses for close work. Some people choose monovision, with one eye set for distance and the other for near, though this does not suit everyone. Your surgeon can explain the options."
+  },
+  {
+   "q": "Who should not get a multifocal lens?",
+   "a": "Multifocal lenses may not suit people with retinal disease, macular problems, advanced glaucoma, significant dry eye or certain corneal conditions. They may also be less suitable for people who drive a lot at night or who need very sharp contrast. Your eye surgeon will check whether your eyes are suitable before recommending this type."
+  },
+  {
+   "q": "What is a toric lens used for?",
+   "a": "A toric lens is used for people with significant astigmatism, an uneven curve of the cornea that blurs vision at all distances. The lens has correction built in and is placed at a planned angle. It can reduce dependence on distance glasses, though reading glasses are usually still needed if the lens is monofocal."
+  },
+  {
+   "q": "Can the lens be changed later if I am not happy?",
+   "a": "An IOL is meant to stay in the eye for life. In uncommon situations a lens may need to be repositioned or exchanged, but this is a further operation with its own risks. This is why it helps to discuss your needs and expectations carefully with your eye surgeon before surgery, so the choice fits your eyes and lifestyle."
+  }
+ ],
+ "consult": "[Dr. Parul Gupta](/doctors/dr-parul-gupta/) and the eye team at Gupta Hospital, Bathinda can answer questions about cataract lens options. To book, call or message [+91 99886 32241](tel:+919988632241).",
+ "related": [
+  {
+   "text": "Cataract surgery and lens options",
+   "href": "/eye-care/cataract/"
+  },
+  {
+   "text": "Insurance and scheme cover",
+   "href": "/insurance-and-tpa/"
+  }
+ ],
+ "disclaimer": "This article is general information and not a diagnosis; please see a doctor about your own symptoms."
+}

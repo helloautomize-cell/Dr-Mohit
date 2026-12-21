@@ -1,0 +1,585 @@
+{
+ "n": 25,
+ "slug": "cataract-surgery-guide",
+ "title": "Cataract Surgery in Bathinda: Lenses and Recovery",
+ "description": "Cataract surgery explained: early symptoms, when to operate, phaco day-care surgery, monofocal, toric and multifocal lenses, risks and recovery in Bathinda.",
+ "h1": "Cataract Surgery Guide: Symptoms, Lens Options, Procedure and Recovery",
+ "primaryKeyword": "cataract surgery",
+ "cluster": "cataract",
+ "pillar": true,
+ "icon": "cataract",
+ "readMin": 17,
+ "published": "2026-12-08",
+ "reviewed": "2026-12-08",
+ "crumb": "Cataract surgery",
+ "doctor": "parul",
+ "about": {
+  "@type": "MedicalProcedure",
+  "name": "Cataract surgery"
+ },
+ "intro": [
+  {
+   "t": "p",
+   "x": "Cataract surgery is an operation that removes the cloudy natural lens of the eye and replaces it with a clear artificial lens, and it is the only treatment that removes a cataract. It matters because a cataract slowly dims and blurs vision, which can make reading, driving, cooking and recognising faces harder, and it is one of the most common reasons older adults lose clear sight. This guide explains how a cataract shows itself, how it is diagnosed, when surgery is worth considering, how phaco surgery and lens choice work, what happens on the day and what recovery usually looks like."
+  },
+  {
+   "t": "p",
+   "x": "At Gupta Hospital, Bathinda, cataract care is provided by the eye department, led by Dr. Parul Gupta, a cataract and eye surgeon (MBBS, MS Ophthalmology, Punjab Medical Council Reg. No. 36757) with specialised training in phacoemulsification (phaco) cataract surgery. The department has its own modular operation theatre, and the hospital website lists cataract surgery as day care."
+  }
+ ],
+ "quick": "Cataract surgery is considered when a cloudy lens starts to affect daily life and updated glasses no longer help enough. A cataract does not need to be \"ripe\" first. In phaco surgery, the cloudy lens is broken up and removed through a very small opening and replaced with an intraocular lens (IOL), usually under local anaesthesia and as day care, so most people go home the same day. The lens can be monofocal, toric or multifocal, and the right choice depends on your eye measurements, eye health and daily needs. Recovery is gradual, with eye drops, a few precautions and follow-up visits.",
+ "body": [
+  {
+   "h": "What Is a Cataract (Motia Bind)?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A cataract is clouding of the natural lens inside the eye. The lens sits behind the coloured iris and the pupil, and its job is to focus light onto the retina, the light-sensitive layer at the back of the eye. When the lens is clear, the image is sharp. When parts of it become cloudy, light scatters and the image becomes dim, blurred or glary."
+    },
+    {
+     "t": "p",
+     "x": "In Punjabi and Hindi, cataract is often called motia bind or chitta motia. It is different from kala motia, which is the common name for glaucoma. Glaucoma damages the optic nerve, often without early symptoms, while a cataract affects the lens and can be corrected by surgery. The two can exist in the same eye, which is one reason a full eye check matters."
+    },
+    {
+     "t": "p",
+     "x": "A cataract is not a growth or a film on the surface of the eye. It forms inside the lens itself, so it cannot be scraped off, wiped away or dissolved with drops."
+    }
+   ]
+  },
+  {
+   "h": "What Causes Cataract and Who Gets It?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Most cataracts are linked with age. Over many years, proteins inside the lens slowly change and clump together, making the lens hazy and often yellowish. This usually starts after middle age and progresses over months to years."
+    },
+    {
+     "t": "p",
+     "x": "Some factors can make a cataract appear earlier or progress faster:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Diabetes",
+      "Long-term use of steroid medicines, as tablets, inhalers, creams or eye drops",
+      "Smoking",
+      "Eye injury or previous eye surgery",
+      "Long exposure to strong sunlight without eye protection",
+      "Some other eye conditions, such as long-standing inflammation inside the eye"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Babies and children can also have cataract, sometimes from birth. Childhood cataract needs early assessment by an eye specialist, because a cloudy lens in a young child can affect how vision develops. This guide is about adult cataract."
+    }
+   ]
+  },
+  {
+   "h": "What Are the Symptoms of Cataract?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The symptoms of cataract usually come on slowly, so people often adjust without noticing how much their vision has changed. Family members sometimes notice first, for example when a parent stops driving after dark or holds the newspaper close to the window."
+    },
+    {
+     "t": "p",
+     "x": "Common symptoms include:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Cloudy, dim or blurred vision, as if looking through a dirty window",
+      "Glare from headlights, sunlight or tube lights, and haloes around lights at night",
+      "Colours looking faded or yellowish",
+      "Needing brighter light to read or sew",
+      "Frequent changes in glasses power",
+      "Double vision in one eye, in some people",
+      "Briefly being able to read without reading glasses, often called \"second sight\", which usually reflects a developing cataract rather than real improvement"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The table below links common complaints with what they may mean. It is a guide to what to mention at an eye check, not a way to diagnose yourself."
+    },
+    {
+     "t": "table",
+     "head": [
+      "What you notice",
+      "What it may point to",
+      "What to do"
+     ],
+     "rows": [
+      [
+       "Glare and haloes, especially at night",
+       "Cataract, dry eye, corneal problems or an old glasses prescription",
+       "Book a routine eye check; avoid night driving if it feels unsafe"
+      ],
+      [
+       "Faded or yellowish colours in one eye",
+       "Cataract, often in the centre of the lens",
+       "Book a routine eye check"
+      ],
+      [
+       "New glasses needed every few months",
+       "Cataract changing the eye's focus",
+       "Book an eye check before buying another pair"
+      ],
+      [
+       "Blur that glasses do not correct",
+       "Cataract, retinal problems or other conditions",
+       "Book an eye check soon"
+      ],
+      [
+       "Sudden loss of vision, curtain or shadow, or severe pain with redness",
+       "Not typical of cataract; may be a retinal or glaucoma emergency",
+       "Seek urgent care the same day"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Early signs are covered in more detail in [Early Signs of Cataract: Glare, Faded Colours and Frequent Glasses Changes](/patient-guide/early-signs-of-cataract/)."
+    }
+   ]
+  },
+  {
+   "h": "What Else Can Blur Vision Besides Cataract?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Blurred vision in an older adult is not always a cataract. Other common causes include a simple change in glasses power, dry eye, glaucoma, diabetic retinopathy (damage to the small blood vessels of the retina from diabetes), age-related macular degeneration and corneal problems."
+    },
+    {
+     "t": "p",
+     "x": "Some of these need timely treatment to protect sight, and some, such as glaucoma, cause little or no blurring until late. This is why \"it is just motia, I will wait\" is not a safe assumption. An eye examination tells you what is actually causing the change and whether more than one problem is present."
+    }
+   ]
+  },
+  {
+   "h": "How Is a Cataract Diagnosed?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A cataract is diagnosed with an eye examination. A typical check includes:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "A vision test with a letter chart",
+      "Refraction, to see whether glasses can improve vision",
+      "A slit lamp examination, in which a microscope with a bright light lets the doctor see the lens and judge the type and density of the cataract",
+      "Measurement of eye pressure, which helps screen for glaucoma",
+      "A dilated examination of the retina and optic nerve, after drops widen the pupil"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Dilating drops blur vision for a few hours, so it helps to bring someone with you and not to drive yourself home."
+    },
+    {
+     "t": "p",
+     "x": "If surgery is planned, further measurements called biometry are taken. These include the length of the eye and the curvature of the cornea, the clear front window of the eye. They are used to calculate the power of the artificial lens and to check for astigmatism."
+    }
+   ]
+  },
+  {
+   "h": "Can a Cataract Be Treated Without Surgery?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A cataract cannot be removed or reversed without surgery. No eye drop, tablet, diet or home remedy has been shown to dissolve a cataract, and putting home preparations into the eye can cause irritation or infection."
+    },
+    {
+     "t": "p",
+     "x": "What non-surgical steps can do is help you manage a mild cataract for a time:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Updated glasses, if a new prescription still improves vision",
+      "Anti-glare coating on glasses and sunglasses outdoors",
+      "Brighter, well-placed lighting for reading and cooking",
+      "A magnifying glass for small print",
+      "Avoiding night driving if glare makes it unsafe"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These measures do not stop the cataract from progressing. Regular reviews let your eye doctor tell you when they are no longer enough."
+    }
+   ]
+  },
+  {
+   "h": "When Is the Right Time for Cataract Surgery?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The right time for cataract surgery is usually when the cataract starts to limit your daily life and glasses no longer help enough. There is no single vision number that decides it for everyone. Your eye surgeon will consider what you find difficult, such as reading, driving, recognising faces, working or moving around safely, along with the examination findings."
+    },
+    {
+     "t": "p",
+     "x": "Sometimes surgery is advised for medical reasons as well. A dense cataract can block the doctor's view of the retina, which matters for people with diabetes or retinal disease who need regular retina checks. In some eyes, a very advanced cataract can raise eye pressure or cause inflammation."
+    },
+    {
+     "t": "h3",
+     "x": "Does a Cataract Need to Be Ripe Before Surgery?"
+    },
+    {
+     "t": "p",
+     "x": "No. A cataract does not need to be \"ripe\" before surgery. The idea of waiting for a cataract to ripen comes from older surgical methods. With modern surgery, waiting until a cataract is very hard can make the operation more complex. Your eye surgeon will suggest the right time based on how much the cataract affects your vision and daily activities."
+    },
+    {
+     "t": "h3",
+     "x": "Is There an Age Limit for Cataract Surgery?"
+    },
+    {
+     "t": "p",
+     "x": "There is no fixed upper age limit. Fitness for surgery is judged on general health and the state of the eye. Many older adults with heart disease, diabetes or high blood pressure have cataract surgery, with their other conditions checked and controlled beforehand."
+    }
+   ]
+  },
+  {
+   "h": "What Is Phaco Cataract Surgery?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Phacoemulsification, usually called phaco, is a method of cataract surgery in which the surgeon makes a very small opening at the edge of the cornea, uses a fine ultrasound probe to break the cloudy lens into tiny pieces and gently removes them. A foldable intraocular lens is then placed inside the thin capsule that held the natural lens, where it unfolds and stays."
+    },
+    {
+     "t": "p",
+     "x": "Because the opening is small, it is often self-sealing, and stitches are usually not needed. Phaco is generally done under local anaesthesia, with numbing drops or an injection around the eye, so you stay awake but the eye is numb. Phaco is the method of cataract surgery listed by Gupta Hospital."
+    },
+    {
+     "t": "h3",
+     "x": "How Is Phaco Different From MSICS?"
+    },
+    {
+     "t": "p",
+     "x": "Manual small incision cataract surgery (MSICS) is another established method, widely used in India. The lens is removed in one piece through a slightly larger, tunnel-shaped opening without ultrasound. Both methods aim to remove the cloudy lens and place a clear one, and the choice depends on the eye, the cataract and the setting. [Phaco vs Manual Small Incision Cataract Surgery (MSICS): Differences Explained](/patient-guide/phaco-vs-msics-cataract-surgery/) compares the two in plain language."
+    },
+    {
+     "t": "h3",
+     "x": "Is Laser Used to Remove the Cataract?"
+    },
+    {
+     "t": "p",
+     "x": "Many people ask for \"laser cataract surgery\". In standard phaco surgery, the lens is broken up with ultrasound, not a laser. A laser is commonly used later in a different situation, to clear a cloudy capsule behind the artificial lens (described in the risks section below). Ask your eye surgeon if you are unsure what a particular term means."
+    }
+   ]
+  },
+  {
+   "h": "Which Lens Is Best for Cataract Surgery?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "There is no single best lens for everyone. The artificial lens, called an intraocular lens (IOL), is chosen for your eye after measurements and an examination, and the main options listed by Gupta Hospital are monofocal, toric and multifocal lenses."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Lens type",
+      "What it does",
+      "Glasses after surgery",
+      "Points to consider"
+     ],
+     "rows": [
+      [
+       "Monofocal",
+       "Focuses at one distance, usually far",
+       "Reading glasses usually needed for near work",
+       "Widely used; good contrast; suits many eyes, including those with other eye conditions"
+      ],
+      [
+       "Toric",
+       "Corrects significant astigmatism as well as replacing the cataract",
+       "Less need for distance glasses in suitable eyes; reading glasses often still needed",
+       "Only useful if astigmatism is significant; placed at a planned angle"
+      ],
+      [
+       "Multifocal",
+       "Splits light to focus at more than one distance",
+       "Aims to reduce dependence on glasses; cannot guarantee freedom from them",
+       "Haloes or glare at night in some people; may not suit eyes with retinal disease, advanced glaucoma or significant dry eye"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Your eye surgeon will weigh the health of your retina and optic nerve, the amount of astigmatism, how you spend your day, how much you drive at night and how you feel about wearing glasses. Lens type also affects cost and what a scheme or insurance policy covers. [Monofocal vs Multifocal vs Toric Lens: Choosing the Right IOL](/patient-guide/cataract-lens-options/) explains each option and the trade-offs in more detail."
+    }
+   ]
+  },
+  {
+   "h": "How Should You Prepare for Cataract Surgery?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Preparation usually starts at the consultation where surgery is planned. You may be asked to:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Have biometry and any other eye scans needed",
+      "Get blood sugar, blood pressure and other routine checks done",
+      "Bring a list of all your medicines, including blood thinners, diabetes medicines and any eye drops",
+      "Tell the team about allergies, previous eye problems or surgery, and medicines for prostate problems, as some can affect the pupil during surgery",
+      "Arrange for a family member to come with you and take you home"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Do not stop or change any medicine, including blood thinners or insulin, unless your doctor tells you to. The eye team will give you individual instructions about eating, medicines and any drops before surgery."
+    },
+    {
+     "t": "h3",
+     "x": "What Extra Care Do People With Diabetes Need?"
+    },
+    {
+     "t": "p",
+     "x": "People with diabetes can have cataract surgery, with some extra planning. Blood sugar should be reasonably controlled, and the retina is checked carefully for diabetic retinopathy and macular oedema (swelling of the central retina), which may need treatment before or around the time of surgery. Closer follow-up afterwards is common. [Cataract Surgery in Diabetics: Precautions and Timing](/patient-guide/cataract-surgery-diabetes/) covers this in detail."
+    }
+   ]
+  },
+  {
+   "h": "What Happens on the Day of Cataract Surgery?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Cataract surgery at Gupta Hospital is done as day care, which means you usually come in, have the operation and go home the same day. The general flow described on the hospital website is:"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "Arrival and admission, followed by drops to widen the pupil",
+      "Numbing of the eye with drops or a local injection",
+      "The operation itself in the eye department's modular operation theatre, which for phaco usually takes a short time",
+      "A period of rest and observation after surgery",
+      "Going home the same day, usually with a shield or protective glasses over the eye",
+      "A check-up the next day"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Your own timings may differ, and the team will tell you when to arrive and how long to plan for."
+    },
+    {
+     "t": "p",
+     "x": "During surgery, you lie on your back with your face covered by a sterile sheet, leaving the eye open. You may see light and movement but not the details of the operation. Many people feel some pressure but little pain. If you feel uncomfortable or need to cough, tell the team instead of moving your head."
+    },
+    {
+     "t": "h3",
+     "x": "Are Both Eyes Operated Together?"
+    },
+    {
+     "t": "p",
+     "x": "Usually not. When both eyes have cataract, they are commonly operated one at a time on separate days, so the first eye can be checked before the second is done. The gap between the two operations is decided by your eye surgeon."
+    }
+   ]
+  },
+  {
+   "h": "What Is Recovery Like After Cataract Surgery?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Recovery after cataract surgery is usually gradual. Many people notice brighter colours and clearer vision within days, but vision can be blurred at first and continues to settle over the following weeks. Some scratchiness, watering and light sensitivity are common early on. How quickly vision settles depends on the eye, the density of the cataract and any other eye conditions."
+    },
+    {
+     "t": "p",
+     "x": "After surgery, you will be given eye drops to reduce the chance of infection and control inflammation. Which drops, how often and for how long varies from person to person, so follow the written schedule your eye team gives you. Do not stop drops early because the eye feels fine."
+    },
+    {
+     "t": "h3",
+     "x": "What Should You Avoid After Cataract Surgery?"
+    },
+    {
+     "t": "p",
+     "x": "Common advice in the early weeks includes not rubbing or pressing the eye, keeping soap and tap water out of it, wearing the shield at night as advised, avoiding dust, smoke and heavy lifting, and asking before you drive, swim or go back to dusty work. Reading, television and phone use are usually fine in moderation. [Do's and Don'ts After Cataract Surgery: Eye Drops, Bathing and Screen Time](/patient-guide/dos-and-donts-after-cataract-surgery/) gives practical advice on bathing, cooking, prayer, screen time and drops."
+    },
+    {
+     "t": "h3",
+     "x": "When Will I Get New Glasses?"
+    },
+    {
+     "t": "p",
+     "x": "Your glasses prescription usually changes after cataract surgery. Most people are advised to wait until the eye has settled before buying new glasses, and your eye doctor will tell you when to have a final glasses check. With a monofocal lens set for distance, reading glasses are usually still needed."
+    }
+   ]
+  },
+  {
+   "h": "What Are the Risks of Cataract Surgery?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Cataract surgery is one of the most commonly performed operations, but no surgery is risk-free. Possible problems include:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Infection inside the eye (endophthalmitis), which is uncommon but serious",
+      "Inflammation, which is usually controlled with drops",
+      "Raised eye pressure",
+      "Swelling of the cornea or the macula, which can blur vision for a time",
+      "Retinal detachment, where the retina separates from the back of the eye",
+      "A lens that is not in the ideal position, or a power that leaves some need for glasses",
+      "Haloes or glare, particularly with multifocal lenses"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A common later issue is posterior capsule opacification, sometimes called an \"after-cataract\". The thin capsule behind the artificial lens becomes cloudy months or years after surgery, and vision blurs again. The cataract has not come back. This is usually treated with a short laser procedure called YAG laser capsulotomy, done in the clinic."
+    },
+    {
+     "t": "p",
+     "x": "Your eye surgeon will explain which risks apply to your eye, especially if you have diabetes, glaucoma, a very dense cataract or a previous eye injury."
+    }
+   ]
+  },
+  {
+   "h": "When Should You Seek Urgent Help?",
+   "kind": "when",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Contact the eye department or go to an emergency department the same day if, after cataract surgery or at any time, you notice:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Increasing pain or worsening redness",
+      "Vision getting worse instead of better",
+      "Sudden flashes, many new floaters, or a curtain or shadow over your vision",
+      "Discharge from the eye",
+      "Severe eye pain with headache, nausea or haloes"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Gupta Hospital's emergency services are open 24 hours. In a medical emergency, call 108 or 112. The eye department can be reached on +91 99886 32241."
+    }
+   ]
+  },
+  {
+   "h": "How Can Family Members Help?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Family support makes the process easier, especially for an older parent. A son, daughter or daughter-in-law can come to the consultation and help describe what has changed, note down the instructions, accompany the patient on the day of surgery and help with drops at home. Keeping the house free of dust and smoke, helping with hair wash, and making sure follow-up visits are kept all help the eye heal well. For someone who lives alone, it is worth arranging extra help for the first few days before surgery."
+    }
+   ]
+  },
+  {
+   "h": "Cataract Surgery in Bathinda: What Should You Know Before Visiting Gupta Hospital?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Gupta Hospital is on Power House Road, Bathinda, and sees patients from Bathinda and nearby areas such as Mansa, Muktsar, Faridkot and Barnala, as well as Sirsa and Dabwali in Haryana and Sri Ganganagar and Hanumangarh in Rajasthan. Dr. Parul Gupta consults in Punjabi, Hindi and English, and you can send previous eye reports on WhatsApp before travelling."
+    },
+    {
+     "t": "p",
+     "x": "The hospital is empanelled under Ayushman Bharat (PM-JAY) and treats Ex-Servicemen Contributory Health Scheme (ECHS) and CAPF beneficiaries, with cashless treatment through listed insurers. For PM-JAY, bring your Ayushman card and Aadhaar, and eligibility is checked on the day. What a scheme or policy covers depends on its terms. The [insurance and TPA page](/insurance-and-tpa/) lists accepted insurers."
+    },
+    {
+     "t": "p",
+     "x": "The overall cost of cataract surgery depends on several factors, including the lens type, the tests needed, medicines and any scheme or insurance cover. Prices are not given here because they vary with these choices. The eye department can explain the options after your examination."
+    }
+   ]
+  },
+  {
+   "h": "What Questions Should You Ask Your Eye Surgeon?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Is the cataract the main cause of my blurred vision, or is something else also present?",
+      "Is now the right time for surgery, or can glasses help for a while?",
+      "Do I have astigmatism, and would a toric lens help?",
+      "Is my eye suitable for a multifocal lens?",
+      "Which tasks will still need glasses after surgery?",
+      "What should I do about my blood thinners or diabetes medicines?",
+      "How long will I need to avoid dust, bathing over the head and driving?",
+      "When will the second eye be done, if both need surgery?"
+     ]
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "A cataract is clouding of the eye's natural lens, and surgery is the only way to remove it. Drops and home remedies cannot dissolve it.",
+  "Surgery is considered when the cataract limits daily life; it does not need to be \"ripe\" first.",
+  "Phaco surgery removes the cataract through a very small opening, usually under local anaesthesia and as day care.",
+  "Monofocal, toric and multifocal lenses each have trade-offs, and the choice depends on your eye and your daily needs.",
+  "Recovery is gradual and needs drops, simple precautions and follow-up; sudden pain, redness or falling vision needs urgent attention."
+ ],
+ "finalThoughts": [
+  {
+   "t": "p",
+   "x": "Deciding on cataract surgery is less about the cataract on its own and more about what you want to see clearly again: the newspaper, faces across the room, the road at dusk or the stitches on a phulkari. Writing down these tasks before your consultation helps the eye surgeon plan the timing and the lens with you. If your vision has become dim or glary, an eye check can show whether a cataract is the cause and when surgery might help. To speak with the eye department at Gupta Hospital, Bathinda, call +91 99886 32241."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does a cataract need to be ripe before surgery?",
+   "a": "No. A cataract does not need to be ripe before surgery. The idea of waiting for ripening comes from older surgical methods. With modern phaco surgery, a very hard cataract can make the operation more complex. Surgery is usually considered when the cataract affects your daily life and glasses no longer help enough, and your eye surgeon will suggest the right time."
+  },
+  {
+   "q": "Can eye drops cure a cataract?",
+   "a": "No eye drop, tablet or home remedy has been shown to dissolve or reverse a cataract. Surgery is the only treatment that removes it. Updated glasses, anti-glare coating and better lighting can help with a mild cataract for some time. Putting home preparations into the eye can cause irritation or infection, so it is best avoided."
+  },
+  {
+   "q": "Is cataract surgery painful?",
+   "a": "Cataract surgery is usually done under local anaesthesia, with numbing drops or an injection around the eye, so most people feel some pressure but little pain. You stay awake and may see light and movement. After surgery, mild scratchiness or discomfort is common for a few days. Increasing pain is not normal and should be reported to the eye team straight away."
+  },
+  {
+   "q": "How long does cataract surgery take, and can I go home the same day?",
+   "a": "At Gupta Hospital, cataract surgery is done as day care, so most people go home the same day after a period of rest. The operation itself usually takes a short time, but you should plan for several hours at the hospital for preparation, surgery and observation. A check-up is usually arranged for the next day. Your own timings may differ."
+  },
+  {
+   "q": "Which lens is best for cataract surgery?",
+   "a": "No single lens is best for everyone. A monofocal lens gives clear vision at one distance, and reading glasses are usually needed. A toric lens also corrects significant astigmatism. A multifocal lens aims to reduce dependence on glasses but can cause night haloes and does not suit every eye. Your eye surgeon recommends options after examining your eye."
+  },
+  {
+   "q": "Can a cataract come back after surgery?",
+   "a": "A cataract cannot come back once the natural lens has been removed. However, the thin capsule behind the artificial lens can become cloudy months or years later, which is called posterior capsule opacification. It blurs vision in a similar way. It is usually treated with a short YAG laser procedure in the clinic, without another operation."
+  },
+  {
+   "q": "When can I drive after cataract surgery?",
+   "a": "This depends on how quickly your vision settles, whether the other eye also has a cataract and whether your vision meets the legal standard for driving. Most people are asked not to drive until the eye surgeon has checked them and agrees it is safe. Night driving may take longer to feel comfortable if you notice glare."
+  }
+ ],
+ "consult": "[Dr. Parul Gupta](/doctors/dr-parul-gupta/) and the eye team at Gupta Hospital, Bathinda can answer questions about cataract surgery. To book, call or message [+91 99886 32241](tel:+919988632241).",
+ "related": [
+  {
+   "text": "Phaco cataract surgery in Bathinda",
+   "href": "/eye-care/cataract/"
+  },
+  {
+   "text": "Glaucoma (kala motia) checks",
+   "href": "/eye-care/glaucoma/"
+  },
+  {
+   "text": "Diabetic retinopathy checks",
+   "href": "/eye-care/diabetic-retinopathy/"
+  },
+  {
+   "text": "Insurance and TPA cover",
+   "href": "/insurance-and-tpa/"
+  }
+ ],
+ "disclaimer": "This article is general information and not a diagnosis; please see a doctor about your own symptoms."
+}

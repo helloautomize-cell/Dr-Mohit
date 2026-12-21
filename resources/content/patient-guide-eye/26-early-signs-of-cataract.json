@@ -1,0 +1,219 @@
+{
+ "n": 26,
+ "slug": "early-signs-of-cataract",
+ "title": "Early Signs of Cataract: Glare, Colours and Glasses",
+ "description": "Early signs of cataract include glare, haloes, faded colours and frequent glasses changes. Learn what they mean, what else causes them and when to get checked.",
+ "h1": "Early Signs of Cataract: Glare, Faded Colours and Frequent Glasses Changes",
+ "primaryKeyword": "early signs of cataract",
+ "cluster": "cataract",
+ "pillar": false,
+ "icon": "bulb",
+ "readMin": 5,
+ "published": "2026-12-09",
+ "reviewed": "2026-12-09",
+ "crumb": "Early signs of cataract",
+ "doctor": "parul",
+ "about": {
+  "@type": "MedicalCondition",
+  "name": "Cataract"
+ },
+ "intro": [
+  {
+   "t": "p",
+   "x": "The early signs of cataract are often small: more glare from lights, colours that look a little dull, or needing new glasses more often than before. Because a cataract usually forms slowly, these changes are easy to miss or put down to age. This article explains the early signs of motia bind, why they happen, what else can cause them and when to have your eyes checked. For the full picture of cataract treatment, see our pillar guide, [Cataract Surgery Guide: Symptoms, Lens Options, Procedure and Recovery](/patient-guide/cataract-surgery-guide/)."
+  }
+ ],
+ "quick": "The early signs of cataract are glare and haloes around lights, faded or yellowish colours, needing brighter light to read, and frequent changes in glasses power. Some people briefly find they can read without glasses. These signs are not proof of cataract, because other eye conditions can cause similar changes. An eye examination with a slit lamp confirms the cause.",
+ "body": [
+  {
+   "h": "Why Do Early Cataract Signs Appear?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The natural lens inside the eye is normally clear. With age and factors such as diabetes, long-term steroid use or smoking, proteins in the lens start to clump. Light passing through these hazy patches scatters instead of focusing cleanly on the retina. Scattered light causes glare and lowers contrast, and a yellowing lens filters colours."
+    },
+    {
+     "t": "p",
+     "x": "Different types of cataract tend to show different early signs:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Type of cataract",
+      "Where it forms",
+      "Typical early sign"
+     ],
+     "rows": [
+      [
+       "Nuclear",
+       "Centre of the lens",
+       "Changing glasses power, especially more short-sighted for distance; faded colours"
+      ],
+      [
+       "Cortical",
+       "Spoke-like changes at the edge of the lens",
+       "Glare from lights"
+      ],
+      [
+       "Posterior subcapsular",
+       "Back surface of the lens",
+       "Glare and trouble reading early on; can occur in younger people or those on steroids"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Why Do Lights Cause Glare and Haloes?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Glare is one of the commonest early complaints. Oncoming headlights may seem to flood your vision when driving at night. Sunlight may feel harsh, and tube lights or LED bulbs may look as if they have rings or starbursts around them."
+    },
+    {
+     "t": "p",
+     "x": "For someone who drives, especially on highways around Bathinda after dark, this can become a safety issue before the letter chart shows much change. If night glare makes you uneasy behind the wheel, mention it to your eye doctor even if your daytime vision seems fine."
+    }
+   ]
+  },
+  {
+   "h": "Why Do Colours Look Faded or Yellowish?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "As the lens yellows, whites can look cream, blues can look duller and colours lose their brightness. Because this happens slowly, many people only realise how much colour they had lost after surgery on one eye, when they compare the two eyes."
+    },
+    {
+     "t": "p",
+     "x": "A simple home check is to cover one eye at a time and look at a white wall or sheet. If one eye sees it as noticeably yellower or dimmer, that is worth reporting."
+    }
+   ]
+  },
+  {
+   "h": "Why Does My Glasses Power Keep Changing?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A cataract in the centre of the lens can change how the eye focuses. Distance vision often becomes more short-sighted, so a person may need a new prescription every few months instead of every few years."
+    },
+    {
+     "t": "p",
+     "x": "Some people find they can suddenly read without their reading glasses. This is often called \"second sight\". It feels like an improvement, but it usually reflects the lens changing as a cataract develops, and it tends to be temporary."
+    }
+   ]
+  },
+  {
+   "h": "What Else Can Cause These Symptoms?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Several conditions can look like early cataract:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "A simple change in glasses power",
+      "Dry eye, which can blur vision and cause glare",
+      "Diabetic changes in the retina",
+      "Age-related macular degeneration, which affects central vision",
+      "Glaucoma (kala motia), which is often silent at first",
+      "Corneal problems"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Some of these, such as glaucoma and diabetic retinopathy, need timely treatment to protect sight. This is one reason not to assume blurred vision is \"just motia\" and wait it out at home."
+    }
+   ]
+  },
+  {
+   "h": "How Is Early Cataract Confirmed?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "An eye check usually includes a vision test, refraction to see whether glasses help, a slit lamp examination of the lens, eye pressure measurement and a dilated check of the retina. Dilating drops can blur your vision for a few hours, so bring someone with you."
+    },
+    {
+     "t": "p",
+     "x": "Finding a cataract does not mean you need surgery straight away. A mild cataract can often be managed with updated glasses, anti-glare coating and better lighting, with regular review. A cataract also does not need to be \"ripe\" before surgery; surgery becomes worth discussing when it starts to limit everyday life."
+    }
+   ]
+  },
+  {
+   "h": "When Should You See an Eye Doctor?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Book an eye check if:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Glare or haloes bother you, especially when driving at night",
+      "Colours look faded in one or both eyes",
+      "You need new glasses more often than usual",
+      "Reading or recognising faces has become harder",
+      "You have diabetes, have used steroids for a long time, or have had an eye injury"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Seek urgent care the same day, or call 108 or 112, if you have sudden loss of vision, a curtain or shadow over your sight, sudden flashes or many new floaters, or severe eye pain with redness, headache and nausea. These are not typical of cataract."
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Glare, haloes, faded colours and frequent glasses changes are common early signs of cataract.",
+  "Briefly reading without glasses (\"second sight\") can be part of a developing cataract, not an improvement.",
+  "Glaucoma, diabetic retinopathy and other conditions can cause similar changes, so an eye check matters.",
+  "A mild cataract does not mean immediate surgery; glasses and monitoring may help for a while."
+ ],
+ "finalThoughts": [
+  {
+   "t": "p",
+   "x": "Family members are often the first to notice small changes, such as a parent who has stopped driving after dark or holds the newspaper closer to the window. If you have seen these signs, an eye examination can give a clear answer. At Gupta Hospital, Bathinda, Dr. Parul Gupta and the eye team offer refraction and cataract screening, with consultations in Punjabi, Hindi and English. You can reach the eye department on +91 99886 32241."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is usually the first sign of cataract?",
+   "a": "There is no single first sign for everyone. Many people first notice glare from headlights or bright light, a need for more light to read, or frequent changes in glasses power. Others notice colours looking dull or yellowish. Because these changes come on slowly, they are easy to miss, and an eye examination is the only way to confirm a cataract."
+  },
+  {
+   "q": "Can a cataract improve my reading vision?",
+   "a": "Sometimes, briefly. A cataract in the centre of the lens can change the eye's focus so that a person can read without glasses for a while. This is often called second sight. It usually reflects a developing cataract rather than a real improvement, and it does not last. It is a good reason to have your eyes checked."
+  },
+  {
+   "q": "Is glare at night always caused by cataract?",
+   "a": "No. Night glare can also come from dry eye, an outdated glasses prescription, corneal problems or some other eye conditions. Cataract is a common cause in older adults, but an eye examination is needed to find the actual reason. If glare makes night driving feel unsafe, avoid driving at night until you have been checked."
+  },
+  {
+   "q": "Do early cataract signs mean I need surgery now?",
+   "a": "Not necessarily. A mild cataract can often be managed for some time with updated glasses, anti-glare coating and better lighting, along with regular eye checks. Surgery is usually considered when the cataract starts to affect daily tasks such as reading, driving or recognising faces. Your eye surgeon will help you decide on timing."
+  },
+  {
+   "q": "At what age do cataract signs start?",
+   "a": "Most age-related cataracts begin after the fifties or sixties, but the speed of change varies a lot. Cataract can appear earlier in people with diabetes, those on long-term steroid medicines, smokers or people who have had an eye injury. Babies and children can also have cataract, which needs an early assessment by an eye specialist."
+  }
+ ],
+ "consult": "[Dr. Parul Gupta](/doctors/dr-parul-gupta/) and the eye team at Gupta Hospital, Bathinda can answer questions about early signs of cataract. To book, call or message [+91 99886 32241](tel:+919988632241).",
+ "related": [
+  {
+   "text": "Cataract treatment at Gupta Hospital",
+   "href": "/eye-care/cataract/"
+  },
+  {
+   "text": "Glaucoma checks",
+   "href": "/eye-care/glaucoma/"
+  }
+ ],
+ "disclaimer": "This article is general information and not a diagnosis; please see a doctor about your own symptoms."
+}
