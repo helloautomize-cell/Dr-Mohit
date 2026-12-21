@@ -1,0 +1,271 @@
+{
+ "n": 29,
+ "slug": "dos-and-donts-after-cataract-surgery",
+ "title": "Do's and Don'ts After Cataract Surgery",
+ "description": "Do's and don'ts after cataract surgery: eye drops as prescribed, bathing and hair wash, screen time, cooking, prayer and warning signs that need urgent care.",
+ "h1": "Do's and Don'ts After Cataract Surgery: Eye Drops, Bathing and Screen Time",
+ "primaryKeyword": "do's and don'ts after cataract surgery",
+ "cluster": "cataract",
+ "pillar": false,
+ "icon": "drop",
+ "readMin": 5,
+ "published": "2026-12-15",
+ "reviewed": "2026-12-15",
+ "crumb": "After cataract surgery",
+ "doctor": "parul",
+ "about": {
+  "@type": "MedicalProcedure",
+  "name": "Cataract surgery"
+ },
+ "intro": [
+  {
+   "t": "p",
+   "x": "The do's and don'ts after cataract surgery are a short list of habits that help the eye heal well in the first weeks. Most people can do light daily activities soon after phaco surgery, but some things are best avoided for a while. This article covers eye drops, bathing, screen time, sleep and daily routine, and the warning signs to report. It is general guidance; your own surgeon's written instructions always come first. For the procedure itself and lens choice, see [Cataract Surgery Guide: Symptoms, Lens Options, Procedure and Recovery](/patient-guide/cataract-surgery-guide/)."
+  }
+ ],
+ "quick": "After cataract surgery, use your eye drops exactly as prescribed, avoid rubbing or pressing the eye, keep soap, water and dust out of it for the period advised, and wear an eye shield or protective glasses as told. Reading, television and phone use are usually fine in moderation. Contact your eye surgeon straight away for increasing pain, worsening redness or falling vision.",
+ "body": [
+  {
+   "h": "What Are the Main Do's and Don'ts at a Glance?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Do",
+      "Don't"
+     ],
+     "rows": [
+      [
+       "Use drops exactly as your written schedule says",
+       "Stop drops early or add drops on your own"
+      ],
+      [
+       "Wash hands before touching the eye area",
+       "Rub, squeeze or press the eye"
+      ],
+      [
+       "Wear the shield at night as advised",
+       "Splash tap water or soap into the eye"
+      ],
+      [
+       "Wear protective glasses outdoors",
+       "Sit near smoke, dust or kitchen fumes"
+      ],
+      [
+       "Keep follow-up appointments",
+       "Drive until your doctor agrees"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "How Should You Use Eye Drops After Cataract Surgery?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Eye drops are prescribed after surgery to reduce the chance of infection and control inflammation. Which drops, how often and for how long varies between patients, so follow the schedule your eye team gives you in writing. This article does not give a drop schedule."
+    },
+    {
+     "t": "p",
+     "x": "Do:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Wash your hands before putting in drops",
+      "Pull the lower lid down gently and let the drop fall in, without the bottle tip touching the eye",
+      "Leave a gap of a few minutes between different drops, as advised",
+      "Keep a simple chart, or ask a family member to tick off each dose",
+      "Bring all your drops to the follow-up visit"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Don't:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Stop drops early because the eye feels fine",
+      "Share drops, or use old bottles from a previous surgery",
+      "Add any drop, herbal remedy or home preparation on your own",
+      "Press hard on the eye while putting drops in"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "If you also use drops for glaucoma or another condition, ask your eye doctor whether to continue them."
+    }
+   ]
+  },
+  {
+   "h": "When Can You Bathe and Wash Your Hair?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The main aim is to keep tap water, soap and shampoo out of the operated eye while the wound heals, because they can carry germs or irritate the eye."
+    },
+    {
+     "t": "p",
+     "x": "Do:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Bathe from the neck down in the early period, as advised",
+      "Clean your face gently with a clean, damp cloth, avoiding the operated eye",
+      "Wash hair leaning backwards, as at a salon, with someone helping, once your doctor allows"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Don't:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Splash water directly on your face",
+      "Swim or use a pond, canal or pool until your doctor clears you",
+      "Use eye make-up or kajal (surma) until advised"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The exact period varies, so ask your surgeon when normal bathing can resume."
+    }
+   ]
+  },
+  {
+   "h": "Can You Watch TV or Use a Phone After Cataract Surgery?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Using your eyes does not harm the operated eye. Reading, watching television and using a phone are usually allowed soon after surgery. The eye may feel tired, dry or watery, so take regular breaks and stop if it becomes uncomfortable."
+    },
+    {
+     "t": "p",
+     "x": "Vision may be blurry for a while, and your glasses prescription will likely change, so reading may be harder until new glasses are given. Avoid buying new glasses too early; your doctor usually prescribes them once the eye has settled."
+    }
+   ]
+  },
+  {
+   "h": "How Should You Sleep After Cataract Surgery?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Wear the eye shield at night for the period advised, so you do not rub the eye in sleep. If you are told to, sleep on your back or on the side opposite the operated eye. Do not rub, squeeze or press the eye, even if it itches."
+    }
+   ]
+  },
+  {
+   "h": "When Can You Cook, Pray and Return to Work?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Light activities such as walking around the house, eating and sitting outdoors in clean surroundings are usually fine. Things often advised against for a period include:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Heavy lifting and strenuous exercise",
+      "Bending down with the head low for long periods",
+      "Dust, smoke, wind and kitchen fumes, such as working near a chulha or tandoor, or in the fields during harvest",
+      "Driving, until your vision meets the legal standard and your doctor agrees"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Many people ask about bowing during prayer or touching the forehead to the ground. Ask your surgeon how long to avoid this. Office work is often possible early, while dusty or physical work may need more time. Sunglasses or protective glasses help outdoors against dust and glare."
+    }
+   ]
+  },
+  {
+   "h": "What Are the Warning Signs After Cataract Surgery?",
+   "kind": "when",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Mild scratchiness, watering and blurry vision are common in the first days. Contact your eye surgeon straight away, or go to an emergency department, if you notice:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Increasing pain",
+      "Worsening redness or swelling",
+      "Vision getting worse, not better",
+      "Flashes, many new floaters, or a curtain or shadow over vision",
+      "Discharge from the eye",
+      "Severe headache with nausea or vomiting"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Gupta Hospital's emergency services are open 24 hours. In a medical emergency, call 108 or 112. The eye department can be reached on +91 99886 32241."
+    }
+   ]
+  },
+  {
+   "h": "How Can the Family Help?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A family member can make the first weeks much easier by helping with drops, keeping the house free of dust and smoke, helping with hair wash, and coming to follow-up visits. For an older parent living alone, extra help for a few days is worth arranging before surgery. If the patient has diabetes, [Cataract Surgery in Diabetics: Precautions and Timing](/patient-guide/cataract-surgery-diabetes/) explains the extra follow-up that may be needed."
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Use eye drops exactly as your eye team prescribes, and do not stop or add drops on your own.",
+  "Keep water, soap and dust out of the operated eye for the period advised.",
+  "Reading, television and phone use are usually fine with breaks.",
+  "Report increasing pain, worsening redness or falling vision immediately."
+ ],
+ "finalThoughts": [
+  {
+   "t": "p",
+   "x": "Most of these precautions are short-term, and the list may look longer than it feels in practice. Keep your written instructions somewhere visible, and write down questions for your follow-up visit. Dr. Parul Gupta and the eye team at Gupta Hospital, Bathinda can answer any doubts during your recovery."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "When can I take a head bath after cataract surgery?",
+   "a": "This depends on your surgeon's advice and how your eye is healing. In the early period, most people are asked to bathe from the neck down and keep water and shampoo out of the operated eye. Hair can often be washed leaning backwards with help once your doctor allows. Ask at your follow-up visit when a normal head bath is safe."
+  },
+  {
+   "q": "Can I watch TV or use my phone after cataract surgery?",
+   "a": "Usually, yes. Using your eyes does not harm the operated eye. Reading, watching television and using a phone are generally allowed soon after surgery, in moderation. The eye may feel tired, dry or watery, so take breaks. Vision may stay blurry until the eye settles and new glasses are prescribed."
+  },
+  {
+   "q": "What should I do if I miss a dose of eye drops?",
+   "a": "Follow the instruction on your written schedule if it covers missed doses. If it does not, call the eye department and ask, rather than doubling up on your own. If you often miss doses, a written chart, a phone reminder or a family member's help makes them easier to remember. Bring all your drops to the next visit."
+  },
+  {
+   "q": "Can I cook after cataract surgery?",
+   "a": "Light kitchen tasks may be possible, but smoke, steam, oil splashes and fumes can irritate a healing eye. Many surgeons advise avoiding cooking over a chulha, tandoor or smoky stove for a period. Ask your surgeon when it is safe to return to regular cooking, and wear protective glasses when you do."
+  },
+  {
+   "q": "Is it normal for my eye to feel gritty after surgery?",
+   "a": "A gritty, scratchy or watery feeling is common in the first days after cataract surgery and usually settles gradually. Mild blurring and sensitivity to light are also common. However, increasing pain, worsening redness, discharge or falling vision are not normal, and you should contact your eye surgeon or an emergency department straight away."
+  }
+ ],
+ "consult": "[Dr. Parul Gupta](/doctors/dr-parul-gupta/) and the eye team at Gupta Hospital, Bathinda can answer questions about do's and don'ts after cataract surgery. To book, call or message [+91 99886 32241](tel:+919988632241).",
+ "related": [
+  {
+   "text": "Day-care cataract surgery at Gupta Hospital",
+   "href": "/eye-care/cataract/"
+  },
+  {
+   "text": "Contact Gupta Hospital",
+   "href": "/contact/"
+  }
+ ],
+ "disclaimer": "This article is general information and not a diagnosis; please see a doctor about your own symptoms."
+}

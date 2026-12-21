@@ -1,0 +1,236 @@
+{
+ "n": 32,
+ "slug": "eye-pressure-iop-test-normal-range",
+ "title": "Eye Pressure Test: Normal IOP Range and High Readings",
+ "description": "How is the eye pressure test done, what is a normal IOP reading and does a high number mean glaucoma? A plain-language guide to your results and next steps.",
+ "h1": "Eye Pressure (IOP) Test: What Is Normal and What High Numbers Mean",
+ "primaryKeyword": "eye pressure test",
+ "cluster": "eye-screening",
+ "pillar": false,
+ "icon": "assess",
+ "readMin": 5,
+ "published": "2026-12-12",
+ "reviewed": "2026-12-12",
+ "crumb": "Eye pressure test",
+ "doctor": "parul",
+ "about": {
+  "@type": "MedicalTest",
+  "name": "Tonometry"
+ },
+ "intro": [
+  {
+   "t": "p",
+   "x": "An eye pressure test measures the fluid pressure inside your eye, called intraocular pressure (IOP), and is one of the main checks for glaucoma (kala motia), a condition that slowly damages the optic nerve. A high reading on a report often causes worry, but the number is only one part of the picture. This article explains how the test is done, what counts as a usual reading, what a high number means and which tests may follow."
+  }
+ ],
+ "quick": "Eye pressure is measured in millimetres of mercury (mmHg). Readings of roughly 10 to 21 mmHg are often described as the usual range in adults, but this is a guide and what is safe differs from person to person. A high reading does not by itself mean you have glaucoma, and a normal reading does not rule it out. Your eye doctor reads the pressure together with the optic nerve, side vision and corneal thickness before deciding anything.",
+ "body": [
+  {
+   "h": "What Is Intraocular Pressure?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The front part of the eye makes a clear fluid that nourishes it and keeps its shape. This fluid drains away through a small channel where the iris meets the cornea. When production and drainage are balanced, eye pressure stays steady."
+    },
+    {
+     "t": "p",
+     "x": "If drainage slows, pressure can build up. Over months and years, raised pressure can strain the optic nerve at the back of the eye. That is why pressure is checked as part of glaucoma screening."
+    }
+   ]
+  },
+  {
+   "h": "How Is the Eye Pressure Test Done?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The test, called tonometry, takes only a few seconds for each eye and is painless. Two methods are common."
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Air puff test",
+      "Contact tonometry"
+     ],
+     "rows": [
+      [
+       "How it works",
+       "A short puff of air on the eye surface",
+       "A small probe lightly touches the numbed eye at a slit lamp"
+      ],
+      [
+       "Numbing drops",
+       "Not needed",
+       "Yes, usually with a yellow dye"
+      ],
+      [
+       "What you feel",
+       "A puff that may make you blink",
+       "A brief light touch, no pain"
+      ],
+      [
+       "Main use",
+       "Quick screening",
+       "A more precise reading for diagnosis and treatment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "After contact tonometry you may notice a yellow tint in your tears for a short while from the dye. Avoid rubbing your eye until the numbing wears off."
+    }
+   ]
+  },
+  {
+   "h": "What Is a Normal Eye Pressure?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Readings of around 10 to 21 mmHg are commonly quoted as the normal range. This is a guide, not a fixed line. Some people develop glaucoma damage at pressures within this range, and others have pressures above it for years without any damage."
+    },
+    {
+     "t": "p",
+     "x": "Eye pressure also changes through the day. It is often higher in the early morning and can vary from one visit to the next. That is why your eye doctor may repeat the test or check it at different times before drawing conclusions."
+    }
+   ]
+  },
+  {
+   "h": "What Does a High Eye Pressure Reading Mean?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A high reading means your eye needs a closer look. It does not mean you are going blind, and it does not always mean you have glaucoma."
+    },
+    {
+     "t": "h3",
+     "x": "What Is Ocular Hypertension?"
+    },
+    {
+     "t": "p",
+     "x": "If eye pressure is higher than usual but the optic nerve and side vision are healthy, the condition is called ocular hypertension. Some people with ocular hypertension go on to develop glaucoma, and many do not. Your eye doctor may advise regular monitoring, or treatment if your risk is higher, for example because of very high readings, a thin cornea or a family history of glaucoma."
+    },
+    {
+     "t": "h3",
+     "x": "When Does High Pressure Mean Glaucoma?"
+    },
+    {
+     "t": "p",
+     "x": "If high pressure comes with signs of optic nerve damage or loss of side vision, the diagnosis is glaucoma. Treatment, usually eye drops at first, aims to bring the pressure down to a target level set for your eye. [Glaucoma Eye Drops: How to Use Them Correctly and Common Side Effects](/patient-guide/glaucoma-eye-drops-how-to-use/) explains how to use them well."
+    },
+    {
+     "t": "h3",
+     "x": "Can Glaucoma Occur With Normal Pressure?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Some people develop optic nerve damage while their pressure stays within the usual range, called normal-tension glaucoma. This is why the eye doctor examines the optic nerve itself and does not rely on the number alone."
+    }
+   ]
+  },
+  {
+   "h": "Why Does Corneal Thickness Matter?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The cornea is the clear front window of the eye. A thick cornea can make pressure readings look higher than they really are, while a thin cornea can make them look lower. A quick, painless test called pachymetry measures corneal thickness so your eye doctor can interpret the reading correctly."
+    }
+   ]
+  },
+  {
+   "h": "What Other Tests May Follow a High Reading?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "If your pressure is high or your optic nerve looks suspicious, your eye doctor may suggest:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "A dilated eye examination to look at the optic nerve closely",
+      "A visual field test to map your side vision",
+      "An optical coherence tomography (OCT) scan to measure the nerve fibre layer",
+      "Gonioscopy, a check of the drainage angle using a special lens"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Not everyone needs all of these. The choice depends on what the first examination shows."
+    }
+   ]
+  },
+  {
+   "h": "How Often Should Eye Pressure Be Checked?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Adults over 40 are commonly advised to have their eye pressure checked as part of a full eye examination every year or two, and more often if they have risk factors. People with diabetes, a family history of glaucoma or long-term steroid use should mention it at their visit. [Who Is at Risk of Glaucoma? Family History, Age and Steroid Use](/patient-guide/glaucoma-risk-factors/) lists the factors that call for closer checks."
+    },
+    {
+     "t": "h3",
+     "x": "When Is High Eye Pressure an Emergency?"
+    },
+    {
+     "t": "p",
+     "x": "Sudden severe eye pain with redness, blurred vision, headache, nausea or coloured haloes around lights can mean a sudden rise in eye pressure (acute angle-closure glaucoma). Call 108 or 112, or go to the nearest emergency department, straight away."
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "The eye pressure test is quick, painless and measures the fluid pressure inside the eye.",
+  "Readings around 10 to 21 mmHg are often quoted as the usual range, but safe pressure differs between people.",
+  "High pressure alone does not confirm glaucoma, and normal pressure does not rule it out.",
+  "Corneal thickness, optic nerve health and side vision are checked alongside the reading."
+ ],
+ "finalThoughts": [
+  {
+   "t": "p",
+   "x": "Treat a single number on a report as the start of a conversation with your eye doctor rather than a diagnosis. Writing down your readings and the dates they were taken helps the doctor see a trend. At Gupta Hospital, Bathinda, Dr. Parul Gupta can repeat the test, examine the optic nerve and explain whether you need monitoring or treatment. Call the eye department on +91 99886 32241."
+  },
+  {
+   "t": "p",
+   "x": "The wider picture, including how glaucoma and diabetic eye disease are screened together, is in [Glaucoma and Diabetic Retinopathy: Silent Eye Diseases, Screening and Treatment](/patient-guide/glaucoma-diabetic-retinopathy-screening-treatment/)."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is 22 mmHg eye pressure dangerous?",
+   "a": "A reading of 22 mmHg is slightly above the commonly quoted range, but it is not dangerous on its own. Your eye doctor will usually repeat the test, measure corneal thickness and check your optic nerve and side vision. Many people with readings like this simply need monitoring, while others may be advised treatment, depending on their overall risk."
+  },
+  {
+   "q": "Can eye pressure be high without symptoms?",
+   "a": "Yes. Raised eye pressure usually causes no pain, redness or blurring, and most people only find out during a routine eye examination. This is why regular checks are advised for adults over 40 and for people with risk factors such as diabetes, a family history of glaucoma or long-term steroid use."
+  },
+  {
+   "q": "Is the air puff test accurate?",
+   "a": "The air puff test is a useful screening tool and is quick and comfortable. For confirming a diagnosis or planning glaucoma treatment, many eye doctors prefer contact tonometry at the slit lamp, which may give a more precise reading. Your eye doctor will choose the method that suits your situation and may use both."
+  },
+  {
+   "q": "Does high blood pressure cause high eye pressure?",
+   "a": "Blood pressure and eye pressure are different measurements. High blood pressure does not directly mean high eye pressure, though blood pressure problems can affect blood flow to the optic nerve. Keeping blood pressure in the range your physician advises is good for your eyes and your general health."
+  },
+  {
+   "q": "How often should eye pressure be checked if it is borderline?",
+   "a": "This depends on your reading, your optic nerve, corneal thickness and family history. Some people with borderline readings are checked every six to twelve months, while others need closer follow-up. Your eye doctor will set a schedule based on your individual risk."
+  }
+ ],
+ "consult": "[Dr. Parul Gupta](/doctors/dr-parul-gupta/) and the eye team at Gupta Hospital, Bathinda can answer questions about eye pressure test. To book, call or message [+91 99886 32241](tel:+919988632241).",
+ "related": [
+  {
+   "text": "Glaucoma treatment in Bathinda",
+   "href": "/eye-care/glaucoma/"
+  },
+  {
+   "text": "Eye care at Gupta Hospital",
+   "href": "/eye-care/"
+  }
+ ],
+ "disclaimer": "This article is general information and not a diagnosis; please see a doctor about your own symptoms."
+}

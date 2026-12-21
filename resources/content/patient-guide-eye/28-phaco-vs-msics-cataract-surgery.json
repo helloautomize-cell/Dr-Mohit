@@ -1,0 +1,226 @@
+{
+ "n": 28,
+ "slug": "phaco-vs-msics-cataract-surgery",
+ "title": "Phaco vs MSICS Cataract Surgery: Key Differences",
+ "description": "Phaco vs MSICS cataract surgery explained: how each method removes the cloudy lens, incision size, stitches, lens types, recovery and how the method is chosen.",
+ "h1": "Phaco vs Manual Small Incision Cataract Surgery (MSICS): Differences Explained",
+ "primaryKeyword": "phaco vs MSICS",
+ "cluster": "cataract",
+ "pillar": false,
+ "icon": "ot",
+ "readMin": 5,
+ "published": "2026-12-13",
+ "reviewed": "2026-12-13",
+ "crumb": "Phaco vs MSICS",
+ "doctor": "parul",
+ "about": {
+  "@type": "MedicalProcedure",
+  "name": "Cataract surgery"
+ },
+ "intro": [
+  {
+   "t": "p",
+   "x": "Phaco vs MSICS is a common question, because phacoemulsification (phaco) and manual small incision cataract surgery (MSICS) are the two established ways of removing a cataract in India, and patients often hear both names from relatives. This article explains, in plain language, how each method works, how they differ and why the choice depends on the eye. It is educational: Gupta Hospital, Bathinda lists phaco as its method of cataract surgery. For the full process, see [Cataract Surgery Guide: Symptoms, Lens Options, Procedure and Recovery](/patient-guide/cataract-surgery-guide/)."
+  }
+ ],
+ "quick": "In phaco surgery, the cloudy lens is broken into tiny pieces with ultrasound and removed through a very small opening, usually without stitches, and a foldable lens is placed inside. In MSICS, the lens is removed in one piece through a slightly larger, tunnel-shaped opening without ultrasound. Both can give good results in trained hands. The method suited to an eye depends on the cataract, the eye's condition and the surgical setting.",
+ "body": [
+  {
+   "h": "What Do Both Surgeries Have in Common?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The goal is the same. Both remove the cloudy natural lens and place a clear intraocular lens (IOL) inside the eye, usually in the capsule that held the natural lens. Both are commonly done under local anaesthesia with the patient awake, and both are often done as day care. Neither requires the cataract to be \"ripe\" first."
+    }
+   ]
+  },
+  {
+   "h": "How Does Phaco Surgery Work?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "In phacoemulsification, the surgeon makes a very small opening at the edge of the cornea, the clear front window of the eye. A fine probe uses ultrasound energy to break up the lens, and the fragments are suctioned out. A foldable IOL is then passed through the same small opening and unfolds inside the capsule."
+    },
+    {
+     "t": "p",
+     "x": "Because the opening is small, it is often self-sealing, and stitches are usually not needed. A small incision may also cause less change to the shape of the cornea, which matters for astigmatism and lens planning. Phaco relies on specialised equipment and training."
+    },
+    {
+     "t": "p",
+     "x": "Phaco is the method used at Gupta Hospital. Dr. Parul Gupta has specialised training in phaco cataract surgery, and the eye department has its own modular operation theatre."
+    }
+   ]
+  },
+  {
+   "h": "How Does MSICS Work?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "In manual small incision cataract surgery, the surgeon makes a tunnel-shaped opening through the white of the eye (the sclera), which then enters the front of the eye. The whole lens nucleus is gently delivered out through this tunnel in one piece, without ultrasound, and a lens is placed inside."
+    },
+    {
+     "t": "p",
+     "x": "The opening is larger than in phaco, but its tunnel shape is designed to be self-sealing, so stitches are often not needed. MSICS does not depend on a phaco machine, which is one reason it is widely used in high-volume and outreach eye care in India. Some surgeons also prefer it for very hard or advanced cataracts."
+    }
+   ]
+  },
+  {
+   "h": "What Are the Main Differences Between Phaco and MSICS?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Feature",
+      "Phaco",
+      "MSICS"
+     ],
+     "rows": [
+      [
+       "How the lens is removed",
+       "Broken up with ultrasound and suctioned out",
+       "Delivered whole through a tunnel"
+      ],
+      [
+       "Size of opening",
+       "Very small, at the edge of the cornea",
+       "Larger, through the sclera"
+      ],
+      [
+       "Stitches",
+       "Usually none",
+       "Often none"
+      ],
+      [
+       "Lens used",
+       "Foldable lens; toric and multifocal lenses commonly planned",
+       "Rigid or foldable, depending on the setting"
+      ],
+      [
+       "Equipment",
+       "Needs a phaco machine",
+       "Fewer machines needed"
+      ],
+      [
+       "Very hard cataract",
+       "Managed with adjusted technique",
+       "Some surgeons prefer it"
+      ]
+     ]
+    },
+    {
+     "t": "h3",
+     "x": "Does Incision Size Matter?"
+    },
+    {
+     "t": "p",
+     "x": "A smaller opening may mean less induced astigmatism, which helps when planning the final glasses power or a toric lens. Both methods aim for a well-sealed wound."
+    },
+    {
+     "t": "h3",
+     "x": "Which Is Better for a Hard Cataract?"
+    },
+    {
+     "t": "p",
+     "x": "Very dense cataracts need more ultrasound energy in phaco, which can affect the cornea. MSICS removes the lens whole, which some surgeons prefer for such eyes. Experienced phaco surgeons also manage hard cataracts, and the approach is decided case by case."
+    },
+    {
+     "t": "h3",
+     "x": "Is Recovery Different?"
+    },
+    {
+     "t": "p",
+     "x": "With either method, many people notice better vision within days, with full healing taking longer. Some patients notice quicker visual settling with phaco because of the smaller incision, but recovery varies with each eye."
+    }
+   ]
+  },
+  {
+   "h": "Is One Method Better Than the Other?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Not in a simple, universal way. Phaco is widely used where equipment and trained surgeons are available, and it offers a smaller incision and easier use of foldable and advanced lenses (see [Monofocal vs Multifocal vs Toric Lens: Choosing the Right IOL](/patient-guide/cataract-lens-options/)). MSICS remains a respected method, especially for dense cataracts and in high-volume settings. What matters most is that the method suits your eye and is done by a trained surgeon, with proper preparation and follow-up."
+    }
+   ]
+  },
+  {
+   "h": "What Risks Apply to Both?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Both surgeries share possible risks, including infection inside the eye, inflammation, raised eye pressure, corneal swelling, retinal detachment and later clouding of the capsule behind the lens (posterior capsule opacification), which is usually treated with a short YAG laser procedure. Neither is risk-free, and your surgeon will explain the risks that apply to your eye."
+    },
+    {
+     "t": "p",
+     "x": "Seek urgent help after any cataract surgery if you have increasing pain, worsening redness, falling vision, or a curtain or shadow over your sight. Call 108 or 112 in an emergency."
+    }
+   ]
+  },
+  {
+   "h": "What Should You Ask Your Surgeon?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Which method do you use, and why for my eye?",
+      "Is my cataract very hard or advanced?",
+      "Will I need stitches?",
+      "Which lenses can be used with this method?"
+     ]
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Phaco and MSICS both remove the cloudy lens and place an artificial lens.",
+  "Phaco uses ultrasound and a very small opening; MSICS removes the lens whole through a larger tunnel.",
+  "Both can give good results; the choice depends on the eye, the cataract and the setting.",
+  "Gupta Hospital performs phaco cataract surgery."
+ ],
+ "finalThoughts": [
+  {
+   "t": "p",
+   "x": "It is natural to compare methods when relatives describe different experiences. The more useful question is what suits your eye. Dr. Parul Gupta can examine your cataract and explain how phaco surgery would be planned for you. Call the eye department at Gupta Hospital, Bathinda on +91 99886 32241."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the main difference between phaco and MSICS?",
+   "a": "In phaco, the cloudy lens is broken up with ultrasound and removed through a very small opening, and a foldable lens is placed inside. In MSICS, the lens is taken out in one piece through a slightly larger tunnel-shaped opening without ultrasound. Both aim to replace the cloudy lens with a clear artificial one, and both are established methods."
+  },
+  {
+   "q": "Is phaco surgery stitchless?",
+   "a": "Phaco incisions are very small and often self-sealing, so stitches are usually not needed. MSICS tunnels are also designed to seal on their own and often do not need stitches either. In a small number of cases, the surgeon may place a stitch to secure the wound. Your surgeon will tell you what was done in your eye."
+  },
+  {
+   "q": "Does Gupta Hospital perform MSICS?",
+   "a": "Gupta Hospital's website lists phaco cataract surgery as its method, performed by Dr. Parul Gupta, who has specialised training in phaco. This article explains MSICS for general understanding only. If you have questions about which method suits your eye, Dr. Parul can discuss this after examining you."
+  },
+  {
+   "q": "Which surgery is better for a hard cataract?",
+   "a": "Both methods can be used for hard cataracts. Some surgeons prefer MSICS for very dense cataracts because the lens is removed whole without ultrasound. Experienced phaco surgeons also manage dense cataracts with adjusted techniques. The decision depends on the eye, the cataract and the surgeon's assessment, rather than a fixed rule."
+  },
+  {
+   "q": "Is recovery faster after phaco than MSICS?",
+   "a": "Some people notice quicker visual settling after phaco because of the smaller incision, but recovery varies with the eye, the cataract and any other conditions. With either method, many people see better within days, while full healing takes longer. Following your surgeon's drop and care instructions and attending follow-up visits matters for both."
+  }
+ ],
+ "consult": "[Dr. Parul Gupta](/doctors/dr-parul-gupta/) and the eye team at Gupta Hospital, Bathinda can answer questions about phaco vs MSICS. To book, call or message [+91 99886 32241](tel:+919988632241).",
+ "related": [
+  {
+   "text": "Phaco cataract surgery in Bathinda",
+   "href": "/eye-care/cataract/"
+  },
+  {
+   "text": "Eye care at Gupta Hospital",
+   "href": "/eye-care/"
+  }
+ ],
+ "disclaimer": "This article is general information and not a diagnosis; please see a doctor about your own symptoms."
+}

@@ -1,0 +1,218 @@
+{
+ "n": 30,
+ "slug": "cataract-surgery-diabetes",
+ "title": "Cataract Surgery in Diabetics: Precautions and Timing",
+ "description": "Cataract surgery in diabetics: why cataract may come earlier, sugar control before surgery, retina checks, macular oedema risk and how the timing is decided.",
+ "h1": "Cataract Surgery in Diabetics: Precautions and Timing",
+ "primaryKeyword": "cataract surgery in diabetics",
+ "cluster": "cataract",
+ "pillar": false,
+ "icon": "blood",
+ "readMin": 5,
+ "published": "2026-12-17",
+ "reviewed": "2026-12-17",
+ "crumb": "Cataract surgery in diabetics",
+ "doctor": "parul",
+ "about": {
+  "@type": "MedicalProcedure",
+  "name": "Cataract surgery"
+ },
+ "intro": [
+  {
+   "t": "p",
+   "x": "Cataract surgery in diabetics is commonly done, but it needs some extra planning around blood sugar, the health of the retina and follow-up. People with diabetes often develop cataract earlier than others, and blurred vision can come from the cataract, the retina or both. This article explains why diabetes matters, what precautions are usually taken and how the timing of surgery is decided. For the general process, see [Cataract Surgery Guide: Symptoms, Lens Options, Procedure and Recovery](/patient-guide/cataract-surgery-guide/)."
+  }
+ ],
+ "quick": "People with diabetes can have cataract surgery. Before surgery, blood sugar should be reasonably controlled and the retina checked for diabetic retinopathy and macular oedema, which may need treatment first or alongside. Timing balances the cataract's effect on vision against the state of the retina. Closer follow-up after surgery helps catch swelling or infection early.",
+ "body": [
+  {
+   "h": "Why Does Diabetes Affect Cataract?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "High blood sugar over time changes the natural lens of the eye, and people with diabetes tend to develop cataract earlier and sometimes faster. Diabetes also affects the retina, the light-sensitive layer at the back of the eye. Diabetic retinopathy is damage to the tiny blood vessels of the retina, and diabetic macular oedema is swelling of the macula, the central part of the retina used for reading and recognising faces."
+    },
+    {
+     "t": "p",
+     "x": "This means blurred vision in a person with diabetes may come from the cataract, the retina or both. Working out which is the main cause is the first step."
+    }
+   ]
+  },
+  {
+   "h": "Is Cataract Surgery Safe for People With Diabetes?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Cataract surgery is commonly done in people with diabetes, and many do well. No surgery is risk-free, and diabetes can raise some risks, including:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Swelling of the macula after surgery, which can blur vision for a time",
+      "Worsening of existing diabetic retinopathy",
+      "Infection, as diabetes can lower resistance",
+      "Slower healing of the eye surface",
+      "More inflammation after surgery"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Knowing these risks helps you and your doctor plan, rather than being a reason to avoid surgery."
+    }
+   ]
+  },
+  {
+   "h": "What Precautions Are Taken Before Surgery?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "What Sugar Level Is Needed?"
+    },
+    {
+     "t": "p",
+     "x": "Blood sugar should be reasonably controlled before surgery. Your doctor may check fasting and post-meal sugar and sometimes HbA1c, which reflects average sugar over recent months. There is no single number that applies to everyone. Your eye surgeon and your physician decide together whether your sugar is safe for surgery."
+    },
+    {
+     "t": "p",
+     "x": "Do not change your insulin or diabetes tablets on your own before surgery. You will be given individual instructions about eating and medicines on the day."
+    },
+    {
+     "t": "h3",
+     "x": "Why Is a Retina Check Needed?"
+    },
+    {
+     "t": "p",
+     "x": "A dilated retina examination is an important part of planning. If your doctor suspects macular swelling, an OCT scan (a quick, painless imaging test of the retina) may be advised. If retinopathy or macular oedema is present, treatment such as laser or injections into the eye may be advised before or around the time of cataract surgery."
+    },
+    {
+     "t": "h3",
+     "x": "Which Other Health Checks May Be Needed?"
+    },
+    {
+     "t": "p",
+     "x": "Blood pressure, kidney function and heart health may also be reviewed, as these often accompany long-standing diabetes. Bring all your reports and a list of medicines to the consultation. You can send reports on WhatsApp before travelling to Gupta Hospital, Bathinda."
+    }
+   ]
+  },
+  {
+   "h": "How Is the Timing Decided?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Timing balances two things. Waiting too long allows a dense cataract to block the doctor's view of the retina, making it harder to monitor and treat diabetic eye disease. On the other hand, operating while macular swelling is active may affect the result."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Situation",
+      "What it may mean for timing"
+     ],
+     "rows": [
+      [
+       "Cataract limits daily life and glasses do not help enough",
+       "Surgery worth discussing"
+      ],
+      [
+       "Blood sugar is not reasonably stable",
+       "Sugar control with your physician first"
+      ],
+      [
+       "Active macular oedema or retinopathy needing treatment",
+       "Retina treated or controlled first, or alongside"
+      ],
+      [
+       "Cataract is blocking the view of the retina",
+       "Surgery may be advised so the retina can be monitored"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A cataract does not need to be \"ripe\" in people with diabetes either."
+    }
+   ]
+  },
+  {
+   "h": "Which Lens Is Suitable With Diabetes?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Lens choice may be influenced by the retina. Multifocal lenses may be less suitable if there is diabetic retinopathy or macular disease, because they can reduce contrast. Monofocal lenses, with or without toric correction, are often preferred in such eyes. [Monofocal vs Multifocal vs Toric Lens: Choosing the Right IOL](/patient-guide/cataract-lens-options/) explains each type."
+    }
+   ]
+  },
+  {
+   "h": "What Is Different After Surgery?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The general care is the same as for anyone, described in [Do's and Don'ts After Cataract Surgery: Eye Drops, Bathing and Screen Time](/patient-guide/dos-and-donts-after-cataract-surgery/). People with diabetes may also be asked to:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Attend extra follow-up visits to check for macular swelling and retinopathy changes",
+      "Keep blood sugar well controlled during healing",
+      "Continue regular diabetic eye checks long after surgery"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Seek urgent help for increasing pain, worsening redness, discharge or falling vision. Call 108 or 112 in an emergency."
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "People with diabetes can have cataract surgery, with extra planning.",
+  "Reasonable sugar control and a retina check come before surgery.",
+  "Retinopathy or macular oedema may need treatment first or alongside.",
+  "Regular diabetic eye checks should continue after surgery."
+ ],
+ "finalThoughts": [
+  {
+   "t": "p",
+   "x": "For people with diabetes, cataract surgery is a good opportunity to have the retina carefully assessed too. Working with both your eye surgeon and your physician makes the process smoother. Dr. Parul Gupta and the eye team at Gupta Hospital offer diabetic retinopathy checks and treatment alongside phaco cataract surgery. Call the eye department on +91 99886 32241."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What sugar level is safe for cataract surgery?",
+   "a": "There is no single sugar number that applies to everyone. Your eye surgeon and physician look at your fasting and post-meal readings, sometimes HbA1c, and your overall health to decide whether surgery is safe. The aim is reasonably stable control. Do not change your diabetes medicines on your own to bring sugar down quickly before surgery."
+  },
+  {
+   "q": "Can cataract surgery worsen diabetic retinopathy?",
+   "a": "In some people, existing diabetic retinopathy or macular swelling can worsen after cataract surgery. This is why the retina is checked carefully before surgery and any active disease is treated or controlled first. Extra follow-up visits after surgery help detect changes early so they can be managed in time."
+  },
+  {
+   "q": "Do people with diabetes get cataract earlier?",
+   "a": "Often, yes. High blood sugar over time affects the natural lens, so people with diabetes tend to develop cataract earlier and sometimes faster than people without diabetes. Regular eye checks help detect cataract and diabetic retinopathy early. Blurred vision in a person with diabetes should always be checked rather than assumed to be cataract."
+  },
+  {
+   "q": "Is a multifocal lens suitable if I have diabetes?",
+   "a": "It depends on your retina. If you have diabetic retinopathy or macular disease, a multifocal lens may be less suitable because it can reduce contrast and the retina may not give its full benefit. Monofocal lenses, with or without toric correction, are often preferred in such eyes. Your eye surgeon will advise based on your examination."
+  },
+  {
+   "q": "How often should I get my eyes checked after cataract surgery if I have diabetes?",
+   "a": "Your eye surgeon will set a follow-up schedule after surgery, which may include extra visits to check for macular swelling. After that, regular diabetic eye checks should continue, with the frequency decided by your doctor based on the state of your retina. Cataract surgery does not replace ongoing retina screening."
+  }
+ ],
+ "consult": "[Dr. Parul Gupta](/doctors/dr-parul-gupta/) and the eye team at Gupta Hospital, Bathinda can answer questions about cataract surgery in diabetics. To book, call or message [+91 99886 32241](tel:+919988632241).",
+ "related": [
+  {
+   "text": "Diabetic retinopathy checks and treatment",
+   "href": "/eye-care/diabetic-retinopathy/"
+  },
+  {
+   "text": "Cataract surgery in Bathinda",
+   "href": "/eye-care/cataract/"
+  }
+ ],
+ "disclaimer": "This article is general information and not a diagnosis; please see a doctor about your own symptoms."
+}
