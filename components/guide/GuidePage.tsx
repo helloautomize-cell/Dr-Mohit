@@ -102,7 +102,29 @@ export function GuidePage({ g }: { g: Guide }) {
   const cluster = GUIDE_CLUSTERS.find((c) => c.id === g.cluster) ?? GUIDE_CLUSTERS[0]!;
   const pillar = pillarOf(g);
   const related = relatedGuides(g);
-  const book = bookingHref({ dept: 'Orthopaedics', doctor: 'mohit' });
+  const eye = g.doctor === 'parul';
+  const dr = eye
+    ? {
+        name: 'Dr. Parul Gupta',
+        path: '/doctors/dr-parul-gupta/',
+        creds: 'MBBS, MS (Ophthalmology)',
+        lead: 'who leads the eye department at Gupta Hospital, Bathinda',
+        sig: 'Dr. Parul Gupta, cataract and eye surgeon',
+        phone: SITE.phoneEye,
+        phoneHref: SITE.phoneEyeHref,
+        book: bookingHref({ dept: 'Eye care', doctor: 'parul' }),
+      }
+    : {
+        name: 'Dr. Mohit Gupta',
+        path: '/doctors/dr-mohit-gupta/',
+        creds: 'D.Ortho, MS (Ortho), MCh (Ortho)',
+        lead: 'who leads the orthopaedics department at Gupta Hospital, Bathinda',
+        sig: 'Dr. Mohit Gupta, orthopaedic and joint replacement surgeon',
+        phone: SITE.phoneMain,
+        phoneHref: SITE.phoneMainHref,
+        book: bookingHref({ dept: 'Orthopaedics', doctor: 'mohit' }),
+      };
+  const book = dr.book;
   const toc = [
     { id: 'quick-answer', h: 'Quick answer' },
     ...g.body.map((s) => ({ id: anchorId(s.h), h: s.h })),
@@ -141,10 +163,10 @@ export function GuidePage({ g }: { g: Guide }) {
           </div>
           <p className="ans-by">
             Prepared by the Gupta Hospital team. Medically reviewed and approved by{' '}
-            <Link href="/doctors/dr-mohit-gupta/" prefetch={false}>
-              Dr. Mohit Gupta
+            <Link href={dr.path} prefetch={false}>
+              {dr.name}
             </Link>
-            , D.Ortho, MS (Ortho), MCh (Ortho).
+            , {dr.creds}.
           </p>
           <p className="ans-dates">
             <span>Published {fmtDate(g.published)}</span>
@@ -153,13 +175,13 @@ export function GuidePage({ g }: { g: Guide }) {
           </p>
           <div className="ctas">
             <a className="btn btn-brand" href={book}>
-              <span>Book with Dr. Mohit Gupta</span>
+              <span>Book with {dr.name}</span>
               <span className="ar" aria-hidden="true">
                 →
               </span>
             </a>
-            <a className="btn btn-line" style={{ background: '#fff', boxShadow: 'none' }} href={SITE.phoneMainHref}>
-              {SITE.phoneMain}
+            <a className="btn btn-line" style={{ background: '#fff', boxShadow: 'none' }} href={dr.phoneHref}>
+              {dr.phone}
             </a>
           </div>
         </div>
@@ -172,7 +194,7 @@ export function GuidePage({ g }: { g: Guide }) {
             {tocList}
           </nav>
           <div className="ans-mini">
-            <b>Talk to Dr. Mohit Gupta</b>
+            <b>Talk to {dr.name}</b>
             <p>Gupta Hospital, Power House Road, Bathinda. {SITE.hours.en}.</p>
             <a className="btn btn-brand" href={book}>
               <span>Book a visit</span>
@@ -180,8 +202,8 @@ export function GuidePage({ g }: { g: Guide }) {
                 →
               </span>
             </a>
-            <a className="ans-mini-ph" href={SITE.phoneMainHref}>
-              {SITE.phoneMain}
+            <a className="ans-mini-ph" href={dr.phoneHref}>
+              {dr.phone}
             </a>
             <a className="ans-mini-ph" href={SITE.whatsapp} target="_blank" rel="noopener">
               WhatsApp
@@ -257,7 +279,7 @@ export function GuidePage({ g }: { g: Guide }) {
               <span>Final thoughts</span>
             </h2>
             <Blocks blocks={g.finalThoughts} caption="Final thoughts" />
-            <p className="ans-sig">Dr. Mohit Gupta, orthopaedic and joint replacement surgeon</p>
+            <p className="ans-sig">{dr.sig}</p>
           </section>
 
           <section className="ans-faq" id="faq" aria-labelledby="faq-h">
@@ -267,7 +289,7 @@ export function GuidePage({ g }: { g: Guide }) {
 
           <section className="callout ans-consult" aria-labelledby="consult-h">
             <div>
-              <h2 id="consult-h">Consult Dr. Mohit Gupta</h2>
+              <h2 id="consult-h">Consult {dr.name}</h2>
               <p>
                 <Inline text={g.consult} />
               </p>
@@ -332,10 +354,10 @@ export function GuidePage({ g }: { g: Guide }) {
             <div>
               <p>
                 <b>Prepared by the Gupta Hospital team.</b> Medically reviewed and approved by{' '}
-                <Link href="/doctors/dr-mohit-gupta/" prefetch={false}>
-                  Dr. Mohit Gupta
+                <Link href={dr.path} prefetch={false}>
+                  {dr.name}
                 </Link>
-                , D.Ortho, MS (Ortho), MCh (Ortho), who leads the orthopaedics department at Gupta Hospital, Bathinda.
+                , {dr.creds}, {dr.lead}.
               </p>
               <p className="muted">
                 Last reviewed {fmtDate(g.reviewed)}. Read our{' '}
