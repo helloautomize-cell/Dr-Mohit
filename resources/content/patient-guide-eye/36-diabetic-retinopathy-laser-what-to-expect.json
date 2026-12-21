@@ -1,0 +1,236 @@
+{
+ "n": 36,
+ "slug": "diabetic-retinopathy-laser-what-to-expect",
+ "title": "Laser Treatment for Diabetic Retinopathy: What to Expect",
+ "description": "Advised laser treatment for diabetic retinopathy? Learn why retina laser is used, how a session feels, what happens before and after, and the possible risks.",
+ "h1": "Laser Treatment for Diabetic Retinopathy: What to Expect",
+ "primaryKeyword": "laser treatment for diabetic retinopathy",
+ "cluster": "eye-screening",
+ "pillar": false,
+ "icon": "wave",
+ "readMin": 5,
+ "published": "2026-12-20",
+ "reviewed": "2026-12-20",
+ "crumb": "Retina laser",
+ "doctor": "parul",
+ "about": {
+  "@type": "MedicalProcedure",
+  "name": "Retinal laser photocoagulation"
+ },
+ "intro": [
+  {
+   "t": "p",
+   "x": "Laser treatment for diabetic retinopathy uses a focused beam of light to treat damaged areas of the retina, the light-sensitive layer at the back of the eye. It aims to stop the disease from getting worse and protect the vision you have, rather than to restore vision already lost. This article explains why laser is advised, what a session is like, possible side effects and how to look after your eyes afterwards."
+  }
+ ],
+ "quick": "Retina laser is used in diabetic retinopathy to seal leaking blood vessels near the macula or to treat wider areas of the retina when fragile new vessels grow. It is usually done as an outpatient procedure with numbing drops while you sit at a machine. You may see bright flashes and feel some discomfort, and more than one session is often needed. Laser mainly prevents further loss rather than restoring vision already lost.",
+ "body": [
+  {
+   "h": "Why Is Laser Used in Diabetic Retinopathy?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Diabetes can damage the small blood vessels of the retina. Some leak fluid, and in advanced disease the retina grows new, fragile vessels that can bleed. Laser helps in two main situations."
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Panretinal laser (PRP)",
+      "Focal or grid laser"
+     ],
+     "rows": [
+      [
+       "Used for",
+       "Proliferative diabetic retinopathy (new vessel growth)",
+       "Some cases of diabetic macular oedema"
+      ],
+      [
+       "Where the laser is applied",
+       "Many spots across the outer retina",
+       "Specific leaking spots near the macula"
+      ],
+      [
+       "Aim",
+       "Shrink abnormal vessels and lower the risk of bleeding",
+       "Reduce leakage and stabilise central vision"
+      ],
+      [
+       "Sessions",
+       "Often split over two or more",
+       "One or more"
+      ]
+     ]
+    },
+    {
+     "t": "h3",
+     "x": "How Does PRP Help Proliferative Retinopathy?"
+    },
+    {
+     "t": "p",
+     "x": "When abnormal new vessels grow, a treatment called panretinal photocoagulation (PRP) may be advised. Many small laser spots are placed across the outer parts of the retina. This reduces the retina's demand for oxygen, which lowers the signals that drive new vessel growth. Over time, the abnormal vessels may shrink and the risk of serious bleeding falls."
+    },
+    {
+     "t": "h3",
+     "x": "When Is Laser Used for Macular Oedema?"
+    },
+    {
+     "t": "p",
+     "x": "When fluid leaks into the macula, the central part of the retina, focal or grid laser can be used to seal specific leaking spots. Anti-VEGF injections are now often used first for swelling at the very centre of the macula, with laser kept for selected cases. [Diabetic Macular Oedema: Symptoms and Treatment Options](/patient-guide/diabetic-macular-oedema-symptoms-treatment/) explains these choices."
+    }
+   ]
+  },
+  {
+   "h": "Is Laser the Right Treatment for You?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Not everyone with diabetic retinopathy needs laser. Many people with early changes only need better sugar, blood pressure and cholesterol control plus regular checks. The eye specialist decides on laser based on the stage of retinopathy, whether the macula is swollen, any bleeding and your other eye conditions. Injections and laser are sometimes combined."
+    },
+    {
+     "t": "p",
+     "x": "At Gupta Hospital, Bathinda, Dr. Parul Gupta provides diabetic retinopathy checks and treatment. She will explain your stage and whether laser or another treatment is advised, and arrange referral to a retina specialist where needed."
+    }
+   ]
+  },
+  {
+   "h": "How Should You Prepare for a Laser Session?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Keep taking your usual diabetes and blood pressure medicines unless told otherwise",
+      "Eat normally so your sugar does not drop",
+      "Bring a family member, since you should not drive afterwards",
+      "Carry dark glasses for the trip home",
+      "Bring your sugar reports and medicine list"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What Happens During Retina Laser?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The treatment is usually done in the clinic, without admission. Dilating drops widen your pupil, and numbing drops are put in. You sit at a machine similar to the one used for routine eye examinations, with your chin on a rest."
+    },
+    {
+     "t": "p",
+     "x": "The doctor places a special contact lens on your eye to focus the laser. You will see bright flashes of light as each spot is applied. Some people feel a mild stinging or aching, especially with PRP near the edges of the retina. Tell the doctor if it becomes uncomfortable, as short breaks are possible."
+    },
+    {
+     "t": "p",
+     "x": "A session often lasts from a few minutes to around half an hour, depending on the type of laser and the area treated. PRP is commonly split over two or more sessions."
+    }
+   ]
+  },
+  {
+   "h": "What Is Recovery Like After Retina Laser?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Vision is often blurred and dazzled for a few hours. Your eye may ache slightly for a day, and the doctor may suggest a simple painkiller if needed. Most people return to their normal routine the next day, though this varies."
+    },
+    {
+     "t": "p",
+     "x": "Your eye doctor will give you individual instructions about drops, activity and follow-up. Keep all review appointments, as it can take weeks to months to see whether the laser has worked, and more treatment is sometimes needed."
+    }
+   ]
+  },
+  {
+   "h": "What Are the Possible Side Effects and Risks?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Laser is a well-established treatment, but like any procedure it has possible side effects:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Temporary blurring and glare after the session",
+      "Reduced night vision or difficulty adjusting to dim light, especially after PRP",
+      "Some loss of side vision after extensive PRP",
+      "Reduced colour vision in some people",
+      "Temporary worsening of macular swelling",
+      "Rarely, accidental laser damage to central vision, or bleeding"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Your eye specialist will weigh these against the risk of leaving the retina untreated, and explain them before you agree to treatment."
+    }
+   ]
+  },
+  {
+   "h": "How Do You Look After Your Eyes Long Term?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Laser does not cure diabetes or stop new damage from forming. Keep blood sugar, blood pressure and cholesterol in the range your doctor advises, avoid smoking and attend regular retina checks. [Glaucoma and Diabetic Retinopathy: Silent Eye Diseases, Screening and Treatment](/patient-guide/glaucoma-diabetic-retinopathy-screening-treatment/) explains the wider picture, including why eye pressure is checked too."
+    },
+    {
+     "t": "h3",
+     "x": "When Should You Seek Urgent Care?"
+    },
+    {
+     "t": "p",
+     "x": "Call 108 or 112, or go to the nearest emergency department, if you have sudden loss of vision, a shower of new floaters, flashes of light, a curtain over your vision or severe eye pain after treatment."
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Retina laser is used to treat new vessel growth in proliferative retinopathy and some cases of macular oedema.",
+  "It is usually an outpatient procedure with numbing drops and bright flashes.",
+  "PRP may reduce night and side vision, but it lowers the risk of serious bleeding.",
+  "Laser mainly protects existing vision, and follow-up visits remain necessary."
+ ],
+ "finalThoughts": [
+  {
+   "t": "p",
+   "x": "Feeling nervous before retina laser is common. Writing your questions down and bringing a family member often helps, and so does knowing that the session is done sitting up, with breaks if needed. To discuss diabetic eye treatment at Gupta Hospital, Bathinda, call the eye department on +91 99886 32241."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is retina laser treatment painful?",
+   "a": "Most people feel little or only mild discomfort, as numbing drops are used. Some feel stinging or aching, especially during wider PRP treatment near the edge of the retina. You can tell the doctor if it becomes uncomfortable, and short breaks are usually possible. A mild ache may last a day afterwards."
+  },
+  {
+   "q": "How many laser sessions will I need?",
+   "a": "Focal laser for macular swelling may need one session or more. Panretinal laser for proliferative retinopathy is often divided into two or more sessions to reduce discomfort and side effects. Additional sessions may be advised later if the retina shows ongoing disease at follow-up, so keep every review appointment."
+  },
+  {
+   "q": "Can I go to work after retina laser?",
+   "a": "Many people return to normal activities the next day, once the blurring and dazzle from the drops and laser settle. You should not drive on the day of treatment. Your eye doctor will give individual advice based on your work and the type of laser done, especially if your job involves driving."
+  },
+  {
+   "q": "Does laser cure diabetic retinopathy?",
+   "a": "No. Laser treats current damage and lowers the risk of further vision loss, but it does not cure diabetes or stop new changes from forming. Good sugar, blood pressure and cholesterol control and regular eye checks remain necessary after laser, and some people need more treatment later."
+  },
+  {
+   "q": "Is laser better than anti-VEGF injections?",
+   "a": "They are used for different situations and are sometimes combined. Injections are commonly used for swelling at the centre of the macula, while laser is often used for new vessel growth or certain types of leakage. Your eye specialist will recommend what suits your eye after examining it and reviewing your scans."
+  }
+ ],
+ "consult": "[Dr. Parul Gupta](/doctors/dr-parul-gupta/) and the eye team at Gupta Hospital, Bathinda can answer questions about laser treatment for diabetic retinopathy. To book, call or message [+91 99886 32241](tel:+919988632241).",
+ "related": [
+  {
+   "text": "Diabetic retinopathy checks and treatment",
+   "href": "/eye-care/diabetic-retinopathy/"
+  },
+  {
+   "text": "Insurance and scheme cover",
+   "href": "/insurance-and-tpa/"
+  }
+ ],
+ "disclaimer": "This article is general information and not a diagnosis; please see a doctor about your own symptoms."
+}

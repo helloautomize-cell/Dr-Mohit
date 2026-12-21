@@ -1,0 +1,257 @@
+{
+ "n": 35,
+ "slug": "diabetic-macular-oedema-symptoms-treatment",
+ "title": "Diabetic Macular Oedema: Symptoms and Treatment",
+ "description": "Diabetic macular oedema is swelling at the centre of the retina that blurs reading vision. Learn the symptoms, the OCT test and how injections and laser help.",
+ "h1": "Diabetic Macular Oedema: Symptoms and Treatment Options",
+ "primaryKeyword": "diabetic macular oedema",
+ "cluster": "eye-screening",
+ "pillar": false,
+ "icon": "lab",
+ "readMin": 5,
+ "published": "2026-12-18",
+ "reviewed": "2026-12-18",
+ "crumb": "Diabetic macular oedema",
+ "doctor": "parul",
+ "about": {
+  "@type": "MedicalCondition",
+  "name": "Diabetic macular oedema"
+ },
+ "intro": [
+  {
+   "t": "p",
+   "x": "Diabetic macular oedema is a build-up of fluid in the macula, the small central part of the retina that gives sharp vision for reading and recognising faces. It is a complication of diabetic retinopathy and a common reason people with diabetes notice blurred reading vision. This article explains what causes it, the symptoms, how it is diagnosed and the treatments an eye specialist may advise."
+  }
+ ],
+ "quick": "Diabetic macular oedema happens when damaged blood vessels in the retina leak fluid into the macula, making central vision blurred, wavy or faded. It is diagnosed with a dilated eye examination and an optical coherence tomography (OCT) scan. Treatment may include sugar and blood pressure control, injections of anti-VEGF medicines into the eye, laser or steroid treatment, chosen by the eye specialist for each eye. Treatment started before vision is badly affected generally gives the best chance of protecting sight.",
+ "body": [
+  {
+   "h": "What Causes Diabetic Macular Oedema?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Long periods of high blood sugar damage the walls of tiny blood vessels in the retina. These weakened vessels can leak fluid and fats, and when the fluid collects in the macula, it swells and thickens."
+    },
+    {
+     "t": "p",
+     "x": "When the retina is short of oxygen, it also produces more of a protein called vascular endothelial growth factor (VEGF). VEGF makes vessels leakier and encourages abnormal vessel growth, which is why many treatments target it."
+    }
+   ]
+  },
+  {
+   "h": "What Are the Symptoms of Diabetic Macular Oedema?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "In its early stage, macular oedema may cause no symptoms. As it progresses, you may notice:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Blurred or hazy central vision",
+      "Straight lines, such as door frames, looking wavy or bent",
+      "Difficulty reading or recognising faces",
+      "Colours appearing faded or washed out",
+      "Vision that changes through the day"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Side vision usually stays normal. These symptoms can also be caused by cataract or other eye conditions, so an examination is needed to find the cause."
+    }
+   ]
+  },
+  {
+   "h": "How Is Diabetic Macular Oedema Diagnosed?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "What Happens in a Dilated Eye Examination?"
+    },
+    {
+     "t": "p",
+     "x": "Drops widen the pupils so the eye doctor can examine the retina and macula through a special lens. Your vision will be blurry for a few hours afterwards, so bring someone to take you home."
+    },
+    {
+     "t": "h3",
+     "x": "What Does an OCT Scan Show?"
+    },
+    {
+     "t": "p",
+     "x": "OCT is a quick, painless scan that shows a cross-section of the retina. It can measure how thick the macula is and how much fluid is present. It is also used at follow-up visits to see whether treatment is working."
+    }
+   ]
+  },
+  {
+   "h": "What Are the Treatment Options?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Treatment depends on how much swelling there is, whether the centre of the macula is involved and how much vision is affected. This table summarises the main options in general terms; your eye specialist will explain which fits your eye."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Treatment",
+      "What it does",
+      "Points to know"
+     ],
+     "rows": [
+      [
+       "Sugar, blood pressure and cholesterol control",
+       "Lowers the chance of swelling developing or returning",
+       "Needed alongside every other treatment"
+      ],
+      [
+       "Anti-VEGF injections",
+       "Block the protein that drives leakage",
+       "Usually a series of injections with OCT checks"
+      ],
+      [
+       "Laser",
+       "Seals specific leaking spots",
+       "Often used when swelling is away from the very centre"
+      ],
+      [
+       "Steroid injection or implant",
+       "Reduces swelling",
+       "Can raise eye pressure and speed up cataract"
+      ]
+     ]
+    },
+    {
+     "t": "h3",
+     "x": "Why Does Diabetes Control Matter?"
+    },
+    {
+     "t": "p",
+     "x": "Good control of sugar, blood pressure and cholesterol is the base of all treatment and lowers the chance of macular oedema developing or returning. Work with your physician on targets, and do not change diabetes medicines on your own."
+    },
+    {
+     "t": "h3",
+     "x": "How Do Anti-VEGF Injections Work?"
+    },
+    {
+     "t": "p",
+     "x": "Anti-VEGF medicines block the protein that drives leakage. They are given as a small injection into the eye (an intravitreal injection) in a clean, sterile setting. Numbing drops are used, so most people feel only pressure or mild discomfort."
+    },
+    {
+     "t": "p",
+     "x": "These injections are usually given as a series, with the gap between them adjusted according to how the macula responds on OCT scans. Many people need several injections over months or longer. Possible risks include eye infection, raised eye pressure, bleeding and, rarely, retinal detachment, and the specialist explains these before treatment."
+    },
+    {
+     "t": "h3",
+     "x": "When Is Laser Used?"
+    },
+    {
+     "t": "p",
+     "x": "Focal laser can be used to seal specific leaking vessels, particularly when the swelling is away from the very centre of the macula. Laser aims to reduce leakage and stabilise vision. [Laser Treatment for Diabetic Retinopathy: What to Expect](/patient-guide/diabetic-retinopathy-laser-what-to-expect/) explains the session and aftercare."
+    },
+    {
+     "t": "h3",
+     "x": "When Are Steroids Used?"
+    },
+    {
+     "t": "p",
+     "x": "Steroid medicines placed inside the eye, as an injection or slow-release implant, can reduce swelling in some people, especially when other treatments have not worked well. Steroids can raise eye pressure and speed up cataract, so they need close monitoring."
+    },
+    {
+     "t": "h3",
+     "x": "Where Is Treatment Done?"
+    },
+    {
+     "t": "p",
+     "x": "At Gupta Hospital, Bathinda, Dr. Parul Gupta offers diabetic retinopathy checks and treatment. She examines the macula, explains what the tests show and advises on the next step. Where a specialised retina procedure such as injections is needed, she will discuss the options and refer you if required."
+    }
+   ]
+  },
+  {
+   "h": "Can Vision Improve With Treatment?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Vision often stabilises, and in many people it improves as the swelling goes down, especially when treatment starts early. Results vary, and damage from long-standing swelling may not fully recover. Regular follow-up is needed because fluid can come back."
+    }
+   ]
+  },
+  {
+   "h": "Can You Have Cataract Surgery With Macular Oedema?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Many people with macular oedema can have cataract surgery, but the swelling is usually treated or controlled first, as surgery can sometimes worsen it. Your eye surgeon will plan the timing and may monitor the macula before and after the operation. [Cataract Surgery in Diabetics: Precautions and Timing](/patient-guide/cataract-surgery-diabetes/) explains this planning."
+    }
+   ]
+  },
+  {
+   "h": "When Should You Get Checked?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Book an eye check soon if you have diabetes and notice blurred, wavy or faded central vision. Even without symptoms, a dilated retina check at least once a year is generally advised for people with diabetes. [Glaucoma and Diabetic Retinopathy: Silent Eye Diseases, Screening and Treatment](/patient-guide/glaucoma-diabetic-retinopathy-screening-treatment/) covers how often checks are needed."
+    },
+    {
+     "t": "h3",
+     "x": "When Is It Urgent?"
+    },
+    {
+     "t": "p",
+     "x": "Call 108 or 112, or go to the nearest emergency department, if you have sudden loss of vision, a curtain over your vision, many new floaters and flashes, or pain and redness after an eye injection."
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Diabetic macular oedema is fluid swelling at the centre of the retina caused by leaking blood vessels.",
+  "It can blur or distort central vision, while side vision usually stays normal.",
+  "An OCT scan is the main test to find and monitor it.",
+  "Treatment may include sugar control, anti-VEGF injections, laser or steroids, chosen by the eye specialist."
+ ],
+ "finalThoughts": [
+  {
+   "t": "p",
+   "x": "If you have diabetes and reading has become harder, do not assume you only need new glasses. A retina check can show whether the macula is involved, and treatment, if needed, usually works best before vision drops a long way. Call the eye department at Gupta Hospital on +91 99886 32241."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is diabetic macular oedema the same as diabetic retinopathy?",
+   "a": "Not exactly. Diabetic retinopathy is the overall damage to the retina's blood vessels caused by diabetes. Diabetic macular oedema is one complication of it, where fluid collects in the macula. It can occur at any stage of retinopathy and is a common reason for blurred central vision in people with diabetes."
+  },
+  {
+   "q": "Are eye injections for macular oedema painful?",
+   "a": "Most people feel only pressure or mild discomfort. Numbing drops are used, and the eye is cleaned beforehand to reduce the risk of infection. The injection itself takes only a few seconds. Some people have a scratchy feeling or a small red patch on the white of the eye for a few days afterwards."
+  },
+  {
+   "q": "How many anti-VEGF injections will I need?",
+   "a": "The number varies a lot between people. Treatment usually starts with injections at regular intervals, then the gap is adjusted based on how the macula responds on OCT scans. Some people need injections for months, others for longer. Your eye specialist will review the plan at each visit and explain the next step."
+  },
+  {
+   "q": "Can macular oedema go away on its own?",
+   "a": "Mild swelling sometimes settles with better sugar and blood pressure control, and some cases are watched closely without immediate treatment. Swelling that affects the centre of the macula and reduces vision usually needs treatment. Your eye specialist will decide based on your scans and how your vision changes over time."
+  },
+  {
+   "q": "Can I have cataract surgery if I have macular oedema?",
+   "a": "Many people with macular oedema can have cataract surgery, but the swelling is usually treated or controlled first, as surgery can sometimes worsen it. Your eye surgeon will plan the timing carefully and may monitor the macula closely before and after the operation, with OCT scans where needed."
+  }
+ ],
+ "consult": "[Dr. Parul Gupta](/doctors/dr-parul-gupta/) and the eye team at Gupta Hospital, Bathinda can answer questions about diabetic macular oedema. To book, call or message [+91 99886 32241](tel:+919988632241).",
+ "related": [
+  {
+   "text": "Diabetic eye checks in Bathinda",
+   "href": "/eye-care/diabetic-retinopathy/"
+  },
+  {
+   "text": "Cataract surgery",
+   "href": "/eye-care/cataract/"
+  }
+ ],
+ "disclaimer": "This article is general information and not a diagnosis; please see a doctor about your own symptoms."
+}
