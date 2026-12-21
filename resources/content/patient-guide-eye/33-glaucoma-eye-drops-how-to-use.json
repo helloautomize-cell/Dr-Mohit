@@ -1,0 +1,209 @@
+{
+ "n": 33,
+ "slug": "glaucoma-eye-drops-how-to-use",
+ "title": "Glaucoma Eye Drops: How to Use Them and Side Effects",
+ "description": "Glaucoma eye drops work only when used daily and correctly. Learn how to put them in, what to do after a missed dose and which side effects to report.",
+ "h1": "Glaucoma Eye Drops: How to Use Them Correctly and Common Side Effects",
+ "primaryKeyword": "glaucoma eye drops",
+ "cluster": "eye-screening",
+ "pillar": false,
+ "icon": "pill",
+ "readMin": 5,
+ "published": "2026-12-14",
+ "reviewed": "2026-12-14",
+ "crumb": "Glaucoma eye drops",
+ "doctor": "parul",
+ "about": {
+  "@type": "MedicalCondition",
+  "name": "Glaucoma"
+ },
+ "intro": [
+  {
+   "t": "p",
+   "x": "Glaucoma eye drops lower the pressure inside the eye to protect the optic nerve from further damage, and they are the most common first treatment for glaucoma (kala motia). They only work if they reach the eye every day, which makes technique and routine as important as the prescription itself. This article explains how the drops work, how to put them in properly, what to do after a missed dose and which side effects to report."
+  }
+ ],
+ "quick": "Glaucoma drops work only when used every day, at the times your eye doctor advises, even when your eyes feel normal. Wash your hands, tilt your head back, pull down the lower lid, put one drop into the pocket, then close your eye and press gently on the inner corner for a minute or two. If you use more than one type, wait several minutes between them. Report redness, irritation, breathing trouble or a slow heartbeat to your doctor, and never stop drops on your own.",
+ "body": [
+  {
+   "h": "How Do Glaucoma Drops Work?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Different classes of glaucoma drops lower eye pressure in different ways. Some reduce how much fluid the eye makes, and others help fluid drain out more easily. Some people need one type of drop, while others need two or more, or a combination bottle."
+    },
+    {
+     "t": "p",
+     "x": "Your eye doctor chooses the drops based on your type of glaucoma, your target pressure, your other health conditions and how your eyes respond. Follow the instructions given to you rather than general advice online, and bring every bottle you use to each visit."
+    }
+   ]
+  },
+  {
+   "h": "How Do You Put Eye Drops In Correctly?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "These steps help the drop reach the eye and stay there:"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "Wash your hands with soap and water.",
+      "Check the bottle label and expiry date, and shake it only if told to.",
+      "Sit or lie down and tilt your head back.",
+      "Gently pull the lower eyelid down to make a small pocket.",
+      "Hold the bottle above the eye without letting the tip touch the eye, lashes or fingers.",
+      "Squeeze out one drop into the pocket.",
+      "Close your eye gently. Do not blink hard or squeeze.",
+      "Press lightly on the inner corner of the eye, near the nose, for about one to two minutes.",
+      "Wipe away any extra liquid with a clean tissue.",
+      "Replace the cap straight away."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Pressing on the inner corner, called punctal occlusion, keeps more of the drop in the eye and reduces how much drains into the nose and throat. This can lower the chance of side effects in the rest of the body. If your hands shake or you cannot see the bottle tip, a family member can put the drops in for you after learning these steps."
+    },
+    {
+     "t": "h3",
+     "x": "How Long Should You Wait Between Two Different Drops?"
+    },
+    {
+     "t": "p",
+     "x": "If you use two or more drops, wait about five minutes between them, or as long as your eye doctor advises, so the second drop does not wash out the first. If you also use an eye gel or ointment, it usually goes last."
+    }
+   ]
+  },
+  {
+   "h": "How Can You Remember Your Drops Every Day?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Many people find it hard to remember drops when they feel nothing is wrong. These ideas can help:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Link drops to a daily habit, such as morning tea, meals or evening prayers",
+      "Set a phone alarm",
+      "Keep a simple chart on the fridge and tick off each dose",
+      "Keep the bottle where you will see it, away from heat and sunlight",
+      "Refill before the bottle runs out, and carry it when travelling"
+     ]
+    },
+    {
+     "t": "h3",
+     "x": "What Should You Do If You Miss a Dose?"
+    },
+    {
+     "t": "p",
+     "x": "Put the drop in when you remember, unless it is nearly time for the next dose. Do not use extra drops to make up. If you miss doses often, tell your eye doctor, as there may be a simpler routine that suits you better."
+    }
+   ]
+  },
+  {
+   "h": "What Are the Common Side Effects of Glaucoma Drops?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Most people use glaucoma drops for years with few problems. Side effects depend on the class of drop and vary between people."
+    },
+    {
+     "t": "h3",
+     "x": "Which Side Effects Affect the Eye?"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Brief stinging or burning when the drop goes in",
+      "Redness of the eye",
+      "Dryness, itching or a gritty feeling",
+      "Blurred vision for a few minutes after use",
+      "With some drops, darkening of the iris colour, darker skin around the eyelids or longer eyelashes over time"
+     ]
+    },
+    {
+     "t": "h3",
+     "x": "Which Side Effects Affect the Rest of the Body?"
+    },
+    {
+     "t": "p",
+     "x": "A small amount of the medicine can be absorbed into the body. Some classes of drops can affect breathing in people with asthma, or slow the heart rate. Others may cause a dry mouth, tiredness or an unusual taste."
+    },
+    {
+     "t": "p",
+     "x": "Tell your eye doctor about all your health conditions, especially asthma, chronic lung disease, heart problems, kidney stones or allergies, and about every medicine you take."
+    },
+    {
+     "t": "h3",
+     "x": "When Should You Call Your Doctor?"
+    },
+    {
+     "t": "p",
+     "x": "Contact your eye doctor if you have swelling of the eyelids, a rash, worsening redness or pain, or blurred vision that does not clear. Call 108 or 112 for urgent help if you have breathing difficulty, wheezing, chest discomfort, fainting or a very slow heartbeat after using drops."
+    }
+   ]
+  },
+  {
+   "h": "Should You Stop Drops If They Cause Side Effects?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "No. Speak to your eye doctor first. There are many types of glaucoma drops, and switching to another class or a preservative-free option may solve the problem. If drops do not suit you, laser treatment or surgery may be considered. [Glaucoma and Diabetic Retinopathy: Silent Eye Diseases, Screening and Treatment](/patient-guide/glaucoma-diabetic-retinopathy-screening-treatment/) explains these options."
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Glaucoma drops must be used every day, even when your eyes feel fine.",
+  "One drop at a time, with the bottle tip kept off the eye, is usually enough.",
+  "Pressing the inner corner of the eye after each drop helps it work and reduces side effects.",
+  "Wait several minutes between different drops.",
+  "Report side effects instead of stopping drops on your own."
+ ],
+ "finalThoughts": [
+  {
+   "t": "p",
+   "x": "Small changes in technique often make a real difference to how well drops work. Bring your drop bottles to every eye visit at Gupta Hospital, Bathinda, so Dr. Parul Gupta can check what you are using and watch how you put them in. If your pressure readings need explaining, [Eye Pressure (IOP) Test: What Is Normal and What High Numbers Mean](/patient-guide/eye-pressure-iop-test-normal-range/) is a useful next read. Call the eye department on +91 99886 32241."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can I stop glaucoma drops if my eye pressure is normal?",
+   "a": "No. Normal pressure while on drops usually means the treatment is working. Stopping can let the pressure rise again without any symptoms, which can damage the optic nerve over time. Only stop or change drops if your eye doctor advises it, and mention any difficulty with the drops at your next visit."
+  },
+  {
+   "q": "Do glaucoma drops need to be kept in the fridge?",
+   "a": "Some glaucoma drops need to be refrigerated before opening, and others can be kept at room temperature. Read the storage instructions on the box, or ask your chemist or eye doctor. In Punjab's hot summers, keep bottles away from direct sunlight and do not leave them in a parked car."
+  },
+  {
+   "q": "Can I use glaucoma drops with contact lenses?",
+   "a": "Many eye drops contain preservatives that soft contact lenses can absorb. Your eye doctor may advise removing lenses before putting in drops and waiting a set time before putting them back. Ask about your specific drops before using them with lenses, and do not change your routine without advice."
+  },
+  {
+   "q": "How long does one bottle of glaucoma drops last?",
+   "a": "It depends on the bottle size, how many drops you use each day and whether you treat one or both eyes. Most bottles also have a limit on how long they can be used after opening, written on the label. Note the opening date on the bottle and plan refills well before it runs out."
+  },
+  {
+   "q": "Will I need glaucoma drops for life?",
+   "a": "Many people with glaucoma use drops for many years, often for life, because glaucoma is a long-term condition. Some people may need fewer drops, or none, after laser treatment or surgery, but this varies from person to person. Your eye doctor will review your treatment and pressure at each visit."
+  }
+ ],
+ "consult": "[Dr. Parul Gupta](/doctors/dr-parul-gupta/) and the eye team at Gupta Hospital, Bathinda can answer questions about glaucoma eye drops. To book, call or message [+91 99886 32241](tel:+919988632241).",
+ "related": [
+  {
+   "text": "Glaucoma care in Bathinda",
+   "href": "/eye-care/glaucoma/"
+  },
+  {
+   "text": "Book an eye appointment",
+   "href": "/contact/"
+  }
+ ],
+ "disclaimer": "This article is general information and not a diagnosis; please see a doctor about your own symptoms."
+}

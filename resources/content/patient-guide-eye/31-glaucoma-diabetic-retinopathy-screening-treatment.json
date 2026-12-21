@@ -1,0 +1,663 @@
+{
+ "n": 31,
+ "slug": "glaucoma-diabetic-retinopathy-screening-treatment",
+ "title": "Glaucoma and Diabetic Retinopathy Screening in Bathinda",
+ "description": "Glaucoma and diabetic retinopathy often cause no early symptoms. Learn who needs screening, which eye tests are done and how each is treated in Bathinda.",
+ "h1": "Glaucoma and Diabetic Retinopathy: Silent Eye Diseases, Screening and Treatment",
+ "primaryKeyword": "glaucoma and diabetic retinopathy screening",
+ "cluster": "eye-screening",
+ "pillar": true,
+ "icon": "lens",
+ "readMin": 17,
+ "published": "2026-12-10",
+ "reviewed": "2026-12-10",
+ "crumb": "Glaucoma and diabetic eye care",
+ "doctor": "parul",
+ "about": {
+  "@type": "MedicalCondition",
+  "name": "Glaucoma"
+ },
+ "intro": [
+  {
+   "t": "p",
+   "x": "Glaucoma and diabetic retinopathy screening is a full eye examination that looks for two conditions which can slowly damage sight without pain, redness or early blurring. Screening matters because much of the damage these conditions cause is permanent, while an eye check can usually find them before vision is affected. This article explains what each condition is, who should be screened and how often, which tests are done, how each is treated and which symptoms need urgent care."
+  },
+  {
+   "t": "p",
+   "x": "Both conditions become more common after 40, and diabetic retinopathy can affect people with diabetes at any age. Diabetes is common in many Punjabi families, so a regular retina check deserves the same place in the routine as a blood sugar test."
+  },
+  {
+   "t": "p",
+   "x": "At Gupta Hospital, Bathinda, glaucoma treatment and diabetic retinopathy checks and treatment are part of the eye department led by Dr. Parul Gupta, MBBS, MS (Ophthalmology), Punjab Medical Council Reg. No. 36757."
+  }
+ ],
+ "quick": "Glaucoma is damage to the optic nerve, often linked with raised eye pressure, that slowly narrows side vision. Diabetic retinopathy is damage to the small blood vessels of the retina caused by long-term high blood sugar. Neither usually causes symptoms early, so the reliable way to find them is a full eye examination that includes an eye pressure check and a dilated retina check. Treatment, such as daily eye drops for glaucoma, or sugar control plus retina treatment for diabetic eye disease, aims to protect the sight you still have.",
+ "body": [
+  {
+   "h": "Why Are Glaucoma and Diabetic Retinopathy Called \"Silent\" Eye Diseases?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "They are called silent because they usually cause no pain and no noticeable change in vision until the disease is fairly advanced. Many people learn they have one of them only during a routine test for glasses or a cataract check."
+    },
+    {
+     "t": "p",
+     "x": "In glaucoma, side (peripheral) vision fades first. The brain fills in the gaps, and the central vision used for reading and watching television stays sharp until late. In diabetic retinopathy, an eye doctor can see early changes in the retina's blood vessels long before the person notices any blurring."
+    }
+   ]
+  },
+  {
+   "h": "How Do Glaucoma and Diabetic Retinopathy Differ?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The two conditions affect different parts of the eye, but they share one feature: early detection protects sight. This table gives a side-by-side view."
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Glaucoma (kala motia)",
+      "Diabetic retinopathy"
+     ],
+     "rows": [
+      [
+       "Part of the eye affected",
+       "Optic nerve, the cable from the eye to the brain",
+       "Small blood vessels of the retina"
+      ],
+      [
+       "Main risk factors",
+       "Age over 40, family history, raised eye pressure, long-term steroid use",
+       "Duration of diabetes, poor sugar control, high blood pressure"
+      ],
+      [
+       "Early symptoms",
+       "Usually none",
+       "Usually none"
+      ],
+      [
+       "Vision affected first",
+       "Side vision",
+       "Central vision, if the macula swells"
+      ],
+      [
+       "Key tests",
+       "Eye pressure, optic nerve check, visual field test, OCT",
+       "Dilated retina examination, OCT"
+      ],
+      [
+       "Usual first treatment",
+       "Daily eye drops",
+       "Control of sugar, blood pressure and cholesterol"
+      ],
+      [
+       "Can lost vision return?",
+       "No",
+       "Sometimes, if blurring is from swelling"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What Is Glaucoma (Kala Motia)?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Glaucoma is a group of eye conditions in which the optic nerve, which carries signals from the eye to the brain, is slowly damaged. In Hindi and Punjabi it is often called kala motia, which sets it apart from safed motia, or cataract."
+    },
+    {
+     "t": "p",
+     "x": "The front of the eye makes a clear fluid that keeps the eye's shape and then drains out through a tiny channel called the drainage angle. If the fluid does not drain well, the pressure inside the eye, called intraocular pressure (IOP), can rise. Over time, raised pressure can damage the optic nerve. Some people develop glaucoma even with pressure in the normal range, which is why the eye doctor examines the nerve itself and does not rely on the pressure reading alone."
+    },
+    {
+     "t": "h3",
+     "x": "What Is the Difference Between Open-Angle and Angle-Closure Glaucoma?"
+    },
+    {
+     "t": "p",
+     "x": "Open-angle glaucoma is the more common type in many populations. The drainage angle looks open, but fluid drains slowly. It develops gradually and is usually painless."
+    },
+    {
+     "t": "p",
+     "x": "Angle-closure glaucoma happens when the drainage angle is narrow or becomes blocked. It can develop slowly, but sometimes the pressure rises suddenly. A sudden attack can cause severe eye pain, redness, headache, nausea, blurred vision and coloured haloes around lights. This is an emergency and needs same-day care."
+    },
+    {
+     "t": "h3",
+     "x": "Is Glaucoma the Same as Cataract?"
+    },
+    {
+     "t": "p",
+     "x": "No. A cataract is clouding of the natural lens inside the eye, which makes vision dim or glary. Cataract surgery replaces the cloudy lens with a clear artificial lens, and vision often improves. Glaucoma damages the optic nerve, and vision already lost to glaucoma does not come back. The two can exist in the same eye, and your eye surgeon will check for both. [Cataract Surgery Guide: Symptoms, Lens Options, Procedure and Recovery](/patient-guide/cataract-surgery-guide/) explains the cataract side in detail."
+    }
+   ]
+  },
+  {
+   "h": "What Is Diabetic Retinopathy?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Diabetic retinopathy is damage to the tiny blood vessels of the retina caused by long periods of high blood sugar. The retina is the thin, light-sensitive layer at the back of the eye that works like the film in a camera."
+    },
+    {
+     "t": "p",
+     "x": "In the early stage, called non-proliferative diabetic retinopathy, small vessels weaken, bulge and may leak fluid or blood. In the later stage, called proliferative diabetic retinopathy, the retina starts growing new, fragile blood vessels. These can bleed into the jelly of the eye or pull on the retina."
+    },
+    {
+     "t": "h3",
+     "x": "What Is Diabetic Macular Oedema?"
+    },
+    {
+     "t": "p",
+     "x": "The macula is the small central part of the retina that gives sharp vision for reading, recognising faces and threading a needle. When leaky vessels cause fluid to collect here, the condition is called diabetic macular oedema. It can happen at any stage of diabetic retinopathy and is a common reason people with diabetes notice blurred central vision. [Diabetic Macular Oedema: Symptoms and Treatment Options](/patient-guide/diabetic-macular-oedema-symptoms-treatment/) covers it in more detail."
+    },
+    {
+     "t": "h3",
+     "x": "Does Good Sugar Control Prevent Diabetic Retinopathy?"
+    },
+    {
+     "t": "p",
+     "x": "Keeping blood sugar, blood pressure and cholesterol in the range your doctor advises lowers the chance of diabetic retinopathy and slows it down. It does not remove the risk completely, so people with well-controlled diabetes still need regular retina checks."
+    }
+   ]
+  },
+  {
+   "h": "Who Should Get Screened for Glaucoma and Diabetic Retinopathy?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Anyone can get these conditions, but some people are more likely to. If you are in one of the groups below, ask for a full eye examination rather than a glasses test alone."
+    },
+    {
+     "t": "h3",
+     "x": "Who Is at Higher Risk of Glaucoma?"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Adults over 40, with risk rising with age",
+      "People with a parent, brother or sister who has glaucoma",
+      "People who use steroid medicines for a long time, especially steroid eye drops, but also high-dose inhalers or tablets",
+      "People with high minus (myopia) or high plus (hypermetropia) glasses power",
+      "People with diabetes or high blood pressure",
+      "Anyone who has had an eye injury in the past"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "[Who Is at Risk of Glaucoma? Family History, Age and Steroid Use](/patient-guide/glaucoma-risk-factors/) explains these factors one by one."
+    },
+    {
+     "t": "h3",
+     "x": "Who Needs Diabetic Eye Checks?"
+    },
+    {
+     "t": "p",
+     "x": "Everyone with diabetes needs regular retina checks, whether they take tablets, insulin or manage with diet alone. People with type 2 diabetes should have a check soon after diagnosis, because the condition may have been present for some time before it was found. Your eye doctor will advise when a person with type 1 diabetes should start."
+    },
+    {
+     "t": "p",
+     "x": "Pregnant women with diabetes need closer eye monitoring, because retinopathy can change during pregnancy. People with long-standing diabetes, poor sugar control, high blood pressure, kidney disease or high cholesterol are at greater risk."
+    }
+   ]
+  },
+  {
+   "h": "How Often Should You Get Your Eyes Checked?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Most people with diabetes are advised to have a dilated retina check at least once a year, and more often if retinopathy is found. Adults over 40 benefit from a full eye examination every year or two, with more frequent checks if they have glaucoma risk factors. The table below is a general guide; your eye surgeon will set your own schedule."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Situation",
+      "General guide to eye checks"
+     ],
+     "rows": [
+      [
+       "Diabetes, no retinopathy found",
+       "Dilated retina check at least once a year"
+      ],
+      [
+       "Diabetes with retinopathy",
+       "More often, depending on the stage"
+      ],
+      [
+       "Diabetes and pregnancy",
+       "Closer monitoring during pregnancy, as advised"
+      ],
+      [
+       "Adult over 40, no risk factors",
+       "Full eye examination every year or two"
+      ],
+      [
+       "Glaucoma risk factors",
+       "More frequent checks, as advised"
+      ],
+      [
+       "Diagnosed glaucoma",
+       "Follow-up every few months, depending on stability"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What Happens During a Glaucoma and Diabetic Eye Check?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A full eye examination for these conditions is painless. Most of it takes place sitting at an instrument while the doctor looks into the eye. If drops are used to widen the pupils, plan for a visit that can take a couple of hours."
+    },
+    {
+     "t": "h3",
+     "x": "Why Does the Visit Start With a Vision Test and History?"
+    },
+    {
+     "t": "p",
+     "x": "The visit usually starts with a reading chart test and questions about your diabetes, blood pressure, medicines, steroid use and family history of eye disease. Bring your latest sugar reports and a list of all medicines, including eye drops, inhalers and any steroid tablets."
+    },
+    {
+     "t": "h3",
+     "x": "How Is Eye Pressure Measured?"
+    },
+    {
+     "t": "p",
+     "x": "Tonometry measures the pressure inside the eye. It may be done with a gentle puff of air or with a small probe that briefly touches the numbed surface of the eye. A single high reading does not mean you have glaucoma, and a normal reading does not rule it out. [Eye Pressure (IOP) Test: What Is Normal and What High Numbers Mean](/patient-guide/eye-pressure-iop-test-normal-range/) explains how the numbers are read."
+    },
+    {
+     "t": "h3",
+     "x": "What Is Gonioscopy?"
+    },
+    {
+     "t": "p",
+     "x": "In gonioscopy, the doctor places a special contact lens on the numbed eye to look at the drainage angle. This helps decide whether glaucoma is open-angle or angle-closure, which changes the treatment plan."
+    },
+    {
+     "t": "h3",
+     "x": "What Is a Dilated Eye Examination?"
+    },
+    {
+     "t": "p",
+     "x": "Drops are put in to widen (dilate) the pupils so the doctor can see the retina and optic nerve clearly. Your vision will be blurry and bright light will feel uncomfortable for a few hours afterwards. Bring dark glasses, and arrange for someone else to drive you home."
+    },
+    {
+     "t": "h3",
+     "x": "What Is a Visual Field Test?"
+    },
+    {
+     "t": "p",
+     "x": "A visual field test (perimetry) maps your side vision. You look at a central point and press a button when you see small lights appear around the edges. It helps detect and monitor glaucoma damage that you may not notice yourself."
+    },
+    {
+     "t": "h3",
+     "x": "What Does an OCT Scan Show?"
+    },
+    {
+     "t": "p",
+     "x": "Optical coherence tomography (OCT) is a quick, painless scan that takes detailed cross-section pictures of the retina and optic nerve. It can show thinning of the nerve fibre layer in glaucoma and fluid at the macula in diabetic eye disease. Not every patient needs every test, and your eye surgeon will choose what is useful for you."
+    }
+   ]
+  },
+  {
+   "h": "Which Symptoms Should Make You Get Checked Sooner?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Because both conditions are often silent, you should not wait for symptoms. Still, book an eye appointment soon if you notice any of these:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Blurred or patchy central vision, or straight lines looking wavy",
+      "Difficulty seeing at night or adjusting to dim light",
+      "Bumping into things on one side, or missing steps",
+      "Frequent changes in glasses power",
+      "Dark spots or strings floating in your vision",
+      "Colours looking faded"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These symptoms have many possible causes, including cataract or a change in glasses power, so only an examination can tell."
+    }
+   ]
+  },
+  {
+   "h": "How Is Glaucoma Treated?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Glaucoma treatment aims to lower eye pressure to a level that protects the optic nerve from further damage. Treatment cannot bring back vision that has already been lost, which is why early detection matters. Most people manage glaucoma for many years with regular treatment and follow-up."
+    },
+    {
+     "t": "h3",
+     "x": "How Do Glaucoma Eye Drops Work?"
+    },
+    {
+     "t": "p",
+     "x": "Eye drops are usually the first treatment. Different classes of drops work in different ways: some reduce the amount of fluid the eye makes, and others help fluid drain out. Your eye surgeon chooses the type and timing based on your eye pressure, the type of glaucoma, your other health conditions and how well you tolerate the drops."
+    },
+    {
+     "t": "p",
+     "x": "Drops only work if they are used every day, even when your eyes feel normal. [Glaucoma Eye Drops: How to Use Them Correctly and Common Side Effects](/patient-guide/glaucoma-eye-drops-how-to-use/) explains the technique and which side effects to report. Never stop or change your drops without speaking to your eye doctor."
+    },
+    {
+     "t": "h3",
+     "x": "When Is Laser Used for Glaucoma?"
+    },
+    {
+     "t": "p",
+     "x": "Some people benefit from laser treatment. For angle-closure glaucoma or a narrow angle, a laser can make a tiny opening in the iris to help fluid flow. For open-angle glaucoma, a laser can sometimes be used to improve drainage. Your eye surgeon will explain whether a laser is suitable and whether it can be done at the hospital or needs a referral."
+    },
+    {
+     "t": "h3",
+     "x": "When Is Glaucoma Surgery Needed?"
+    },
+    {
+     "t": "p",
+     "x": "When drops and laser do not control the pressure well enough, or when drops cause problems, surgery may be advised. Surgery creates a new drainage path for fluid. Like any operation it has risks, such as infection, bleeding or pressure becoming too low, and drops may still be needed afterwards. Some people with both cataract and glaucoma may have the two problems managed together, depending on their eyes."
+    },
+    {
+     "t": "h3",
+     "x": "What Glaucoma Care Is Available at Gupta Hospital?"
+    },
+    {
+     "t": "p",
+     "x": "Glaucoma treatment is one of the eye services listed at Gupta Hospital under Dr. Parul. She examines the eye, explains the test results and advises on treatment. Where a specialised procedure is needed, she will explain the options and refer you if required. More information is on the hospital's [glaucoma page](/eye-care/glaucoma/)."
+    }
+   ]
+  },
+  {
+   "h": "How Is Diabetic Retinopathy Treated?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Treatment depends on the stage. Many people with early diabetic retinopathy do not need any eye procedure at all. They need better control of sugar, blood pressure and cholesterol, plus regular retina checks to make sure the changes are not getting worse."
+    },
+    {
+     "t": "h3",
+     "x": "Why Is Diabetes and Blood Pressure Control the Foundation?"
+    },
+    {
+     "t": "p",
+     "x": "Steady control of sugar, blood pressure and cholesterol is the base of all diabetic eye care. Work with your physician or diabetes doctor on targets."
+    },
+    {
+     "t": "p",
+     "x": "Do not change your diabetes medicines on your own. Sudden large changes in sugar levels can sometimes affect the retina, so any change should be planned with your doctor."
+    },
+    {
+     "t": "h3",
+     "x": "How Is Macular Oedema Treated?"
+    },
+    {
+     "t": "p",
+     "x": "When fluid builds up at the macula and affects vision, an eye specialist may advise treatment to reduce the swelling. One common option is a series of injections of medicines that block a protein called vascular endothelial growth factor (VEGF), which drives leakage and abnormal vessel growth. These are given into the eye under sterile conditions after numbing drops. Laser and steroid treatment are other options in some cases. The choice depends on the eye, and the treating specialist decides."
+    },
+    {
+     "t": "h3",
+     "x": "What Does Retina Laser Do?"
+    },
+    {
+     "t": "p",
+     "x": "Laser treatment can be used to seal leaking vessels or to treat larger areas of the retina when new abnormal vessels grow. Laser aims to stop the disease from getting worse. It does not usually improve vision that has already been lost. [Laser Treatment for Diabetic Retinopathy: What to Expect](/patient-guide/diabetic-retinopathy-laser-what-to-expect/) describes the session and aftercare."
+    },
+    {
+     "t": "h3",
+     "x": "When Is Surgery Needed for Advanced Diabetic Eye Disease?"
+    },
+    {
+     "t": "p",
+     "x": "In advanced cases, bleeding into the eye jelly may not clear on its own, or scar tissue may pull the retina away. A retina surgeon may then advise an operation called vitrectomy, which removes the blood-filled jelly and treats the retina. This is a specialised procedure carried out by retina surgeons."
+    },
+    {
+     "t": "h3",
+     "x": "What Diabetic Eye Care Is Available at Gupta Hospital?"
+    },
+    {
+     "t": "p",
+     "x": "Diabetic retinopathy checks and treatment are among the eye services listed at Gupta Hospital. Dr. Parul examines the retina, explains the stage and advises on the next steps. If you need a specialised retina procedure, she will discuss it with you and arrange a referral where needed. The hospital's [diabetic retinopathy page](/eye-care/diabetic-retinopathy/) has more information."
+    }
+   ]
+  },
+  {
+   "h": "How Are Diabetes and Glaucoma Linked?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "People with diabetes appear to have a higher chance of some types of glaucoma. Advanced diabetic retinopathy can also lead to a less common type called neovascular glaucoma, where abnormal blood vessels block the drainage angle and pressure rises."
+    },
+    {
+     "t": "p",
+     "x": "For this reason, a diabetic eye check usually includes an eye pressure test, and a glaucoma check in a person with diabetes usually includes a retina examination. One visit can often cover both."
+    }
+   ]
+  },
+  {
+   "h": "Can People With Diabetes or Glaucoma Have Cataract Surgery?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Yes, in most cases, but planning matters. In a person with diabetes, the retina is usually checked and any macular swelling treated or controlled before cataract surgery, because surgery can sometimes worsen it. In a person with glaucoma, eye pressure is reviewed before and after the operation. [Cataract Surgery in Diabetics: Precautions and Timing](/patient-guide/cataract-surgery-diabetes/) explains these steps."
+    }
+   ]
+  },
+  {
+   "h": "Can Vision Lost to These Conditions Come Back?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Vision lost to glaucoma does not come back, because damaged optic nerve fibres cannot repair themselves. Treatment protects what is left."
+    },
+    {
+     "t": "p",
+     "x": "With diabetic retinopathy, it depends on the cause. Blurring from macular oedema can sometimes improve when the swelling goes down with treatment. Damage from long-standing swelling, bleeding or scarring may be permanent. This is why screening aims to catch problems before they affect your sight."
+    }
+   ]
+  },
+  {
+   "h": "What Are Common Myths About Glaucoma and Diabetic Eye Disease?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "\"My eyesight is 6/6, so my eyes are healthy.\""
+    },
+    {
+     "t": "p",
+     "x": "Sharp central vision does not rule out glaucoma or diabetic retinopathy. Both can be present with normal reading-chart vision. Only a full examination checks the optic nerve, eye pressure and retina."
+    },
+    {
+     "t": "h3",
+     "x": "\"My sugar is under control now, so I do not need eye checks.\""
+    },
+    {
+     "t": "p",
+     "x": "Good control lowers the risk, but changes may already have started during years of higher sugar. Regular checks are still advised."
+    },
+    {
+     "t": "h3",
+     "x": "\"Glaucoma drops can be stopped once the pressure is normal.\""
+    },
+    {
+     "t": "p",
+     "x": "Normal pressure on drops usually means the drops are working. Stopping them can let the pressure rise again without any warning symptoms."
+    },
+    {
+     "t": "h3",
+     "x": "\"Desi remedies or eye washes can treat kala motia.\""
+    },
+    {
+     "t": "p",
+     "x": "No home remedy, eye wash or supplement can replace glaucoma treatment. Some can irritate the eyes or cause infection. Speak to your eye doctor before putting anything in your eyes."
+    }
+   ]
+  },
+  {
+   "h": "How Can You Live Well With Glaucoma or Diabetic Retinopathy?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Most people with these conditions keep useful vision for life when they stay with treatment and follow-up. A few practical habits help:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Keep a diary or phone note of appointment dates and eye pressure readings",
+      "Use drops at the same time each day, linked to a routine such as meals or prayers",
+      "Tell every doctor you see, including dentists and physicians, that you have glaucoma or diabetic eye disease",
+      "Bring all your current medicines to every eye visit"
+     ]
+    },
+    {
+     "t": "h3",
+     "x": "How Can Families Help?"
+    },
+    {
+     "t": "p",
+     "x": "Older parents may find drops hard to put in or may forget appointments. Family members can help by learning how to put in drops, keeping track of refills and coming to visits to hear the plan."
+    },
+    {
+     "t": "p",
+     "x": "If glaucoma runs in your family, encourage brothers, sisters and grown-up children over 40 to have their eyes checked too."
+    }
+   ]
+  },
+  {
+   "h": "When Is an Eye Problem an Emergency?",
+   "kind": "when",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Call 108 or 112, or go to the nearest emergency department, if you have:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Sudden loss of vision in one or both eyes",
+      "A curtain or shadow coming across your vision",
+      "Sudden flashes of light or many new floaters",
+      "Severe eye pain with redness, headache, nausea or coloured haloes around lights",
+      "Pain, redness or worsening vision after eye surgery or an eye injection"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These can be signs of acute angle-closure glaucoma, a bleed inside the eye, an infection or a retinal detachment, and they need urgent assessment. Gupta Hospital's emergency and admissions are open 24 hours."
+    }
+   ]
+  },
+  {
+   "h": "What Should You Ask Your Eye Doctor?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "What type of glaucoma do I have, or what stage is my diabetic retinopathy?",
+      "What is my target eye pressure?",
+      "How often do I need follow-up visits, and which tests?",
+      "What side effects should I watch for with my treatment?",
+      "Which signs mean I should come back before my next appointment?",
+      "Should my family members be checked?"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Where Can You Get Checked in Bathinda?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Gupta Hospital on Power House Road, Bathinda, offers glaucoma treatment and diabetic retinopathy checks and treatment through its eye department. Dr. Parul consults in Punjabi, Hindi and English. The hospital is empanelled under Ayushman Bharat (PM-JAY), treats ECHS and CAPF beneficiaries and offers cashless treatment with listed insurers, depending on each policy; details are on the [insurance and TPA page](/insurance-and-tpa/)."
+    },
+    {
+     "t": "p",
+     "x": "Patients travelling from Mansa, Muktsar, Faridkot, Barnala, Sirsa or Sri Ganganagar can send their reports on WhatsApp before coming."
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Glaucoma damages the optic nerve and diabetic retinopathy damages the retina's blood vessels; both are usually painless early on.",
+  "A full eye check with an eye pressure measurement and a dilated retina examination is the reliable way to find them.",
+  "People with diabetes generally need a retina check at least once a year, and adults over 40 with glaucoma risk factors need regular eye examinations.",
+  "Glaucoma is usually controlled with daily eye drops, with laser or surgery for some people.",
+  "Diabetic retinopathy care starts with sugar, blood pressure and cholesterol control, with retina treatment added when the eye needs it.",
+  "Sudden vision loss, flashes, a curtain over vision or a painful red eye need emergency care."
+ ],
+ "finalThoughts": [
+  {
+   "t": "p",
+   "x": "These two conditions reward people who keep a routine. A yearly eye check, eye drops used every day and steady diabetes care do more to protect sight than any single treatment. If an eye check has been put off for a year or two, the next good step is simply to book one."
+  },
+  {
+   "t": "p",
+   "x": "To book an eye check at Gupta Hospital, Bathinda, call or message the eye department on +91 99886 32241. You can send reports on WhatsApp first."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can glaucoma be cured?",
+   "a": "Glaucoma cannot be cured in the sense of reversing damage to the optic nerve. It can usually be controlled with eye drops, laser or surgery that lower eye pressure. The aim is to stop or slow further damage and protect the vision that remains. Follow-up is needed for life, because eye pressure can change over time without any symptoms."
+  },
+  {
+   "q": "How often should a person with diabetes get an eye check?",
+   "a": "Most people with diabetes are advised to have a dilated retina check at least once a year, even if their vision seems normal. If diabetic retinopathy is found, the eye doctor may ask for checks every few months, depending on the stage. Pregnant women with diabetes and people with poorly controlled sugar or blood pressure may need closer monitoring."
+  },
+  {
+   "q": "Is the eye pressure test painful?",
+   "a": "No. The eye pressure test is quick and painless. It may be done with a puff of air or with a small instrument that lightly touches the eye after numbing drops are put in. You may feel a brief touch or hear a puff, but you should not feel pain. The test takes only a few seconds for each eye."
+  },
+  {
+   "q": "Can I drive after a dilated eye exam?",
+   "a": "It is safer not to drive after dilating drops. Your vision will be blurred, especially for reading, and bright light will feel uncomfortable for a few hours. Bring sunglasses and arrange for a family member or friend to take you home. The effect usually wears off within a few hours, though this varies between people."
+  },
+  {
+   "q": "Does diabetic retinopathy always lead to blindness?",
+   "a": "No. Many people with diabetic retinopathy keep good vision for life, especially when it is found early and sugar, blood pressure and cholesterol stay in the range their doctor advises. Regular eye checks allow treatment to start at the right time if the retina needs it. Missing checks for years is what raises the risk of serious vision loss."
+  },
+  {
+   "q": "What is the difference between kala motia and safed motia?",
+   "a": "Kala motia is the common name for glaucoma, which damages the optic nerve and slowly narrows side vision. Safed motia is cataract, a clouding of the eye's natural lens that makes vision dim or glary. Cataract is treated with surgery that replaces the cloudy lens, while vision lost to glaucoma cannot be restored. Both can be present in the same person."
+  },
+  {
+   "q": "Can I get glaucoma and diabetic eye checks on the same day?",
+   "a": "Usually, yes. A full eye examination often includes an eye pressure test, a check of the optic nerve and a dilated retina examination, which covers both conditions. Extra tests such as a visual field test or OCT scan may be done the same day or at a later visit, depending on what the eye surgeon finds."
+  }
+ ],
+ "consult": "[Dr. Parul Gupta](/doctors/dr-parul-gupta/) and the eye team at Gupta Hospital, Bathinda can answer questions about glaucoma and diabetic retinopathy screening. To book, call or message [+91 99886 32241](tel:+919988632241).",
+ "related": [
+  {
+   "text": "Glaucoma treatment in Bathinda",
+   "href": "/eye-care/glaucoma/"
+  },
+  {
+   "text": "Diabetic eye checks and treatment",
+   "href": "/eye-care/diabetic-retinopathy/"
+  },
+  {
+   "text": "Cashless treatment and schemes",
+   "href": "/insurance-and-tpa/"
+  }
+ ],
+ "disclaimer": "This article is general information and not a diagnosis; please see a doctor about your own symptoms."
+}

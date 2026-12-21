@@ -1,0 +1,266 @@
+{
+ "n": 34,
+ "slug": "glaucoma-risk-factors",
+ "title": "Glaucoma Risk Factors: Family History, Age and Steroids",
+ "description": "Family history, age over 40, long-term steroid use and diabetes can raise glaucoma risk. Learn the main glaucoma risk factors and how often to get checked.",
+ "h1": "Who Is at Risk of Glaucoma? Family History, Age and Steroid Use",
+ "primaryKeyword": "glaucoma risk factors",
+ "cluster": "eye-screening",
+ "pillar": false,
+ "icon": "family",
+ "readMin": 5,
+ "published": "2026-12-16",
+ "reviewed": "2026-12-16",
+ "crumb": "Glaucoma risk factors",
+ "doctor": "parul",
+ "about": {
+  "@type": "MedicalCondition",
+  "name": "Glaucoma"
+ },
+ "intro": [
+  {
+   "t": "p",
+   "x": "Glaucoma risk factors are the features that make a person more likely to develop glaucoma (kala motia), a group of eye conditions that slowly damage the optic nerve, often without symptoms in the early stages. Knowing your risk tells you when to start eye checks and how often to have them. This article explains the main risk factors, including age, family history and steroid use, and who should get checked."
+  }
+ ],
+ "quick": "The main glaucoma risk factors are age over 40, a parent, brother or sister with glaucoma, long-term use of steroid medicines (especially steroid eye drops), raised eye pressure, high short-sight or long-sight glasses power, diabetes and a past eye injury. Having a risk factor does not mean you will get glaucoma. It means you should have a full eye examination regularly, so any change is found early.",
+ "body": [
+  {
+   "h": "Why Does Knowing Your Glaucoma Risk Help?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Most people with early glaucoma feel nothing and see normally. By the time vision loss is noticed, a good part of the optic nerve may already be damaged, and that damage cannot be reversed. If you know you are at higher risk, you can get checked before problems start and begin treatment early if needed."
+    }
+   ]
+  },
+  {
+   "h": "Glaucoma Risk Factors at a Glance",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Risk factor",
+      "Why it matters",
+      "What to do"
+     ],
+     "rows": [
+      [
+       "Age over 40",
+       "Glaucoma becomes more common with age",
+       "Full eye check every year or two"
+      ],
+      [
+       "Parent, brother or sister with glaucoma",
+       "Glaucoma often runs in families",
+       "Tell your eye doctor; regular checks"
+      ],
+      [
+       "Long-term steroid use",
+       "Can raise eye pressure in some people",
+       "Use only as prescribed; pressure checks"
+      ],
+      [
+       "Raised eye pressure",
+       "Strains the optic nerve over time",
+       "Monitoring or treatment, as advised"
+      ],
+      [
+       "High minus or plus glasses power",
+       "Linked to open-angle or angle-closure types",
+       "Mention it at your eye check"
+      ],
+      [
+       "Diabetes",
+       "Linked with some types of glaucoma",
+       "Yearly eye check including pressure"
+      ],
+      [
+       "Past eye injury",
+       "Can damage the drainage angle",
+       "Tell your eye doctor, even if years ago"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Does Age Raise the Risk of Glaucoma?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Yes. Glaucoma becomes more common as people get older, especially after 40. This is one reason a full eye check every year or two is often advised for adults over 40, even if they only need reading glasses."
+    },
+    {
+     "t": "p",
+     "x": "Glaucoma can occur at younger ages too, and rare forms affect babies and children. Any child with large, cloudy or watering eyes and sensitivity to light should be seen by an eye doctor."
+    }
+   ]
+  },
+  {
+   "h": "Is Glaucoma Hereditary?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Glaucoma often runs in families. If a parent, brother or sister has glaucoma, your own chance is higher than that of someone without a family history. Many eye doctors regard a close relative with glaucoma as one of the strongest reasons to get checked."
+    },
+    {
+     "t": "h3",
+     "x": "What Should Family Members Do?"
+    },
+    {
+     "t": "p",
+     "x": "If someone in your family has been diagnosed, tell brothers, sisters and grown-up children, especially those over 40. Encourage them to mention the family history at their eye examination so the doctor checks the pressure, optic nerve and drainage angle carefully. Knowing which type of glaucoma your relative has can also help."
+    }
+   ]
+  },
+  {
+   "h": "Can Steroids Cause Glaucoma?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Corticosteroids, often just called steroids, are medicines used for many conditions such as allergies, asthma, skin problems, arthritis and eye inflammation. In some people, steroids raise eye pressure, which can lead to steroid-induced glaucoma."
+    },
+    {
+     "t": "h3",
+     "x": "Which Steroids Carry the Most Risk?"
+    },
+    {
+     "t": "p",
+     "x": "Steroid eye drops have the strongest effect on eye pressure, particularly when used for weeks or months. Steroid tablets, injections, high-dose inhalers, nasal sprays and skin creams used near the eyes can also raise pressure in some people."
+    },
+    {
+     "t": "p",
+     "x": "In India, steroid eye drops are sometimes bought over the counter for red or itchy eyes and used for long periods without an eye check. This can raise eye pressure without any symptoms. Use steroid eye drops only when an eye doctor prescribes them, and go back for follow-up checks."
+    },
+    {
+     "t": "h3",
+     "x": "Should You Stop Your Steroids?"
+    },
+    {
+     "t": "p",
+     "x": "No. Do not stop or reduce any steroid medicine on your own. Some conditions need steroids, and stopping suddenly can be harmful. Tell the doctor who prescribed the steroid and your eye doctor, so your eye pressure can be monitored while you continue treatment."
+    }
+   ]
+  },
+  {
+   "h": "What Other Factors Raise Glaucoma Risk?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Does High Eye Pressure Mean You Will Get Glaucoma?"
+    },
+    {
+     "t": "p",
+     "x": "Raised intraocular pressure is a major risk factor, and the risk rises with higher readings, but not everyone with high pressure develops glaucoma. [Eye Pressure (IOP) Test: What Is Normal and What High Numbers Mean](/patient-guide/eye-pressure-iop-test-normal-range/) explains how readings are interpreted."
+    },
+    {
+     "t": "h3",
+     "x": "Do Short Sight and Long Sight Matter?"
+    },
+    {
+     "t": "p",
+     "x": "People with high minus power (short sight, or myopia) may be more likely to develop open-angle glaucoma. People with high plus power (long sight, or hypermetropia) often have smaller eyes with narrower drainage angles, which raises the chance of angle-closure glaucoma."
+    },
+    {
+     "t": "h3",
+     "x": "Are Diabetes and Blood Pressure Linked to Glaucoma?"
+    },
+    {
+     "t": "p",
+     "x": "People with diabetes appear to have a higher chance of glaucoma, and advanced diabetic retinopathy can cause a type called neovascular glaucoma. Very high or very low blood pressure may also affect blood flow to the optic nerve. [Glaucoma and Diabetic Retinopathy: Silent Eye Diseases, Screening and Treatment](/patient-guide/glaucoma-diabetic-retinopathy-screening-treatment/) explains how these conditions connect."
+    }
+   ]
+  },
+  {
+   "h": "Can You Lower Your Risk of Glaucoma?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "You cannot change your age or family history, but you can:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Have regular eye examinations, especially after 40",
+      "Use steroid medicines only as prescribed, with eye checks if used long term",
+      "Keep diabetes and blood pressure in the range your doctor advises",
+      "Protect your eyes from injury during sports, farm work or construction",
+      "Tell your eye doctor about your family history and medicines"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "How Often Should People at Risk Be Checked?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Your eye doctor will set a schedule based on your risk. People with several risk factors, such as a parent with glaucoma plus diabetes, may need checks every year. Those on long-term steroid eye drops may need pressure checks more often while on treatment."
+    },
+    {
+     "t": "h3",
+     "x": "When Is It an Emergency?"
+    },
+    {
+     "t": "p",
+     "x": "Sudden severe eye pain with redness, headache, nausea, blurred vision or coloured haloes around lights can be a sign of acute angle-closure glaucoma. Call 108 or 112, or go to the nearest emergency department, straight away."
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Age over 40, family history and long-term steroid use are among the main glaucoma risk factors.",
+  "Steroid eye drops used without eye checks can raise eye pressure silently.",
+  "Raised eye pressure, high glasses power, diabetes and a past eye injury also add to risk.",
+  "Having a risk factor means you need regular checks, not that you will lose vision."
+ ],
+ "finalThoughts": [
+  {
+   "t": "p",
+   "x": "If glaucoma runs in your family, one practical step is to book eye checks for everyone over 40 at the same time. At Gupta Hospital, Bathinda, Dr. Parul Gupta can assess your risk and explain how often you should be checked. If you are already on glaucoma treatment, [Glaucoma Eye Drops: How to Use Them Correctly and Common Side Effects](/patient-guide/glaucoma-eye-drops-how-to-use/) covers daily care. Call the eye department on +91 99886 32241."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is glaucoma hereditary?",
+   "a": "Glaucoma often runs in families, and having a parent, brother or sister with it raises your risk. It does not mean you will definitely get it. It means you should have regular eye examinations and tell your eye doctor about your family history, so the optic nerve, eye pressure and drainage angle are checked carefully."
+  },
+  {
+   "q": "At what age should I get tested for glaucoma?",
+   "a": "A full eye examination every year or two is commonly advised after 40. If you have a family history, diabetes, high glasses power or use steroids long term, your eye doctor may advise starting earlier or checking more often. Children with risk signs, such as cloudy or watering eyes, should be seen at any age."
+  },
+  {
+   "q": "Can steroid inhalers for asthma cause glaucoma?",
+   "a": "High doses of inhaled steroids used for a long time may raise eye pressure in some people, though the risk is lower than with steroid eye drops. Do not stop your inhaler, as it may be needed to control your asthma. Tell your eye doctor you use it so your eye pressure can be checked during routine visits."
+  },
+  {
+   "q": "Can young people get glaucoma?",
+   "a": "Yes, though it is less common. Young adults with high short sight, an eye injury, long-term steroid use or a strong family history can develop glaucoma. Rare forms also affect babies and children. Anyone with risk factors should have their eyes examined regardless of age, and should not assume they are too young."
+  },
+  {
+   "q": "If my eye pressure is normal, can I still get glaucoma?",
+   "a": "Yes. Some people develop optic nerve damage while their eye pressure stays in the normal range, called normal-tension glaucoma. This is why a full eye check looks at the optic nerve and sometimes side vision, not just the pressure number, especially in people with a family history."
+  }
+ ],
+ "consult": "[Dr. Parul Gupta](/doctors/dr-parul-gupta/) and the eye team at Gupta Hospital, Bathinda can answer questions about glaucoma risk factors. To book, call or message [+91 99886 32241](tel:+919988632241).",
+ "related": [
+  {
+   "text": "Glaucoma treatment at Gupta Hospital",
+   "href": "/eye-care/glaucoma/"
+  },
+  {
+   "text": "Children's eye checks",
+   "href": "/eye-care/paediatric-ophthalmology/"
+  }
+ ],
+ "disclaimer": "This article is general information and not a diagnosis; please see a doctor about your own symptoms."
+}
