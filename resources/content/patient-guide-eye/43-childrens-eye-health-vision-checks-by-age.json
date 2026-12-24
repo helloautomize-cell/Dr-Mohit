@@ -1,0 +1,514 @@
+{
+ "n": 43,
+ "slug": "childrens-eye-health-vision-checks-by-age",
+ "title": "Children's Eye Check by Age: Problems and Treatment",
+ "description": "When should a child have an eye check? An age-wise guide for parents in Bathinda to vision tests, myopia, squint and lazy eye, signs to watch and treatment.",
+ "h1": "Children's Eye Health: Vision Checks, Common Problems and Treatment by Age",
+ "primaryKeyword": "children's eye check",
+ "cluster": "children-eye",
+ "pillar": true,
+ "icon": "family",
+ "readMin": 15,
+ "published": "2026-12-03",
+ "reviewed": "2026-12-03",
+ "crumb": "Children's eye care by age",
+ "doctor": "parul",
+ "about": {
+  "@type": "MedicalSpecialty",
+  "name": "Paediatric ophthalmology"
+ },
+ "intro": [
+  {
+   "t": "p",
+   "x": "A children's eye check looks at how clearly a child sees, whether the two eyes work together and whether the eyes are healthy, and the right timing changes with age, from a red reflex check at birth to a proper vision test before school. Many childhood eye problems cause no pain, and children rarely complain, because they assume everyone sees the way they do. This guide explains when children should have their eyes checked, which problems are common at each age, how they are treated and when a parent should seek help quickly."
+  },
+  {
+   "t": "p",
+   "x": "Most of the problems described here, such as needing glasses, a squint or a lazy eye, respond well to simple treatment when they are found in good time. At Gupta Hospital, Bathinda, children's eye care is part of the eye department led by Dr. Parul Gupta (MBBS, MS Ophthalmology, Punjab Medical Council Reg. No. 36757), and the hospital website lists paediatric ophthalmology, covering squint, lazy eye and glasses, among its services. Nothing in this article replaces an examination, but it should help you know what to watch for and what to ask."
+  }
+ ],
+ "quick": "A child's eyes are usually checked at birth and during routine baby check-ups, and a proper vision test is advised around three to four years of age, before starting school, with regular checks through the school years. See an eye doctor sooner if you notice a squint, a white reflection in the pupil, frequent squinting, sitting very close to screens or headaches after reading. The common problems are refractive errors that need glasses (such as short-sightedness), squint and lazy eye (amblyopia). Most are treated with glasses, patching and follow-up, and only some children need surgery.",
+ "body": [
+  {
+   "h": "Why Do Children's Eyes Need Special Attention?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A child's visual system is still developing in the early years. The eyes send images to the brain, and the brain learns to \"see\" by using those images. If one or both eyes send a blurred or misaligned image during this period, the brain may not develop normal vision in that eye."
+    },
+    {
+     "t": "p",
+     "x": "This is why timing matters more in children than in adults. An adult can correct a glasses power at any age and see well again. In a young child, the same power left uncorrected for years can lead to a lazy eye. The brain is most adaptable in early childhood, so treatment usually works best when it starts early."
+    },
+    {
+     "t": "p",
+     "x": "Children also cannot always tell you something is wrong. A child born with poor vision in one eye has nothing to compare it with, so many problems surface only at a school check."
+    }
+   ]
+  },
+  {
+   "h": "How Does a Child's Eye Work?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Light passes through the cornea (the clear front window) and the lens and is focused on the retina, the light-sensitive layer at the back of the eye, which signals the brain through the optic nerve. If the length of the eye and its focusing power do not match, the image is blurred; these refractive errors are corrected with glasses. Six small muscles move each eye, and when the brain cannot keep both eyes pointing at the same object, one eye turns. This is a squint, or strabismus."
+    }
+   ]
+  },
+  {
+   "h": "When Should a Child Have an Eye Check? An Age-Wise Guide",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The exact schedule can vary with your paediatrician's advice and any risk factors, but the table below reflects the general pattern in children's eye care."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Age",
+      "What is usually checked",
+      "Signs that need an eye doctor sooner"
+     ],
+     "rows": [
+      [
+       "Birth and first months",
+       "Red reflex (an even orange-red glow from each pupil); ROP screening for babies born early or very small",
+       "White, absent or uneven reflex; a constant eye turn"
+      ],
+      [
+       "6 months to 3 years",
+       "How the baby follows faces and toys, eye alignment, how the pupils look",
+       "An eye turn still present at around four to six months; head tilt; a watery, sticky eye that does not settle"
+      ],
+      [
+       "3 to 5 years",
+       "A proper vision test of each eye with pictures or shapes, alignment, glasses power",
+       "Squint, closing one eye, family history of squint, lazy eye or high power"
+      ],
+      [
+       "6 to 12 years",
+       "Distance and near vision, glasses power, follow-up for children who wear glasses",
+       "Trouble seeing the board, headaches after homework, failed school screening"
+      ],
+      [
+       "Teenagers",
+       "Periodic checks, especially if short sight is increasing",
+       "Rising power, eye strain, questions about contact lenses or LASIK"
+      ]
+     ]
+    },
+    {
+     "t": "h3",
+     "x": "What Is Checked in Newborns and Young Babies?"
+    },
+    {
+     "t": "p",
+     "x": "At birth, the doctor shines a light into each eye and looks for an even orange-red glow, the red reflex. An absent, white or uneven reflex can point to conditions such as a congenital cataract (clouding of the lens present from birth) and needs an eye specialist's opinion soon. Babies born very early or with low birth weight may need screening for retinopathy of prematurity (ROP), which affects the blood vessels of the retina; the newborn care team arranges this. Occasional wandering of a newborn's eyes is common, but a constant turn, or one still present at around four to six months, should be checked."
+    },
+    {
+     "t": "h3",
+     "x": "Why Is the Preschool Check So Important?"
+    },
+    {
+     "t": "p",
+     "x": "By around three or four years, many children can match pictures or shapes on a chart, so each eye can be tested properly. This can pick up a lazy eye, a hidden squint or a large difference in power between the eyes while treatment tends to work well. A family history of squint, lazy eye, high power or childhood eye disease is a reason for an earlier full examination."
+    },
+    {
+     "t": "h3",
+     "x": "What About School-Age Children and Teenagers?"
+    },
+    {
+     "t": "p",
+     "x": "Short sight often begins or increases in the school years. School vision screening is useful, but it is not a full eye examination, so a child who fails it, or has symptoms after passing, should see an eye doctor. Children who wear glasses need regular follow-up because the power changes as they grow. Teenagers sometimes ask about LASIK, which is generally considered only in adults whose power has been stable, as explained in [Am I Eligible for LASIK? Age, Power, Corneal Thickness and Pre-Tests](/patient-guide/lasik-eligibility-pre-tests/)."
+    }
+   ]
+  },
+  {
+   "h": "What Happens During a Children's Eye Check?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A child's eye examination is gentle and involves no needles. The steps depend on age and cooperation."
+    },
+    {
+     "t": "ol",
+     "items": [
+      "History. The doctor asks about the pregnancy and birth, family eye problems, any squint you have noticed and how the child manages at school and home.",
+      "Vision testing. Older children read letters or numbers; younger children match pictures or shapes. Each eye is tested separately by covering the other.",
+      "Alignment and movement. Simple cover tests show whether the eyes are straight or whether one drifts when covered, and the doctor checks how the eyes move together.",
+      "Refraction with drops. Cycloplegic eye drops relax the focusing muscle for some hours, because children can focus so strongly that their true power is hidden. The drops also widen the pupils.",
+      "Eye health. With a light and lenses, the doctor examines the front of the eye, the lens, the retina and the optic nerve."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "After the drops, vision may be blurred and bright light may feel uncomfortable until later the same day. It helps to plan a quiet afternoon after the visit."
+    }
+   ]
+  },
+  {
+   "h": "What Are the Common Eye Problems in Children?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "What Are Refractive Errors?"
+    },
+    {
+     "t": "p",
+     "x": "Refractive errors are the most common reason children need glasses."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Short-sightedness (myopia): distant objects look blurred while near objects are clearer. A child may squint at the board, sit close to the television or hold devices near the face. It often starts in the school years and can increase as the child grows.",
+      "Long-sightedness (hypermetropia): the eye has to work harder to focus, especially up close. Mild long sight is normal in young children. Higher amounts may cause tired eyes, headaches, eye rubbing or, in some children, an inward squint.",
+      "Astigmatism: the cornea or lens is shaped more like a rugby ball than a football, so vision can be blurred or distorted at all distances."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A child can have more than one of these. A large difference in power between the two eyes, called anisometropia, is an important cause of lazy eye, because the brain favours the clearer eye. The reasons short sight is becoming more common, and what may slow it, are covered in [Myopia in Children: Why It's Rising and How to Slow It Down](/patient-guide/myopia-in-children-causes-slowing/)."
+    },
+    {
+     "t": "h3",
+     "x": "What Is a Squint (Strabismus)?"
+    },
+    {
+     "t": "p",
+     "x": "A squint is when the eyes do not point in the same direction. One eye may turn in, out, up or down, all the time or only sometimes, for example when the child is tired or looking into the distance."
+    },
+    {
+     "t": "p",
+     "x": "A squint can be linked to uncorrected long sight, to how the brain controls the eye muscles or, less commonly, to another eye condition that reduces vision. Some babies only seem to have a squint because of a broad, flat nasal bridge. This is called pseudo-squint, and an examination tells the difference."
+    },
+    {
+     "t": "p",
+     "x": "A true squint should always be examined, both because it can cause a lazy eye and because, rarely, it points to another eye problem. Treatment may involve glasses, patching for any lazy eye and, in some children, surgery on the eye muscles. [Squint (Crossed Eyes) in Children: Causes and Correction Options](/patient-guide/squint-in-children-causes-treatment/) explains this in more detail."
+    },
+    {
+     "t": "h3",
+     "x": "What Is a Lazy Eye (Amblyopia)?"
+    },
+    {
+     "t": "p",
+     "x": "Amblyopia is reduced vision in an eye that may look completely normal, because the brain has not learned to use that eye properly in early childhood. It usually affects one eye. Common causes are a squint, a large difference in power between the eyes, high uncorrected power in both eyes, or something blocking vision, such as a droopy eyelid or a cataract."
+    },
+    {
+     "t": "p",
+     "x": "A lazy eye often gives no outward sign. The child sees well with the good eye and does not notice the weak one, which is a main reason preschool vision checks are advised. Treatment makes the brain use the weaker eye. It usually starts with glasses if needed, followed by patching the stronger eye for part of the day or, in some children, prescribed eye drops in the stronger eye. It tends to work better in younger children, though older children may still benefit. See [Lazy Eye (Amblyopia): Patching, Glasses and Why Early Treatment Matters](/patient-guide/lazy-eye-amblyopia-patching-glasses/)."
+    },
+    {
+     "t": "h3",
+     "x": "Are Red, Watery or Sticky Eyes Serious?"
+    },
+    {
+     "t": "p",
+     "x": "Red, watery or sticky eyes are often conjunctivitis, an inflammation of the thin layer covering the white of the eye, caused by infection or allergy. Allergic eyes tend to itch, and children rub them, especially in dusty or pollen seasons. Most cases settle with care advised by a doctor. Do not put leftover drops, home remedies or steroid drops into a child's eye without an eye doctor's advice, as some drops can cause harm when used without supervision."
+    },
+    {
+     "t": "p",
+     "x": "Some babies have a constantly watery eye, sometimes with sticky discharge, because the tear drainage channel has not fully opened. Many improve on their own within the first year. The doctor may show you a gentle massage and will advise if a minor procedure is needed later."
+    },
+    {
+     "t": "h3",
+     "x": "Which Rare Conditions Should Parents Know About?"
+    },
+    {
+     "t": "p",
+     "x": "A few serious conditions can affect children's eyes. These include congenital cataract, childhood glaucoma (raised pressure inside the eye, sometimes with a large, cloudy or watery eye and light sensitivity) and, rarely, eye tumours such as retinoblastoma. A white reflection in the pupil, sometimes first noticed in a flash photograph, should be seen by an eye doctor without delay."
+    },
+    {
+     "t": "p",
+     "x": "These conditions are uncommon; knowing the signs simply means you can act quickly."
+    }
+   ]
+  },
+  {
+   "h": "What Are the Signs That a Child Has an Eye Problem?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Parents and teachers are often the first to notice. Signs that suggest a children's eye check is needed include:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Squinting, frowning or closing one eye to see",
+      "Sitting very close to the television or holding books and phones near the face",
+      "One eye turning in, out, up or down",
+      "Tilting or turning the head to look at things",
+      "Frequent eye rubbing, watering or blinking",
+      "Headaches or tired eyes after reading or homework",
+      "Losing place while reading, or avoiding reading",
+      "Difficulty copying from the board",
+      "A white, grey or unusual reflection in the pupil",
+      "Bumping into things more than other children of the same age"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Each is a reason for an examination, not proof of a problem. [Signs Your Child Needs Glasses: What Parents and Teachers Should Watch For](/patient-guide/signs-child-needs-glasses/) looks more closely at home and classroom clues."
+    }
+   ]
+  },
+  {
+   "h": "How Are Children's Eye Problems Treated?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Treatment depends on the problem, the child's age and how the eyes respond over time. Most children's eye care is non-surgical."
+    },
+    {
+     "t": "h3",
+     "x": "Glasses"
+    },
+    {
+     "t": "p",
+     "x": "Glasses are the most common treatment. They correct refractive errors, help straighten some types of squint (especially inward squints linked to long sight) and are often the first step in treating a lazy eye. Children usually adapt quickly when the prescription is right, and sturdy, well-fitting frames make daily wear easier."
+    },
+    {
+     "t": "p",
+     "x": "Wearing the correct glasses does not make the eyes \"weaker\" or dependent. Changes in power over time are part of natural eye growth, not a result of wearing glasses."
+    },
+    {
+     "t": "h3",
+     "x": "Patching and Other Lazy Eye Treatment"
+    },
+    {
+     "t": "p",
+     "x": "For amblyopia, patching the stronger eye encourages the brain to use the weaker one. The hours and length of treatment are set by the eye doctor and adjusted at follow-up. In some children, eye drops in the stronger eye are used instead of a patch, under medical supervision. Patching takes patience from the whole family; a fixed daily routine with drawing, puzzles or picture books often helps."
+    },
+    {
+     "t": "h3",
+     "x": "What Can Slow Myopia in Children?"
+    },
+    {
+     "t": "p",
+     "x": "For children whose short sight is increasing, eye doctors in many countries use approaches aimed at slowing it. These include specially designed spectacle or contact lenses and, in selected children, prescribed eye drops. Not every option suits every child, and the evidence, cost and availability differ between methods. More daily time outdoors in daylight is also encouraged. Your eye doctor can explain which, if any, may suit your child."
+    },
+    {
+     "t": "h3",
+     "x": "Do Eye Exercises Help?"
+    },
+    {
+     "t": "p",
+     "x": "Some specific conditions, such as certain difficulties in turning both eyes inwards for close work, may be helped by exercises prescribed by the doctor. General \"eye yoga\" or exercises from videos do not correct refractive errors, squint or a lazy eye on their own."
+    },
+    {
+     "t": "h3",
+     "x": "When Is Surgery Needed?"
+    },
+    {
+     "t": "p",
+     "x": "Surgery is needed in a smaller number of children. Squint surgery adjusts the eye muscles to improve alignment, and is usually considered when glasses and other treatment have not straightened the eyes enough, or for types of squint that do not respond to glasses. In children it is generally done under general anaesthesia. Like any operation it carries risks, and some children need more than one procedure or still need glasses afterwards. Conditions such as congenital cataract or childhood glaucoma also need surgery, planned urgently by a specialist team."
+    }
+   ]
+  },
+  {
+   "h": "How Do Screens and Outdoor Time Affect Children's Eyes?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Long hours of close work, including reading and screens, together with less time outdoors, are thought to play a part in the rise of myopia, though genes matter too."
+    },
+    {
+     "t": "p",
+     "x": "The World Health Organization's 2019 guidance on physical activity, sedentary behaviour and sleep for children under five advises no sedentary screen time for children under two, and no more than one hour a day for children aged two to four, with less being better. For school-age children, no single \"safe\" number of hours has been agreed. Practical habits include regular breaks from near work, keeping screens at a comfortable distance, good lighting, no screens close to bedtime and daily outdoor play. [Screen Time and Kids' Eyes: Sensible Limits and Eye-Care Habits](/patient-guide/screen-time-kids-eyes-habits/) has practical steps for families."
+    }
+   ]
+  },
+  {
+   "h": "Which Children Need Closer Watching?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Some children benefit from an earlier or more frequent eye examination:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Children with a parent or sibling who had squint, lazy eye or high glasses power",
+      "Babies born prematurely or with low birth weight",
+      "Children with developmental conditions, Down syndrome or cerebral palsy",
+      "Children with diabetes or other conditions that can affect the eyes",
+      "Children with a history of eye injury",
+      "Children who already wear glasses, especially if the power is changing"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Having a risk factor does not mean a child will have a problem. It means a check is worth doing sooner."
+    }
+   ]
+  },
+  {
+   "h": "What Are Common Myths About Children's Eyes?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Myth",
+      "Fact"
+     ],
+     "rows": [
+      [
+       "\"My child will grow out of the squint.\"",
+       "A true squint does not usually go away on its own after the first few months of life, and it should be examined."
+      ],
+      [
+       "\"Glasses will make the power increase.\"",
+       "Correct glasses do not make the eyes worse; power changes come from the eye's growth."
+      ],
+      [
+       "\"Carrots or eye drops can remove the need for glasses.\"",
+       "A balanced diet supports general health, but no food or drop corrects a refractive error."
+      ],
+      [
+       "\"If my child can see the TV, the eyes are fine.\"",
+       "A child may see well with one good eye while the other is lazy."
+      ],
+      [
+       "\"Eye checks are only needed if there is a complaint.\"",
+       "Many problems give no symptoms, which is why routine checks matter."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "How Can Families Help a Child's Eye Treatment Work?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Wearing glasses every day, following a patching plan and returning for follow-up all depend on the family. Grandparents who look after children should also understand why the glasses or patch are needed, so the plan stays the same across the household."
+    },
+    {
+     "t": "p",
+     "x": "Let the school know about glasses or patching so the child can sit where they see well. Children sometimes feel shy about glasses or a patch. Choosing frames together, praising effort and staying matter-of-fact helps, and most children settle once they see more clearly."
+    }
+   ]
+  },
+  {
+   "h": "When Does a Child Need Urgent Eye Care?",
+   "kind": "when",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Go to an eye doctor or the nearest emergency department the same day, or call 108 or 112 in an emergency, if your child has:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "An injury to the eye, including a blow, a scratch or something sharp entering the eye",
+      "A chemical splash (rinse with plenty of clean water straight away while seeking help)",
+      "Sudden loss of vision or sudden double vision",
+      "A painful, red eye with light sensitivity",
+      "Swelling and redness around the eye with fever",
+      "A new white reflection in the pupil",
+      "A sudden new squint, especially with headache, drowsiness or vomiting"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Do not try to remove an object stuck in the eye at home, and do not press on an injured eye. Gupta Hospital's emergency services are open 24 hours."
+    }
+   ]
+  },
+  {
+   "h": "What Should You Ask the Eye Doctor?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "What exactly is the problem, and in which eye?",
+      "Does my child need glasses full time or only for some tasks?",
+      "How long might patching or other treatment last?",
+      "How often should we come for follow-up, and is there anything to tell the school?",
+      "Which warning signs should bring us back early?"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Where Can You Get a Children's Eye Check in Bathinda?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Gupta Hospital is on Power House Road, Bathinda. Its eye department, led by Dr. Parul Gupta, lists paediatric ophthalmology (squint, lazy eye and glasses) and refraction among its services. Consultations are available in Punjabi, Hindi and English, which can make it easier for children and grandparents to follow instructions."
+    },
+    {
+     "t": "p",
+     "x": "Families travelling from Mansa, Muktsar, Faridkot, Barnala, Sirsa or Sri Ganganagar can send previous prescriptions or reports on WhatsApp before travelling. The hospital is empanelled under Ayushman Bharat (PM-JAY) and treats ECHS and CAPF beneficiaries; eligibility and cover depend on each scheme and policy. To book a children's eye check, call the eye department on +91 99886 32241."
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Children rarely complain about poor vision, so checks at birth, in infancy, before school and through the school years matter.",
+  "A squint, a white reflection in the pupil, frequent squinting or sitting close to screens are reasons to see an eye doctor.",
+  "A lazy eye often looks normal from outside and responds better when treated in early childhood.",
+  "Most children's eye problems are treated with glasses, patching and follow-up; surgery is needed only in some cases.",
+  "Daily outdoor play and sensible screen habits support healthy eyes alongside regular checks."
+ ],
+ "finalThoughts": [
+  {
+   "t": "p",
+   "x": "Children's eye care is mostly about noticing early and following through. A single check can catch a problem the child would never have mentioned, and a few months of steady glasses wear or patching can make a lasting difference to how a child sees. If you are unsure whether something you have noticed is normal, it is reasonable to ask. An eye doctor would much rather examine a healthy pair of eyes than find a lazy eye late. To arrange an examination at Gupta Hospital, Bathinda, call +91 99886 32241."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "At what age should a child have their first eye test?",
+   "a": "Babies are usually checked at birth and during routine baby check-ups. A proper vision test, where the child matches pictures or letters, is usually possible around three to four years of age and is advised before starting school. Children with a family history of squint, lazy eye or high glasses power, and babies born early, may need an earlier examination by an eye doctor."
+  },
+  {
+   "q": "Is a school eye screening enough?",
+   "a": "School screening is useful for picking up children who may need help, but it is not a full eye examination. It can miss a mild lazy eye, focusing problems or eye health issues. If your child fails a school screening, or shows signs such as squinting, headaches or sitting close to screens, book a full examination with an eye doctor."
+  },
+  {
+   "q": "Why does the doctor put drops in my child's eyes?",
+   "a": "Children can focus very strongly, which can hide their true glasses power. Cycloplegic drops relax the focusing muscle for some hours so the doctor can measure the correct power and look at the back of the eye. Vision may stay blurred and bright light may feel uncomfortable until the effect wears off, usually later the same day."
+  },
+  {
+   "q": "Will wearing glasses make my child's eyes weaker?",
+   "a": "No. Wearing the correct glasses does not damage the eyes or make the power increase. Power often changes as children grow, whether or not glasses are worn. Not wearing needed glasses can, in young children, contribute to a lazy eye. Your eye doctor will advise how often the glasses should be worn."
+  },
+  {
+   "q": "Can a lazy eye be treated in older children?",
+   "a": "Treatment usually works best when started in early childhood, when the visual system is most adaptable. Older children can still benefit in some cases, though results vary. The eye doctor will assess the child's vision, the cause of the lazy eye and how it responds to glasses and patching before advising on treatment."
+  },
+  {
+   "q": "Does every squint need an operation?",
+   "a": "No. Many squints, particularly inward squints linked to long sight, improve with glasses, and any lazy eye is treated with glasses and patching. Surgery on the eye muscles is considered when the eyes stay misaligned despite these measures, or for types of squint that do not respond to glasses. Your eye doctor will explain the options for your child."
+  },
+  {
+   "q": "How much screen time is safe for my child's eyes?",
+   "a": "The WHO advises no sedentary screen time for children under two and no more than one hour a day for children aged two to four. For older children there is no single agreed number, so families are encouraged to take regular breaks from near work, keep screens at a comfortable distance and make sure children play outdoors every day."
+  }
+ ],
+ "consult": "[Dr. Parul Gupta](/doctors/dr-parul-gupta/) and the eye team at Gupta Hospital, Bathinda can answer questions about children's eye check. To book, call or message [+91 99886 32241](tel:+919988632241).",
+ "related": [
+  {
+   "text": "Children's eye care and squint treatment in Bathinda",
+   "href": "/eye-care/paediatric-ophthalmology/"
+  },
+  {
+   "text": "Eye care department at Gupta Hospital",
+   "href": "/eye-care/"
+  }
+ ],
+ "disclaimer": "This article is general information and not a diagnosis; please see a doctor about your own symptoms."
+}

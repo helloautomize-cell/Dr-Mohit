@@ -1,0 +1,252 @@
+{
+ "n": 45,
+ "slug": "squint-in-children-causes-treatment",
+ "title": "Squint in Children: Causes and Treatment Options",
+ "description": "Squint in children (crossed eyes): what causes it, why it should be checked early, and how glasses, patching or eye muscle surgery are used. A Bathinda guide.",
+ "h1": "Squint (Crossed Eyes) in Children: Causes and Correction Options",
+ "primaryKeyword": "squint in children",
+ "cluster": "children-eye",
+ "pillar": false,
+ "icon": "bulb",
+ "readMin": 5,
+ "published": "2026-12-08",
+ "reviewed": "2026-12-08",
+ "crumb": "Squint in children",
+ "doctor": "parul",
+ "about": {
+  "@type": "MedicalCondition",
+  "name": "Strabismus"
+ },
+ "intro": [
+  {
+   "t": "p",
+   "x": "A squint in children, called strabismus by doctors, is when the two eyes do not point in the same direction, so one eye turns in, out, up or down, either all the time or only now and then. It is common, it can be treated, and it should always be checked by an eye doctor. This article explains why a squint happens, why it should not be left alone and how it is corrected. For an overview of childhood eye problems, see [Children's Eye Health: Vision Checks, Common Problems and Treatment by Age](/patient-guide/childrens-eye-health-vision-checks-by-age/)."
+  }
+ ],
+ "quick": "A squint is a misalignment of the eyes, often linked to uncorrected long sight or to how the brain controls the eye muscles. It should be examined because it can lead to a lazy eye and, rarely, signals another eye problem. Treatment usually starts with glasses and, if needed, patching. Eye muscle surgery is considered when these do not straighten the eyes enough, or for squints that do not respond to glasses. A sudden new squint with headache, vomiting or drowsiness needs emergency care.",
+ "body": [
+  {
+   "h": "What Are the Types of Squint?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Squints are named by the direction of the turn."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Type",
+      "Direction",
+      "Common pattern"
+     ],
+     "rows": [
+      [
+       "Esotropia",
+       "Eye turns inwards, towards the nose",
+       "Often linked to long sight in young children"
+      ],
+      [
+       "Exotropia",
+       "Eye turns outwards",
+       "Often intermittent, showing when tired or looking far"
+      ],
+      [
+       "Hypertropia or hypotropia",
+       "Eye turns up or down",
+       "Less common; may come with a head tilt"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A squint can be constant or intermittent. Intermittent outward squints, for example, often show when a child is tired, unwell or daydreaming."
+    },
+    {
+     "t": "h3",
+     "x": "What Is a Pseudo-Squint?"
+    },
+    {
+     "t": "p",
+     "x": "Some babies and toddlers seem to have crossed eyes because of a broad, flat nasal bridge or skin folds at the inner corners of the eyes. The eyes are actually straight. An eye doctor can confirm this with simple tests, and no treatment is needed."
+    }
+   ]
+  },
+  {
+   "h": "What Causes a Squint in Children?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Can Long Sight Cause a Squint?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. A common type of inward squint, called accommodative esotropia, happens in long-sighted children. The eyes have to focus hard to see clearly, and this extra focusing effort pulls the eyes inwards. It often appears between about two and five years of age. Glasses that correct the long sight can reduce or fully control this kind of squint."
+    },
+    {
+     "t": "h3",
+     "x": "What About Eye Muscle Control?"
+    },
+    {
+     "t": "p",
+     "x": "In many children the cause lies in how the brain coordinates the eye muscles. Some squints are present from early infancy, and others develop later."
+    },
+    {
+     "t": "h3",
+     "x": "Can Poor Vision in One Eye Cause a Squint?"
+    },
+    {
+     "t": "p",
+     "x": "If one eye sees poorly, for example because of a large power difference, a cataract or another eye condition, that eye may drift. This is one reason a squint should never be dismissed as only cosmetic."
+    },
+    {
+     "t": "h3",
+     "x": "Are There Other Causes?"
+    },
+    {
+     "t": "p",
+     "x": "Less commonly, squint is associated with prematurity, developmental conditions, problems with the nerves that move the eyes, or head injury."
+    }
+   ]
+  },
+  {
+   "h": "Why Should a Squint Not Be Ignored?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Many families are told a child will \"grow out of\" a squint. Occasional wandering of the eyes is normal in the first few months of life, but a squint that persists beyond about four to six months, or appears later, does not usually go away by itself."
+    },
+    {
+     "t": "p",
+     "x": "The main concern is lazy eye (amblyopia). When the eyes point in different directions, the brain ignores the image from the turned eye to avoid double vision. Over time, that eye may not develop normal vision. A squint can also reduce depth perception. [Lazy Eye (Amblyopia): Patching, Glasses and Why Early Treatment Matters](/patient-guide/lazy-eye-amblyopia-patching-glasses/) explains this further."
+    }
+   ]
+  },
+  {
+   "h": "How Is a Squint Diagnosed?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The eye doctor will ask when the squint started, whether it is constant and about family history. Old family photographs can help show when it began. The examination usually includes:"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "Vision testing for each eye",
+      "Cover tests to see how the eyes move when one is covered",
+      "Measuring the glasses power after cycloplegic eye drops",
+      "Examining the inside of the eye to rule out other causes"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "How Is a Squint Corrected?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Treatment depends on the type of squint, the child's age, the glasses power and whether a lazy eye is present. Non-surgical steps usually come first."
+    },
+    {
+     "t": "h3",
+     "x": "Glasses"
+    },
+    {
+     "t": "p",
+     "x": "Glasses are often the first treatment. For accommodative esotropia, the correct glasses may straighten the eyes fully when worn. Wearing them every day, as advised, is what makes them work."
+    },
+    {
+     "t": "h3",
+     "x": "Treating a Lazy Eye"
+    },
+    {
+     "t": "p",
+     "x": "If one eye has weaker vision, patching the stronger eye, or in some children using eye drops prescribed by the doctor, encourages the brain to use the weaker eye. This is often done before or alongside other squint treatment."
+    },
+    {
+     "t": "h3",
+     "x": "Eye Exercises"
+    },
+    {
+     "t": "p",
+     "x": "Some specific types of intermittent squint or focusing problems may be helped by exercises prescribed by the eye doctor. Exercises do not correct most constant squints."
+    },
+    {
+     "t": "h3",
+     "x": "Squint Surgery"
+    },
+    {
+     "t": "p",
+     "x": "Surgery is considered when the eyes stay misaligned despite glasses and lazy eye treatment, or for squints that do not respond to glasses. The surgeon adjusts the position or tension of one or more eye muscles; the eye is not removed from its socket. In children, squint surgery is generally done under general anaesthesia. Possible risks include under- or over-correction, infection, redness and, rarely, more serious complications. Some children need more than one operation, and many still need glasses afterwards."
+    }
+   ]
+  },
+  {
+   "h": "When Is a Squint an Emergency?",
+   "kind": "when",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A squint that appears suddenly, especially with headache, vomiting, drowsiness or double vision, needs urgent medical assessment. Call 108 or 112 or go to the nearest emergency department. Gupta Hospital's emergency services are open 24 hours."
+    }
+   ]
+  },
+  {
+   "h": "Where Can a Child's Squint Be Checked in Bathinda?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The eye department at Gupta Hospital, Bathinda, led by Dr. Parul Gupta (MBBS, MS Ophthalmology), lists squint, lazy eye and glasses among its paediatric ophthalmology services. Call the eye department on +91 99886 32241 to arrange an examination."
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "A squint is a misalignment of the eyes and can be constant or intermittent.",
+  "A squint that persists after early infancy should be examined, not left to \"grow out\".",
+  "Glasses and lazy eye treatment are usually the first steps.",
+  "Surgery helps some children and often works alongside glasses.",
+  "A sudden new squint with headache or vomiting needs emergency care."
+ ],
+ "finalThoughts": [
+  {
+   "t": "p",
+   "x": "A photo where one eye looks different is the first clue many parents get. If something about your child's eyes looks unusual, an examination will either reassure you or start treatment at the right time."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Will my child grow out of a squint?",
+   "a": "Brief eye wandering is normal in the first few months of life. A squint that continues beyond about four to six months, or that develops later, usually does not go away on its own. It should be examined by an eye doctor, as early treatment helps protect vision and alignment."
+  },
+  {
+   "q": "Can a squint be corrected without surgery?",
+   "a": "Many squints, particularly inward squints linked to long sight, can be controlled with glasses. Treating any lazy eye with patching or prescribed drops is also non-surgical. Surgery is considered when the eyes stay misaligned despite these measures, or for types of squint that do not respond to glasses."
+  },
+  {
+   "q": "At what age can squint surgery be done?",
+   "a": "There is no single age for squint surgery. Timing depends on the type of squint, how vision is developing and how the child has responded to glasses and patching. Some squints that start in infancy are operated on earlier. The eye doctor will advise on timing after examination."
+  },
+  {
+   "q": "Will my child still need glasses after squint surgery?",
+   "a": "Often, yes. Surgery changes the position of the eye muscles but does not correct glasses power. Children who needed glasses before surgery usually continue to need them, and lazy eye treatment may also need to continue."
+  },
+  {
+   "q": "Is a squint only a cosmetic problem?",
+   "a": "No. A squint can lead to a lazy eye, reduce depth perception and, rarely, point to another eye or health condition. How a child looks and feels matters too, but a squint should be examined mainly to protect vision."
+  }
+ ],
+ "consult": "[Dr. Parul Gupta](/doctors/dr-parul-gupta/) and the eye team at Gupta Hospital, Bathinda can answer questions about squint in children. To book, call or message [+91 99886 32241](tel:+919988632241).",
+ "related": [
+  {
+   "text": "Squint treatment in Bathinda",
+   "href": "/eye-care/paediatric-ophthalmology/"
+  }
+ ],
+ "disclaimer": "This article is general information and not a diagnosis; please see a doctor about your own symptoms."
+}
