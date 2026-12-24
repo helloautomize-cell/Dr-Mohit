@@ -1,0 +1,257 @@
+{
+ "n": 41,
+ "slug": "dry-eye-syndrome-screen-dust-treatment",
+ "title": "Dry Eye Syndrome: Screens, Dust and Treatment",
+ "description": "Dry eye syndrome causes burning, grittiness and even watering. Learn how screens, dust and eyelid glands play a part, and which treatments may help most.",
+ "h1": "Dry Eye Syndrome: Screen Use, Dust and Treatment Options",
+ "primaryKeyword": "dry eye syndrome",
+ "cluster": "refractive",
+ "pillar": false,
+ "icon": "drop",
+ "readMin": 6,
+ "published": "2026-12-11",
+ "reviewed": "2026-12-11",
+ "crumb": "Dry eye syndrome",
+ "doctor": "parul",
+ "about": {
+  "@type": "MedicalCondition",
+  "name": "Dry eye syndrome"
+ },
+ "intro": [
+  {
+   "t": "p",
+   "x": "Dry eye syndrome is a condition in which the tear film, the thin layer of fluid that protects the surface of the eye, does not keep the cornea properly moist. It causes daily discomfort, can blur vision and affects decisions about contact lenses and LASIK. This article explains the symptoms, common causes in Punjab, how dry eye is diagnosed and the treatment options. It is part of [Reducing Dependence on Glasses: LASIK, Corneal Health and Choosing Refractive Surgery](/patient-guide/lasik-cornea-refractive-surgery-guide/)."
+  }
+ ],
+ "quick": "Dry eye syndrome causes burning, grittiness, redness, tired eyes and, surprisingly, watering. Long screen use, dust, wind, air conditioning, blocked eyelid oil glands, ageing and some medicines and health conditions contribute. Treatment usually starts with habit changes and lubricating drops, with further options for eyelid disease or more severe cases. An eye doctor can confirm the cause, since infection and allergy can look similar.",
+ "body": [
+  {
+   "h": "What Are the Symptoms of Dry Eye?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Common symptoms include:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Burning, stinging or a sandy, gritty feeling",
+      "Redness",
+      "Tired eyes, especially by evening",
+      "Blurred vision that clears with blinking",
+      "Discomfort with contact lenses",
+      "Watery eyes"
+     ]
+    },
+    {
+     "t": "h3",
+     "x": "Why do dry eyes water?"
+    },
+    {
+     "t": "p",
+     "x": "When the surface is dry and irritated, the eye produces reflex tears. These are mostly water and wash away quickly without forming a stable protective layer, so the eye keeps watering and still feels uncomfortable."
+    }
+   ]
+  },
+  {
+   "h": "What Causes Dry Eye?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Cause",
+      "How it dries the eye"
+     ],
+     "rows": [
+      [
+       "Screen use",
+       "Fewer and less complete blinks, so tears evaporate faster"
+      ],
+      [
+       "Dust, wind, heat, AC and heaters",
+       "Dry air and particles irritate the surface"
+      ],
+      [
+       "Blocked eyelid oil glands",
+       "Thin oily layer, so tears evaporate too quickly"
+      ],
+      [
+       "Age, menopause, some health conditions and medicines",
+       "Fewer tears or poorer quality tears"
+      ],
+      [
+       "Contact lenses or previous eye surgery, including LASIK",
+       "Disturbed tear film or reduced corneal sensation"
+      ]
+     ]
+    },
+    {
+     "t": "h3",
+     "x": "Why do screens cause dry eyes?"
+    },
+    {
+     "t": "p",
+     "x": "When we focus on a phone or computer, we blink less often and less completely, so the tear film evaporates faster. Office workers, students preparing for exams and people who scroll late into the night commonly notice symptoms."
+    },
+    {
+     "t": "h3",
+     "x": "How do dust and weather in Malwa affect dry eye?"
+    },
+    {
+     "t": "p",
+     "x": "Dusty winds, crop residue smoke in some seasons and dry summer heat across Malwa can irritate the eye surface. Riding a two-wheeler without eye protection adds to the problem, and air conditioning and room heaters dry the air indoors."
+    },
+    {
+     "t": "h3",
+     "x": "What are blocked eyelid glands?"
+    },
+    {
+     "t": "p",
+     "x": "The eyelids contain small oil glands, called meibomian glands, that add an oily layer to tears and slow evaporation. When these glands become blocked, often along with blepharitis (inflamed eyelid margins), tears evaporate too fast. This is one of the most common causes of dry eye."
+    },
+    {
+     "t": "h3",
+     "x": "Which health conditions and medicines can contribute?"
+    },
+    {
+     "t": "p",
+     "x": "Ageing, hormonal changes after menopause, diabetes, thyroid eye disease and autoimmune conditions such as Sjogren's syndrome can contribute. Some medicines, including certain allergy, blood pressure and psychiatric medicines, may reduce tears. Do not stop any medicine on your own; discuss it with the doctor who prescribed it."
+    }
+   ]
+  },
+  {
+   "h": "How Is Dry Eye Diagnosed?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "An eye doctor will ask about symptoms, work, screen habits and medicines, then examine the eyelids and cornea at the slit lamp. Tests may include a harmless dye that shows dry spots on the cornea, measuring how quickly the tear film breaks up (tear break-up time), and a paper strip test of tear production (Schirmer test). The examination also rules out infection, allergy and other causes of a red, irritated eye."
+    }
+   ]
+  },
+  {
+   "h": "What Daily Habits Help Dry Eye?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Simple changes often help, especially in mild dry eye:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Take regular screen breaks. A common suggestion is the 20-20-20 habit: every 20 minutes, look at something about 20 feet away for 20 seconds.",
+      "Blink fully during long screen sessions.",
+      "Keep screens slightly below eye level, which exposes less of the eye surface.",
+      "Avoid fans or AC blowing directly at your face.",
+      "Wear wraparound glasses on two-wheelers and during dusty fieldwork.",
+      "Drink enough water and get adequate sleep."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These steps support treatment but do not replace an eye examination if symptoms persist."
+    }
+   ]
+  },
+  {
+   "h": "What Treatments Are Available for Dry Eye?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Treatment depends on the cause and severity, and your eye doctor will choose what suits you."
+    },
+    {
+     "t": "p",
+     "x": "Lubricating eye drops (artificial tears) are the usual first step. There are many types, including preservative-free options for frequent use, and gels or ointments may be suggested at night."
+    },
+    {
+     "t": "p",
+     "x": "Eyelid care helps when the oil glands are blocked. Warm compresses and gentle lid cleaning, done the way your doctor shows you, can improve the oily layer of tears."
+    },
+    {
+     "t": "p",
+     "x": "Prescription treatments may be used for inflammation in more persistent dry eye; these are started and monitored by an eye doctor. Other options, such as small plugs that slow tear drainage, are considered in selected cases."
+    },
+    {
+     "t": "p",
+     "x": "Avoid using steroid drops or old drops at home without advice. Some drops sold over the counter can raise eye pressure or mask an infection."
+    }
+   ]
+  },
+  {
+   "h": "How Does Dry Eye Affect Contact Lenses and LASIK?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Dry eye can make contact lenses uncomfortable and may increase the chance of surface problems. It also affects LASIK: laser refractive surgery can temporarily worsen dryness, so significant dry eye is usually treated before surgery is considered. [Am I Eligible for LASIK? Age, Power, Corneal Thickness and Pre-Tests](/patient-guide/lasik-eligibility-pre-tests/) explains how tear tests fit into that assessment."
+    }
+   ]
+  },
+  {
+   "h": "When Should You See an Eye Doctor?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "See an eye doctor if symptoms last more than a couple of weeks, affect your work or sleep, or do not improve with simple habits."
+    },
+    {
+     "t": "p",
+     "x": "Seek same-day care, or call 108 or 112, if you have severe eye pain, a sudden drop in vision, light sensitivity with a red eye, or a white spot on the cornea, especially if you wear contact lenses. These can be signs of infection rather than dry eye. [Corneal Ulcer and Eye Infections: Why Early Treatment Matters](/patient-guide/corneal-ulcer-eye-infection-treatment/) explains why early care helps."
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Dry eye can cause watering as well as burning and grittiness.",
+  "Screens, dust, wind and blocked eyelid glands are common contributors.",
+  "Screen breaks, full blinking and eye protection outdoors help.",
+  "Lubricating drops and eyelid care are common first treatments.",
+  "Significant dry eye is usually treated before LASIK is considered."
+ ],
+ "finalThoughts": [
+  {
+   "t": "p",
+   "x": "Dry eye is often long term, but symptoms can usually be brought under good control once the cause is clear. If your eyes burn or tire easily, Dr. Parul Gupta and the eye team at Gupta Hospital, Bathinda can examine the eye surface and suggest a plan that fits your work and daily routine. Call the eye department on +91 99886 32241."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Why do my eyes water if they are dry?",
+   "a": "When the eye surface becomes dry and irritated, it triggers reflex tearing. These reflex tears are mostly water and drain away quickly without forming a stable protective layer, so the eye stays uncomfortable. Treating the underlying dryness, often with lubricating drops and eyelid care, can reduce the watering."
+  },
+  {
+   "q": "Can mobile phone use cause dry eyes?",
+   "a": "Yes, long periods of phone or computer use can contribute. People blink less when concentrating on a screen, so tears evaporate faster. Regular breaks, full blinking and limiting late-night scrolling can help. If symptoms continue despite these changes, an eye examination can check for other causes, such as eyelid gland problems."
+  },
+  {
+   "q": "Are lubricating eye drops safe for daily use?",
+   "a": "Lubricating drops are generally safe and commonly used for dry eye. People who need them many times a day may be advised to use preservative-free versions. It is best to have an eye examination first, so the right type is chosen and other conditions are not missed. Avoid steroid drops without a doctor's advice."
+  },
+  {
+   "q": "Can dry eye be cured permanently?",
+   "a": "Dry eye is often a long-term condition, especially when linked to age, eyelid glands or general health. Many people control their symptoms well with habits, drops and eyelid care. When dryness follows LASIK or comes from a temporary environmental cause, it can improve considerably over time."
+  },
+  {
+   "q": "Does dry eye mean I cannot have LASIK?",
+   "a": "Not always. Mild dry eye may be managed before and after surgery. Significant dry eye is usually treated first and reassessed, because LASIK can temporarily make dryness worse. In some people with severe dry eye, the eye doctor may advise a different approach or staying with glasses."
+  }
+ ],
+ "consult": "[Dr. Parul Gupta](/doctors/dr-parul-gupta/) and the eye team at Gupta Hospital, Bathinda can answer questions about dry eye syndrome. To book, call or message [+91 99886 32241](tel:+919988632241).",
+ "related": [
+  {
+   "text": "Cornea and eye surface care",
+   "href": "/eye-care/cornea/"
+  },
+  {
+   "text": "Eye care at Gupta Hospital",
+   "href": "/eye-care/"
+  }
+ ],
+ "disclaimer": "This article is general information and not a diagnosis; please see a doctor about your own symptoms."
+}

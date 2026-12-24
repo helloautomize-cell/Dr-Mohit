@@ -1,0 +1,242 @@
+{
+ "n": 44,
+ "slug": "myopia-in-children-causes-slowing",
+ "title": "Myopia in Children: Causes and How to Slow It",
+ "description": "Why is myopia in children rising, and why does glasses power keep increasing? Causes, outdoor time, correct glasses and myopia control options, for Bathinda.",
+ "h1": "Myopia in Children: Why It's Rising and How to Slow It Down",
+ "primaryKeyword": "myopia in children",
+ "cluster": "children-eye",
+ "pillar": false,
+ "icon": "lens",
+ "readMin": 5,
+ "published": "2026-12-05",
+ "reviewed": "2026-12-05",
+ "crumb": "Myopia in children",
+ "doctor": "parul",
+ "about": {
+  "@type": "MedicalCondition",
+  "name": "Myopia"
+ },
+ "intro": [
+  {
+   "t": "p",
+   "x": "Myopia in children, or short-sightedness, means a child sees near things clearly but distant things look blurred, and it usually starts in the school years and increases as the child grows. More children need distance glasses than in earlier generations. This article explains why, how myopia is diagnosed and what families and eye doctors can do to slow it. For a wider look at checks by age, see [Children's Eye Health: Vision Checks, Common Problems and Treatment by Age](/patient-guide/childrens-eye-health-vision-checks-by-age/)."
+  }
+ ],
+ "quick": "Myopia happens when the eye grows slightly too long, so light focuses in front of the retina instead of on it. It is becoming more common in children, and research links this to less time outdoors and more close-up work, alongside family history. Glasses with the correct power fix the blur and do not make myopia worse. Daily outdoor time may lower the chance of myopia starting, and for children whose power keeps rising, an eye doctor may discuss specific myopia control options.",
+ "body": [
+  {
+   "h": "What Is Myopia?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "In a normal eye, light is focused exactly on the retina, the light-sensitive layer at the back of the eye. In myopia, the eyeball is usually a little longer than it should be, so the image falls in front of the retina. The classroom board, road signs and the television look blurred, while books and phones held close are clear."
+    },
+    {
+     "t": "p",
+     "x": "Myopia is corrected with \"minus\" power glasses. Once it begins in childhood, the eye often keeps lengthening until growth slows in the late teens or early twenties, which is why the power may go up year after year."
+    }
+   ]
+  },
+  {
+   "h": "Why Is Myopia Rising in Children?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Studies from many countries, including India, report more children with myopia than in past generations. Genes alone cannot explain such a quick change, so lifestyle is thought to play a large part."
+    },
+    {
+     "t": "h3",
+     "x": "Does Less Time Outdoors Matter?"
+    },
+    {
+     "t": "p",
+     "x": "Research suggests that children who spend more time outdoors in daylight are less likely to develop myopia. Bright outdoor light and looking at distant objects may both play a role. This is one of the simplest things a family can change."
+    },
+    {
+     "t": "h3",
+     "x": "Do Phones and Close-Up Work Cause Myopia?"
+    },
+    {
+     "t": "p",
+     "x": "Long periods of reading, writing and using phones or tablets at short distances are associated with myopia. Screen use rose sharply during online classes, and many families noticed their children's glasses power changing around that time. The role of screens on their own is still being studied, but long, unbroken near work is generally discouraged."
+    },
+    {
+     "t": "h3",
+     "x": "Does Myopia Run in Families?"
+    },
+    {
+     "t": "p",
+     "x": "A child with one or both parents who are short-sighted has a higher chance of becoming short-sighted. This does not make it certain, and daily habits still matter."
+    }
+   ]
+  },
+  {
+   "h": "What Are the Signs of Myopia in a Child?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Squinting or narrowing the eyes to see far",
+      "Sitting close to the television or asking to sit near the board",
+      "Difficulty copying notes from the board",
+      "Not recognising people across the road or the playground"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Many children show none of these and are picked up only at an eye check. [Signs Your Child Needs Glasses: What Parents and Teachers Should Watch For](/patient-guide/signs-child-needs-glasses/) lists more clues."
+    }
+   ]
+  },
+  {
+   "h": "How Is Myopia Diagnosed in Children?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "An eye doctor tests distance and near vision, then measures the exact glasses power. In children, this is usually done after cycloplegic eye drops, which relax the focusing muscle so the true power is not hidden. The doctor also examines the retina, because higher myopia is linked with some retinal problems later in life."
+    }
+   ]
+  },
+  {
+   "h": "How Can Myopia in Children Be Slowed?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "No single method stops myopia completely, and children respond differently. The options fall into three groups."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Approach",
+      "What it involves",
+      "Points to know"
+     ],
+     "rows": [
+      [
+       "Everyday habits",
+       "Daily outdoor play in daylight, breaks from near work, comfortable reading distance, good light",
+       "Low risk and useful for every child"
+      ],
+      [
+       "Correct glasses",
+       "Full, up-to-date prescription",
+       "Fixes the blur; does not slow or speed up myopia"
+      ],
+      [
+       "Myopia control options",
+       "Specially designed spectacle or contact lenses, or prescribed eye drops in selected children",
+       "Chosen and monitored by an eye doctor; not every option suits every child"
+      ]
+     ]
+    },
+    {
+     "t": "h3",
+     "x": "Which Everyday Habits Help?"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Daily outdoor play in daylight, with sensible protection from strong sun",
+      "Regular breaks during reading, homework and screen use",
+      "Holding books and devices at a comfortable distance, not very close to the face",
+      "Good lighting for study",
+      "Limiting recreational screen use, especially for younger children"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "[Screen Time and Kids' Eyes: Sensible Limits and Eye-Care Habits](/patient-guide/screen-time-kids-eyes-habits/) has more practical ideas."
+    },
+    {
+     "t": "h3",
+     "x": "Do Glasses Make Myopia Worse?"
+    },
+    {
+     "t": "p",
+     "x": "No. Glasses with the right power let the child see clearly. Wearing the correct prescription does not cause the power to rise; the increase comes from the eye's growth. Deliberately giving weaker glasses than needed is not recommended."
+    },
+    {
+     "t": "h3",
+     "x": "What Myopia Control Options Might an Eye Doctor Discuss?"
+    },
+    {
+     "t": "p",
+     "x": "For children whose myopia is increasing, eye doctors in many countries use approaches intended to slow it. These include specially designed spectacle lenses, certain contact lenses (including lenses worn overnight to reshape the cornea, called orthokeratology) and prescribed eye drops in selected children. Each has its own benefits, limits, costs and possible side effects, and availability varies. Eye drops for myopia should only be used when prescribed and monitored by an eye doctor."
+    }
+   ]
+  },
+  {
+   "h": "Why Does Follow-Up Matter?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Children with myopia usually need regular eye checks so the glasses can be updated and any increase tracked. Your eye doctor will advise how often. Higher myopia in adulthood is linked with a greater risk of some eye conditions, such as retinal detachment and glaucoma, so slowing myopia in childhood is about long-term eye health, not only the glasses power."
+    },
+    {
+     "t": "p",
+     "x": "Seek an eye examination the same day if a short-sighted child reports sudden flashes, a shower of new floaters or a shadow across their vision."
+    }
+   ]
+  },
+  {
+   "h": "Where Can You Get Myopia Checked in Bathinda?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Gupta Hospital, Bathinda lists paediatric ophthalmology and refraction among the services of its eye department, led by Dr. Parul Gupta (MBBS, MS Ophthalmology). Families can call the eye department on +91 99886 32241 to book a child's eye check."
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Myopia makes distant objects blurred and often increases through the school years.",
+  "Less outdoor time, long near work and family history are linked to rising myopia.",
+  "Correct glasses do not make myopia worse.",
+  "Daily outdoor play and regular breaks from close work are simple, low-risk habits.",
+  "Myopia control options exist, and an eye doctor can advise whether any suit your child."
+ ],
+ "finalThoughts": [
+  {
+   "t": "p",
+   "x": "A rising glasses power can worry parents, but it is a common pattern and there is a lot a family can do. Keep the old prescriptions in one folder and bring them to each visit. That record shows how fast the eyes are changing and helps the eye doctor decide whether extra measures are worth trying."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Will my child's myopia go away on its own?",
+   "a": "Myopia that starts in childhood does not usually go away. It tends to increase while the eye is growing and often settles in the late teens or early twenties. Glasses or other corrections let the child see clearly, and regular check-ups help track changes."
+  },
+  {
+   "q": "Does using a mobile phone cause myopia?",
+   "a": "Long periods of close-up work, including phones, tablets and books, are associated with myopia, particularly when combined with little time outdoors. Research is ongoing. Regular breaks, a comfortable viewing distance and daily outdoor play are sensible habits for all children."
+  },
+  {
+   "q": "Can eye exercises cure myopia?",
+   "a": "No. Eye exercises do not change the length of the eye, so they cannot correct or reverse myopia. Glasses or other prescribed corrections are needed for clear vision. Some approaches may slow the increase, and an eye doctor can explain which ones are suitable."
+  },
+  {
+   "q": "Are eye drops for myopia safe?",
+   "a": "Some eye doctors use prescribed eye drops to slow myopia in selected children. Like any medicine, they can have side effects and are not right for every child. They should only be used when prescribed and monitored by an eye doctor, never bought or started on your own."
+  },
+  {
+   "q": "How often should a short-sighted child have an eye check?",
+   "a": "Children with myopia usually need regular follow-up because their power can change as they grow. The interval depends on the child's age and how quickly the power is changing. Your eye doctor will advise a schedule suited to your child."
+  }
+ ],
+ "consult": "[Dr. Parul Gupta](/doctors/dr-parul-gupta/) and the eye team at Gupta Hospital, Bathinda can answer questions about myopia in children. To book, call or message [+91 99886 32241](tel:+919988632241).",
+ "related": [
+  {
+   "text": "Paediatric eye care in Bathinda",
+   "href": "/eye-care/paediatric-ophthalmology/"
+  }
+ ],
+ "disclaimer": "This article is general information and not a diagnosis; please see a doctor about your own symptoms."
+}

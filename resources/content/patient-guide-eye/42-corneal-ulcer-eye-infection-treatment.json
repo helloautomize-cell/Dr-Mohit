@@ -1,0 +1,259 @@
+{
+ "n": 42,
+ "slug": "corneal-ulcer-eye-infection-treatment",
+ "title": "Corneal Ulcer: Warning Signs and Early Treatment",
+ "description": "A corneal ulcer is an infected sore on the cornea causing pain, redness and blurred vision. Learn the warning signs, causes, treatment and why early care helps.",
+ "h1": "Corneal Ulcer and Eye Infections: Why Early Treatment Matters",
+ "primaryKeyword": "corneal ulcer",
+ "cluster": "refractive",
+ "pillar": false,
+ "icon": "shield",
+ "readMin": 6,
+ "published": "2026-12-14",
+ "reviewed": "2026-12-14",
+ "crumb": "Corneal ulcer",
+ "doctor": "parul",
+ "about": {
+  "@type": "MedicalCondition",
+  "name": "Corneal ulcer"
+ },
+ "intro": [
+  {
+   "t": "p",
+   "x": "A corneal ulcer is an open sore on the cornea, the clear front window of the eye, usually caused by infection. The cornea must stay clear for good vision, and early treatment gives the best chance of healing with less scarring. This article covers the warning signs, common causes in Punjab, how corneal ulcers are diagnosed and treated, and why home remedies can be harmful. It is part of [Reducing Dependence on Glasses: LASIK, Corneal Health and Choosing Refractive Surgery](/patient-guide/lasik-cornea-refractive-surgery-guide/)."
+  }
+ ],
+ "quick": "A painful red eye with blurred vision, light sensitivity, discharge or a white spot on the cornea may be a corneal ulcer and needs same-day assessment by an eye doctor. Ulcers are often caused by bacteria or fungi, especially after a crop or plant injury or with contact lens misuse. Treatment uses specific eye drops chosen after examination, sometimes guided by tests on a sample. Avoid home remedies and leftover drops.",
+ "body": [
+  {
+   "h": "What Is a Corneal Ulcer?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Infection of the cornea is called infectious keratitis. When the infection breaks down the surface and eats into the corneal tissue, it forms an ulcer. As it heals, the cornea may form a scar, and a scar in the centre can blur vision even after the infection has gone."
+    },
+    {
+     "t": "h3",
+     "x": "How is a corneal ulcer different from conjunctivitis?"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Feature",
+      "Conjunctivitis (\"eye flu\")",
+      "Corneal ulcer"
+     ],
+     "rows": [
+      [
+       "Pain",
+       "Mild discomfort or itching",
+       "Often marked pain"
+      ],
+      [
+       "Vision",
+       "Usually normal",
+       "Often blurred or reduced"
+      ],
+      [
+       "Light sensitivity",
+       "Mild or none",
+       "Common"
+      ],
+      [
+       "Spot on the cornea",
+       "No",
+       "White or grey spot may be visible"
+      ],
+      [
+       "What to do",
+       "See a doctor if it does not settle",
+       "Same-day eye doctor assessment"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Only an eye examination can tell them apart reliably."
+    }
+   ]
+  },
+  {
+   "h": "What Are the Warning Signs of a Corneal Ulcer?",
+   "kind": "when",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Eye pain, often more than you would expect from a minor irritation",
+      "Redness",
+      "Blurred or reduced vision",
+      "Sensitivity to light",
+      "Watering or discharge",
+      "A white or grey spot on the dark part of the eye",
+      "A feeling that something is stuck in the eye"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Anyone with these symptoms, particularly after an injury or while wearing contact lenses, should see an eye doctor the same day."
+    }
+   ]
+  },
+  {
+   "h": "What Causes Corneal Ulcers?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Can a crop or plant injury cause an eye infection?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. In farming areas such as Malwa, a scratch from wheat or paddy stalks, straw, a thorn or a tree branch is a well-known trigger, and such injuries can carry fungi into the cornea. Fungal keratitis may begin slowly and look mild at first, but it can be persistent and needs long, careful treatment."
+    },
+    {
+     "t": "h3",
+     "x": "How do contact lenses lead to corneal infection?"
+    },
+    {
+     "t": "p",
+     "x": "Sleeping in lenses not designed for overnight wear, rinsing lenses or cases in tap water, swimming in lenses and wearing lenses past their replacement date all raise the risk of bacterial infection and, rarely, Acanthamoeba, an amoeba found in water and soil."
+    },
+    {
+     "t": "h3",
+     "x": "What else raises the risk?"
+    },
+    {
+     "t": "p",
+     "x": "Viral infection, especially herpes simplex, can affect the cornea and may return. Severe dry eye, eyelid problems, poorly controlled diabetes, misuse of steroid eye drops and conditions that stop the eyelids closing fully also raise the risk. [Dry Eye Syndrome: Screen Use, Dust and Treatment Options](/patient-guide/dry-eye-syndrome-screen-dust-treatment/) explains how a dry surface is managed."
+    }
+   ]
+  },
+  {
+   "h": "Why Are Home Remedies Unsafe for an Infected Eye?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Putting ghee, breast milk, honey, herbal water, surma or leftover drops into an injured or infected eye can introduce more germs, delay proper treatment and make diagnosis harder. Steroid drops used without examination can make some infections, especially fungal and herpes infections, much worse. Shop-bought or old drops should not be used on a painful red eye without an eye doctor's advice."
+    },
+    {
+     "t": "p",
+     "x": "If dust or a small particle enters the eye, rinse with clean water and do not rub. If it still hurts, waters or looks red afterwards, get it checked."
+    }
+   ]
+  },
+  {
+   "h": "How Is a Corneal Ulcer Diagnosed?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "An eye doctor examines the cornea at the slit lamp, often after placing a harmless dye that shows the ulcer clearly. Size, depth and appearance give clues to the cause. A sample may be gently taken from the ulcer under numbing drops and sent to a laboratory to identify the germ, which helps choose the right medicine. Your contact lenses and case may also be tested."
+    }
+   ]
+  },
+  {
+   "h": "How Are Corneal Ulcers Treated?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Treatment depends on the cause. Antibacterial, antifungal or antiviral drops are chosen based on the examination and test results. In the early phase, drops are often needed very frequently, sometimes through the night, so family help may be needed. Other drops may relieve pain and reduce inflammation."
+    },
+    {
+     "t": "p",
+     "x": "Follow-up visits, sometimes daily at first, check that the ulcer is responding, and medicines may be changed if healing is slow. Fungal ulcers in particular may need several weeks of treatment. Do not stop or change drops on your own, even when the eye starts to feel better."
+    },
+    {
+     "t": "p",
+     "x": "Severe or non-healing ulcers may need further procedures, and a corneal transplant may be considered later at a specialist centre if dense scarring affects vision. Many ulcers treated early heal without such steps, though outcomes vary with the germ, depth and timing."
+    }
+   ]
+  },
+  {
+   "h": "Can I Have LASIK After a Corneal Ulcer?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Refractive surgery is never done while infection is active. After healing, a scar, thinning or irregular shape may affect suitability. An eye doctor can assess the healed cornea and discuss options; [Am I Eligible for LASIK? Age, Power, Corneal Thickness and Pre-Tests](/patient-guide/lasik-eligibility-pre-tests/) explains the checks involved."
+    }
+   ]
+  },
+  {
+   "h": "How Can Corneal Infections Be Prevented?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Wear protective glasses during harvesting, threshing, cutting fodder and welding.",
+      "Follow contact lens hygiene: clean hands, fresh solution, no tap water, and no sleeping or swimming in lenses unless your eye doctor advises otherwise.",
+      "Replace lenses and cases on schedule.",
+      "Do not use steroid eye drops without a prescription.",
+      "Keep diabetes controlled and get any eye injury checked early."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "When Is Urgent Care Needed?",
+   "kind": "when",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Go to an eye doctor or emergency department the same day, or call 108 or 112, for a painful red eye with reduced vision, a chemical splash, an injury from a sharp or plant object, or a white spot on the cornea. Remove contact lenses and bring them and the case with you. Pain, redness or worsening vision after any eye surgery, including LASIK, also needs same-day review."
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "A corneal ulcer is an infected sore on the cornea that needs same-day care.",
+  "Crop and plant injuries and contact lens misuse are common causes.",
+  "Home remedies and unprescribed steroid drops can make infections worse.",
+  "Treatment uses specific drops, close follow-up and sometimes laboratory tests.",
+  "Protective eyewear and lens hygiene reduce the risk."
+ ],
+ "finalThoughts": [
+  {
+   "t": "p",
+   "x": "Seeking help early for a painful red eye gives the cornea its best chance of healing well. Gupta Hospital, Bathinda is open 24 hours, and cornea problems are among the services of the eye department led by Dr. Parul Gupta. If you or a family member has an eye injury or a red, painful eye, call the eye department on +91 99886 32241."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How do I know if my red eye is a corneal ulcer?",
+   "a": "A corneal ulcer usually causes pain, light sensitivity and blurred vision, sometimes with a visible white spot on the cornea. Simple conjunctivitis tends to cause redness and discharge with normal vision and milder discomfort. Only an eye examination can tell them apart reliably, so a painful red eye with reduced vision should be checked the same day."
+  },
+  {
+   "q": "Can a corneal ulcer heal on its own?",
+   "a": "A corneal ulcer should not be left to heal on its own. Infection can deepen and leave a scar that affects vision. With the right drops started early and regular follow-up, many ulcers heal well. Delay, home remedies and the wrong drops make treatment harder, so an early examination is the safest step."
+  },
+  {
+   "q": "How long does a corneal ulcer take to heal?",
+   "a": "Healing time varies with the type of germ, the size and depth of the ulcer and how early treatment starts. Some bacterial ulcers improve within days, while fungal ulcers may need several weeks of drops. The eye doctor monitors progress at follow-up visits and adjusts treatment, so attending every visit matters."
+  },
+  {
+   "q": "I wear contact lenses and my eye is red. What should I do?",
+   "a": "Remove the lenses straight away and do not put them back in. If the eye is painful, sensitive to light or vision is blurred, see an eye doctor the same day and bring your lenses and case. Contact lens wearers are at higher risk of corneal infection, and early treatment helps."
+  },
+  {
+   "q": "Will a corneal ulcer leave a scar?",
+   "a": "Many ulcers leave some scarring, but its effect depends on size and position. A small scar away from the centre may not affect vision much, while a central scar can blur it. Early treatment tends to limit scarring. If a scar affects vision later, the eye doctor can discuss options such as special contact lenses."
+  }
+ ],
+ "consult": "[Dr. Parul Gupta](/doctors/dr-parul-gupta/) and the eye team at Gupta Hospital, Bathinda can answer questions about corneal ulcer. To book, call or message [+91 99886 32241](tel:+919988632241).",
+ "related": [
+  {
+   "text": "Cornea treatment in Bathinda",
+   "href": "/eye-care/cornea/"
+  },
+  {
+   "text": "Contact Gupta Hospital",
+   "href": "/contact/"
+  }
+ ],
+ "disclaimer": "This article is general information and not a diagnosis; please see a doctor about your own symptoms."
+}
