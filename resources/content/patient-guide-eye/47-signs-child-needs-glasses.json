@@ -1,0 +1,254 @@
+{
+ "n": 47,
+ "slug": "signs-child-needs-glasses",
+ "title": "Signs Your Child Needs Glasses: Home and School",
+ "description": "Signs your child needs glasses, from squinting at the board to headaches after homework. What parents and teachers can watch for and when to book an eye test.",
+ "h1": "Signs Your Child Needs Glasses: What Parents and Teachers Should Watch For",
+ "primaryKeyword": "signs your child needs glasses",
+ "cluster": "children-eye",
+ "pillar": false,
+ "icon": "talk",
+ "readMin": 5,
+ "published": "2026-12-17",
+ "reviewed": "2026-12-17",
+ "crumb": "Signs your child needs glasses",
+ "doctor": "parul",
+ "about": {
+  "@type": "MedicalCondition",
+  "name": "Refractive error"
+ },
+ "intro": [
+  {
+   "t": "p",
+   "x": "The most common signs your child needs glasses are squinting, sitting close to the television or board, holding books near the face, rubbing the eyes and getting headaches after reading. Children rarely say they cannot see well. They assume blurred vision is normal, or they find ways around it. This article lists the clues parents and teachers can spot, what they may point to and what happens at an eye test. For an age-wise overview, read [Children's Eye Health: Vision Checks, Common Problems and Treatment by Age](/patient-guide/childrens-eye-health-vision-checks-by-age/)."
+  }
+ ],
+ "quick": "A child may need glasses if they squint, sit close to the television or board, hold books near the face, rub their eyes often, get headaches after reading, tilt the head, cover one eye, or fall behind in reading or copying from the board. Any of these is a reason for a full eye examination. Some children show no signs at all, especially with a lazy eye, so routine checks before school and during the school years are still needed.",
+ "body": [
+  {
+   "h": "Why Do Children Rarely Complain About Their Eyes?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A child who has always seen a little blurred has no way of knowing that others see more sharply. A child with one good eye and one weak eye may manage everyday tasks well and never notice a difference. This is why the adults around the child matter so much."
+    }
+   ]
+  },
+  {
+   "h": "What Signs Can Parents Notice at Home?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "Squinting or Narrowing the Eyes"
+    },
+    {
+     "t": "p",
+     "x": "Squinting briefly sharpens vision by narrowing the opening that light passes through. A child who often narrows their eyes to see far objects may be short-sighted."
+    },
+    {
+     "t": "h3",
+     "x": "Sitting Close to the TV or Holding Devices Near the Face"
+    },
+    {
+     "t": "p",
+     "x": "Watching television from very close, or holding a phone or book unusually near, can be a sign of short sight. Some children do this out of habit, so it is a reason for a check rather than a diagnosis."
+    },
+    {
+     "t": "h3",
+     "x": "Rubbing the Eyes Often"
+    },
+    {
+     "t": "p",
+     "x": "Frequent rubbing, especially during or after reading, may suggest eye strain. Itchy, rubbed eyes can also be allergy, which an eye doctor can tell apart."
+    },
+    {
+     "t": "h3",
+     "x": "Tilting the Head or Covering One Eye"
+    },
+    {
+     "t": "p",
+     "x": "A head tilt or turn may help a child with a squint or astigmatism see more comfortably. Covering one eye can suggest double vision or a large difference between the two eyes."
+    },
+    {
+     "t": "h3",
+     "x": "Headaches or Tired Eyes"
+    },
+    {
+     "t": "p",
+     "x": "Headaches around the forehead or eyes after homework, reading or screen use can be linked to long sight or astigmatism. Headaches have many other causes too."
+    },
+    {
+     "t": "h3",
+     "x": "An Eye That Turns"
+    },
+    {
+     "t": "p",
+     "x": "An eye that turns in, out, up or down, even occasionally, should be examined. See [Squint (Crossed Eyes) in Children: Causes and Correction Options](/patient-guide/squint-in-children-causes-treatment/)."
+    }
+   ]
+  },
+  {
+   "h": "What Signs Can Teachers Notice in Class?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Teachers see children doing visual tasks for hours each day and are often the first to suspect a problem. Useful signs include:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Difficulty copying from the board, or copying from a neighbour's notebook instead",
+      "Asking to sit in the front row, or moving closer to read",
+      "Losing place while reading, skipping lines or using a finger to keep track",
+      "Making copying mistakes that do not happen when reading from a book at the desk",
+      "Short attention during board work but not close work, or the reverse",
+      "Complaints of headaches or tired eyes late in the school day"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A short note to the parents describing what was seen is often more useful to the eye doctor than a general comment about poor marks."
+    }
+   ]
+  },
+  {
+   "h": "Which Eye Problems Do These Signs Suggest?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "What you notice",
+      "What it may point to"
+     ],
+     "rows": [
+      [
+       "Trouble seeing the board, sitting close to the TV",
+       "Short sight (myopia)"
+      ],
+      [
+       "Headaches or tired eyes after reading, avoiding close work",
+       "Long sight (hypermetropia) or astigmatism"
+      ],
+      [
+       "Blur at all distances, head tilt",
+       "Astigmatism"
+      ],
+      [
+       "Closing or covering one eye, an eye that turns",
+       "Squint, double vision or a lazy eye"
+      ],
+      [
+       "No sign at all",
+       "A lazy eye can still be present"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "This table is a guide to what to mention at the eye test, not a way to diagnose a child. [Myopia in Children: Why It's Rising and How to Slow It Down](/patient-guide/myopia-in-children-causes-slowing/) covers short sight in more depth."
+    },
+    {
+     "t": "p",
+     "x": "A lazy eye (amblyopia) often has no visible sign. A child may pass a casual home check because the good eye does all the work, which is why each eye needs to be tested separately. Read more in [Lazy Eye (Amblyopia): Patching, Glasses and Why Early Treatment Matters](/patient-guide/lazy-eye-amblyopia-patching-glasses/)."
+    }
+   ]
+  },
+  {
+   "h": "Is a School Screening Enough?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "School vision screening is useful for identifying children who need further checks, but it is not a full eye examination. It may miss focusing problems, a mild lazy eye or eye health issues. If a child fails a screening, or still shows signs after passing one, book a full examination with an eye doctor."
+    }
+   ]
+  },
+  {
+   "h": "What Happens at a Child's Eye Test?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "An eye doctor tests each eye's vision using letters, numbers or pictures suited to the child's age, and checks eye alignment and movements. Glasses power is usually measured after cycloplegic drops, which relax the focusing muscle so a child's true power is not hidden. The doctor also examines the health of the eye. Vision may stay blurred for some hours after the drops."
+    }
+   ]
+  },
+  {
+   "h": "What If Glasses Are Prescribed?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Children usually accept glasses well once they notice they see better. Choose sturdy, well-fitting frames the child likes, and ask the doctor whether the glasses are for full-time wear or specific tasks. Correct glasses do not make the eyes weaker, a common worry in families."
+    }
+   ]
+  },
+  {
+   "h": "When Should You Seek Urgent Care?",
+   "kind": "when",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Seek same-day care, or call 108 or 112 in an emergency, if a child has an eye injury, a chemical splash, sudden loss of vision, sudden double vision or a painful red eye with light sensitivity."
+    }
+   ]
+  },
+  {
+   "h": "Where Can a Child Have an Eye Test in Bathinda?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The eye department at Gupta Hospital, Bathinda, led by Dr. Parul Gupta (MBBS, MS Ophthalmology), lists refraction and paediatric ophthalmology, including glasses, among its services. To book an eye test for a child, call the eye department on +91 99886 32241."
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Children rarely complain about poor vision, so adults need to look for signs.",
+  "Squinting, sitting close, head tilt, eye rubbing and headaches after reading are common clues.",
+  "Teachers can spot difficulty copying from the board and other classroom signs.",
+  "A lazy eye may have no visible signs, so each eye should be tested separately.",
+  "School screening helps but does not replace a full eye examination."
+ ],
+ "finalThoughts": [
+  {
+   "t": "p",
+   "x": "When a child's marks drop or they lose interest in reading, vision is not always the first thing families think of. Adding an eye test to the list of things to check is simple and painless, and it sometimes explains a great deal."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How do I know if my child needs glasses?",
+   "a": "Look for squinting, sitting close to the television, holding books near the face, rubbing eyes, head tilting, headaches after reading or difficulty copying from the board. None of these confirms a problem, but each is a reason for an eye examination. Some children have no signs, so routine checks are also advised."
+  },
+  {
+   "q": "Can a child have poor vision and still do well at school?",
+   "a": "Yes. A child may manage well using one good eye, or may work hard to make up for blurred vision. Good marks do not rule out an eye problem such as a lazy eye. Regular eye checks find issues that a child would not notice."
+  },
+  {
+   "q": "Can I test my child's eyes at home?",
+   "a": "Home observation can raise suspicion, but it cannot replace a professional test. An eye doctor checks each eye separately, measures glasses power accurately with drops and examines eye health. Apps and home charts are not a substitute for a proper examination."
+  },
+  {
+   "q": "Are headaches in children caused by eye problems?",
+   "a": "Sometimes. Long sight, astigmatism or focusing problems can cause headaches after reading or screen use, but headaches also have many other causes. An eye check is a sensible step, and if the eyes are normal, your child's doctor can look at other reasons."
+  },
+  {
+   "q": "Will my child need glasses forever?",
+   "a": "It depends on the type and amount of power. Some children's prescriptions change a lot as they grow, and short sight often continues into adulthood. Mild long sight in young children sometimes reduces with age. Your eye doctor will review the need for glasses at each follow-up."
+  }
+ ],
+ "consult": "[Dr. Parul Gupta](/doctors/dr-parul-gupta/) and the eye team at Gupta Hospital, Bathinda can answer questions about signs your child needs glasses. To book, call or message [+91 99886 32241](tel:+919988632241).",
+ "related": [
+  {
+   "text": "Eye test for children in Bathinda",
+   "href": "/eye-care/paediatric-ophthalmology/"
+  }
+ ],
+ "disclaimer": "This article is general information and not a diagnosis; please see a doctor about your own symptoms."
+}

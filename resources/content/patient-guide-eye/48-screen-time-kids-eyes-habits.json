@@ -1,0 +1,217 @@
+{
+ "n": 48,
+ "slug": "screen-time-kids-eyes-habits",
+ "title": "Screen Time and Kids' Eyes: Limits and Habits",
+ "description": "How does screen time affect kids' eyes? WHO screen limits for under-fives, signs of eye strain and simple daily habits that protect children's eyes in Bathinda.",
+ "h1": "Screen Time and Kids' Eyes: Sensible Limits and Eye-Care Habits",
+ "primaryKeyword": "screen time and kids' eyes",
+ "cluster": "children-eye",
+ "pillar": false,
+ "icon": "sunmoon",
+ "readMin": 5,
+ "published": "2026-12-22",
+ "reviewed": "2026-12-22",
+ "crumb": "Screen time and kids eyes",
+ "doctor": "parul",
+ "about": {
+  "@type": "MedicalCondition",
+  "name": "Digital eye strain"
+ },
+ "intro": [
+  {
+   "t": "p",
+   "x": "Screen time and kids' eyes are linked in two main ways: long sessions can cause temporary eye strain, and heavy close-up work with little outdoor time is associated with short sight (myopia). Screens are now part of school, play and family life, so the aim is good habits rather than a total ban. This article covers what is known, the published screen guidance for young children and practical habits that keep eyes comfortable. For a full overview of children's eye checks, read [Children's Eye Health: Vision Checks, Common Problems and Treatment by Age](/patient-guide/childrens-eye-health-vision-checks-by-age/)."
+  }
+ ],
+ "quick": "Long screen sessions can cause tired, dry or uncomfortable eyes, and heavy close-up work with little time outdoors is linked to myopia. The World Health Organization advises no sedentary screen time for children under two and no more than one hour a day for children aged two to four, with less being better. For older children there is no agreed safe number of hours, so regular breaks, a comfortable viewing distance, good lighting, screen-free time before bed and daily outdoor play are the sensible habits.",
+ "body": [
+  {
+   "h": "How Do Screens Affect Children's Eyes?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "What Is Digital Eye Strain?"
+    },
+    {
+     "t": "p",
+     "x": "Looking at a screen for a long time keeps the focusing muscles working hard, and children often blink less when concentrating, which can dry the eye surface. The result can be tired, sore, watery or dry eyes, blurred vision after use and headaches. This is often called digital eye strain. It is usually temporary and settles with rest. [Dry Eye Syndrome: Screen Use, Dust and Treatment Options](/patient-guide/dry-eye-syndrome-screen-dust-treatment/) explains dry eye in more detail."
+    },
+    {
+     "t": "h3",
+     "x": "Do Screens Cause Myopia?"
+    },
+    {
+     "t": "p",
+     "x": "Myopia in children has risen in many countries. Research links it to more close-up work and less time outdoors, and screens add to near work. The role of screens on their own is still being studied, while more daylight outdoor time appears to be protective. [Myopia in Children: Why It's Rising and How to Slow It Down](/patient-guide/myopia-in-children-causes-slowing/) explains this further."
+    },
+    {
+     "t": "h3",
+     "x": "Can Screens Affect Sleep?"
+    },
+    {
+     "t": "p",
+     "x": "Screens close to bedtime can delay sleep, and tired children are more likely to complain of tired, rubbed eyes the next day."
+    },
+    {
+     "t": "h3",
+     "x": "Could It Be a Hidden Eye Problem?"
+    },
+    {
+     "t": "p",
+     "x": "Sometimes a child who complains about screens actually has an uncorrected glasses power. If discomfort is frequent, an eye check is worthwhile."
+    }
+   ]
+  },
+  {
+   "h": "How Much Screen Time Is Sensible?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "What Does the WHO Advise for Young Children?"
+    },
+    {
+     "t": "p",
+     "x": "The World Health Organization's 2019 guidelines on physical activity, sedentary behaviour and sleep for children under five recommend the following."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Age",
+      "WHO 2019 guidance on sedentary screen time"
+     ],
+     "rows": [
+      [
+       "Under 1 year",
+       "Not recommended"
+      ],
+      [
+       "1 year",
+       "Not recommended"
+      ],
+      [
+       "2 years",
+       "No more than 1 hour a day; less is better"
+      ],
+      [
+       "3 to 4 years",
+       "No more than 1 hour a day; less is better"
+      ]
+     ]
+    },
+    {
+     "t": "h3",
+     "x": "What About School-Age Children and Teenagers?"
+    },
+    {
+     "t": "p",
+     "x": "There is no single agreed number of hours that is \"safe\" for the eyes of older children. Schoolwork may need screens, and needs vary. A practical approach is to separate study screen time from recreational screen time, keep recreational use moderate, and make sure screens do not crowd out sleep, outdoor play, physical activity and family time."
+    }
+   ]
+  },
+  {
+   "h": "Which Eye-Care Habits Help During Screen Use?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Take regular breaks. A widely used tip is the 20-20-20 rule: every 20 minutes, look at something about 20 feet (6 metres) away for 20 seconds. For younger children, a simpler rule is to stop and look out of the window or play for a few minutes after each lesson or episode.",
+      "Keep a comfortable distance. Encourage children to hold phones and tablets at a reasonable distance rather than close to the face. A laptop or television at a suitable distance is usually more comfortable than a phone for online classes.",
+      "Get the lighting right. Use screens in a well-lit room, and avoid using devices in the dark or with strong glare from a window behind the screen.",
+      "Remind them to blink. Children absorbed in games blink less, and a gentle reminder during long sessions helps keep the eyes comfortable.",
+      "Switch off before bed. Turning off screens some time before bedtime helps sleep.",
+      "Play outdoors every day. Time outdoors in daylight is good for the eyes and general health. In hot Punjab summers, choose cooler times of the day and protect children from strong sun."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Do Blue Light Glasses Help Children?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Many families are offered blue light filter glasses for children. Current evidence has not shown clear benefits of blue light filtering lenses for preventing eye strain or eye disease. Regular breaks and good habits matter more. If your child already wears glasses, an eye doctor can advise on suitable lenses."
+    }
+   ]
+  },
+  {
+   "h": "When Should Screen Complaints Lead to an Eye Check?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Book an eye check if your child:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Often complains of blurred vision, headaches or sore eyes",
+      "Holds the screen very close or squints at it",
+      "Rubs the eyes often or blinks excessively",
+      "Has an eye that turns, or covers one eye to see"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "[Signs Your Child Needs Glasses: What Parents and Teachers Should Watch For](/patient-guide/signs-child-needs-glasses/) gives more detail on what to look for. Seek same-day care, or call 108 or 112 in an emergency, for an eye injury, sudden loss of vision or a painful red eye with light sensitivity."
+    }
+   ]
+  },
+  {
+   "h": "Where Can You Get Your Child's Eyes Checked in Bathinda?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Gupta Hospital, Bathinda lists paediatric ophthalmology and refraction among the services of its eye department, led by Dr. Parul Gupta (MBBS, MS Ophthalmology). If screen use is leaving your child with frequent eye complaints, book an eye check by calling the eye department on +91 99886 32241."
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Long screen sessions can cause temporary eye strain, dryness and headaches.",
+  "Heavy near work with little outdoor time is linked to myopia.",
+  "The WHO advises no sedentary screen time under two and no more than one hour a day for ages two to four.",
+  "Regular breaks, good distance, good lighting and screen-free bedtimes help older children.",
+  "Frequent eye complaints during screen use are a reason for an eye check."
+ ],
+ "finalThoughts": [
+  {
+   "t": "p",
+   "x": "Removing screens completely is not realistic for most families, and it is not necessary. Small, steady habits such as a break after each class, a fixed time to switch off before bed and an evening walk or game outside add up over months and years, and they make it easier for children to manage screens well as they grow older."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can mobile phones damage a child's eyes permanently?",
+   "a": "Screen use commonly causes temporary eye strain, dryness and headaches, which settle with rest. Heavy close-up work with little outdoor time is linked to myopia, which is a lasting change. There is no clear evidence that normal screen use causes other permanent eye damage, but good habits are still sensible."
+  },
+  {
+   "q": "How much screen time is safe for a 3-year-old?",
+   "a": "The World Health Organization advises no more than one hour of sedentary screen time a day for children aged three to four, and less is better. That time is better spent on active play, reading together and sleep. Video calls with family are often viewed differently from passive screen time."
+  },
+  {
+   "q": "What is the 20-20-20 rule?",
+   "a": "The 20-20-20 rule is a simple tip to reduce eye strain: every 20 minutes, look at something about 20 feet away for 20 seconds. It gives the focusing muscles a break. For young children, short breaks after each lesson or episode work just as well."
+  },
+  {
+   "q": "Should my child use blue light glasses for online classes?",
+   "a": "Current evidence has not shown clear benefits of blue light filtering glasses for preventing eye strain or eye disease in children. Regular breaks, good lighting, proper screen distance and any glasses your child already needs are more useful. Ask the eye doctor if you are unsure."
+  },
+  {
+   "q": "Do online classes increase glasses power?",
+   "a": "Many families noticed power changes during online schooling. Long hours of near work and less time outdoors are both linked to myopia increasing, and online classes often meant both. Breaks, outdoor time and regular eye checks help, and an eye doctor can discuss options if the power is rising quickly."
+  }
+ ],
+ "consult": "[Dr. Parul Gupta](/doctors/dr-parul-gupta/) and the eye team at Gupta Hospital, Bathinda can answer questions about screen time and kids' eyes. To book, call or message [+91 99886 32241](tel:+919988632241).",
+ "related": [
+  {
+   "text": "Children's eye check in Bathinda",
+   "href": "/eye-care/paediatric-ophthalmology/"
+  }
+ ],
+ "disclaimer": "This article is general information and not a diagnosis; please see a doctor about your own symptoms."
+}

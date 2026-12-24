@@ -46,6 +46,8 @@ const GUIDE_GROUP_NAMES = {
   arthritis: 'Arthritis and joint health',
   cataract: 'Cataract surgery and eye care',
   'eye-screening': 'Glaucoma and diabetic eye disease',
+  refractive: 'LASIK, cornea and refractive problems',
+  'children-eye': "Children's eye care",
 };
 const GUIDE_GROUPS = [...new Set(guides.map((g) => g.cluster))];
 function textBlockLines(b) {
