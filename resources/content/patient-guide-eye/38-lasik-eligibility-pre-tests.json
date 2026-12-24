@@ -1,0 +1,240 @@
+{
+ "n": 38,
+ "slug": "lasik-eligibility-pre-tests",
+ "title": "LASIK Eligibility: Age, Power and Corneal Tests",
+ "description": "LASIK eligibility depends on stable power, corneal thickness and shape, dry eye and health. Learn what pre-LASIK tests check and your options if unsuitable.",
+ "h1": "Am I Eligible for LASIK? Age, Power, Corneal Thickness and Pre-Tests",
+ "primaryKeyword": "LASIK eligibility",
+ "cluster": "refractive",
+ "pillar": false,
+ "icon": "assess",
+ "readMin": 6,
+ "published": "2026-12-04",
+ "reviewed": "2026-12-04",
+ "crumb": "LASIK eligibility",
+ "doctor": "parul",
+ "about": {
+  "@type": "MedicalProcedure",
+  "name": "LASIK"
+ },
+ "intro": [
+  {
+   "t": "p",
+   "x": "LASIK eligibility means whether your eyes are suited to laser reshaping of the cornea, and it can only be decided after a detailed eye assessment. The same procedure that works well in one eye may be unsafe in another, even when two people have the same spectacle number. This article explains the main factors eye surgeons consider and the tests done before a decision. For the wider picture, see [Reducing Dependence on Glasses: LASIK, Corneal Health and Choosing Refractive Surgery](/patient-guide/lasik-cornea-refractive-surgery-guide/)."
+  }
+ ],
+ "quick": "You may be eligible for LASIK if you are an adult with stable spectacle power, a healthy cornea of adequate thickness and regular shape, no significant dry eye and no active eye disease. Eligibility is decided only after tests such as corneal mapping (topography) and thickness measurement (pachymetry). Many people are suitable, but LASIK does not suit everyone, and an unsuitable result protects your eyes.",
+ "body": [
+  {
+   "h": "LASIK Eligibility Factors at a Glance",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Factor",
+      "What the surgeon looks for",
+      "Why it matters"
+     ],
+     "rows": [
+      [
+       "Age and stability",
+       "Adult with power stable for a period",
+       "Changing power can undo the correction"
+      ],
+      [
+       "Corneal thickness",
+       "Enough tissue left after treatment",
+       "Too little raises the risk of corneal bulging"
+      ],
+      [
+       "Corneal shape",
+       "Regular map, no signs of keratoconus",
+       "A weak cornea can worsen after laser"
+      ],
+      [
+       "Tear film",
+       "No significant dry eye",
+       "LASIK can temporarily worsen dryness"
+      ],
+      [
+       "Eye and general health",
+       "No active infection, uncontrolled diabetes or other eye disease",
+       "These affect healing and the plan"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Is There an Age Limit for LASIK?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "There is no fixed upper or lower age that decides it. LASIK is generally considered for adults, because spectacle power often keeps changing through the teens and early twenties. Stability matters more than age: surgeons usually look for power that has not changed meaningfully for a period, often around a year."
+    },
+    {
+     "t": "p",
+     "x": "Older adults bring different questions. From the early forties, presbyopia makes reading glasses necessary, and LASIK for distance will not stop this. In people over about fifty, early cataract may already be present, and sometimes cataract surgery with a suitable lens is the more sensible way to address both problems. [Cataract Surgery Guide: Symptoms, Lens Options, Procedure and Recovery](/patient-guide/cataract-surgery-guide/) explains that option."
+    }
+   ]
+  },
+  {
+   "h": "How Much Power Can LASIK Correct?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Each laser has a range of short sight, long sight and astigmatism it can treat. The upper limit in a particular eye depends heavily on corneal thickness, because higher power needs more tissue to be reshaped. Someone with high power and a thin cornea may be advised against LASIK even though a friend with the same number was treated. The spectacle number alone cannot tell you whether you qualify."
+    }
+   ]
+  },
+  {
+   "h": "Why Do Corneal Thickness and Shape Matter?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The cornea must keep enough strength after laser reshaping to hold its shape for life. Surgeons measure its thickness with pachymetry and calculate how much tissue would remain after treatment. If the margin is too small, the risk of corneal ectasia, a gradual bulging of a weakened cornea, rises."
+    },
+    {
+     "t": "p",
+     "x": "Shape matters just as much. A corneal map can reveal early keratoconus, a condition in which the cornea thins and becomes cone-shaped, sometimes before any symptoms appear. LASIK is generally avoided in such eyes. [Keratoconus: Signs of a Thinning Cornea and Corneal Cross-Linking (C3R)](/patient-guide/keratoconus-signs-cross-linking/) explains this condition."
+    }
+   ]
+  },
+  {
+   "h": "What Tests Are Done Before LASIK?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A pre-LASIK assessment takes longer than a routine eye check. It may include:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Refraction to confirm your exact power, sometimes with drops that relax focusing",
+      "Corneal topography or tomography, which maps the front, and often the back, surface of the cornea",
+      "Pachymetry to measure thickness",
+      "Tear film tests to look for dry eye",
+      "Pupil size measurement in dim light",
+      "Eye pressure measurement",
+      "Slit lamp examination of the eyelids, cornea and lens",
+      "A dilated retina check, especially relevant in high short sight"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Bring your current glasses and any old prescriptions. A record of how your power has changed helps show stability."
+    },
+    {
+     "t": "h3",
+     "x": "Do I need to stop wearing contact lenses before the tests?"
+    },
+    {
+     "t": "p",
+     "x": "Usually yes. Contact lenses can temporarily alter the shape of the cornea, so measurements taken while you are still wearing them may be inaccurate. The time needed off lenses often differs between soft and rigid lenses, and the eye team will tell you how long to stop."
+    }
+   ]
+  },
+  {
+   "h": "Which Health Conditions Affect LASIK Eligibility?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Some general and eye conditions change the plan:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Significant dry eye, which LASIK can temporarily worsen and which is usually treated first",
+      "Active eye infection or inflammation",
+      "Keratoconus or other corneal thinning",
+      "Uncontrolled diabetes or some autoimmune conditions that affect healing",
+      "Pregnancy and breastfeeding, when power may fluctuate",
+      "Eye diseases such as glaucoma or cataract, which need separate assessment"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Tell your eye doctor about every medicine you take and any past eye injury or infection. This is part of a safe assessment, not a formality. [Dry Eye Syndrome: Screen Use, Dust and Treatment Options](/patient-guide/dry-eye-syndrome-screen-dust-treatment/) explains how dryness is treated before surgery is reconsidered."
+    }
+   ]
+  },
+  {
+   "h": "What If I Am Not Suitable for LASIK?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Being told LASIK is not right for your eyes protects you from a procedure that could cause harm. Depending on the reason, other options may exist. PRK, which does not use a flap, is sometimes considered for thinner corneas, and SMILE is another laser method for some prescriptions. [LASIK vs SMILE vs PRK: Which Laser Eye Surgery Suits You?](/patient-guide/lasik-vs-smile-vs-prk/) explains the differences. For many people, glasses or well-cared-for contact lenses remain the safest choice. If dry eye was the barrier, treating it and reassessing later is common."
+    }
+   ]
+  },
+  {
+   "h": "What Should You Ask at Your Assessment?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Has my power been stable long enough?",
+      "What did my corneal thickness and map show?",
+      "How much tissue would remain after treatment?",
+      "Do I have dry eye, and should it be treated first?",
+      "Will I still need glasses for reading or night driving?"
+     ]
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Stable power matters more than age alone.",
+  "Corneal thickness and shape decide how much can be safely corrected.",
+  "Pre-LASIK tests can detect early keratoconus and dry eye.",
+  "An unsuitable result is a safety finding, and alternatives often exist."
+ ],
+ "finalThoughts": [
+  {
+   "t": "p",
+   "x": "The assessment is useful even if you decide against surgery, because it gives a detailed picture of your corneal health. For a LASIK eligibility check in Bathinda, Dr. Parul Gupta and the eye team at Gupta Hospital can carry out the tests and explain the results in plain language. Call the eye department on +91 99886 32241."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can I get LASIK at 18?",
+   "a": "Some people in their late teens have stable power, but many do not, because eyes often keep changing into the early twenties. Surgeons usually want evidence that your power has been steady for a period before considering LASIK. An assessment can show whether your eyes are ready or whether waiting a little longer is safer."
+  },
+  {
+   "q": "What is a good corneal thickness for LASIK?",
+   "a": "There is no single number that applies to everyone. The surgeon considers thickness together with your power, the planned treatment and the shape of your cornea to work out how much tissue would remain afterwards. A cornea that is thin for the amount of correction needed may make another method, or no surgery, the safer choice."
+  },
+  {
+   "q": "Does high power mean I cannot have LASIK?",
+   "a": "Not always. Whether high power can be treated depends on corneal thickness, corneal shape and the laser's range. Some people with high power are suitable, while others are better served by a different procedure or by glasses and contact lenses. The decision is made after full tests, not from the spectacle number alone."
+  },
+  {
+   "q": "Can people with diabetes have LASIK?",
+   "a": "People with well-controlled diabetes and no diabetic eye disease are sometimes considered, but uncontrolled diabetes can affect healing and the stability of vision. A careful retina check and a discussion of blood sugar control are part of the assessment, and the eye doctor will advise whether LASIK is reasonable in each case."
+  },
+  {
+   "q": "How long does a pre-LASIK check take?",
+   "a": "It usually takes longer than a regular eye test, because several measurements are made and the pupils may be dilated. Plan for a good part of a morning or afternoon, and bring someone to take you home if dilating drops are used, since vision can stay blurred for a few hours."
+  }
+ ],
+ "consult": "[Dr. Parul Gupta](/doctors/dr-parul-gupta/) and the eye team at Gupta Hospital, Bathinda can answer questions about LASIK eligibility. To book, call or message [+91 99886 32241](tel:+919988632241).",
+ "related": [
+  {
+   "text": "Cataract surgery after fifty",
+   "href": "/patient-guide/cataract-surgery-guide/"
+  },
+  {
+   "text": "LASIK surgery at Gupta Hospital",
+   "href": "/eye-care/lasik-surgery/"
+  }
+ ],
+ "disclaimer": "This article is general information and not a diagnosis; please see a doctor about your own symptoms."
+}

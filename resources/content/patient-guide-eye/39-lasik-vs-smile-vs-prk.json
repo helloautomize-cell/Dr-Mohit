@@ -1,0 +1,246 @@
+{
+ "n": 39,
+ "slug": "lasik-vs-smile-vs-prk",
+ "title": "LASIK vs SMILE vs PRK: Which Laser Surgery Suits You?",
+ "description": "LASIK vs SMILE vs PRK compared: how each laser reshapes the cornea, who each may suit, how recovery differs, shared risks and why your corneal scan decides.",
+ "h1": "LASIK vs SMILE vs PRK: Which Laser Eye Surgery Suits You?",
+ "primaryKeyword": "LASIK vs SMILE vs PRK",
+ "cluster": "refractive",
+ "pillar": false,
+ "icon": "balance",
+ "readMin": 6,
+ "published": "2026-12-06",
+ "reviewed": "2026-12-06",
+ "crumb": "LASIK vs SMILE vs PRK",
+ "doctor": "parul",
+ "about": {
+  "@type": "MedicalProcedure",
+  "name": "Refractive surgery"
+ },
+ "intro": [
+  {
+   "t": "p",
+   "x": "LASIK vs SMILE vs PRK is a comparison of three laser procedures that reshape the cornea to correct short sight, long sight or astigmatism. They share a goal but differ in how the cornea is reached, how quickly vision recovers and which eyes they suit. This article compares them in plain terms so you can ask better questions at your assessment. For the bigger picture, including corneal health, read [Reducing Dependence on Glasses: LASIK, Corneal Health and Choosing Refractive Surgery](/patient-guide/lasik-cornea-refractive-surgery-guide/)."
+  },
+  {
+   "t": "p",
+   "x": "Gupta Hospital, Bathinda lists LASIK among its eye services. SMILE and PRK are explained here for education only, and this article does not claim the hospital performs them."
+  }
+ ],
+ "quick": "LASIK creates a thin flap and reshapes the cornea beneath it, usually with quick visual recovery. PRK reshapes the surface after removing the outer skin, with no flap but slower, more uncomfortable early healing. SMILE removes a small piece of tissue through a tiny opening without a large flap. No method is best for everyone: corneal thickness, shape, power, dry eye and lifestyle decide which, if any, suits you.",
+ "body": [
+  {
+   "h": "LASIK, PRK and SMILE at a Glance",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Feature",
+      "LASIK",
+      "PRK",
+      "SMILE"
+     ],
+     "rows": [
+      [
+       "Flap",
+       "Yes, thin hinged flap",
+       "No",
+       "No large flap, small incision"
+      ],
+      [
+       "Early discomfort",
+       "Mild grittiness",
+       "More pain and watering for several days",
+       "Often mild"
+      ],
+      [
+       "Visual recovery",
+       "Often within a day or so",
+       "Slower, sometimes over weeks",
+       "Often quick, may sharpen a little more slowly than LASIK"
+      ],
+      [
+       "Treats",
+       "Short sight, long sight, astigmatism within range",
+       "Short sight, long sight, astigmatism within range",
+       "Mainly short sight with or without astigmatism"
+      ],
+      [
+       "May be preferred when",
+       "Cornea is thick and regular",
+       "Cornea is thinner, or eye injury risk from work or sport",
+       "A flap is best avoided and the prescription is in range"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "How Does Each Procedure Work?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "h3",
+     "x": "How does LASIK reshape the cornea?"
+    },
+    {
+     "t": "p",
+     "x": "A laser or fine blade creates a hinged flap in the front layer of the cornea. The flap is lifted, an excimer laser reshapes the tissue beneath according to your measured power, and the flap is replaced. It settles without stitches. LASIK has been used for many years and treats short sight, long sight and astigmatism within the laser's range."
+    },
+    {
+     "t": "h3",
+     "x": "How does PRK work without a flap?"
+    },
+    {
+     "t": "p",
+     "x": "In PRK (photorefractive keratectomy), the epithelium, the thin outer skin of the cornea, is gently removed and the laser reshapes the surface directly. A bandage contact lens is often placed while the skin grows back over several days. Related surface methods have other names, but the principle is similar."
+    },
+    {
+     "t": "h3",
+     "x": "How does SMILE work?"
+    },
+    {
+     "t": "p",
+     "x": "SMILE (small incision lenticule extraction) uses a femtosecond laser to shape a small lens-shaped piece of tissue, called a lenticule, inside the cornea. The surgeon removes it through a small incision, and removing this tissue changes the curve of the cornea."
+    }
+   ]
+  },
+  {
+   "h": "How Does Recovery Compare?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Recovery varies between people, so treat these as general patterns rather than promises."
+    },
+    {
+     "t": "p",
+     "x": "After LASIK, many people notice clearer vision within a day or so, with mild grittiness and watering early on. Vision may fluctuate for some weeks."
+    },
+    {
+     "t": "p",
+     "x": "After PRK, the first few days are usually more uncomfortable, with pain, watering and light sensitivity while the surface heals. Clear vision tends to come more slowly, sometimes over weeks, though the final result can be similar in suitable eyes."
+    },
+    {
+     "t": "p",
+     "x": "After SMILE, early recovery is often comfortable. Some people find vision takes a little longer to sharpen than after LASIK."
+    }
+   ]
+  },
+  {
+   "h": "Who May Each Method Suit?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "These are broad tendencies, not rules, and your surgeon decides after tests."
+    },
+    {
+     "t": "p",
+     "x": "LASIK may suit adults with stable power, adequate corneal thickness, a regular corneal shape and no significant dry eye. PRK may be considered when the cornea is on the thinner side, when the surface has minor irregularities, or for people in jobs or sports with a risk of an eye being hit, since there is no flap that could shift. SMILE may be considered for short sight and astigmatism in suitable corneas, though for some types of power it has a narrower treatable range than LASIK."
+    },
+    {
+     "t": "p",
+     "x": "None of the three is generally done in keratoconus, active eye infection or severe dry eye. [Keratoconus: Signs of a Thinning Cornea and Corneal Cross-Linking (C3R)](/patient-guide/keratoconus-signs-cross-linking/) and [Dry Eye Syndrome: Screen Use, Dust and Treatment Options](/patient-guide/dry-eye-syndrome-screen-dust-treatment/) cover these conditions."
+    }
+   ]
+  },
+  {
+   "h": "What Are the Risks of Each Method?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "All three share some possible risks: dry eye, glare and haloes at night, under-correction or over-correction, infection and inflammation. Corneal ectasia, a weakening and bulging of the cornea, is uncommon and is mainly guarded against by careful screening before surgery."
+    },
+    {
+     "t": "p",
+     "x": "Some risks differ. LASIK has flap-related issues, such as wrinkles or displacement after an injury. PRK carries more early pain and, occasionally, haze on the cornea during healing. SMILE can have problems specific to tissue removal, and options for a further treatment differ from LASIK. No laser eye procedure is risk-free, and none can promise perfect vision."
+    }
+   ]
+  },
+  {
+   "h": "Does Any Method Stop the Need for Reading Glasses?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "No. All three work on the cornea, while presbyopia comes from ageing of the lens inside the eye. Most people need reading glasses from their forties whichever procedure they had. Some surgeons offer approaches for this, which have their own trade-offs and need careful discussion."
+    }
+   ]
+  },
+  {
+   "h": "Which Is Better: LASIK, SMILE or PRK?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The better method is the one that fits your eye safely. A thick, regular cornea with moderate short sight may have several reasonable options. A thinner cornea may limit the choice, significant dry eye may need treatment first, and keratoconus may rule out all three. [Am I Eligible for LASIK? Age, Power, Corneal Thickness and Pre-Tests](/patient-guide/lasik-eligibility-pre-tests/) explains the tests that guide this choice."
+    },
+    {
+     "t": "p",
+     "x": "Choosing based on a friend's experience, an advertisement or price alone can lead to the wrong decision for your eyes."
+    }
+   ]
+  },
+  {
+   "h": "What Should You Ask Your Surgeon?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Which methods are possible for my cornea and power, and why?",
+      "How much tissue would remain after each option?",
+      "How long will I need off work or away from dust?",
+      "What are my specific risks, including night glare and dry eye?",
+      "If the method you suggest is not available here, where can it be done?"
+     ]
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "LASIK uses a flap, PRK treats the surface, and SMILE works through a small incision.",
+  "PRK has slower, more uncomfortable early recovery but avoids a flap.",
+  "Suitability depends on corneal thickness, shape, power and dryness.",
+  "None of the three prevents the need for reading glasses with age."
+ ],
+ "finalThoughts": [
+  {
+   "t": "p",
+   "x": "Comparing procedures is useful, but the comparison that counts is the one made with your own corneal measurements. If you are considering laser eye surgery in Bathinda, Dr. Parul Gupta and the eye team at Gupta Hospital can assess your eyes, explain LASIK and discuss alternatives where relevant. Call the eye department on +91 99886 32241."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is SMILE better than LASIK?",
+   "a": "Neither is better for everyone. SMILE avoids a large flap and may suit certain short-sighted eyes, while LASIK treats a wider range of prescriptions, including long sight, and often gives quick visual recovery. The right choice depends on your cornea, power and lifestyle, and your eye surgeon will explain which options are safe for you after testing."
+  },
+  {
+   "q": "Why would a doctor suggest PRK instead of LASIK?",
+   "a": "PRK may be suggested when the cornea is thinner, when the surface is slightly irregular, or for people whose work or sport carries a risk of being hit in the eye, since PRK leaves no flap. The trade-off is more discomfort and slower visual recovery in the early days. Final results can be comparable in suitable eyes."
+  },
+  {
+   "q": "Which laser eye surgery has the fastest recovery?",
+   "a": "LASIK and SMILE usually allow faster early visual recovery than PRK. PRK typically involves several uncomfortable days and slower sharpening of vision. Healing varies between people, so your surgeon will give you a realistic idea based on your eyes and the method chosen."
+  },
+  {
+   "q": "Can laser eye surgery be repeated?",
+   "a": "Sometimes. A further treatment, called an enhancement, may be possible if some power remains, provided the cornea has enough thickness left. The options differ between LASIK, PRK and SMILE. Whether a repeat is safe depends on your corneal measurements, so it is assessed individually and is never automatic."
+  },
+  {
+   "q": "Does Gupta Hospital do SMILE or PRK?",
+   "a": "Gupta Hospital, Bathinda lists LASIK surgery among its eye services. This article explains SMILE and PRK for general understanding. If your assessment suggests another method may suit you better, the eye team can explain the next steps and where that procedure is available."
+  }
+ ],
+ "consult": "[Dr. Parul Gupta](/doctors/dr-parul-gupta/) and the eye team at Gupta Hospital, Bathinda can answer questions about LASIK vs SMILE vs PRK. To book, call or message [+91 99886 32241](tel:+919988632241).",
+ "related": [
+  {
+   "text": "LASIK surgery in Bathinda",
+   "href": "/eye-care/lasik-surgery/"
+  }
+ ],
+ "disclaimer": "This article is general information and not a diagnosis; please see a doctor about your own symptoms."
+}
