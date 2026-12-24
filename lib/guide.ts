@@ -1,10 +1,11 @@
-// Patient guide: 36 doctor-approved articles under /patient-guide/ in six
+// Patient guide: 48 doctor-approved articles under /patient-guide/ in eight
 // clusters (shoulder pain and injuries; osteoporosis and bone health; foot,
 // ankle and hand problems; arthritis and joint health; cataract; glaucoma
-// and diabetic eye care). Text lives in resources/content/patient-guide.en.json
+// and diabetic eye care; LASIK, cornea and refractive problems; children's
+// eye care). Text lives in resources/content/patient-guide.en.json
 // (batch 1 approved 12 Dec 2026, batch 2 approved 15 Dec 2026) and
-// resources/content/patient-guide-eye/ (batch 3, the eye guides by Dr. Parul
-// Gupta, approved 19 Dec 2026) and is rendered unchanged. Server-only: this
+// resources/content/patient-guide-eye/ (batches 3 and 4, the eye guides by
+// Dr. Parul Gupta, approved 19 and 23 Dec 2026) and is rendered unchanged. Server-only: this
 // module is imported by server components and the sitemap; breadcrumb labels
 // come from the small lib/guide-crumbs.json instead.
 import raw from '../resources/content/patient-guide.en.json';
@@ -20,6 +21,18 @@ import eye33 from '../resources/content/patient-guide-eye/33-glaucoma-eye-drops-
 import eye34 from '../resources/content/patient-guide-eye/34-glaucoma-risk-factors.json';
 import eye35 from '../resources/content/patient-guide-eye/35-diabetic-macular-oedema-symptoms-treatment.json';
 import eye36 from '../resources/content/patient-guide-eye/36-diabetic-retinopathy-laser-what-to-expect.json';
+import eye37 from '../resources/content/patient-guide-eye/37-lasik-cornea-refractive-surgery-guide.json';
+import eye38 from '../resources/content/patient-guide-eye/38-lasik-eligibility-pre-tests.json';
+import eye39 from '../resources/content/patient-guide-eye/39-lasik-vs-smile-vs-prk.json';
+import eye40 from '../resources/content/patient-guide-eye/40-keratoconus-signs-cross-linking.json';
+import eye41 from '../resources/content/patient-guide-eye/41-dry-eye-syndrome-screen-dust-treatment.json';
+import eye42 from '../resources/content/patient-guide-eye/42-corneal-ulcer-eye-infection-treatment.json';
+import eye43 from '../resources/content/patient-guide-eye/43-childrens-eye-health-vision-checks-by-age.json';
+import eye44 from '../resources/content/patient-guide-eye/44-myopia-in-children-causes-slowing.json';
+import eye45 from '../resources/content/patient-guide-eye/45-squint-in-children-causes-treatment.json';
+import eye46 from '../resources/content/patient-guide-eye/46-lazy-eye-amblyopia-patching-glasses.json';
+import eye47 from '../resources/content/patient-guide-eye/47-signs-child-needs-glasses.json';
+import eye48 from '../resources/content/patient-guide-eye/48-screen-time-kids-eyes-habits.json';
 import type { IconName } from '@/components/icons';
 import { SITE_BASE, doctorId } from './seo';
 
@@ -36,7 +49,7 @@ export interface GuideSection {
   blocks: GuideBlock[];
 }
 
-export type GuideClusterId = 'shoulder' | 'bone' | 'foot-hand' | 'arthritis' | 'cataract' | 'eye-screening';
+export type GuideClusterId = 'shoulder' | 'bone' | 'foot-hand' | 'arthritis' | 'cataract' | 'eye-screening' | 'refractive' | 'children-eye';
 
 export interface Guide {
   n: number;
@@ -66,8 +79,8 @@ export interface Guide {
   disclaimer: string;
 }
 
-// Batch 3 (eye guides, Dr. Parul Gupta): one JSON file per article.
-const EYE_GUIDES = [eye25, eye26, eye27, eye28, eye29, eye30, eye31, eye32, eye33, eye34, eye35, eye36] as unknown as Guide[];
+// Batches 3 and 4 (eye guides, Dr. Parul Gupta): one JSON file per article.
+const EYE_GUIDES = [eye25, eye26, eye27, eye28, eye29, eye30, eye31, eye32, eye33, eye34, eye35, eye36, eye37, eye38, eye39, eye40, eye41, eye42, eye43, eye44, eye45, eye46, eye47, eye48] as unknown as Guide[];
 
 export const GUIDES = [...(raw as unknown as Guide[]), ...EYE_GUIDES];
 
@@ -92,6 +105,8 @@ export const GUIDE_CLUSTERS: GuideCluster[] = [
   { id: 'arthritis', name: 'Arthritis Beyond the Knee and Joint Health', icon: 'body' },
   { id: 'cataract', name: 'Cataract Surgery and Eye Care', icon: 'cataract' },
   { id: 'eye-screening', name: 'Glaucoma and Diabetic Eye Disease', icon: 'lens' },
+  { id: 'refractive', name: 'LASIK, Cornea and Refractive Problems', icon: 'assess' },
+  { id: 'children-eye', name: "Children's Eye Care", icon: 'family' },
 ];
 
 export const guidesIn = (id: GuideClusterId) => GUIDES.filter((g) => g.cluster === id).sort((a, b) => a.n - b.n);
@@ -105,6 +120,8 @@ const CROSS_CLUSTER: Record<GuideClusterId, GuideClusterId> = {
   arthritis: 'foot-hand',
   cataract: 'eye-screening',
   'eye-screening': 'cataract',
+  refractive: 'cataract',
+  'children-eye': 'refractive',
 };
 
 /** Related guides for one page: the rest of its cluster, pillar first, then
@@ -188,7 +205,7 @@ export function guideHubLd() {
     url,
     name: 'Patient guides from Gupta Hospital',
     description:
-      'Plain-language guides on shoulder pain, bone health, foot, ankle and hand problems, arthritis, joint replacement preparation, cataract surgery, glaucoma and diabetic eye disease, reviewed by Dr. Mohit Gupta and Dr. Parul Gupta.',
+      'Plain-language guides on shoulder pain, bone health, foot, ankle and hand problems, arthritis, joint replacement preparation, cataract surgery, glaucoma and diabetic eye disease, LASIK and cornea care, eye care for children, reviewed by Dr. Mohit Gupta and Dr. Parul Gupta.',
     inLanguage: 'en-IN',
     isPartOf: { '@id': `${SITE_BASE}/#website` },
     breadcrumb: { '@id': `${url}#breadcrumb` },

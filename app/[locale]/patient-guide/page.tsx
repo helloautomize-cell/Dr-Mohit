@@ -11,7 +11,7 @@ import { GuideHub } from '@/components/guide/GuideHub';
 
 const TITLE = 'Patient Guide: Orthopaedic and Eye Conditions, Treatment and Recovery';
 const DESC =
-  'Plain-language patient guides on shoulder pain, bone health, foot, ankle and hand problems, arthritis, joint replacement preparation, cataract surgery, glaucoma and diabetic eye disease, reviewed by Dr. Mohit Gupta and Dr. Parul Gupta.';
+  'Plain-language patient guides on shoulder pain, bone health, foot, ankle and hand problems, arthritis, joint replacement preparation, cataract surgery, glaucoma and diabetic eye disease, LASIK and cornea care, eye care for children, reviewed by Dr. Mohit Gupta and Dr. Parul Gupta.';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
