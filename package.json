@@ -14,6 +14,7 @@
     "seo-check": "node scripts/seo-check.mjs",
     "indexnow": "node scripts/indexnow.mjs",
     "gen:seo": "node scripts/gen-seo-files.mjs",
+    "postbuild": "node -e \"process.env.VERCEL_ENV==='production'&&process.env.SITE_INDEXABLE==='true'&&import('./scripts/indexnow.mjs').catch(e=>console.warn('IndexNow skipped',e))\" || true",
     "prebuild": "node scripts/gen-nav-labels.mjs && node scripts/gen-review-pages.mjs && node scripts/gen-seo-files.mjs"
   },
   "dependencies": {

@@ -61,8 +61,9 @@ export const HOSPITAL_STATS: { opd: number | null; ipd: number | null } = {
   ipd: 15000, // 15,000+ IPD patients (hospital, 26 Nov 2026)
 };
 
-// Until launch approval, every host must noindex.
-export const SITE_INDEXABLE = false;
+// Indexing is on only where the SITE_INDEXABLE env var is "true" (set on
+// Vercel production since launch, 25 Dec 2026). Previews stay noindexed.
+export const SITE_INDEXABLE = process.env.SITE_INDEXABLE === 'true';
 
 // Every unresolved confirmation from facts-and-compliance. Anything rendered
 // from this list must show a [CONFIRM] chip and must be resolved before launch.

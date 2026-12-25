@@ -28,9 +28,12 @@ let loading = false;
 let loaded = false;
 const queue: [EventName, Record<string, string | number | boolean>][] = [];
 
-function gtag(...args: unknown[]) {
+// gtag.js only reads Arguments objects from the dataLayer (a plain array is
+// ignored), so always push `arguments`, never a rest-args array.
+function gtag(..._args: unknown[]) {
   window.dataLayer = window.dataLayer ?? [];
-  window.dataLayer.push(args);
+  // eslint-disable-next-line prefer-rest-params
+  window.dataLayer.push(arguments);
 }
 
 /** Load gtag.js once consent is granted. Safe to call repeatedly. */
