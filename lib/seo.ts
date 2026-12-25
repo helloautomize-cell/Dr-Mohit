@@ -71,7 +71,10 @@ export function pageMeta(
   locale: Locale,
 ): Metadata {
   return {
-    title: stripTags(copy(page, h1Key, locale)),
+    // An H1 that already names the hospital skips the " · Gupta Hospital" template.
+    title: /Gupta Hospital/.test(stripTags(copy(page, h1Key, locale)))
+      ? { absolute: stripTags(copy(page, h1Key, locale)) }
+      : stripTags(copy(page, h1Key, locale)),
     description: stripTags(copy(page, ledeKey, locale)),
     alternates: alternates(route, locale),
   };

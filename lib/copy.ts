@@ -75,9 +75,15 @@ export function section(page: string, locale: Locale): CopyEntry[] {
   return strings(page).map((e) => ({ ...e, en: decode(e.en), pa: decode(e.pa) }));
 }
 
-export function pageTitle(page: string): string | undefined {
+export function pageTitle(page: string, locale: Locale = 'en'): string | undefined {
   const sec = content[page];
-  return !Array.isArray(sec) ? sec?.title : undefined;
+  if (Array.isArray(sec)) return undefined;
+  // The layout's title template adds " · Gupta Hospital", so drop it here or the brand shows twice.
+  const en = sec?.title?.replace(/\s*·\s*Gupta Hospital$/, '');
+  if (locale !== 'pa') return en;
+  // Punjabi pages use the page's own Punjabi H1 as the title.
+  const h1 = sec?.strings?.find((e) => e.tag === 'h1');
+  return h1 ? decode(h1.pa.replace(/<[^>]+>/g, '')).trim() : en;
 }
 
 /** Exact-match label across all ortho-subpages strings (nav + breadcrumbs). */

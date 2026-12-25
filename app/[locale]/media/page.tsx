@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale } = await params;
   const l = locale as Locale;
   return {
-    title: pageTitle('media'),
+    title: pageTitle('media', locale as Locale),
     description: copy('media', 'Coverage from local newspapers', l),
     alternates: alternates('/media/', l),
   };

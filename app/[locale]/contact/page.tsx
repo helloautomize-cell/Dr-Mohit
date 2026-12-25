@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale } = await params;
   const l = locale as Locale;
   return {
-    title: pageTitle('contact'),
+    title: pageTitle('contact', locale as Locale),
     description: copy('contact', 'Fill in the form and send it on WhatsApp', l),
     alternates: alternates('/contact/', l),
   };

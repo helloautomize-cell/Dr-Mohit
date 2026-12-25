@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale } = await params;
   const l = locale as Locale;
   return {
-    title: pageTitle('plan-your-visit'),
+    title: pageTitle('plan-your-visit', locale as Locale),
     description: copy('plan-your-visit', 'A little planning makes the visit smoother', l),
     alternates: alternates('/plan-your-visit/', l),
   };

@@ -43,7 +43,8 @@ const BOTS = [
   "Twitterbot",
 ];
 
-const DISALLOW = ['/api/', '/thank-you/'];
+// /*?_rsc= : Next.js page-data payloads fetched when links prefetch; not pages, they only use up crawl.
+const DISALLOW = ['/api/', '/thank-you/', '/*?_rsc='];
 
 export const dynamic = 'force-static';
 

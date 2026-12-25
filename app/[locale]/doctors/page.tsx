@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale } = await params;
   const l = locale as Locale;
   return {
-    title: pageTitle('doctors'),
+    title: pageTitle('doctors', locale as Locale),
     description: copy('doctors', 'The clinic Dr. Amrit Gupta opened', l),
     alternates: alternates('/doctors/', l),
   };

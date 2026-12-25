@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale } = await params;
   const l = locale as Locale;
   return {
-    title: pageTitle('about'),
+    title: pageTitle('about', locale as Locale),
     description: copy('about', 'In 1980 Dr. Amrit Gupta opened', l),
     alternates: alternates('/about/', l),
   };
