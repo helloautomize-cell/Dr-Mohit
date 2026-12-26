@@ -1,0 +1,243 @@
+{
+ "n": 52,
+ "slug": "antidepressants-myths-side-effects",
+ "title": "Antidepressants: Myths, Side Effects and Duration",
+ "description": "Antidepressant myths and side effects explained: are they addictive, how soon they work, how long treatment lasts and why they should never be stopped suddenly.",
+ "h1": "Antidepressants: Common Myths, Side Effects and How Long to Take Them",
+ "primaryKeyword": "antidepressant myths and side effects",
+ "cluster": "depression-anxiety",
+ "pillar": false,
+ "icon": "pill",
+ "readMin": 7,
+ "published": "2026-12-13",
+ "reviewed": "2026-12-13",
+ "crumb": "Antidepressants",
+ "doctor": "amit",
+ "about": {
+  "@type": "Drug",
+  "name": "Antidepressant"
+ },
+ "intro": [
+  {
+   "t": "p",
+   "x": "Antidepressant myths and side effects worry many people in Punjab, often because of stories heard from relatives or neighbours rather than from a doctor. Antidepressants are medicines used for depression and several anxiety conditions, including panic disorder and obsessive-compulsive disorder (OCD). This article corrects common myths, explains possible side effects in general terms and describes how a psychiatrist decides how long treatment should continue. It does not name medicines or doses, because those decisions depend on each person. For the wider treatment picture, see [Depression and Anxiety: Symptoms, Causes, Treatment and When to See a Psychiatrist](/patient-guide/depression-anxiety-symptoms-treatment/)."
+  }
+ ],
+ "quick": "Most commonly used antidepressants are not habit-forming, do not change your personality and are not usually needed for life. They often take a few weeks to show full benefit, and side effects, when they occur, are often mild and may settle. How long you take them depends on your illness and response, and they should be reduced or stopped only under your psychiatrist's guidance.",
+ "body": [
+  {
+   "h": "What Do Antidepressants Do?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Antidepressants act on chemical messengers in the brain that affect mood, sleep, worry and energy. They do not create artificial happiness. They help lift the weight of depression or anxiety so a person can function, sleep and think more clearly."
+    },
+    {
+     "t": "p",
+     "x": "They work best as part of a wider plan that may include counselling, family support, regular routines and avoiding alcohol."
+    }
+   ]
+  },
+  {
+   "h": "What Are the Common Myths About Antidepressants?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Myth",
+      "Fact"
+     ],
+     "rows": [
+      [
+       "They are addictive",
+       "Most commonly used antidepressants are not habit-forming"
+      ],
+      [
+       "Once started, they are for life",
+       "Many people reduce them with their psychiatrist after staying well for a period"
+      ],
+      [
+       "They make you dull or change who you are",
+       "The aim is to help you feel like yourself again; flatness should be reported"
+      ],
+      [
+       "They work from the first day",
+       "Full benefit on mood usually takes a few weeks"
+      ],
+      [
+       "Only people with severe mental illness take them",
+       "They treat common conditions, like medicines for diabetes or blood pressure"
+      ],
+      [
+       "Herbal remedies are safer substitutes",
+       "Some supplements interact with medicines; tell your doctor before combining"
+      ]
+     ]
+    },
+    {
+     "t": "h3",
+     "x": "Are antidepressants addictive?"
+    },
+    {
+     "t": "p",
+     "x": "Most commonly used antidepressants are not habit-forming. People do not crave them or need more and more for the same effect. A few sleep and anxiety medicines can be habit-forming, which is why psychiatrists use those carefully and for limited periods. If you are unsure which type you have been given, ask your doctor."
+    },
+    {
+     "t": "h3",
+     "x": "Do you have to take them for life?"
+    },
+    {
+     "t": "p",
+     "x": "Many people take antidepressants for a period and then reduce them gradually with their psychiatrist once they have been well for some time. Some people who have had several episodes benefit from longer treatment. The decision is individual and reviewed over time."
+    },
+    {
+     "t": "h3",
+     "x": "Will they make me dull or change who I am?"
+    },
+    {
+     "t": "p",
+     "x": "The aim is the opposite. If you feel emotionally flat or overly sleepy, tell your psychiatrist, because the dose or the medicine can often be adjusted."
+    },
+    {
+     "t": "h3",
+     "x": "Why don't they work from the first day?"
+    },
+    {
+     "t": "p",
+     "x": "Some people notice better sleep or appetite early, but the full effect on mood usually takes a few weeks. Stopping too soon because \"nothing is happening\" is a common reason treatment fails."
+    },
+    {
+     "t": "h3",
+     "x": "Does taking them mean something is seriously wrong with you?"
+    },
+    {
+     "t": "p",
+     "x": "No. Antidepressants are prescribed for common conditions such as depression, anxiety and panic, just as other medicines are prescribed for diabetes or blood pressure. Taking them is a sign of treating a health condition, not of weakness."
+    }
+   ]
+  },
+  {
+   "h": "What Side Effects Can Antidepressants Cause?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Side effects vary with the medicine and the person, and many people have few or none. Possible effects include:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Nausea or stomach upset, often early in treatment",
+      "Headache",
+      "Drowsiness, or difficulty sleeping",
+      "Dry mouth or sweating",
+      "Changes in appetite or weight",
+      "Reduced sexual desire or other sexual side effects",
+      "Feeling restless or more anxious in the first weeks"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Many early side effects ease as the body adjusts. Do not stop the medicine on your own if you notice them. Speak to your psychiatrist, who may change the timing, dose or medicine."
+    },
+    {
+     "t": "h3",
+     "x": "Which side effects need urgent attention?"
+    },
+    {
+     "t": "p",
+     "x": "Contact your doctor quickly, or seek emergency care, if you notice:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "New or worsening thoughts of suicide or self-harm, especially in young people or soon after starting or changing treatment",
+      "Severe restlessness, agitation or confusion",
+      "Unusually high energy, very little sleep, racing thoughts or reckless behaviour, which may suggest bipolar disorder",
+      "A rash, swelling or difficulty breathing"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "If you or someone you know is thinking about suicide or is in immediate danger, call Tele-MANAS on 14416 (free, any time) or 112 for emergency help, or go to the nearest hospital emergency department."
+    }
+   ]
+  },
+  {
+   "h": "How Long Do People Usually Take Antidepressants?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "No fixed number of months applies to everyone. Treatment length depends on how severe the illness was, how many episodes a person has had, how well they responded and whether stress or other conditions remain."
+    },
+    {
+     "t": "p",
+     "x": "In general, psychiatrists continue treatment for some time after a person feels better, because stopping as soon as symptoms lift raises the chance of relapse. People with repeated episodes may be advised to continue longer. Your psychiatrist reviews this at follow-up visits and explains the reasons for any plan."
+    }
+   ]
+  },
+  {
+   "h": "Why Should You Never Stop Suddenly?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Stopping an antidepressant abruptly can cause discontinuation symptoms, such as dizziness, irritability, poor sleep, flu-like feelings or \"electric\" sensations, and can bring back depression or anxiety. When the time comes to stop, your psychiatrist plans a gradual reduction suited to you."
+    },
+    {
+     "t": "p",
+     "x": "Tell your doctor if you are pregnant or planning a pregnancy, starting another medicine or drinking alcohol, rather than changing treatment yourself."
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Most commonly used antidepressants are not habit-forming.",
+  "Full benefit usually takes a few weeks.",
+  "Side effects are often mild and may settle; report them rather than stopping.",
+  "Treatment length is individual, and stopping should be planned with your psychiatrist."
+ ],
+ "finalThoughts": [
+  {
+   "t": "p",
+   "x": "Questions and doubts about medicines are normal, and a good psychiatrist welcomes them. Write your concerns down before the visit and bring a family member if it helps. At Gupta Hospital, Bathinda, Dr. Amit Gupta (MD Psychiatry) explains treatment options in Punjabi, Hindi or English. To book a confidential visit, call or message +91 98787 52241."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Are antidepressants habit-forming?",
+   "a": "Most commonly used antidepressants are not habit-forming, meaning people do not crave them or need increasing amounts. A few sleep and anxiety medicines can be habit-forming and are used carefully by psychiatrists for limited periods. If you are unsure about a medicine you have been prescribed, ask your doctor which group it belongs to."
+  },
+  {
+   "q": "How soon will I feel better after starting antidepressants?",
+   "a": "Some people notice better sleep or appetite in the first couple of weeks, but the full effect on mood usually takes a few weeks, and response varies. Keep taking the medicine as advised and attend follow-up visits so your psychiatrist can judge whether it is working or needs changing."
+  },
+  {
+   "q": "Can I stop antidepressants once I feel better?",
+   "a": "Not on your own. Feeling better usually means the treatment is working, and stopping too early can bring symptoms back. Sudden stopping can also cause discontinuation symptoms. Your psychiatrist will decide when the time is right and plan a gradual reduction suited to you."
+  },
+  {
+   "q": "Can I drink alcohol while taking antidepressants?",
+   "a": "Alcohol worsens depression and anxiety and can increase drowsiness and other side effects when combined with some medicines, so it is generally best avoided during treatment. If you find it hard to cut down, tell your psychiatrist, as alcohol use can be treated alongside mood problems."
+  },
+  {
+   "q": "Will antidepressants cause weight gain?",
+   "a": "Some antidepressants can affect appetite or weight in some people, while others are less likely to. Weight changes can also come from depression itself. If you notice changes, discuss them with your psychiatrist rather than stopping the medicine, as there are often alternatives or adjustments."
+  }
+ ],
+ "consult": "[Dr. Amit Gupta](/doctors/dr-amit-gupta/) and the mental health team at Gupta Hospital, Bathinda can answer questions about antidepressant myths and side effects. To book a confidential visit, call or message [+91 98787 52241](tel:+919878752241).",
+ "related": [
+  {
+   "text": "Mental health department",
+   "href": "/mental-health/"
+  },
+  {
+   "text": "Medical disclaimer",
+   "href": "/medical-disclaimer/"
+  }
+ ],
+ "disclaimer": "This article is general information and not a diagnosis; please see a doctor about your own symptoms. In an emergency, call 112 or Tele-MANAS on 14416."
+}
