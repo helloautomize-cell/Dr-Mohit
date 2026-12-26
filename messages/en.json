@@ -47,7 +47,7 @@
     "directions": "Get directions",
     "email": "Email",
     "cookieTitle": "Cookies on this site",
-    "cookieBody": "We use essential cookies to run the site. Analytics cookies help us improve it and only load with your consent.",
+    "cookieBody": "We use essential cookies to run the site. Analytics cookies help us improve it and are set only with your consent. If you decline, Google Analytics still receives anonymous, cookie-free signals that a page was visited, with no ID linked to you.",
     "cookieEssential": "Essential (required)",
     "cookieAnalytics": "Analytics (optional)",
     "acceptAll": "Accept all",

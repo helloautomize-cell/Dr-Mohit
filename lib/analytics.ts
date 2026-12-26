@@ -1,6 +1,7 @@
-// Consent-gated analytics. GA4 loads ONLY after the user
-// accepts analytics in the cookie banner; Consent Mode v2 defaults to denied
-// for every storage type (ad signals stay denied even after opt-in).
+// GA4 with Consent Mode v2 (advanced). The tag loads on every visit with
+// every storage type denied, so a visitor who has not accepted analytics sends
+// only anonymous, cookie-free pings; accepting grants analytics_storage (ad
+// signals stay denied even after opt-in).
 // No PII or health data ever leaves: event params are whitelisted keys and
 // page paths are stripped of query strings (utm_* params may be sent by the
 // page itself via gtag config, never by us).
@@ -26,6 +27,7 @@ export const CONSENT_DEFAULT_SNIPPET = [
 
 let loading = false;
 let loaded = false;
+let granted = false;
 const queue: [EventName, Record<string, string | number | boolean>][] = [];
 
 // gtag.js only reads Arguments objects from the dataLayer (a plain array is
@@ -36,7 +38,13 @@ function gtag(..._args: unknown[]) {
   window.dataLayer.push(arguments);
 }
 
-/** Load gtag.js once consent is granted. Safe to call repeatedly. */
+/** Grant or withdraw analytics_storage (cookie banner choice). */
+export function setAnalyticsConsent(on: boolean) {
+  granted = on;
+  if (loaded) gtag('consent', 'update', { analytics_storage: on ? 'granted' : 'denied' });
+}
+
+/** Load gtag.js (Consent Mode keeps it cookie-free until consent). Safe to call repeatedly. */
 export function enableAnalytics() {
   if (loaded || loading || !GA_ID || typeof window === 'undefined') return;
   loading = true;
@@ -47,7 +55,7 @@ export function enableAnalytics() {
     loaded = true;
     window.gtag = window.gtag ?? gtag;
     gtag('js', new Date());
-    gtag('consent', 'update', { analytics_storage: 'granted' });
+    gtag('consent', 'update', { analytics_storage: granted ? 'granted' : 'denied' });
     gtag('config', GA_ID, {
       anonymize_ip: true,
       send_page_view: true,

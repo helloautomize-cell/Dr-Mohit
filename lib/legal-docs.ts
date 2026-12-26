@@ -53,8 +53,8 @@ export const LEGAL_DOCS: Record<string, LegalDocData> = {
             'ਫ਼ੋਨ, ਵਟਸਐਪ ਜਾਂ ਈਮੇਲ ਰਾਹੀਂ ਤੁਸੀਂ ਜੋ ਵੀ ਭੇਜਦੇ ਹੋ, ਜਿਸ ਵਿੱਚ ਰਿਪੋਰਟਾਂ ਵੀ ਹੋ ਸਕਦੀਆਂ ਹਨ।',
           ),
           L(
-            'This site does not use analytics, advertising trackers or account logins.',
-            'ਇਸ ਸਾਈਟ ਤੇ ਐਨਾਲਿਟਿਕਸ, ਵਿਗਿਆਪਨ ਟਰੈਕਰ ਜਾਂ ਅਕਾਊਂਟ ਲੌਗਿਨ ਨਹੀਂ ਹੈ।',
+            'This site uses Google Analytics to see how the site is used. Analytics cookies are set only if you accept them. If you decline, Google Analytics still receives anonymous, cookie-free signals that a page was visited, with no ID linked to you. The site uses no advertising trackers or account logins.',
+            'ਇਹ ਸਾਈਟ ਇਹ ਸਮਝਣ ਲਈ Google Analytics ਵਰਤਦੀ ਹੈ ਕਿ ਸਾਈਟ ਕਿਵੇਂ ਵਰਤੀ ਜਾਂਦੀ ਹੈ। ਐਨਾਲਿਟਿਕਸ ਕੂਕੀਜ਼ ਸਿਰਫ਼ ਤੁਹਾਡੀ ਸਹਿਮਤੀ ਨਾਲ ਲੱਗਦੀਆਂ ਹਨ। ਜੇ ਤੁਸੀਂ ਇਨਕਾਰ ਕਰਦੇ ਹੋ, ਤਾਂ ਵੀ Google Analytics ਨੂੰ ਬਿਨਾਂ ਕੂਕੀ ਦੇ ਗੁਮਨਾਮ ਸੰਕੇਤ ਮਿਲਦੇ ਹਨ ਕਿ ਕੋਈ ਪੰਨਾ ਖੋਲ੍ਹਿਆ ਗਿਆ, ਜਿਸ ਨਾਲ ਤੁਹਾਡੀ ਕੋਈ ਪਛਾਣ ਨਹੀਂ ਜੁੜਦੀ। ਸਾਈਟ ਤੇ ਵਿਗਿਆਪਨ ਟਰੈਕਰ ਜਾਂ ਅਕਾਊਂਟ ਲੌਗਿਨ ਨਹੀਂ ਹੈ।',
           ),
         ],
       },

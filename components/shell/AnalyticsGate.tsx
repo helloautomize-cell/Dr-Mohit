@@ -1,18 +1,19 @@
 'use client';
 
-// Consent-gated analytics mount. Nothing loads until the
-// user accepts analytics in the cookie banner; a delegated click listener
+// Analytics mount (Consent Mode v2 advanced): gtag loads on every visit and
+// stays cookie-free until the user accepts analytics in the cookie banner; a delegated click listener
 // maps tel:/wa.me//contact/maps links + [data-track] elements to the spec'd
 // GA4 events. Renders nothing.
 import { useEffect } from 'react';
 import { useConsent } from '@/lib/consent';
-import { enableAnalytics, trackEvent, eventForHref, GA_ID } from '@/lib/analytics';
+import { enableAnalytics, setAnalyticsConsent, trackEvent, eventForHref, GA_ID } from '@/lib/analytics';
 
 export function AnalyticsGate() {
   const consent = useConsent();
 
   useEffect(() => {
-    if (consent.analytics) enableAnalytics();
+    setAnalyticsConsent(Boolean(consent.analytics));
+    enableAnalytics();
   }, [consent.analytics]);
 
   useEffect(() => {
