@@ -1,13 +1,15 @@
-// Patient guide: 48 doctor-approved articles under /patient-guide/ in eight
+// Patient guide: 60 doctor-approved articles under /patient-guide/ in ten
 // clusters (shoulder pain and injuries; osteoporosis and bone health; foot,
 // ankle and hand problems; arthritis and joint health; cataract; glaucoma
 // and diabetic eye care; LASIK, cornea and refractive problems; children's
-// eye care). Text lives in resources/content/patient-guide.en.json
-// (batch 1 approved 12 Dec 2026, batch 2 approved 15 Dec 2026) and
-// resources/content/patient-guide-eye/ (batches 3 and 4, the eye guides by
-// Dr. Parul Gupta, approved 19 and 23 Dec 2026) and is rendered unchanged. Server-only: this
-// module is imported by server components and the sitemap; breadcrumb labels
-// come from the small lib/guide-crumbs.json instead.
+// eye care; depression and anxiety; addiction and de-addiction). Text lives
+// in resources/content/patient-guide.en.json (batch 1 approved 12 Dec 2026,
+// batch 2 approved 15 Dec 2026), resources/content/patient-guide-eye/
+// (batches 3 and 4, the eye guides by Dr. Parul Gupta, approved 19 and 23 Dec
+// 2026) and resources/content/patient-guide-mind/ (batch 5, the mental health
+// guides by Dr. Amit Gupta, approved 25 Dec 2026), and is rendered unchanged.
+// Server-only: this module is imported by server components and the sitemap;
+// breadcrumb labels come from the small lib/guide-crumbs.json instead.
 import raw from '../resources/content/patient-guide.en.json';
 import eye25 from '../resources/content/patient-guide-eye/25-cataract-surgery-guide.json';
 import eye26 from '../resources/content/patient-guide-eye/26-early-signs-of-cataract.json';
@@ -33,6 +35,18 @@ import eye45 from '../resources/content/patient-guide-eye/45-squint-in-children-
 import eye46 from '../resources/content/patient-guide-eye/46-lazy-eye-amblyopia-patching-glasses.json';
 import eye47 from '../resources/content/patient-guide-eye/47-signs-child-needs-glasses.json';
 import eye48 from '../resources/content/patient-guide-eye/48-screen-time-kids-eyes-habits.json';
+import mind49 from '../resources/content/patient-guide-mind/49-depression-anxiety-symptoms-treatment.json';
+import mind50 from '../resources/content/patient-guide-mind/50-signs-of-depression-families-miss.json';
+import mind51 from '../resources/content/patient-guide-mind/51-panic-attack-symptoms-heart-attack.json';
+import mind52 from '../resources/content/patient-guide-mind/52-antidepressants-myths-side-effects.json';
+import mind53 from '../resources/content/patient-guide-mind/53-insomnia-mental-health-signs.json';
+import mind54 from '../resources/content/patient-guide-mind/54-mental-health-stigma-punjabi-families.json';
+import mind55 from '../resources/content/patient-guide-mind/55-drug-alcohol-addiction-punjab-de-addiction-treatment.json';
+import mind56 from '../resources/content/patient-guide-mind/56-chitta-opioid-withdrawal-treatment.json';
+import mind57 from '../resources/content/patient-guide-mind/57-alcohol-dependence-signs-safe-detox.json';
+import mind58 from '../resources/content/patient-guide-mind/58-help-family-member-with-addiction.json';
+import mind59 from '../resources/content/patient-guide-mind/59-relapse-after-de-addiction-warning-signs.json';
+import mind60 from '../resources/content/patient-guide-mind/60-quit-smoking-tobacco-nicotine-replacement-counselling.json';
 import type { IconName } from '@/components/icons';
 import { SITE_BASE, doctorId } from './seo';
 
@@ -49,7 +63,7 @@ export interface GuideSection {
   blocks: GuideBlock[];
 }
 
-export type GuideClusterId = 'shoulder' | 'bone' | 'foot-hand' | 'arthritis' | 'cataract' | 'eye-screening' | 'refractive' | 'children-eye';
+export type GuideClusterId = 'shoulder' | 'bone' | 'foot-hand' | 'arthritis' | 'cataract' | 'eye-screening' | 'refractive' | 'children-eye' | 'depression-anxiety' | 'addiction';
 
 export interface Guide {
   n: number;
@@ -63,7 +77,7 @@ export interface Guide {
   icon: IconName;
   readMin: number;
   /** Reviewing doctor. Omitted = Dr. Mohit Gupta (orthopaedics). */
-  doctor?: 'parul';
+  doctor?: 'parul' | 'amit';
   published: string;
   reviewed: string;
   crumb: string;
@@ -82,7 +96,10 @@ export interface Guide {
 // Batches 3 and 4 (eye guides, Dr. Parul Gupta): one JSON file per article.
 const EYE_GUIDES = [eye25, eye26, eye27, eye28, eye29, eye30, eye31, eye32, eye33, eye34, eye35, eye36, eye37, eye38, eye39, eye40, eye41, eye42, eye43, eye44, eye45, eye46, eye47, eye48] as unknown as Guide[];
 
-export const GUIDES = [...(raw as unknown as Guide[]), ...EYE_GUIDES];
+// Batch 5 (mental health guides, Dr. Amit Gupta): one JSON file per article.
+const MIND_GUIDES = [mind49, mind50, mind51, mind52, mind53, mind54, mind55, mind56, mind57, mind58, mind59, mind60] as unknown as Guide[];
+
+export const GUIDES = [...(raw as unknown as Guide[]), ...EYE_GUIDES, ...MIND_GUIDES];
 
 export const GUIDE_ROUTE = '/patient-guide/';
 export const guideRoute = (slug: string) => `/patient-guide/${slug}/`;
@@ -107,6 +124,8 @@ export const GUIDE_CLUSTERS: GuideCluster[] = [
   { id: 'eye-screening', name: 'Glaucoma and Diabetic Eye Disease', icon: 'lens' },
   { id: 'refractive', name: 'LASIK, Cornea and Refractive Problems', icon: 'assess' },
   { id: 'children-eye', name: "Children's Eye Care", icon: 'family' },
+  { id: 'depression-anxiety', name: 'Depression and Anxiety', icon: 'mood' },
+  { id: 'addiction', name: 'Addiction and De-Addiction', icon: 'shield' },
 ];
 
 export const guidesIn = (id: GuideClusterId) => GUIDES.filter((g) => g.cluster === id).sort((a, b) => a.n - b.n);
@@ -122,6 +141,8 @@ const CROSS_CLUSTER: Record<GuideClusterId, GuideClusterId> = {
   'eye-screening': 'cataract',
   refractive: 'cataract',
   'children-eye': 'refractive',
+  'depression-anxiety': 'addiction',
+  addiction: 'depression-anxiety',
 };
 
 /** Related guides for one page: the rest of its cluster, pillar first, then
@@ -145,6 +166,8 @@ export const plainMd = (s: string) =>
 
 const abs = (href: string) => (href.startsWith('http') ? href : `${SITE_BASE}${href}`);
 
+const DOCTOR_NAME = { mohit: 'Dr. Mohit Gupta', parul: 'Dr. Parul Gupta', amit: 'Dr. Amit Gupta' } as const;
+
 /** JSON-LD nodes for one guide page (MedicalWebPage + FAQPage). Entities are
     linked by the site's existing @ids: the hospital, the website and
     Dr. Mohit Gupta's Physician node. No duplicate entity nodes. */
@@ -152,7 +175,7 @@ export function guideLd(g: Guide) {
   const route = guideRoute(g.slug);
   const url = `${SITE_BASE}${route}`;
   const pillar = pillarOf(g);
-  const reviewer = g.doctor === 'parul' ? 'Dr. Parul Gupta' : 'Dr. Mohit Gupta';
+  const reviewer = DOCTOR_NAME[g.doctor ?? 'mohit'];
   return [
     {
       '@type': 'MedicalWebPage',
@@ -168,7 +191,7 @@ export function guideLd(g: Guide) {
       ...(g.about ? { about: { ...g.about }, mainEntity: { ...g.about } } : {}),
       keywords: g.primaryKeyword,
       audience: { '@type': 'Patient' },
-      specialty: g.doctor === 'parul' ? 'Ophthalmic' : 'Orthopedic',
+      specialty: g.doctor === 'parul' ? 'Ophthalmic' : g.doctor === 'amit' ? 'Psychiatric' : 'Orthopedic',
       timeRequired: `PT${g.readMin}M`,
       datePublished: g.published,
       dateModified: g.reviewed,
@@ -180,7 +203,7 @@ export function guideLd(g: Guide) {
         ...(pillar && pillar.slug !== g.slug ? [abs(guideRoute(pillar.slug))] : []),
         ...relatedGuides(g).map((r) => abs(guideRoute(r.slug))),
       ],
-      significantLink: abs(g.doctor === 'parul' ? '/doctors/dr-parul-gupta/' : '/doctors/dr-mohit-gupta/'),
+      significantLink: abs(g.doctor === 'parul' ? '/doctors/dr-parul-gupta/' : g.doctor === 'amit' ? '/doctors/dr-amit-gupta/' : '/doctors/dr-mohit-gupta/'),
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.ans-hero h1', '.ans-direct p'] },
     },
     {
@@ -205,7 +228,7 @@ export function guideHubLd() {
     url,
     name: 'Patient guides from Gupta Hospital',
     description:
-      'Plain-language guides on shoulder pain, bone health, foot, ankle and hand problems, arthritis, joint replacement preparation, cataract surgery, glaucoma and diabetic eye disease, LASIK and cornea care, eye care for children, reviewed by Dr. Mohit Gupta and Dr. Parul Gupta.',
+      'Plain-language guides on shoulder pain, bone health, foot, ankle and hand problems, arthritis, joint replacement preparation, cataract surgery, glaucoma and diabetic eye disease, LASIK and cornea care, eye care for children, depression and anxiety, de-addiction, reviewed by Dr. Mohit Gupta, Dr. Parul Gupta and Dr. Amit Gupta.',
     inLanguage: 'en-IN',
     isPartOf: { '@id': `${SITE_BASE}/#website` },
     breadcrumb: { '@id': `${url}#breadcrumb` },

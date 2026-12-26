@@ -13,12 +13,17 @@ const ortho = JSON.parse(readFileSync(join(ROOT, 'resources/content/ortho-subpag
 const answers = JSON.parse(readFileSync(join(ROOT, 'resources/content/answers.en.json'), 'utf8'));
 // Patient guides (/patient-guide/): longer doctor-approved guides, English only.
 const EYE_DIR = join(ROOT, 'resources/content/patient-guide-eye');
+const MIND_DIR = join(ROOT, 'resources/content/patient-guide-mind');
 const guides = [
   ...JSON.parse(readFileSync(join(ROOT, 'resources/content/patient-guide.en.json'), 'utf8')),
   ...readdirSync(EYE_DIR)
     .filter((f) => f.endsWith('.json'))
     .sort((a, b) => parseInt(a, 10) - parseInt(b, 10))
     .map((f) => JSON.parse(readFileSync(join(EYE_DIR, f), 'utf8'))),
+  ...readdirSync(MIND_DIR)
+    .filter((f) => f.endsWith('.json'))
+    .sort((a, b) => parseInt(a, 10) - parseInt(b, 10))
+    .map((f) => JSON.parse(readFileSync(join(MIND_DIR, f), 'utf8'))),
 ];
 // Pages written for review (content-review/*.md -> review-pages.json, built
 // first at prebuild). Markers are stripped, so unconfirmed facts never appear.
@@ -48,6 +53,8 @@ const GUIDE_GROUP_NAMES = {
   'eye-screening': 'Glaucoma and diabetic eye disease',
   refractive: 'LASIK, cornea and refractive problems',
   'children-eye': "Children's eye care",
+  'depression-anxiety': 'Depression and anxiety',
+  addiction: 'Addiction and de-addiction',
 };
 const GUIDE_GROUPS = [...new Set(guides.map((g) => g.cluster))];
 function textBlockLines(b) {
@@ -82,7 +89,7 @@ function guideText(g) {
   out.push('', '## Final thoughts', ...g.finalThoughts.flatMap(textBlockLines));
   out.push('', '## Frequently asked questions');
   for (const f of g.faqs) out.push('', `Q: ${f.q}`, `A: ${mdPlain(f.a)}`);
-  out.push('', `Medically reviewed by ${g.doctor === 'parul' ? 'Dr. Parul Gupta' : 'Dr. Mohit Gupta'}. Published ${g.published}, last reviewed ${g.reviewed}.`);
+  out.push('', `Medically reviewed by ${g.doctor === 'parul' ? 'Dr. Parul Gupta' : g.doctor === 'amit' ? 'Dr. Amit Gupta' : 'Dr. Mohit Gupta'}. Published ${g.published}, last reviewed ${g.reviewed}.`);
   return out.join('\n');
 }
 
@@ -329,9 +336,9 @@ const llmsLines = [
     ...answers.filter((a) => a.cluster === g).map((a) => `- ${a.h1}: ${BASE}/answers/${a.slug}/`),
   ]),
   '',
-  '## Patient guides: detailed orthopaedic and eye care guides',
+  '## Patient guides: detailed orthopaedic, eye and mental health guides',
   '',
-  `All guides, grouped by topic: ${BASE}/patient-guide/ (prepared by the Gupta Hospital team, medically reviewed by Dr. Mohit Gupta and Dr. Parul Gupta)`,
+  `All guides, grouped by topic: ${BASE}/patient-guide/ (prepared by the Gupta Hospital team, medically reviewed by Dr. Mohit Gupta, Dr. Parul Gupta and Dr. Amit Gupta)`,
   ...GUIDE_GROUPS.flatMap((group) => [
     '',
     `### ${GUIDE_GROUP_NAMES[group] ?? group}`,

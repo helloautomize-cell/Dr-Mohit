@@ -103,7 +103,19 @@ export function GuidePage({ g }: { g: Guide }) {
   const pillar = pillarOf(g);
   const related = relatedGuides(g);
   const eye = g.doctor === 'parul';
-  const dr = eye
+  const mind = g.doctor === 'amit';
+  const dr = mind
+    ? {
+        name: 'Dr. Amit Gupta',
+        path: '/doctors/dr-amit-gupta/',
+        creds: 'MD (Psychiatry)',
+        lead: 'who leads the mental health department at Gupta Hospital, Bathinda',
+        sig: 'Dr. Amit Gupta, psychiatrist and de-addiction specialist',
+        phone: SITE.phoneMain,
+        phoneHref: SITE.phoneMainHref,
+        book: bookingHref({ dept: 'Mental health', doctor: 'amit' }),
+      }
+    : eye
     ? {
         name: 'Dr. Parul Gupta',
         path: '/doctors/dr-parul-gupta/',

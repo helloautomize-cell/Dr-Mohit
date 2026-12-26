@@ -23,12 +23,12 @@ export function GuideHub() {
       <section className="ph ph-c ans-hero">
         <div className="wrap">
           <span className="label">Patient guide</span>
-          <h1>Patient guides on orthopaedic and eye conditions and recovery</h1>
+          <h1>Patient guides on orthopaedic, eye and mental health conditions and recovery</h1>
           <p className="lede">
             Plain-language guides on shoulder pain, bone health, foot, ankle and hand problems, arthritis, joint
-            replacement preparation, cataract surgery, glaucoma and diabetic eye disease, LASIK and cornea care and eye care for children. Each guide is prepared by
-            the Gupta Hospital team and medically reviewed by Dr. Mohit Gupta (orthopaedics) or Dr. Parul Gupta (eye
-            care).
+            replacement preparation, cataract surgery, glaucoma and diabetic eye disease, LASIK and cornea care, eye care for children, depression and anxiety and de-addiction. Each guide is prepared by
+            the Gupta Hospital team and medically reviewed by Dr. Mohit Gupta (orthopaedics), Dr. Parul Gupta (eye
+            care) or Dr. Amit Gupta (mental health).
           </p>
           <div className="ctas">
             <a className="btn btn-brand" href={book}>
