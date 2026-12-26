@@ -1,0 +1,234 @@
+{
+ "n": 51,
+ "slug": "panic-attack-symptoms-heart-attack",
+ "title": "Panic Attack Symptoms vs Heart Attack: How to Tell",
+ "description": "Panic attack symptoms can feel like a heart attack: chest pain, racing heart and breathlessness. Learn the differences, when to go to emergency and how to cope.",
+ "h1": "Panic Attacks: Symptoms That Feel Like a Heart Attack and How to Cope",
+ "primaryKeyword": "panic attack symptoms",
+ "cluster": "depression-anxiety",
+ "pillar": false,
+ "icon": "wave",
+ "readMin": 7,
+ "published": "2026-12-09",
+ "reviewed": "2026-12-09",
+ "crumb": "Panic attacks",
+ "doctor": "amit",
+ "about": {
+  "@type": "MedicalCondition",
+  "name": "Panic disorder"
+ },
+ "intro": [
+  {
+   "t": "p",
+   "x": "Panic attack symptoms include a sudden pounding heart, chest tightness, breathlessness, sweating and an intense fear of dying, which is why many people believe they are having a heart attack. A panic attack is a surge of fear with strong physical effects, not a sign of weakness. This article explains how to recognise one, when chest symptoms need emergency care, how to cope during an attack and how panic is treated. Panic belongs to the wider group of anxiety conditions covered in [Depression and Anxiety: Symptoms, Causes, Treatment and When to See a Psychiatrist](/patient-guide/depression-anxiety-symptoms-treatment/)."
+  }
+ ],
+ "quick": "A panic attack causes a racing heart, chest tightness, breathlessness, sweating, shaking and a strong fear of dying or losing control, usually peaking within minutes and then easing. Symptoms alone cannot rule out a heart attack, so new, severe or unclear chest pain should always be checked in emergency first. Once heart and other medical causes are excluded, panic attacks can be treated well with therapy and, when needed, medicines.",
+ "body": [
+  {
+   "h": "What Is a Panic Attack?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A panic attack is the body's alarm system going off when there is no real danger. Stress hormones rise suddenly, the heart speeds up, breathing becomes fast and shallow, and the mind fills with fear. In Punjabi and Hindi it is often called ghabrahat or dil ghabrana."
+    },
+    {
+     "t": "p",
+     "x": "Attacks can come during stress, or out of the blue, even during sleep. When they keep returning and a person lives in fear of the next one, doctors call it panic disorder."
+    }
+   ]
+  },
+  {
+   "h": "What Are the Common Symptoms of a Panic Attack?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Fast, pounding or skipping heartbeat",
+      "Chest pain or tightness",
+      "Breathlessness or a feeling of choking",
+      "Sweating, trembling or shaking",
+      "Dizziness or feeling faint",
+      "Tingling or numbness in the hands, feet or around the mouth",
+      "Hot flushes or chills",
+      "Nausea or stomach upset",
+      "Feeling detached or unreal",
+      "Fear of dying, or losing control of your mind"
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Is It a Panic Attack or a Heart Attack?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Some features are more typical of each, but they overlap, and only a doctor with tests such as an ECG (a recording of the heart's electrical activity) can be sure."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Feature",
+      "More typical of a panic attack",
+      "More typical of a heart attack"
+     ],
+     "rows": [
+      [
+       "Onset",
+       "Sudden, often at rest or under stress",
+       "Can come with exertion, or build gradually"
+      ],
+      [
+       "Chest feeling",
+       "Sharp or tight, often with a racing heart",
+       "Pressure, heaviness or squeezing"
+      ],
+      [
+       "Spread",
+       "Usually stays in the chest",
+       "May spread to the arm, jaw, neck or back"
+      ],
+      [
+       "Duration",
+       "Peaks within about ten minutes, eases within half an hour or so",
+       "Persists or keeps getting worse"
+      ],
+      [
+       "Other signs",
+       "Tingling, feeling unreal, intense fear",
+       "Sweating, nausea, breathlessness, faintness"
+      ],
+      [
+       "Who is at higher risk",
+       "Any age, often younger adults",
+       "Diabetes, high blood pressure, high cholesterol, smoking, family history"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Women, older adults and people with diabetes may have less typical heart attack symptoms, which is one more reason not to self-diagnose."
+    },
+    {
+     "t": "h3",
+     "x": "When should you go to emergency?"
+    },
+    {
+     "t": "p",
+     "x": "Call 108 or 112, or go to the nearest emergency department, if:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "This is the first time you have had such chest pain",
+      "The pain is heavy, crushing or spreading to the arm, jaw or back",
+      "Symptoms last longer than usual or keep getting worse",
+      "You have fainted, or have known heart disease or major risk factors",
+      "You are unsure"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Gupta Hospital's emergency is open 24 hours. After heart problems have been ruled out, it becomes easier to recognise future attacks as panic."
+    }
+   ]
+  },
+  {
+   "h": "How Can You Cope During a Panic Attack?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "These steps are for people whose doctor has already confirmed panic attacks:"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "Tell yourself: \"This is panic. It is uncomfortable, but it will pass.\"",
+      "Slow your breathing. Breathe in gently through the nose, then out slowly through the mouth, making the out-breath longer than the in-breath.",
+      "Ground yourself by naming five things you can see, four you can touch and three you can hear.",
+      "Relax your shoulders and unclench your hands.",
+      "Stay where you are if it is safe, rather than running away, because leaving can teach the brain that the place was dangerous."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Why Do Panic Attacks Happen?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "There is usually no single cause. Possible contributors include ongoing stress, family conflict or money problems, a family history of anxiety, too much tea, coffee or energy drinks, poor sleep, alcohol and drug use or withdrawal from them, and medical conditions such as an overactive thyroid, which a doctor may check."
+    },
+    {
+     "t": "p",
+     "x": "After one frightening attack, people often start watching their heartbeat closely and avoiding places where attacks happened, such as buses, markets or crowded gurdwaras. This fear of fear can keep panic going and, in some people, leads to agoraphobia (avoiding places that feel hard to escape)."
+    }
+   ]
+  },
+  {
+   "h": "How Are Panic Attacks Treated?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A psychiatrist first makes sure medical causes have been considered, then asks how often attacks occur, what triggers them, how much they limit life and whether depression or other anxiety is also present."
+    },
+    {
+     "t": "p",
+     "x": "Cognitive behavioural therapy (CBT) is a well-established talking treatment for panic. It helps people understand the body's alarm response, change frightening thoughts about symptoms and gradually return to avoided places."
+    },
+    {
+     "t": "p",
+     "x": "Medicines, most often antidepressants, may be suggested when attacks are frequent or severe. A few fast-acting anxiety medicines can be habit-forming and are used carefully and for short periods, if at all. Never start, stop or change medicines on your own. Cutting caffeine, avoiding alcohol, keeping regular sleep and exercising also help."
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Panic attacks cause real physical symptoms but do not damage a healthy heart.",
+  "New, severe or unclear chest pain should always be checked in emergency first.",
+  "Slow breathing and grounding can help during a confirmed panic attack.",
+  "Panic disorder is treatable with therapy and, when needed, medicines."
+ ],
+ "finalThoughts": [
+  {
+   "t": "p",
+   "x": "Many people spend months between emergency visits and heart tests before anyone mentions panic. Normal heart reports can feel confusing, yet they open the way to the right treatment. If attacks are affecting your work, travel or sleep, Dr. Amit Gupta (MD Psychiatry) at Gupta Hospital, Bathinda can help; call or message +91 98787 52241. If anxiety ever comes with thoughts of self-harm, call Tele-MANAS on 14416 (free, any time) or 112."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a panic attack kill you?",
+   "a": "A panic attack feels frightening but does not damage the heart or cause death in an otherwise healthy person. Symptoms of a heart attack and a panic attack overlap, though. If you have new, severe or unclear chest pain, or heart risk factors, go to emergency so a doctor can check with an ECG and other tests."
+  },
+  {
+   "q": "How long does a panic attack last?",
+   "a": "Most panic attacks peak within about ten minutes and ease within half an hour, though people may feel drained or shaky afterwards. Some people have several attacks close together. If symptoms keep building or last much longer than your usual attacks, seek medical care to rule out other causes."
+  },
+  {
+   "q": "Why do I get panic attacks at night?",
+   "a": "Night-time panic attacks can wake a person suddenly with a racing heart and fear. They are linked to the same factors as daytime attacks, such as stress and anxiety, and poor sleep, caffeine and alcohol can make them more likely. A doctor may also check for other causes, such as breathing problems during sleep."
+  },
+  {
+   "q": "Can panic attacks be treated without medicines?",
+   "a": "Many people improve with cognitive behavioural therapy, breathing techniques, regular exercise and cutting down on caffeine and alcohol. Medicines may be suggested when attacks are frequent, severe or linked to depression. A psychiatrist will discuss the options and help you choose what suits you."
+  },
+  {
+   "q": "Should my family do anything during an attack?",
+   "a": "Family members can stay calm, speak gently, remind the person that it will pass and breathe slowly with them. Avoid scolding or crowding them. If it is the first such episode, or the chest pain feels different or severe, call 108 or 112 rather than assuming it is panic."
+  }
+ ],
+ "consult": "[Dr. Amit Gupta](/doctors/dr-amit-gupta/) and the mental health team at Gupta Hospital, Bathinda can answer questions about panic attack symptoms. To book a confidential visit, call or message [+91 98787 52241](tel:+919878752241).",
+ "related": [
+  {
+   "text": "Anxiety and panic treatment in Bathinda",
+   "href": "/mental-health/"
+  }
+ ],
+ "disclaimer": "This article is general information and not a diagnosis; please see a doctor about your own symptoms. In an emergency, call 112 or Tele-MANAS on 14416."
+}

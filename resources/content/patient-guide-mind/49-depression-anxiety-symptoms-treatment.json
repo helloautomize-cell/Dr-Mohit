@@ -1,0 +1,645 @@
+{
+ "n": 49,
+ "slug": "depression-anxiety-symptoms-treatment",
+ "title": "Depression and Anxiety Treatment in Bathinda",
+ "description": "Depression and anxiety treatment explained: symptoms, causes, how a psychiatrist diagnoses them, counselling, medicines and when to get help in Bathinda.",
+ "h1": "Depression and Anxiety: Symptoms, Causes, Treatment and When to See a Psychiatrist",
+ "primaryKeyword": "depression and anxiety treatment",
+ "cluster": "depression-anxiety",
+ "pillar": true,
+ "icon": "mood",
+ "readMin": 18,
+ "published": "2026-12-03",
+ "reviewed": "2026-12-03",
+ "crumb": "Depression and anxiety",
+ "doctor": "amit",
+ "about": {
+  "@type": "MedicalCondition",
+  "name": "Depression"
+ },
+ "intro": [
+  {
+   "t": "p",
+   "x": "Depression and anxiety treatment usually combines talking therapy, practical lifestyle changes and, when needed, medicines prescribed by a psychiatrist, and most people improve with it. Both are common health conditions that affect mood, thinking, sleep, energy and the body, and they often appear together. Many people live with them for years before getting help because the symptoms are mistaken for weakness, tiredness or \"just tension\". This guide explains how each condition shows up, what causes them, how a diagnosis is made, what treatment involves and when to see a doctor."
+  },
+  {
+   "t": "p",
+   "x": "At Gupta Hospital, Bathinda, depression, stress and anxiety are treated in the mental health department led by Dr. Amit Gupta (MD Psychiatry), who has been a psychiatry consultant and de-addiction specialist at the hospital since 2000."
+  },
+  {
+   "t": "p",
+   "x": "If you or someone you know is thinking about suicide or is in immediate danger, call Tele-MANAS on 14416 (free, any time) or 112 for emergency help, or go to the nearest hospital emergency department."
+  }
+ ],
+ "quick": "Depression is a low mood or loss of interest that lasts most of the day, nearly every day, for at least two weeks and affects daily life. An anxiety disorder is worry, fear or physical ghabrahat that is out of proportion to the situation and hard to control. Both are treated with counselling (psychotherapy), lifestyle changes and, when needed, medicines chosen by a psychiatrist. See a psychiatrist if symptoms last more than two weeks, disturb work, home or sleep, or include any thoughts of self-harm.",
+ "body": [
+  {
+   "h": "What Is Depression?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Depression (doctors often call it major depressive disorder) is a medical condition in which low mood, emptiness or loss of pleasure stays for weeks and changes how a person thinks, feels and functions. In Punjabi and Hindi homes it may be described as udaasi, man nahi lagda or dil nahi karda."
+    },
+    {
+     "t": "p",
+     "x": "Everyone feels sad after a loss, a quarrel or a bad harvest. That sadness usually eases with time and support. Depression hangs on, colours everything and does not lift even when circumstances improve."
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Ordinary sadness",
+      "Depression"
+     ],
+     "rows": [
+      [
+       "Trigger",
+       "Usually a clear event",
+       "May have a trigger, or none"
+      ],
+      [
+       "Duration",
+       "Eases over days",
+       "Most of the day, nearly every day, for two weeks or more"
+      ],
+      [
+       "Daily life",
+       "Work and routine continue",
+       "Work, sleep, appetite and interest are affected"
+      ],
+      [
+       "Hope",
+       "Hope remains",
+       "Hopelessness, guilt or feeling worthless are common"
+      ]
+     ]
+    },
+    {
+     "t": "h3",
+     "x": "What are the common symptoms of depression?"
+    },
+    {
+     "t": "p",
+     "x": "A person with depression may have several of these for two weeks or more:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Low, sad or empty mood most of the day",
+      "Loss of interest in work, family, food or things they used to enjoy",
+      "Sleeping too little or too much",
+      "Tiredness and low energy even after rest",
+      "Poor appetite, or eating much more than usual",
+      "Difficulty concentrating, remembering or making decisions",
+      "Feeling worthless, guilty or a burden to others",
+      "Moving or speaking more slowly, or feeling restless",
+      "Thoughts that life is not worth living, or thoughts of death or suicide"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Not everyone feels \"sad\". Some people mainly feel irritable, numb or tired. Older adults often report body aches, poor sleep and forgetfulness rather than low mood, and men may show it as anger, withdrawal or drinking more. [Signs of Depression Families Often Miss: Beyond Sadness](/patient-guide/signs-of-depression-families-miss/) looks at these quieter forms in detail."
+    },
+    {
+     "t": "h3",
+     "x": "Can depression cause physical symptoms?"
+    },
+    {
+     "t": "p",
+     "x": "Yes. Headaches, body pain, heaviness in the chest, stomach upset, weakness and low energy are common in depression. Many people in Punjab first visit a general physician for these complaints, get normal reports and are told nothing is wrong. Physical symptoms with normal tests do not mean the pain is imaginary. They can be a sign that mood needs attention too."
+    }
+   ]
+  },
+  {
+   "h": "What Is Anxiety?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Anxiety is the body's normal alarm system. A little anxiety before an exam, an interview or a long drive keeps you alert. An anxiety disorder is present when worry or fear is too strong, lasts too long or appears without a clear reason, and starts to interfere with daily life."
+    },
+    {
+     "t": "p",
+     "x": "People often call this tension, ghabrahat or dil ghabrana. The term covers several conditions, and a psychiatrist will try to identify which one fits."
+    },
+    {
+     "t": "h3",
+     "x": "What are the main types of anxiety disorders?"
+    },
+    {
+     "t": "p",
+     "x": "Generalised anxiety disorder (GAD) is constant, hard-to-control worry about many things, such as health, money, children or work, on most days for months."
+    },
+    {
+     "t": "p",
+     "x": "Panic disorder involves sudden waves of intense fear with a racing heart, breathlessness, sweating and a feeling of losing control or dying. These episodes are called panic attacks."
+    },
+    {
+     "t": "p",
+     "x": "Social anxiety is a strong fear of being judged or embarrassed in front of others, and phobias are intense fears of specific things such as heights, closed spaces or injections."
+    },
+    {
+     "t": "p",
+     "x": "Obsessive-compulsive disorder (OCD) and post-traumatic stress disorder (PTSD) are related conditions that also involve anxiety. Both are listed among the conditions treated at Gupta Hospital."
+    },
+    {
+     "t": "h3",
+     "x": "What does anxiety feel like in the body?"
+    },
+    {
+     "t": "p",
+     "x": "Anxiety is often felt in the body before the mind recognises it. Common signs include a fast or pounding heartbeat, breathlessness, a tight chest, trembling, sweating, dry mouth, frequent urination, loose motions, tense muscles, headache and trouble falling asleep. Because these overlap with heart, thyroid and stomach problems, a doctor will often check for medical causes first."
+    },
+    {
+     "t": "h3",
+     "x": "Is stress the same as an anxiety disorder?"
+    },
+    {
+     "t": "p",
+     "x": "No. Stress is a response to a real pressure and usually eases when the pressure passes. An anxiety disorder continues after the trigger has gone, or appears without one, and the worry is out of proportion to the situation."
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Stress",
+      "Anxiety disorder"
+     ],
+     "rows": [
+      [
+       "Cause",
+       "A clear pressure, such as exams, debt, illness or a court case",
+       "May have no clear trigger, or outlasts it"
+      ],
+      [
+       "How long it lasts",
+       "Eases when the situation settles",
+       "Continues for weeks or months"
+      ],
+      [
+       "Size of the worry",
+       "Matches the problem",
+       "Out of proportion and hard to control"
+      ],
+      [
+       "Effect on life",
+       "Uncomfortable but manageable",
+       "Disturbs sleep, work, travel or relationships"
+      ],
+      [
+       "What helps",
+       "Rest, support, solving the problem",
+       "Assessment and treatment, often therapy"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Long periods of stress can lead to an anxiety disorder or depression, so ongoing stress is still worth discussing with a doctor."
+    }
+   ]
+  },
+  {
+   "h": "How Are Depression and Anxiety Connected?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The two conditions often occur together. A person who worries constantly may lose sleep, feel exhausted and slowly lose hope. A person with depression may become anxious about the future, their health or how they will cope."
+    },
+    {
+     "t": "p",
+     "x": "They share some causes, such as stress, family history and sleep problems, and they respond to some of the same treatments. A psychiatrist will look at both rather than treating only the more obvious one."
+    }
+   ]
+  },
+  {
+   "h": "What Causes Depression and Anxiety?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "There is rarely a single cause. These conditions usually come from a mix of biological, psychological and social factors. Knowing this helps families stop blaming the person or themselves."
+    },
+    {
+     "t": "h3",
+     "x": "Which biological factors play a part?"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Family history of depression, anxiety or other mental illness",
+      "Changes in brain chemistry and stress hormones",
+      "Medical conditions such as thyroid disorders, anaemia, diabetes, heart disease, chronic pain and epilepsy",
+      "Hormonal changes after childbirth, around menopause and in some menstrual cycles",
+      "Side effects of some medicines, which is why any medicine change should be made only by a doctor"
+     ]
+    },
+    {
+     "t": "h3",
+     "x": "Which life events can trigger them?"
+    },
+    {
+     "t": "p",
+     "x": "Loss of a loved one, a broken marriage, money worries, crop loss, debt or unemployment can all contribute. So can family conflict, caring for an ill relative or living with a family member's drinking or drug use. In many Malwa villages, older parents whose children have moved abroad feel a loneliness that slowly turns into low mood. Trauma, abuse and accidents are other well-known triggers."
+    },
+    {
+     "t": "h3",
+     "x": "How do habits like alcohol and poor sleep affect mood?"
+    },
+    {
+     "t": "p",
+     "x": "Long-term poor sleep, physical inactivity, isolation and late-night phone use all make low mood and worry more likely. Alcohol, opioids (including chitta), tobacco and other drugs can cause or worsen both conditions."
+    },
+    {
+     "t": "p",
+     "x": "Alcohol deserves a special note in Punjab. Many people drink to calm their nerves or to sleep, but alcohol worsens mood and anxiety over time and breaks up sleep. When drinking and low mood go together, both need treatment. Gupta Hospital's licensed de-addiction centre treats alcohol and drug problems alongside mood and anxiety, and [Drug and Alcohol Addiction in Punjab: Signs, De-Addiction Treatment and Recovery](/patient-guide/drug-alcohol-addiction-punjab-de-addiction-treatment/) explains that side of care."
+    }
+   ]
+  },
+  {
+   "h": "Which Signs Should Families Not Ignore?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Families often notice changes before the person does. A son who has stopped meeting friends, a mother who no longer cooks with interest, a father who sits silently after coming back from the fields or a student who suddenly loses interest in studies may all be showing depression."
+    },
+    {
+     "t": "p",
+     "x": "Other signs include frequent crying, irritability, drinking more, neglecting personal care, talking about being a burden and repeated doctor visits for aches that tests cannot explain."
+    }
+   ]
+  },
+  {
+   "h": "When Should You See a Psychiatrist?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "You do not need to wait until things are severe. It is reasonable to see a psychiatrist if:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Low mood, worry or ghabrahat has lasted more than two weeks",
+      "Sleep, appetite or energy has changed noticeably",
+      "Work, studies, farming or household tasks are being affected",
+      "You are avoiding people, places or travel because of fear",
+      "You have had sudden attacks of fear with a racing heart or breathlessness",
+      "You are using alcohol, sleeping pills or drugs to cope",
+      "Physical symptoms continue despite normal medical tests",
+      "You have had thoughts that life is not worth living"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A psychiatrist is a medical doctor (MBBS followed by MD Psychiatry) trained to diagnose and treat conditions of the mind, including depression, anxiety, sleep problems and addiction. Seeing one is simply seeing the right doctor for the problem, just as someone with chest pain sees a heart specialist."
+    },
+    {
+     "t": "h3",
+     "x": "When is it an emergency?"
+    },
+    {
+     "t": "p",
+     "x": "Get help immediately, without waiting for an appointment, if a person:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Talks about suicide, self-harm or wanting to die",
+      "Has made plans or said goodbye to people",
+      "Is severely confused, agitated or out of touch with reality",
+      "Has stopped eating or drinking",
+      "May have taken an overdose"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Call Tele-MANAS on 14416 (free, any time) or 112, or go to the nearest hospital emergency department. Gupta Hospital's emergency is open 24 hours, all seven days. Stay with the person and, if it is safe to do so, remove anything they could use to hurt themselves."
+    }
+   ]
+  },
+  {
+   "h": "How Are Depression and Anxiety Diagnosed?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "There is no single blood test or scan that confirms depression or anxiety. Diagnosis is made through a careful conversation with a psychiatrist, sometimes supported by tests."
+    },
+    {
+     "t": "h3",
+     "x": "What happens at the first visit?"
+    },
+    {
+     "t": "p",
+     "x": "The psychiatrist will usually ask about:"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "Your symptoms and how long they have lasted",
+      "Sleep, appetite, energy and concentration",
+      "Stresses at home, at work or in the family",
+      "Past episodes of low mood, very high mood or anxiety",
+      "Alcohol, tobacco and drug use",
+      "Medical conditions and current medicines",
+      "Family history of mental illness",
+      "Any thoughts of self-harm"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Questions about suicide are asked routinely and respectfully. Asking does not put the idea in someone's head; it gives them a safe chance to talk."
+    },
+    {
+     "t": "p",
+     "x": "A family member may be invited to share what they have noticed, with the patient's agreement. Short questionnaires may be used to measure how severe symptoms are and to track progress later."
+    },
+    {
+     "t": "h3",
+     "x": "Why might blood tests be advised?"
+    },
+    {
+     "t": "p",
+     "x": "Some medical problems can cause or mimic depression and anxiety. Your doctor may suggest tests for thyroid function, haemoglobin, blood sugar, vitamin levels or others, depending on your symptoms. Gupta Hospital has an in-house laboratory, so these can often be done on the same visit."
+    },
+    {
+     "t": "h3",
+     "x": "Why does it matter to rule out bipolar disorder?"
+    },
+    {
+     "t": "p",
+     "x": "Some people who seem depressed have bipolar disorder, in which periods of depression alternate with periods of unusually high energy, little need for sleep, overspending or overconfidence. Treatment for bipolar disorder is different, so the psychiatrist will ask about any such past periods. Families can help by mentioning anything unusual they have seen."
+    }
+   ]
+  },
+  {
+   "h": "How Are Depression and Anxiety Treated?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Treatment is planned for each person based on how severe the symptoms are, what is driving them, personal preferences and medical history. Most people improve, though the pace differs."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Treatment",
+      "What it involves",
+      "Often used for"
+     ],
+     "rows": [
+      [
+       "Counselling and psychotherapy",
+       "Structured talking sessions that teach practical skills",
+       "Mild to moderate illness, and alongside medicines in severe illness"
+      ],
+      [
+       "Family therapy",
+       "Sessions with relatives to improve understanding and communication",
+       "Conflict at home, carer strain, a member who resists help"
+      ],
+      [
+       "Medicines",
+       "Prescribed and reviewed by a psychiatrist",
+       "Moderate to severe or long-standing symptoms"
+      ],
+      [
+       "Lifestyle steps",
+       "Sleep routine, activity, daylight, cutting alcohol",
+       "Everyone, as support rather than replacement"
+      ]
+     ]
+    },
+    {
+     "t": "h3",
+     "x": "How does counselling help?"
+    },
+    {
+     "t": "p",
+     "x": "Psychotherapy (talking treatment) is structured help from a trained professional. It is useful for mild, moderate and many severe cases, alone or with medicines."
+    },
+    {
+     "t": "p",
+     "x": "Cognitive behavioural therapy (CBT) helps people notice unhelpful thought patterns, such as \"I always fail\" or \"something terrible will happen\", and test them against reality. It also teaches skills for worry, panic and avoidance. Other approaches include problem-solving therapy, interpersonal therapy and relaxation training. Gupta Hospital offers psychotherapy and counselling as part of its mental health services."
+    },
+    {
+     "t": "h3",
+     "x": "What does family therapy add?"
+    },
+    {
+     "t": "p",
+     "x": "Depression and anxiety affect the whole household. Family therapy helps relatives understand the illness, communicate better and support recovery without pressure or blame, and it can ease the strain on carers. Gupta Hospital provides family therapy, and families can come alone first to talk about what they are seeing."
+    },
+    {
+     "t": "h3",
+     "x": "When are medicines used?"
+    },
+    {
+     "t": "p",
+     "x": "When symptoms are moderate to severe, long-standing or not improving with counselling alone, a psychiatrist may suggest medicines. Antidepressants are the group most commonly used for both depression and many anxiety disorders."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Most commonly used antidepressants are not habit-forming.",
+      "A few sleep and anxiety medicines can be habit-forming and are used carefully and for limited periods.",
+      "Many people do not need medicines for life.",
+      "Medicines usually take some weeks to show their full effect.",
+      "Side effects, if any, are often mild and may settle, and the doctor can adjust treatment."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Never start, stop or change a psychiatric medicine on your own. Stopping suddenly can cause unpleasant effects or bring symptoms back. [Antidepressants: Common Myths, Side Effects and How Long to Take Them](/patient-guide/antidepressants-myths-side-effects/) answers the questions families ask most."
+    },
+    {
+     "t": "h3",
+     "x": "Which lifestyle steps support treatment?"
+    },
+    {
+     "t": "p",
+     "x": "Lifestyle changes help recovery but do not replace treatment for moderate or severe illness:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Keep a regular wake-up time and bedtime",
+      "Walk or exercise most days, even briefly",
+      "Spend time in daylight and with people you trust",
+      "Cut down on tea and coffee later in the day",
+      "Avoid alcohol, tobacco and drugs",
+      "Break tasks into small steps and limit late-night phone use"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Yoga, prayer, path and meditation can bring calm and are fine to continue alongside medical care. They should not be a reason to stop prescribed treatment."
+    },
+    {
+     "t": "h3",
+     "x": "What if panic attacks are the main problem?"
+    },
+    {
+     "t": "p",
+     "x": "Panic attacks feel frightening and are often mistaken for a heart attack, and many people visit emergency several times before panic disorder is recognised. Chest pain should always be checked by a doctor first, especially in people with heart risk factors. Once heart problems are ruled out, panic responds well to therapy and, when needed, medicines. [Panic Attacks: Symptoms That Feel Like a Heart Attack and How to Cope](/patient-guide/panic-attack-symptoms-heart-attack/) explains how to tell the two apart."
+    },
+    {
+     "t": "h3",
+     "x": "What if poor sleep is the main problem?"
+    },
+    {
+     "t": "p",
+     "x": "Poor sleep and mental health affect each other. Insomnia (difficulty falling or staying asleep) can be an early sign of depression or anxiety, and long-term poor sleep can bring them on. Treating the mood or anxiety often improves sleep, and sleep-focused therapy can help directly, as described in [Sleep Problems and Insomnia: When Poor Sleep Signals a Mental Health Issue](/patient-guide/insomnia-mental-health-signs/)."
+    }
+   ]
+  },
+  {
+   "h": "What Does Recovery Look Like?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Recovery is usually gradual. Sleep and energy often improve first, then mood and interest, with good and bad days along the way. Early improvement is not the same as full recovery, which is why follow-up visits matter even after you feel better."
+    },
+    {
+     "t": "p",
+     "x": "Your psychiatrist will review progress, adjust treatment and plan how long to continue it. Some people have a single episode; others have repeated episodes and benefit from longer support. Recognising personal early warning signs, such as poor sleep or pulling away from people, helps catch a relapse early."
+    }
+   ]
+  },
+  {
+   "h": "How Can the Family Help?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Families in Punjab are often the first line of support. Helpful steps include:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Listening without judging or rushing to give advice",
+      "Avoiding phrases such as \"just be strong\" or \"stop thinking so much\"",
+      "Helping with appointments and travel",
+      "Encouraging regular routines, meals and walks",
+      "Watching for warning signs and keeping crisis numbers saved",
+      "Looking after your own health and asking for support too"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Stigma remains one of the biggest barriers to care. Many families worry about what relatives, neighbours or a future in-law family will think. [Talking About Mental Health in Punjabi Families: Breaking the Stigma](/patient-guide/mental-health-stigma-punjabi-families/) offers practical ways to start these conversations."
+    }
+   ]
+  },
+  {
+   "h": "Is Treatment Confidential?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Yes. As the hospital website states, records are kept confidential and nothing is shared with employers or relatives without consent, except where the law requires it. The Mental Healthcare Act, 2017 also recognises the right to confidentiality of people receiving mental health care in India."
+    },
+    {
+     "t": "p",
+     "x": "This matters for students, government employees, people working abroad and families worried about marriage prospects. A visit to a psychiatrist is a private medical matter."
+    }
+   ]
+  },
+  {
+   "h": "Where Can You Get Help in Bathinda?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Gupta Hospital's mental health department treats depression, stress and anxiety, bipolar disorder, panic attacks, OCD, PTSD, phobias, insomnia and addiction, and offers psychotherapy, counselling and family therapy. Dr. Amit consults in Punjabi, Hindi and English, which helps people describe feelings in the language they find easiest. Patients come from Bathinda and nearby areas such as Mansa, Muktsar, Faridkot and Barnala, and from Sirsa and Sri Ganganagar. The hospital is on Power House Road and is open 24 hours."
+    },
+    {
+     "t": "h3",
+     "x": "What should you ask your psychiatrist?"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Is this depression, an anxiety disorder or both?",
+      "What do you think is driving my symptoms?",
+      "Do I need counselling, medicines or both?",
+      "What side effects should I watch for?",
+      "How will we know the treatment is working?",
+      "How often should I come for follow-up?",
+      "What can my family do to help?",
+      "What should I do if I feel worse?"
+     ]
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Depression and anxiety are health conditions, not weakness, and they are treatable.",
+  "Stress matches a real pressure and eases with it; an anxiety disorder lasts longer and is out of proportion.",
+  "Body aches, chest tightness and poor sleep with normal tests can point to a mental health problem.",
+  "Treatment may combine counselling, family therapy, lifestyle steps and, when needed, medicines chosen for each person.",
+  "Most commonly used antidepressants are not habit-forming, and medicines should never be stopped or changed without a doctor.",
+  "Thoughts of suicide need help straight away: call Tele-MANAS on 14416 or 112."
+ ],
+ "finalThoughts": [
+  {
+   "t": "p",
+   "x": "Many people wait years before speaking to anyone, hoping the feelings will pass or fearing what others will say. That hesitation is understandable, yet these conditions usually respond better when treated earlier. A first visit is a conversation, not a commitment to any particular treatment. You can bring a family member, or a relative can come alone first to describe what they have seen."
+  },
+  {
+   "t": "p",
+   "x": "To speak with Dr. Amit Gupta at Gupta Hospital, Bathinda, call or message +91 98787 52241. What you share stays confidential."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How do I know if I have depression or just sadness?",
+   "a": "Sadness usually follows a clear event and eases over days or weeks with support. Depression lasts at least two weeks, is present most of the day on most days and affects sleep, appetite, energy, interest and daily work. If low mood is stopping you from doing normal things or you feel hopeless, it is worth seeing a psychiatrist rather than waiting for it to pass."
+  },
+  {
+   "q": "Can anxiety and depression be cured?",
+   "a": "Many people recover fully with treatment, and others learn to manage symptoms well enough to live normal lives. Some have only one episode, while others have repeated episodes and need longer support. No psychiatrist can promise a cure, but counselling, family support, lifestyle changes and medicines when needed help most people feel and function much better."
+  },
+  {
+   "q": "Will I have to take medicines for life?",
+   "a": "Not usually. Many people with depression or anxiety take medicines for a period and then reduce them under their psychiatrist's supervision once they have been well for some time. Some people with repeated episodes benefit from longer treatment. The decision depends on your history and response, and medicines should never be stopped suddenly or without your doctor's advice."
+  },
+  {
+   "q": "Are antidepressants addictive?",
+   "a": "Most commonly used antidepressants are not habit-forming, as the hospital website also explains. A few sleep and anxiety medicines can be habit-forming, which is why psychiatrists use them carefully and for limited periods. If you are worried about dependence, ask your psychiatrist which type of medicine has been suggested and why."
+  },
+  {
+   "q": "Should I see a psychiatrist or a psychologist?",
+   "a": "A psychiatrist is a medical doctor who can diagnose mental health conditions, check for physical causes, order tests and prescribe medicines when needed, as well as provide or arrange counselling. A psychologist offers assessment and talking therapy but does not prescribe medicines. For persistent depression or anxiety, starting with a psychiatrist helps make sure nothing medical is missed."
+  },
+  {
+   "q": "Can my family come with me to the appointment?",
+   "a": "Yes. Many patients bring a parent, spouse or adult child, and family input often helps the psychiatrist understand the situation. You can also choose to speak privately for part of the visit. If a person is unwilling to come, relatives can come alone first to discuss what they are noticing and how to approach the person."
+  },
+  {
+   "q": "Will anyone find out that I saw a psychiatrist?",
+   "a": "Your visit and records are kept confidential. As the hospital website states, nothing is shared with employers or relatives without your consent, except where the law requires it. Who you tell about your treatment is your own choice, and a psychiatric visit is treated like any other private medical consultation."
+  },
+  {
+   "q": "What should I do if someone talks about suicide?",
+   "a": "Take it seriously and stay with them. Listen calmly without arguing or judging, and do not leave them alone if they are in immediate danger. Call Tele-MANAS on 14416 (free, any time) or 112, or take them to the nearest hospital emergency department. Talking openly about suicide does not increase risk and can help a person accept support."
+  }
+ ],
+ "consult": "[Dr. Amit Gupta](/doctors/dr-amit-gupta/) and the mental health team at Gupta Hospital, Bathinda can answer questions about depression and anxiety treatment. To book a confidential visit, call or message [+91 98787 52241](tel:+919878752241).",
+ "related": [
+  {
+   "text": "Mental health and de-addiction care in Bathinda",
+   "href": "/mental-health/"
+  },
+  {
+   "text": "Book a confidential consultation",
+   "href": "/contact/"
+  }
+ ],
+ "disclaimer": "This article is general information and not a diagnosis; please see a doctor about your own symptoms. In an emergency, call 112 or Tele-MANAS on 14416."
+}

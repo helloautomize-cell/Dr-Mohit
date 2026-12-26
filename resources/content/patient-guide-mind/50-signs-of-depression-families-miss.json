@@ -1,0 +1,251 @@
+{
+ "n": 50,
+ "slug": "signs-of-depression-families-miss",
+ "title": "Hidden Signs of Depression Families Often Miss",
+ "description": "Hidden signs of depression families often miss, from irritability, tiredness and body aches to drinking more and withdrawal, plus how to raise it and get help.",
+ "h1": "Signs of Depression Families Often Miss: Beyond Sadness",
+ "primaryKeyword": "hidden signs of depression",
+ "cluster": "depression-anxiety",
+ "pillar": false,
+ "icon": "family",
+ "readMin": 7,
+ "published": "2026-12-06",
+ "reviewed": "2026-12-06",
+ "crumb": "Hidden signs of depression",
+ "doctor": "amit",
+ "about": {
+  "@type": "MedicalCondition",
+  "name": "Depression"
+ },
+ "intro": [
+  {
+   "t": "p",
+   "x": "The hidden signs of depression are changes such as irritability, constant tiredness, unexplained aches, withdrawal and drinking more, which families often read as laziness, bad temper or ageing. Depression does not always look like crying. This article lists the quieter signs, explains why they are missed and suggests how to respond. For causes and treatment in full, see [Depression and Anxiety: Symptoms, Causes, Treatment and When to See a Psychiatrist](/patient-guide/depression-anxiety-symptoms-treatment/)."
+  }
+ ],
+ "quick": "Depression often hides behind irritability, tiredness that rest does not fix, body pain with normal tests, changed sleep or appetite, pulling away from people, neglected self-care and drinking more. If these changes last two weeks or longer and affect daily life, a psychiatrist can assess whether depression is the cause. Talk of being a burden or not wanting to live needs help the same day.",
+ "body": [
+  {
+   "h": "Why Do Families Miss Depression?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Many people have no words for emotional pain, or feel they should not complain. Men in particular are often raised to stay strong and quiet. Older adults may describe only physical problems, and young people may hide their feelings behind a phone or behind anger."
+    },
+    {
+     "t": "p",
+     "x": "Families are busy, and slow changes are easy to overlook. A person may still go to work or the fields and appear \"fine\" on the surface."
+    }
+   ]
+  },
+  {
+   "h": "What Are the Hidden Signs of Depression?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "What the family sees",
+      "What it may be mistaken for",
+      "What it can mean"
+     ],
+     "rows": [
+      [
+       "Snapping at children, quick temper",
+       "Bad mood, stubbornness",
+       "Irritability, a common sign in men and teenagers"
+      ],
+      [
+       "Always tired, slow with simple tasks",
+       "Laziness",
+       "Low energy from depression"
+      ],
+      [
+       "Repeated aches with normal reports",
+       "\"Nothing wrong\", attention seeking",
+       "Physical symptoms of depression"
+      ],
+      [
+       "Skipping weddings and family meals",
+       "Wanting privacy",
+       "Withdrawal and loss of interest"
+      ],
+      [
+       "Drinking more, using sleeping pills",
+       "A bad habit only",
+       "Trying to numb low mood"
+      ],
+      [
+       "Forgetfulness in an older parent",
+       "Normal ageing or dementia",
+       "Poor concentration from depression"
+      ]
+     ]
+    },
+    {
+     "t": "h3",
+     "x": "Why does irritability count?"
+    },
+    {
+     "t": "p",
+     "x": "A person who used to be patient may now argue over small things or lose their temper quickly. In men and teenagers, irritability is sometimes the main sign of depression rather than sadness."
+    },
+    {
+     "t": "h3",
+     "x": "What about tiredness that rest does not fix?"
+    },
+    {
+     "t": "p",
+     "x": "Constant fatigue, heaviness in the body and great effort for simple tasks are common. Families may call it laziness, but the person often feels guilty about it."
+    },
+    {
+     "t": "h3",
+     "x": "Can aches and pains with normal tests be depression?"
+    },
+    {
+     "t": "p",
+     "x": "They can. Headaches, back pain, stomach trouble or a tight chest that keep returning despite normal reports may be linked to depression, especially in older adults and women. The pain is real, and it is a reason to consider mood, not to dismiss the person."
+    },
+    {
+     "t": "h3",
+     "x": "Which sleep and appetite changes matter?"
+    },
+    {
+     "t": "p",
+     "x": "Waking very early and lying awake, sleeping far longer than usual, eating very little or eating much more are all possible signs. Weight change without trying is worth noticing."
+    },
+    {
+     "t": "h3",
+     "x": "What does losing interest look like?"
+    },
+    {
+     "t": "p",
+     "x": "A farmer who no longer checks the crops, a mother who no longer enjoys cooking, a student who stops caring about results or a grandfather who has lost interest in his grandchildren may be showing loss of pleasure, one of the core features of depression. Skipping weddings, avoiding friends or staying in one room are related signs, often explained away as being \"just tired\"."
+    },
+    {
+     "t": "h3",
+     "x": "Why do self-care and medicines slip?"
+    },
+    {
+     "t": "p",
+     "x": "Not bathing, not changing clothes, skipping diabetes or blood pressure medicines and missing appointments can reflect low energy and low motivation rather than carelessness."
+    },
+    {
+     "t": "h3",
+     "x": "Is drinking more a sign of depression?"
+    },
+    {
+     "t": "p",
+     "x": "It can be. Some people use alcohol, sleeping pills or drugs to numb feelings or to sleep, and this tends to worsen mood over time. Rising use in someone who seems low is a reason to seek help for both problems."
+    },
+    {
+     "t": "h3",
+     "x": "Could forgetfulness be depression rather than dementia?"
+    },
+    {
+     "t": "p",
+     "x": "Depression can affect memory and focus, and in older parents this may be mistaken for dementia. A psychiatrist can help tell the two apart. Memory loss and dementia are among the conditions assessed at Gupta Hospital."
+    },
+    {
+     "t": "h3",
+     "x": "When does talk of guilt or being a burden matter?"
+    },
+    {
+     "t": "p",
+     "x": "Lines such as \"I am useless\", \"everyone would be better off without me\" or \"what is the point\" should never be brushed aside. They can be signs of severe depression."
+    }
+   ]
+  },
+  {
+   "h": "Which Warning Signs Need Urgent Help?",
+   "kind": "when",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Get help the same day if someone:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Talks about suicide, death or wanting to disappear",
+      "Gives away belongings or says goodbye",
+      "Becomes suddenly calm after a long low period, with no clear reason",
+      "Has stopped eating or drinking",
+      "Is confused or out of touch with reality"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "If you or someone you know is thinking about suicide or is in immediate danger, call Tele-MANAS on 14416 (free, any time) or 112 for emergency help, or go to the nearest hospital emergency department. Stay with the person until help is available."
+    }
+   ]
+  },
+  {
+   "h": "How Should You Bring It Up?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Pick a quiet, private time. Describe what you have noticed without labels: \"You have been very tired and quiet for some weeks. I am worried about you.\" Listen more than you talk, and avoid advice like \"think positive\" or \"others have it worse\"."
+    },
+    {
+     "t": "p",
+     "x": "Offer to go with them to a doctor. If they refuse, stay patient and keep the door open. You can also come alone first to talk to a psychiatrist about what you are seeing."
+    }
+   ]
+  },
+  {
+   "h": "What Happens at a Psychiatrist Visit?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The psychiatrist talks with the person about mood, sleep, appetite, stress, physical health, alcohol use and any thoughts of self-harm. Blood tests may be suggested to rule out thyroid problems, anaemia or other medical causes. Treatment may include counselling, family therapy and, when needed, medicines. Records are kept confidential."
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Depression may appear as irritability, fatigue, aches, withdrawal or drinking more, not only sadness.",
+  "Physical symptoms with normal tests can be linked to mood.",
+  "Older adults, men and teenagers often show depression differently.",
+  "Talk of being a burden or not wanting to live needs help the same day."
+ ],
+ "finalThoughts": [
+  {
+   "t": "p",
+   "x": "You do not need to be sure it is depression before asking for advice; noticing the change is enough reason. At Gupta Hospital, Bathinda, Dr. Amit Gupta (MD Psychiatry) sees patients and families in Punjabi, Hindi and English. To arrange a confidential visit, call or message +91 98787 52241."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a person have depression without feeling sad?",
+   "a": "Yes. Some people mainly feel numb, irritable, tired or uninterested rather than sad. Others notice only body aches, poor sleep or loss of appetite. Loss of interest or pleasure in usual activities is a core feature of depression on its own, so the absence of tears or sadness does not rule it out."
+  },
+  {
+   "q": "How is depression different in older parents?",
+   "a": "Older adults often report aches, poor sleep, low energy and forgetfulness instead of low mood. Loneliness, children living abroad, illness and the loss of a spouse can all contribute. Because memory problems may look like dementia, an assessment by a psychiatrist helps work out the cause and the right treatment."
+  },
+  {
+   "q": "My husband gets angry and drinks more. Could it be depression?",
+   "a": "It could be. In many men, depression shows as irritability, anger, withdrawal and more drinking rather than sadness, and alcohol worsens mood over time. A psychiatrist can assess both the mood and the drinking. You can come alone first to discuss how to approach him, without needing his agreement for that first conversation."
+  },
+  {
+   "q": "What should I avoid saying to someone with depression?",
+   "a": "Avoid phrases like \"just be strong\", \"stop overthinking\", \"others have bigger problems\" or \"it is all in your head\". These can make the person feel misunderstood and less likely to share. Calm listening, saying what you have noticed and offering practical help with a doctor visit usually work better."
+  },
+  {
+   "q": "Is it safe to ask someone if they are thinking about suicide?",
+   "a": "Yes. Asking directly and calmly does not put the idea in their mind, and it often brings relief because they can finally talk. If they say yes, stay with them and call Tele-MANAS on 14416 or 112, or take them to the nearest emergency department. Do not promise to keep it secret if their safety is at risk."
+  }
+ ],
+ "consult": "[Dr. Amit Gupta](/doctors/dr-amit-gupta/) and the mental health team at Gupta Hospital, Bathinda can answer questions about hidden signs of depression. To book a confidential visit, call or message [+91 98787 52241](tel:+919878752241).",
+ "related": [
+  {
+   "text": "Mental health care at Gupta Hospital",
+   "href": "/mental-health/"
+  }
+ ],
+ "disclaimer": "This article is general information and not a diagnosis; please see a doctor about your own symptoms. In an emergency, call 112 or Tele-MANAS on 14416."
+}
