@@ -1,0 +1,230 @@
+{
+ "n": 60,
+ "slug": "quit-smoking-tobacco-nicotine-replacement-counselling",
+ "title": "How to Quit Smoking and Tobacco: NRT and Counselling",
+ "description": "How to quit smoking and tobacco, including bidis and gutkha: nicotine withdrawal, how counselling and nicotine replacement help, and when to see a psychiatrist.",
+ "h1": "Smoking and Tobacco Quitting: Nicotine Replacement and Counselling Options",
+ "primaryKeyword": "how to quit smoking and tobacco",
+ "cluster": "addiction",
+ "pillar": false,
+ "icon": "cloud",
+ "readMin": 6,
+ "published": "2026-12-24",
+ "reviewed": "2026-12-24",
+ "crumb": "Quitting smoking and tobacco",
+ "doctor": "amit",
+ "about": {
+  "@type": "MedicalCondition",
+  "name": "Tobacco dependence"
+ },
+ "intro": [
+  {
+   "t": "p",
+   "x": "How to quit smoking and tobacco comes down to handling nicotine dependence: planning a quit date, managing cravings and withdrawal, and using support such as counselling and, where a doctor advises it, nicotine replacement. Nicotine is found in cigarettes, bidis, hookah, gutkha, khaini and other chewing tobacco, and it causes dependence in the same way as many other substances, which is why so many people in Punjab find it hard to stay off tobacco. This article is general education on quitting; it explains withdrawal, the main support options and when professional help is useful."
+  }
+ ],
+ "quick": "Quitting tobacco is hard because nicotine causes cravings and withdrawal, such as irritability, restlessness, poor concentration and increased appetite. Counselling helps people set a quit date, handle triggers and cope with urges. Nicotine replacement products and some prescription medicines can ease withdrawal, but which option suits a person, and how to use it, should be discussed with a doctor. A psychiatrist can help, especially when tobacco use goes along with alcohol, drugs, stress or low mood. If quitting brings very low mood or thoughts of self-harm, call Tele-MANAS on 14416 (free, any time) or 112.",
+ "body": [
+  {
+   "h": "Why Is Quitting Tobacco So Hard?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Nicotine reaches the brain within seconds when smoked, and quickly when chewed. It gives a short feeling of calm or alertness, and over time the brain gets used to it and feels uneasy without it."
+    },
+    {
+     "t": "p",
+     "x": "Habits add to the pull. Many people smoke with tea, after meals, during breaks at work or in the fields, or when stressed. These routines become triggers, so cravings appear automatically at those times."
+    }
+   ]
+  },
+  {
+   "h": "What Are Nicotine Withdrawal Symptoms?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "When a person stops tobacco, they may feel:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Strong urges to smoke or chew",
+      "Irritability, restlessness or anger",
+      "Anxiety or low mood",
+      "Difficulty concentrating",
+      "Increased appetite",
+      "Disturbed sleep"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "These symptoms are uncomfortable but not usually dangerous. They tend to be strongest in the first days and weeks and ease gradually, though cravings can still appear months later in certain situations."
+    }
+   ]
+  },
+  {
+   "h": "Is Chewing Tobacco Safer Than Smoking?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "No. Smokeless tobacco such as gutkha, khaini and zarda contains nicotine and other harmful substances, and it is linked to mouth cancer, gum disease and other health problems. Quitting chewing tobacco brings health benefits just as quitting smoking does, and the same support options apply."
+    }
+   ]
+  },
+  {
+   "h": "What Support Options Help People Quit?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Option",
+      "What it does",
+      "Points to know"
+     ],
+     "rows": [
+      [
+       "Counselling (behavioural support)",
+       "Helps plan a quit date, spot triggers and cope with urges",
+       "Can be face to face or by phone through a quitline"
+      ],
+      [
+       "Nicotine replacement therapy (NRT)",
+       "Gives nicotine without smoke or tobacco, to ease withdrawal",
+       "Gums, lozenges and patches; discuss suitability with a doctor"
+      ],
+      [
+       "Prescription medicines",
+       "Some can reduce cravings and withdrawal",
+       "Only after a doctor's assessment"
+      ],
+      [
+       "Counselling plus medical support",
+       "Combines both approaches",
+       "Often works better than willpower alone"
+      ]
+     ]
+    },
+    {
+     "t": "h3",
+     "x": "How does counselling help?"
+    },
+    {
+     "t": "p",
+     "x": "Counselling helps a person understand their own tobacco pattern and plan how to change it. A counsellor or doctor may help with choosing and preparing for a quit date, identifying triggers such as tea, meals, stress or certain friends, planning what to do when a craving hits, handling slips without giving up, and managing stress, anger or boredom in other ways. Support is also available through the National Tobacco Quitline run by the Government of India."
+    },
+    {
+     "t": "h3",
+     "x": "What is nicotine replacement therapy?"
+    },
+    {
+     "t": "p",
+     "x": "Nicotine replacement therapy gives the body a controlled amount of nicotine without the smoke or tobacco, so withdrawal and cravings are easier to manage while the person breaks the habit. It comes in forms such as gums, lozenges and skin patches, and the amount is usually reduced over time under advice."
+    },
+    {
+     "t": "p",
+     "x": "NRT does not suit everyone in the same way. People with heart disease, pregnant women, teenagers and people with certain other conditions should get medical advice first. Do not combine products or change amounts without advice."
+    }
+   ]
+  },
+  {
+   "h": "When Can a Psychiatrist Help?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Many people quit tobacco with general support. A psychiatrist can be particularly useful when:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Tobacco use goes along with alcohol, opioid or other drug use",
+      "There is depression, anxiety or another mental health condition",
+      "Several quit attempts have not lasted",
+      "Stress or poor sleep strongly drives tobacco use"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Treating these together often makes quitting more achievable. Some people also worry that stopping tobacco will affect their mood or psychiatric medicines, and a psychiatrist can review this safely. [Depression and Anxiety: Symptoms, Causes, Treatment and When to See a Psychiatrist](/patient-guide/depression-anxiety-symptoms-treatment/) explains when low mood or anxiety needs care."
+    }
+   ]
+  },
+  {
+   "h": "What Helps After Quitting?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The first few weeks are usually the hardest. Small changes can help: avoid the tea stall where you used to smoke, keep your hands and mouth busy, drink water, walk after meals and tell family and friends you are quitting. If you slip, treat it as a lesson, not a reason to give up."
+    }
+   ]
+  },
+  {
+   "h": "When Should You Seek Medical Help Quickly?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Nicotine withdrawal itself is rarely an emergency. Call 108 or 112 for chest pain or severe breathlessness. See a doctor soon about a sore, white or red patch, or lump in the mouth that does not heal. For very low mood or thoughts of self-harm, call Tele-MANAS on 14416 (free, any time) or 112."
+    }
+   ]
+  },
+  {
+   "h": "Can Gupta Hospital, Bathinda Help With Quitting Tobacco?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Tobacco cessation is not listed as a separate service on the hospital website. Dr. Amit Gupta (MD Psychiatry), psychiatrist and de-addiction specialist at Gupta Hospital, Bathinda, offers counselling and treatment for substance use and the stress or mood problems that often come with it. If tobacco is part of a wider pattern of alcohol or drug use, or quitting has proved hard, a consultation can help plan the next step."
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Nicotine causes dependence, which is why quitting tobacco is hard.",
+  "Withdrawal is uncomfortable but usually not dangerous, and eases with time.",
+  "Counselling and nicotine replacement or other medicines, chosen with a doctor, can help.",
+  "Chewing tobacco is not a safer alternative to smoking.",
+  "A psychiatrist can help when tobacco use goes with alcohol, drugs, stress or low mood."
+ ],
+ "finalThoughts": [
+  {
+   "t": "p",
+   "x": "Many people need more than one attempt to quit tobacco for good, and each attempt teaches something useful about triggers and timing. Planning ahead and getting support make the next attempt more likely to last. To book a consultation, message or call +91 98787 52241."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How long do nicotine cravings last after quitting?",
+   "a": "Cravings are usually strongest in the first days and weeks after quitting and gradually become less frequent. Some people still feel occasional urges months later, often in situations linked to their old habit, such as tea or stress. Counselling helps plan for these moments so they pass without a return to tobacco."
+  },
+  {
+   "q": "Can I use nicotine gum or patches without seeing a doctor?",
+   "a": "Some nicotine replacement products are sold without a prescription, but it is safer to get advice first, especially if you have heart disease, are pregnant, are under 18 or take regular medicines. A doctor can suggest a suitable form, explain how to reduce it over time and combine it with counselling."
+  },
+  {
+   "q": "Will I gain weight if I quit smoking?",
+   "a": "Some people notice an increased appetite after quitting, which can lead to some weight gain. Regular meals, healthy snacks, walking and drinking water can help. The health benefits of stopping tobacco are generally far greater than the effect of modest weight change. A doctor can advise if weight is a concern."
+  },
+  {
+   "q": "Does a psychiatrist treat smoking?",
+   "a": "A psychiatrist treats dependence on substances and the mental health problems that often go with them. This is helpful when tobacco use is mixed with alcohol or drugs, or when stress, anxiety or low mood make quitting hard. They can provide counselling and discuss medical options to support quitting."
+  }
+ ],
+ "consult": "[Dr. Amit Gupta](/doctors/dr-amit-gupta/) and the mental health team at Gupta Hospital, Bathinda can answer questions about how to quit smoking and tobacco. To book a confidential visit, call or message [+91 98787 52241](tel:+919878752241).",
+ "related": [
+  {
+   "text": "Mental health and de-addiction services",
+   "href": "/mental-health/"
+  },
+  {
+   "text": "Book a consultation",
+   "href": "/contact/"
+  }
+ ],
+ "disclaimer": "This article is general information and not a diagnosis; please see a doctor about your own symptoms. In an emergency, call 112 or Tele-MANAS on 14416."
+}

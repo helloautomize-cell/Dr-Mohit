@@ -1,0 +1,186 @@
+{
+ "n": 56,
+ "slug": "chitta-opioid-withdrawal-treatment",
+ "title": "Chitta Withdrawal Symptoms and Supervised Treatment",
+ "description": "Chitta withdrawal symptoms explained: what opioid withdrawal feels like, why it needs medical supervision, overdose risk after a break and how treatment works.",
+ "h1": "Opioid (Chitta) Addiction: Withdrawal Symptoms and Medically Supervised Treatment",
+ "primaryKeyword": "chitta withdrawal symptoms",
+ "cluster": "addiction",
+ "pillar": false,
+ "icon": "lock",
+ "readMin": 6,
+ "published": "2026-12-08",
+ "reviewed": "2026-12-08",
+ "crumb": "Chitta and opioid withdrawal",
+ "doctor": "amit",
+ "about": {
+  "@type": "MedicalCondition",
+  "name": "Opioid dependence"
+ },
+ "intro": [
+  {
+   "t": "p",
+   "x": "Chitta withdrawal symptoms are the aches, restlessness, stomach upset, poor sleep and strong cravings that appear when a person dependent on chitta (heroin) or another opioid such as poppy husk (bhukki), opium (afeem) or some painkillers reduces or stops it. These symptoms are often the main reason people go back to using. This article explains what withdrawal looks like, why it should be supervised by a doctor and what treatment involves. For the wider picture, see [Drug and Alcohol Addiction in Punjab: Signs, De-Addiction Treatment and Recovery](/patient-guide/drug-alcohol-addiction-punjab-de-addiction-treatment/)."
+  }
+ ],
+ "quick": "Chitta and opioid withdrawal usually causes body aches, restlessness, sweating, a runny nose, yawning, stomach cramps, loose motions, poor sleep and strong cravings. It is very uncomfortable and, when attempted alone, often ends in quick relapse. After a break, tolerance falls, so going back to the old amount can cause a fatal overdose. A psychiatrist can manage withdrawal with medical supervision, as an outpatient or during a short stay, followed by counselling, family support and follow-up. If you or someone you know is thinking about suicide or is in immediate danger, call Tele-MANAS on 14416 (free, any time) or 112.",
+ "body": [
+  {
+   "h": "What Are the Symptoms of Chitta Withdrawal?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Withdrawal usually begins within hours to a day after the last use, depending on the drug and how it was taken. Common symptoms include:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Strong craving for the drug",
+      "Restlessness, anxiety and irritability",
+      "Body and joint pains, often described as \"haddiyan tutdiyan ne\"",
+      "Watery eyes, runny nose and frequent yawning",
+      "Sweating, goosebumps and feeling hot and cold",
+      "Stomach cramps, nausea, vomiting and loose motions",
+      "Poor sleep and low mood"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The intensity varies from person to person. Heavy, long-term use and injecting generally make withdrawal harder."
+    },
+    {
+     "t": "h3",
+     "x": "Is opioid withdrawal dangerous?"
+    },
+    {
+     "t": "p",
+     "x": "Opioid withdrawal on its own is less likely to be life-threatening than severe alcohol withdrawal, but it is not harmless. Vomiting and loose motions can cause dehydration, people with heart, kidney or other health problems face extra strain, and withdrawal can bring severe low mood. Many people also use alcohol or sleeping pills alongside opioids, which makes withdrawal riskier and calls for careful medical management."
+    }
+   ]
+  },
+  {
+   "h": "Why Should Chitta Withdrawal Be Medically Supervised?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Trying to stop \"cold turkey\" at home, or in an unlicensed centre that locks people in rooms, often ends in relapse and sometimes in real harm. Medical supervision helps because:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "The doctor checks for other substances, infections and health problems before starting",
+      "Symptoms are monitored and treated, which makes the process more bearable",
+      "Dehydration, low mood and suicidal thoughts are picked up early",
+      "The person is linked to counselling and follow-up straight away"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Medicines are often part of opioid treatment. Some ease withdrawal and some help reduce cravings and support longer-term recovery. Which medicine, if any, and for how long is decided by the psychiatrist for each person. These medicines should never be bought or taken without a prescription."
+    }
+   ]
+  },
+  {
+   "h": "How Is Opioid Dependence Treated?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Treatment usually follows these steps:"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "Assessment. The psychiatrist asks about the drug used, the amount, how it is taken, past attempts to stop and any physical or mental health problems. Blood tests may be advised, including tests for infections in people who have injected.",
+      "Supervised detox. Depending on the assessment, this is done as an outpatient with frequent check-ups, or during a short stay in a licensed de-addiction centre.",
+      "Counselling. The person learns to understand triggers, manage stress and plan for situations where drugs are offered.",
+      "Family therapy. Relatives learn to support recovery and set boundaries without blame.",
+      "Follow-up. Opioid dependence can be long-lasting, and regular contact with the doctor helps catch problems before a full return to use."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What Is the Risk of Overdose and Infection?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The biggest danger often comes after withdrawal. Once a person has been off opioids for a while, tolerance drops, so using the old amount again can cause an overdose that may be fatal. Mixing opioids with alcohol or sleeping pills adds to the risk."
+    },
+    {
+     "t": "p",
+     "x": "Signs of overdose include extreme drowsiness, slow or shallow breathing, blue lips and not responding. Call 108 or 112 straight away if you see these signs, and stay with the person."
+    },
+    {
+     "t": "p",
+     "x": "People who inject chitta or share needles are at risk of HIV, hepatitis B and hepatitis C. Testing is often part of treatment, and anyone with an infection can be referred for its care."
+    }
+   ]
+  },
+  {
+   "h": "When Is Urgent Help Needed?",
+   "kind": "when",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Call 108 or 112, or go to the nearest emergency department, if a person has signs of overdose, severe dehydration, chest pain or a fit. If anyone talks about ending their life, call Tele-MANAS on 14416 (free, any time) or 112, or go to the nearest hospital emergency department."
+    }
+   ]
+  },
+  {
+   "h": "Where Can You Get Chitta Treatment in Bathinda?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Gupta Hospital, Bathinda has a licensed de-addiction centre run by Dr. Amit Gupta (MD Psychiatry), a de-addiction specialist at the hospital since 2000. The centre treats opioid dependence, including chitta, as outpatient care or a short stay depending on the assessment, along with counselling and family therapy. Records are kept confidential, and families can come alone first."
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Chitta withdrawal causes aches, restlessness, stomach upset, poor sleep and strong cravings.",
+  "Stopping alone often fails, and returning to use after a break carries a high overdose risk.",
+  "Supervised detox, counselling, family therapy and follow-up work together.",
+  "Any medicines are chosen and monitored by the psychiatrist."
+ ],
+ "finalThoughts": [
+  {
+   "t": "p",
+   "x": "Many young people in Punjab and their parents feel there is no way out of chitta. With supervised care and steady follow-up, many people reduce harm and rebuild their lives, even if it takes more than one attempt. The first visit can be a private conversation. To book, message or call +91 98787 52241."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How long does chitta withdrawal last?",
+   "a": "The most intense physical symptoms usually last several days, though this varies with the amount used, how long it was used and the person's health. Poor sleep, low mood and cravings can continue for weeks. This is why counselling and follow-up are needed after detox, not just a few days of treatment."
+  },
+  {
+   "q": "Can chitta withdrawal be done at home?",
+   "a": "Some people can be treated as outpatients while living at home, but only with a doctor's plan and regular check-ups. Stopping alone without supervision often leads to relapse, and using again after a break can cause overdose. A psychiatrist can tell you whether outpatient treatment is safe or a short stay is better."
+  },
+  {
+   "q": "Are medicines used to treat opioid dependence addictive?",
+   "a": "Medicines prescribed for opioid dependence are chosen by a psychiatrist for specific purposes, such as easing withdrawal or reducing cravings, and are monitored closely. They are not the same as uncontrolled drug use. They should never be bought or taken without a prescription, and any change should be made only by the treating doctor."
+  },
+  {
+   "q": "Is bhukki or afeem also treated at a de-addiction centre?",
+   "a": "Yes. Poppy husk (bhukki) and opium (afeem) are opioids, and long-term use can lead to dependence and withdrawal in the same way as chitta. Many people in rural Punjab start using them for pain or tiredness. A psychiatrist can assess and treat this dependence safely."
+  }
+ ],
+ "consult": "[Dr. Amit Gupta](/doctors/dr-amit-gupta/) and the mental health team at Gupta Hospital, Bathinda can answer questions about chitta withdrawal symptoms. To book a confidential visit, call or message [+91 98787 52241](tel:+919878752241).",
+ "related": [
+  {
+   "text": "De-addiction centre in Bathinda",
+   "href": "/mental-health/"
+  },
+  {
+   "text": "Book a confidential consultation",
+   "href": "/contact/"
+  }
+ ],
+ "disclaimer": "This article is general information and not a diagnosis; please see a doctor about your own symptoms. In an emergency, call 112 or Tele-MANAS on 14416."
+}

@@ -1,0 +1,229 @@
+{
+ "n": 58,
+ "slug": "help-family-member-with-addiction",
+ "title": "How to Help a Family Member With Addiction",
+ "description": "How to help a family member with addiction: calm steps for parents and spouses in Punjab, what to avoid, setting boundaries and how to start treatment together.",
+ "h1": "How to Help a Family Member With Addiction: Steps for Parents and Spouses",
+ "primaryKeyword": "how to help a family member with addiction",
+ "cluster": "addiction",
+ "pillar": false,
+ "icon": "hands",
+ "readMin": 6,
+ "published": "2026-12-15",
+ "reviewed": "2026-12-15",
+ "crumb": "Helping a family member with addiction",
+ "doctor": "amit",
+ "about": {
+  "@type": "MedicalCondition",
+  "name": "Substance use disorder"
+ },
+ "intro": [
+  {
+   "t": "p",
+   "x": "How to help a family member with addiction is one of the hardest questions a parent or spouse in Punjab can face, and the answer starts with understanding the condition, talking calmly and getting medical guidance, even before the person agrees to treatment. When a son, husband, brother or daughter is drinking heavily or using drugs, the whole family feels it, swinging between anger, fear, guilt and hope. This article sets out practical steps, what tends to make things worse and how to move towards treatment."
+  }
+ ],
+ "quick": "Learn about addiction as a health condition, then talk to your family member calmly, when they are sober, about specific things you have noticed. Avoid insults, threats, covering up or paying their debts. You can meet a psychiatrist alone first for guidance. Treatment works better when the family is involved, and the family's own health matters too. If you or someone you know is thinking about suicide or is in immediate danger, call Tele-MANAS on 14416 (free, any time) or 112.",
+ "body": [
+  {
+   "h": "What Helps and What Makes Things Worse?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Helps",
+      "Tends to make things worse"
+     ],
+     "rows": [
+      [
+       "Talking when the person is sober and calm",
+       "Arguing during or just after use"
+      ],
+      [
+       "Describing specific events you have seen",
+       "Labels and insults such as \"you are useless\""
+      ],
+      [
+       "Paying for treatment directly",
+       "Giving cash or paying drug or liquor debts"
+      ],
+      [
+       "Meeting a psychiatrist for guidance",
+       "Waiting for the person to \"hit rock bottom\""
+      ],
+      [
+       "A licensed centre with a qualified psychiatrist",
+       "Locking up, chaining or unlicensed centres that use force"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Step 1: Why Does Understanding Addiction Matter?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Addiction, or dependence, changes how the brain responds to a substance, which is why promises to stop are often broken. This does not mean the person does not love you. Seeing it as a health condition helps you respond with firmness and care rather than rage."
+    },
+    {
+     "t": "p",
+     "x": "Learn the basic signs: craving, using more than planned, hiding use and feeling unwell when stopping. Knowing that withdrawal from alcohol and some drugs can be dangerous also stops you from pushing for a sudden stop at home."
+    }
+   ]
+  },
+  {
+   "h": "Step 2: Can You See a Psychiatrist Before Your Relative Agrees?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Yes. Many families come alone for the first visit. A psychiatrist can listen to what you are seeing, explain the likely problem and suggest how to approach your relative. This helps most when the person denies there is a problem. You do not need to wait until they agree."
+    }
+   ]
+  },
+  {
+   "h": "Step 3: How Should You Start the Conversation?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Pick a calm time, when the person is sober and not in withdrawal, and avoid starting in front of guests or during a fight. Approaches that help:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Speak about specific events: \"Last week you missed work two days after drinking.\"",
+      "Use \"I\" statements: \"I am scared for your health\", rather than \"You are ruining this family.\"",
+      "Listen to their side, even if you disagree.",
+      "Offer a concrete next step, such as coming with you to see a doctor."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Expect resistance the first time. One conversation rarely changes everything, but steady, caring conversations often do."
+    }
+   ]
+  },
+  {
+   "h": "Step 4: How Do You Stop Enabling Without Stopping Caring?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Enabling means protecting a person from the results of their use in ways that let it continue, such as giving money likely to be spent on alcohol or drugs, paying off debts, making excuses to employers or relatives, or cleaning up after them without ever discussing it."
+    },
+    {
+     "t": "p",
+     "x": "Setting boundaries is not the same as rejecting the person. You can say, \"We will pay for treatment, but we will not give cash\", and keep to it."
+    }
+   ]
+  },
+  {
+   "h": "Step 5: Which Shortcuts Should Families Avoid?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Under pressure, families sometimes try things that cause real harm: locking the person in a room or chaining them, sending them to an unlicensed centre that uses force or beating, mixing medicines or herbal powders into their food without their knowledge, or forcing a sudden stop at home after heavy, long-term use."
+    },
+    {
+     "t": "p",
+     "x": "These can be dangerous and may be illegal. The Mental Healthcare Act, 2017 protects the dignity and rights of people receiving mental health care, including de-addiction care. A licensed centre with a qualified psychiatrist is the safe option."
+    }
+   ]
+  },
+  {
+   "h": "Step 6: How Can You Support Treatment Once It Starts?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "When your relative agrees to treatment, your role changes. Help them attend appointments, take part in family therapy sessions and make the home calmer. Remove alcohol from the house if possible, and encourage regular meals, sleep and work."
+    },
+    {
+     "t": "p",
+     "x": "Avoid acting as a police officer, checking pockets every hour. Constant suspicion can push a person away. If you notice warning signs, talk to them and to the treating doctor. [Relapse After De-Addiction: Warning Signs and How to Get Back on Track](/patient-guide/relapse-after-de-addiction-warning-signs/) lists what to watch for."
+    }
+   ]
+  },
+  {
+   "h": "Step 7: Why Does Your Own Health Matter?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Mothers and wives in particular often carry the load silently. Long-term stress can cause poor sleep, anxiety, low mood and physical illness. Talk to someone you trust, keep up your own health checks and consider counselling for yourself. Family therapy supports everyone in the household, not only the person who uses."
+    },
+    {
+     "t": "p",
+     "x": "If there is violence at home, your safety and your children's safety come first. Call 112 in an emergency."
+    }
+   ]
+  },
+  {
+   "h": "When Is Urgent Help Needed?",
+   "kind": "when",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Call 108 or 112 if your family member has a fit, severe confusion, signs of overdose (very drowsy, slow breathing, blue lips) or is in danger. If they or you are thinking about suicide, call Tele-MANAS on 14416 (free, any time) or 112, or go to the nearest emergency department."
+    }
+   ]
+  },
+  {
+   "h": "Where Can Families Get Support in Bathinda?",
+   "kind": "body",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Dr. Amit Gupta (MD Psychiatry) runs the licensed de-addiction centre at Gupta Hospital, Bathinda, where the mental health department offers counselling and family therapy. Families can come alone first. Records are kept confidential and are not shared with employers or relatives without consent, except where the law requires it."
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Families can meet a psychiatrist alone before the person agrees to treatment.",
+  "Calm, specific, caring conversations work better than threats or shaming.",
+  "Stop enabling, but keep showing care and offering treatment.",
+  "Force, locking up and secret medicines are harmful and unsafe."
+ ],
+ "finalThoughts": [
+  {
+   "t": "p",
+   "x": "You cannot make a person stop, but you can make treatment easier to accept and the home safer for everyone. Change often comes slowly, and setbacks are part of the process for many families. Asking for guidance early is a sign of strength. To book, message or call +91 98787 52241."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What should I do if my son refuses to go to a de-addiction centre?",
+   "a": "Refusal is common. Meet a psychiatrist yourself to learn how to approach him and which boundaries to set. Keep talking calmly when he is sober, focus on specific concerns and keep offering a visit to a doctor. Avoid force or locking him up. Many people accept help after several caring conversations."
+  },
+  {
+   "q": "Can I give medicine secretly to stop my husband's drinking?",
+   "a": "No. Giving any medicine secretly, including so-called herbal powders, is unsafe and unethical. Some medicines react badly with alcohol or other health conditions and can cause serious harm. Medicines for alcohol dependence should only be prescribed by a doctor after assessment, with the person's knowledge and consent."
+  },
+  {
+   "q": "Is it my fault that my child started using drugs?",
+   "a": "Addiction usually develops from many factors, including peer pressure, stress, easy availability, mental health and genetics. Blaming yourself does not help you or your child. What matters now is getting the right support. Family therapy can help parents cope with guilt and play a helpful part in recovery."
+  },
+  {
+   "q": "Should family members attend counselling sessions?",
+   "a": "Yes, when the treating team suggests it. Family therapy helps relatives understand addiction, improve communication and set healthy boundaries. It also gives the family a space to share their own stress. People in treatment often find it easier to stay on track when their family is involved."
+  }
+ ],
+ "consult": "[Dr. Amit Gupta](/doctors/dr-amit-gupta/) and the mental health team at Gupta Hospital, Bathinda can answer questions about how to help a family member with addiction. To book a confidential visit, call or message [+91 98787 52241](tel:+919878752241).",
+ "related": [
+  {
+   "text": "Family therapy and de-addiction in Bathinda",
+   "href": "/mental-health/"
+  },
+  {
+   "text": "Speak to the hospital confidentially",
+   "href": "/contact/"
+  }
+ ],
+ "disclaimer": "This article is general information and not a diagnosis; please see a doctor about your own symptoms. In an emergency, call 112 or Tele-MANAS on 14416."
+}
