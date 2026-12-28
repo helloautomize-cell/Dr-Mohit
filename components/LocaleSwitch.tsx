@@ -10,9 +10,11 @@ export default function LocaleSwitch() {
 
   return (
     <div className="lang" role="group" aria-label="Language">
-      <Link href={pathname} locale="en" prefetch={false} aria-current={locale === 'en' ? 'true' : undefined}>
+      {/* Plain link to the unprefixed path: next-intl's locale="en" emits /en/...,
+          which only redirects (an extra hop on every page for crawlers). */}
+      <a href={pathname} aria-current={locale === 'en' ? 'true' : undefined}>
         EN
-      </Link>
+      </a>
       <Link
         href={pathname}
         locale="pa"

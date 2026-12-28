@@ -76,7 +76,7 @@ export function DeptHero({
 
 export function DeptBookCta({ page, locale, label, dept, doctor }: { page: string; locale: Locale; label: string; dept: string; doctor?: BookingContext['doctor'] }) {
   return (
-    <Link className="btn btn-brand" href={bookingHref({ dept, doctor })} locale={locale}>
+    <Link className="btn btn-brand" href={bookingHref({ dept, doctor })}>
       <span>{copy(page, label, locale)}</span>
       <span className="ar">→</span>
     </Link>

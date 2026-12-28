@@ -62,6 +62,29 @@ export function conditionLd({ id, name, alternateName }: { id: string; name: str
   };
 }
 
+/** Search snippets cut off near 160 characters: end at the last full
+    sentence that fits, else at a word boundary. */
+export function metaDesc(s: string, max = 160): string {
+  const t = stripTags(s).replace(/\s+/g, ' ').trim();
+  if (t.length <= max) return t;
+  const cut = t.slice(0, max);
+  const end = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '));
+  if (end > 80) return cut.slice(0, end + 1);
+  return cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:\s]+$/, '') + '…';
+}
+
+/** English search titles that lead with what patients search for (ortho first,
+    then eye care) and the town. Visible H1s are unchanged. */
+export const EN_TITLES: Record<string, string> = {
+  '/': 'Orthopaedic and Eye Hospital in Bathinda | Gupta Hospital',
+  '/orthopaedics/': 'Orthopaedics and Joint Replacement, Bathinda · Gupta Hospital',
+  '/eye-care/': 'Eye Hospital in Bathinda: Cataract and LASIK · Gupta Hospital',
+  '/doctors/': 'Doctors in Bathinda: Orthopaedics and Eye Care · Gupta Hospital',
+  '/about/': 'About Gupta Hospital, Bathinda (Since 1980)',
+  '/doctors/dr-mohit-gupta/': 'Dr. Mohit Gupta, Orthopaedic Surgeon, Bathinda · Gupta Hospital',
+  '/doctors/dr-parul-gupta/': 'Dr. Parul Gupta, Eye Surgeon, Bathinda · Gupta Hospital',
+};
+
 /** Route metadata: localized h1 title + lede description + alternates. */
 export function pageMeta(
   page: string,
@@ -70,12 +93,15 @@ export function pageMeta(
   ledeKey: string,
   locale: Locale,
 ): Metadata {
+  const override = locale === 'en' ? EN_TITLES[route.endsWith('/') ? route : `${route}/`] : undefined;
   return {
     // An H1 that already names the hospital skips the " · Gupta Hospital" template.
-    title: /Gupta Hospital/.test(stripTags(copy(page, h1Key, locale)))
+    title: override
+      ? { absolute: override }
+      : /Gupta Hospital/.test(stripTags(copy(page, h1Key, locale)))
       ? { absolute: stripTags(copy(page, h1Key, locale)) }
       : stripTags(copy(page, h1Key, locale)),
-    description: stripTags(copy(page, ledeKey, locale)),
+    description: metaDesc(copy(page, ledeKey, locale)),
     alternates: alternates(route, locale),
   };
 }

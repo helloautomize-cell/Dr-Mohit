@@ -9,7 +9,7 @@ import HomeFx from '@/components/home/HomeFx';
 import { FirstVisit } from '@/components/home/FirstVisit';
 import { DoctorFinder } from '@/components/home/DoctorFinder';
 import { PressBoard, HOME_CLIPS } from '@/components/PressBoard';
-import { alternates, ldGraph, websiteLd } from '@/lib/seo';
+import { alternates, EN_TITLES, ldGraph, metaDesc, websiteLd } from '@/lib/seo';
 import { JsonLd } from '@/components/JsonLd';
 import { V2Hero } from '@/components/home-v2/V2Hero';
 import { V2Statement } from '@/components/home-v2/V2Statement';
@@ -47,8 +47,18 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale } = await params;
   const l = locale as Locale;
   return {
-    title: copy('home', 'Orthopaedic, Eye and Mental Health Care in', l).replace(/<[^>]+>/g, ''),
-    description: copy('home', 'One family of doctors on Power House Road', l),
+    // Home sits beside the layout, so the title template never applies:
+    // name the hospital here.
+    title: {
+      absolute:
+        l === 'pa'
+          ? 'ਬਠਿੰਡਾ ਵਿੱਚ ਹੱਡੀਆਂ ਅਤੇ ਅੱਖਾਂ ਦਾ ਹਸਪਤਾਲ | ਗੁਪਤਾ ਹਸਪਤਾਲ'
+          : EN_TITLES['/']!,
+    },
+    description:
+      l === 'pa'
+        ? metaDesc(copy('home', 'One family of doctors on Power House Road', l))
+        : 'Orthopaedic and eye hospital in Bathinda since 1980: robotic knee replacement with Dr. Mohit Gupta, cataract and LASIK with Dr. Parul Gupta.',
     alternates: alternates('/', l),
   };
 }

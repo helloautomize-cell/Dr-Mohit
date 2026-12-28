@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { routing, type Locale } from '@/i18n/routing';
 import { copy, pageTitle } from '@/lib/copy';
-import { alternates, breadcrumbLd, itemListLd, ldGraph, physicianLd, SITE_BASE } from '@/lib/seo';
+import { alternates, breadcrumbLd, EN_TITLES, itemListLd, ldGraph, metaDesc, physicianLd, SITE_BASE } from '@/lib/seo';
 import { crumbTrail } from '@/lib/crumbs';
 import { JsonLd } from '@/components/JsonLd';
 import { SITE } from '@/lib/site-config';
@@ -25,8 +25,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale } = await params;
   const l = locale as Locale;
   return {
-    title: pageTitle('doctors', locale as Locale),
-    description: copy('doctors', 'The clinic Dr. Amrit Gupta opened', l),
+    title: l === 'en' ? { absolute: EN_TITLES['/doctors/']! } : pageTitle('doctors', locale as Locale),
+    description: metaDesc(copy('doctors', 'The clinic Dr. Amrit Gupta opened', l)),
     alternates: alternates('/doctors/', l),
   };
 }

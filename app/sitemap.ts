@@ -36,6 +36,10 @@ const ROUTES: { path: string; priority: number }[] = [
   { path: '/bmi-calculator', priority: 0.5 },
 ];
 
+// When the main pages last changed. Bump with real content edits; a lastmod
+// that is always "now" teaches Google to ignore it.
+const PAGES_UPDATED = '2026-12-28';
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://guptahospitalbathinda.com').replace(
     /\/$/,
@@ -47,14 +51,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const pa = `${base}/pa${path}/`;
     out.push({
       url: en,
-      lastModified: new Date(),
+      lastModified: new Date(`${PAGES_UPDATED}T00:00:00Z`),
       changeFrequency: 'monthly',
       priority,
       alternates: { languages: { en, pa, 'x-default': en } },
     });
     out.push({
       url: pa,
-      lastModified: new Date(),
+      lastModified: new Date(`${PAGES_UPDATED}T00:00:00Z`),
       changeFrequency: 'monthly',
       priority,
       alternates: { languages: { en, pa, 'x-default': en } },

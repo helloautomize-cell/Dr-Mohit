@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { routing } from '@/i18n/routing';
 import { GUIDES, guideLd, guideRoute, getGuide } from '@/lib/guide';
-import { breadcrumbLd, ldGraph } from '@/lib/seo';
+import { breadcrumbLd, ldGraph, metaDesc } from '@/lib/seo';
 import { crumbTrail } from '@/lib/crumbs';
 import { JsonLd } from '@/components/JsonLd';
 import { GuidePage } from '@/components/guide/GuidePage';
@@ -25,16 +25,21 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const g = getGuide(slug);
   if (!g) return {};
   const route = guideRoute(slug);
+  // Long titles get cut in results: drop the town, then the brand, from the suffix.
+  let title = g.title;
+  if (title.length > 65) title = title.replace(/ \| Gupta Hospital, Bathinda$/, ' | Gupta Hospital');
+  if (title.length > 65) title = title.replace(/ \| Gupta Hospital$/, '');
+  const description = metaDesc(g.description);
   return {
-    title: { absolute: g.title },
-    description: g.description,
+    title: { absolute: title },
+    description,
     alternates: { canonical: route, languages: { en: route, 'x-default': route } },
     openGraph: {
       type: 'article',
       siteName: 'Gupta Hospital Bathinda',
       locale: 'en_IN',
-      title: g.title,
-      description: g.description,
+      title,
+      description,
       url: route,
       publishedTime: g.published,
       modifiedTime: g.reviewed,

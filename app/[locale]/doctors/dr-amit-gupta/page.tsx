@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { routing, type Locale } from '@/i18n/routing';
 import { DoctorProfile, type DoctorFacts } from '@/components/DoctorProfile';
-import { alternates, breadcrumbLd, ldGraph, physicianLd, profilePageLd, SITE_BASE } from '@/lib/seo';
+import { alternates, breadcrumbLd, ldGraph, physicianLd, profilePageLd, SITE_BASE, metaDesc } from '@/lib/seo';
 import { crumbTrail } from '@/lib/crumbs';
 import { JsonLd } from '@/components/JsonLd';
 import { slot } from '@/lib/image-slots';
@@ -70,7 +70,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const pa = locale === 'pa';
   return {
     title: `${pa && D.namePa ? D.namePa : D.name} — ${pa && D.deptPa ? D.deptPa : D.dept}`,
-    description: pa && D.aboutPa ? D.aboutPa[0] : D.about[0],
+    description: metaDesc((pa && D.aboutPa ? D.aboutPa[0] : D.about[0]) ?? ''),
     alternates: alternates(ROUTE, locale as Locale),
   };
 }

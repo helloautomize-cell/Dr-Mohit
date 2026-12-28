@@ -69,6 +69,13 @@ export default function middleware(req: NextRequest) {
     url.search = '';
     return NextResponse.redirect(url, 301);
   }
+  // /en/* is never a real URL (English is unprefixed): one-hop 301 instead of
+  // next-intl's 307.
+  if (/^\/en(\/|$)/i.test(req.nextUrl.pathname)) {
+    const url = req.nextUrl.clone();
+    url.pathname = req.nextUrl.pathname.replace(/^\/en/i, '') || '/';
+    return NextResponse.redirect(url, 301);
+  }
   const oldDest =
     OLD_URLS[req.nextUrl.pathname.replace(/\/+$/, '').toLowerCase() || '/'];
   if (oldDest && oldDest !== req.nextUrl.pathname) {

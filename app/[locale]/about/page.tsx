@@ -2,7 +2,7 @@ import { setRequestLocale, getTranslations } from 'next-intl/server';
 import { hasLocale } from 'next-intl';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
-import { alternates, breadcrumbLd, ldGraph } from '@/lib/seo';
+import { alternates, breadcrumbLd, EN_TITLES, ldGraph, metaDesc } from '@/lib/seo';
 import { crumbTrail } from '@/lib/crumbs';
 import { JsonLd } from '@/components/JsonLd';
 import { routing, type Locale } from '@/i18n/routing';
@@ -26,8 +26,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale } = await params;
   const l = locale as Locale;
   return {
-    title: pageTitle('about', locale as Locale),
-    description: copy('about', 'In 1980 Dr. Amrit Gupta opened', l),
+    title: l === 'en' ? { absolute: EN_TITLES['/about/']! } : pageTitle('about', locale as Locale),
+    description: metaDesc(copy('about', 'In 1980 Dr. Amrit Gupta opened', l)),
     alternates: alternates('/about/', l),
   };
 }

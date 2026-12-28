@@ -9,7 +9,7 @@ form: international
 ---
 
 === EN ===
-Meta title: International Patients | Treatment in Bathinda, Punjab | Gupta Hospital
+Meta title: International Patients in Bathinda, Punjab | Gupta Hospital
 Meta description: Coming from abroad for knee replacement, fracture care, LASIK or cataract surgery? Medical visa steps, how we plan your treatment and stay, and an enquiry form.
 Label: International patients
 

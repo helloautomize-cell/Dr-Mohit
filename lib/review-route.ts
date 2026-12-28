@@ -3,14 +3,14 @@
 // the file is marked approved: yes, matching the visible reviewer line.
 import type { Metadata } from 'next';
 import type { Locale } from '@/i18n/routing';
-import { alternates, breadcrumbLd, doctorId, faqLd, ldGraph, SITE_BASE } from './seo';
+import { alternates, metaDesc, breadcrumbLd, doctorId, faqLd, ldGraph, SITE_BASE } from './seo';
 import { crumbTrail } from './crumbs';
 import { plainR, rLang, REVIEWED_ON, type RBlock, type RPage } from './review-pages';
 
 export function reviewMeta(page: RPage, route: string, locale: Locale): Metadata {
   const L = rLang(page, locale);
   const title = plainR(L.metaTitle || L.h1);
-  const description = plainR(L.metaDescription);
+  const description = metaDesc(plainR(L.metaDescription));
   return {
     title: { absolute: title },
     description,
