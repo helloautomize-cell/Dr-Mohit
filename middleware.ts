@@ -52,7 +52,23 @@ const OLD_URLS: Record<string, string> = {
   '/testimonial-3': '/about/',
 };
 
+// Old WordPress team profiles lived on the home page as /?our-team=<slug>.
+// Google still holds these (Search Console, 28 Dec 2026). Doctors with a page
+// on the new site go to it; anyone else goes to the doctors list.
+const OLD_TEAM: Record<string, string> = {
+  'dr-mohit-gupta': '/doctors/dr-mohit-gupta/',
+  'dr-amit-gupta': '/doctors/dr-amit-gupta/',
+  'dr-parul-gupta': '/doctors/dr-parul-gupta/',
+};
+
 export default function middleware(req: NextRequest) {
+  const team = req.nextUrl.searchParams.get('our-team');
+  if (team !== null && /^\/?$/.test(req.nextUrl.pathname)) {
+    const url = req.nextUrl.clone();
+    url.pathname = OLD_TEAM[team.toLowerCase().replace(/\/+$/, '')] ?? '/doctors/';
+    url.search = '';
+    return NextResponse.redirect(url, 301);
+  }
   const oldDest =
     OLD_URLS[req.nextUrl.pathname.replace(/\/+$/, '').toLowerCase() || '/'];
   if (oldDest && oldDest !== req.nextUrl.pathname) {
