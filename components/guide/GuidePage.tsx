@@ -98,6 +98,16 @@ function Blocks({ blocks, caption }: { blocks: GuideBlock[]; caption: string }) 
   );
 }
 
+/** Treatment page for each guide cluster. Guides that do not already link
+    to their treatment page get one "Related treatment" line. */
+const CLUSTER_TREATMENT: Record<string, { text: string; href: string }> = {
+  shoulder: { text: 'Shoulder and sports injury treatment at Gupta Hospital', href: '/orthopaedics/arthroscopy-and-sports-injuries/' },
+  bone: { text: 'Fracture and trauma care at Gupta Hospital', href: '/orthopaedics/fractures-and-trauma/' },
+  'foot-hand': { text: 'Fracture and trauma care at Gupta Hospital', href: '/orthopaedics/fractures-and-trauma/' },
+  arthritis: { text: 'Knee and hip replacement for arthritis', href: '/orthopaedics/knee-and-hip-replacement/' },
+};
+const TREATMENT_PREFIX = /^\/(orthopaedics|eye-care|mental-health)\//;
+
 export function GuidePage({ g }: { g: Guide }) {
   const cluster = GUIDE_CLUSTERS.find((c) => c.id === g.cluster) ?? GUIDE_CLUSTERS[0]!;
   const pillar = pillarOf(g);
@@ -349,6 +359,14 @@ export function GuidePage({ g }: { g: Guide }) {
                   ))}
                 </ul>
               </>
+            ) : null}
+            {!g.related.some((r) => TREATMENT_PREFIX.test(r.href)) && CLUSTER_TREATMENT[g.cluster] ? (
+              <p className="ans-treat">
+                Related treatment:{' '}
+                <Link href={CLUSTER_TREATMENT[g.cluster]!.href} prefetch={false}>
+                  {CLUSTER_TREATMENT[g.cluster]!.text}
+                </Link>
+              </p>
             ) : null}
             <ul className="ans-links">
               <li>

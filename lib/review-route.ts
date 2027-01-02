@@ -3,14 +3,15 @@
 // the file is marked approved: yes, matching the visible reviewer line.
 import type { Metadata } from 'next';
 import type { Locale } from '@/i18n/routing';
-import { alternates, metaDesc, breadcrumbLd, doctorId, faqLd, ldGraph, SITE_BASE } from './seo';
+import { alternates, enMeta, metaDesc, breadcrumbLd, procedureLd, conditionLd, doctorId, faqLd, ldGraph, SITE_BASE } from './seo';
 import { crumbTrail } from './crumbs';
 import { plainR, rLang, REVIEWED_ON, type RBlock, type RPage } from './review-pages';
 
 export function reviewMeta(page: RPage, route: string, locale: Locale): Metadata {
   const L = rLang(page, locale);
-  const title = plainR(L.metaTitle || L.h1);
-  const description = metaDesc(plainR(L.metaDescription));
+  const en = enMeta(route, locale);
+  const title = en.title?.absolute ?? plainR(L.metaTitle || L.h1);
+  const description = en.description ?? metaDesc(plainR(L.metaDescription));
   return {
     title: { absolute: title },
     description,
@@ -62,9 +63,27 @@ export function reviewLd(page: RPage, route: string, locale: Locale) {
   const faqItems = (faq?.items ?? [])
     .map((it) => ({ q: plainR(it.h), a: plainR(it.blocks.map(blockText).join(' ')) }))
     .filter((x) => x.q && x.a);
+  const extra = TREATMENT_LD[route] ?? [];
+  if (extra.length) node.mainEntity = extra.map((n) => ({ '@id': n['@id'] }));
   return ldGraph(
     breadcrumbLd(crumbTrail(route, locale), locale),
     node,
+    ...extra,
     ...(faqItems.length ? [faqLd(faqItems)] : []),
   );
 }
+
+/** What each eye treatment page covers, as named in its own headings. */
+const TREATMENT_LD: Record<string, Record<string, unknown>[]> = {
+  '/eye-care/cataract/': [
+    procedureLd({ route: '/eye-care/cataract/', name: 'Cataract surgery', alternateName: ['Phaco cataract surgery', 'Phacoemulsification'], procedureType: 'SurgicalProcedure', bodyLocation: 'Eye', specialty: 'Ophthalmologic' }),
+    conditionLd({ id: 'cataract', name: 'Cataract', alternateName: ['motiya', 'ਮੋਤੀਆ', 'मोतियाबिंद'] }),
+  ],
+  '/eye-care/lasik-surgery/': [
+    procedureLd({ route: '/eye-care/lasik-surgery/', name: 'LASIK surgery', alternateName: ['LASIK'], procedureType: 'SurgicalProcedure', bodyLocation: 'Eye', specialty: 'Ophthalmologic' }),
+  ],
+  '/eye-care/glaucoma/': [conditionLd({ id: 'glaucoma', name: 'Glaucoma', alternateName: ['Kala motia'] })],
+  '/eye-care/diabetic-retinopathy/': [conditionLd({ id: 'diabetic-retinopathy', name: 'Diabetic retinopathy', alternateName: [] })],
+  '/eye-care/cornea/': [conditionLd({ id: 'keratoconus', name: 'Keratoconus', alternateName: [] }), conditionLd({ id: 'corneal-ulcer', name: 'Corneal ulcer', alternateName: [] })],
+  '/eye-care/paediatric-ophthalmology/': [conditionLd({ id: 'squint', name: 'Squint', alternateName: [] }), conditionLd({ id: 'lazy-eye', name: 'Lazy eye', alternateName: [] })],
+};

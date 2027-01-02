@@ -50,7 +50,7 @@ export const dynamic = 'force-static';
 
 export function GET() {
   const indexable = process.env.SITE_INDEXABLE === 'true';
-  const base = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://guptahospitalbathinda.com').replace(/\/$/, '');
+  const base = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.guptahospitalbathinda.com').replace(/\/$/, '');
   const lines: string[] = [
     '# Gupta Hospital, Bathinda: orthopaedics, eye care, mental health and de-addiction',
     '# Website powered by Automize Media Labs - https://www.automizemedialabs.com/',

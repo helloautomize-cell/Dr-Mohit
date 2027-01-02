@@ -41,6 +41,7 @@ export const EYE_MENU: NavItem[] = [
 
 // Less-used pages, linked from the footer.
 export const FOOTER_EXTRA: NavItem[] = [
+  { key: 'Plan your visit', href: '/plan-your-visit/' },
   { key: 'Insurance and TPA', href: '/insurance-and-tpa/' },
   { key: 'Careers', href: '/careers/' },
   { key: 'Patient feedback', href: '/patient-feedback/' },

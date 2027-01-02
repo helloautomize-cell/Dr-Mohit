@@ -15,6 +15,9 @@ export interface DoctorFacts {
   dept: string;
   deptPa?: string;
   slot: string;
+  /** Visible photo caption: full name and title. */
+  caption?: string;
+  captionPa?: string;
   qualifications: { text: string; confirmId?: string }[];
   languages: string;
   languagesPa?: string;
@@ -60,9 +63,12 @@ export function DoctorProfile({ d, locale: l }: { d: DoctorFacts; locale: Locale
               </div>
             </div>
             <div className="c-5">
-              <div className="hero-wrap">
-                <ImageSlot id={d.slot} locale={l} className="hero-im" fill />
-              </div>
+              <figure className="doc-fig">
+                <div className="hero-wrap">
+                  <ImageSlot id={d.slot} locale={l} className="hero-im" fill priority />
+                </div>
+                <figcaption className="doc-cap">{(pa && d.captionPa) || d.caption || name}</figcaption>
+              </figure>
             </div>
           </div>
         </div>

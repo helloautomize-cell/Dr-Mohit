@@ -5,6 +5,14 @@
 import altText from '../public/images/alt-text.json';
 import type { Locale } from '../i18n/routing';
 
+/** The one official portrait of each doctor (doctor page hero, Physician
+    schema image, og:image and llms.txt all use this file). */
+export const DOCTOR_PHOTO = {
+  'dr-mohit-gupta': { src: '/images/photos/dr-mohit-gupta-orthopaedic-surgeon-bathinda.webp', width: 819, height: 1024 },
+  'dr-parul-gupta': { src: '/images/photos/dr-parul-gupta-eye-surgeon-bathinda.webp', width: 930, height: 1162 },
+  'dr-amit-gupta': { src: '/images/photos/dr-amit-gupta-psychiatrist-bathinda.webp', width: 930, height: 1162 },
+} as const;
+
 export type Slot = {
   src?: string;
   alt: { en: string; pa: string };
@@ -266,20 +274,20 @@ export const SLOTS: Record<string, Slot> = {
   },
 
   'doctors.mohit': {
-    src: '/images/photos/dr-mohit-gupta-desk-hero.jpg',
-    alt: alt('photos/dr-mohit-gupta-desk-hero'),
+    src: '/images/photos/dr-mohit-gupta-orthopaedic-surgeon-bathinda.webp',
+    alt: { en: 'Dr. Mohit Gupta, orthopaedic surgeon in Bathinda', pa: 'ਡਾ. ਮੋਹਿਤ ਗੁਪਤਾ, ਬਠਿੰਡਾ ਵਿੱਚ ਹੱਡੀਆਂ ਦੇ ਸਰਜਨ' },
     ratio: '4/5',
     focal: '50% 35%',
   },
   'doctors.parul': {
-    src: '/images/photos/dr-parul-gupta-saree-hero.jpg',
-    alt: alt('photos/dr-parul-gupta-saree-hero'),
+    src: '/images/photos/dr-parul-gupta-eye-surgeon-bathinda.webp',
+    alt: { en: 'Dr. Parul Gupta, eye surgeon in Bathinda', pa: 'ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ, ਬਠਿੰਡਾ ਵਿੱਚ ਅੱਖਾਂ ਦੀ ਸਰਜਨ' },
     ratio: '4/5',
     focal: '50% 30%',
   },
   'doctors.amit': {
-    src: '/images/photos/dr-amit-gupta-office-hero.jpg',
-    alt: alt('photos/dr-amit-gupta-office-hero'),
+    src: '/images/photos/dr-amit-gupta-psychiatrist-bathinda.webp',
+    alt: { en: 'Dr. Amit Gupta, psychiatrist in Bathinda', pa: 'ਡਾ. ਅਮਿਤ ਗੁਪਤਾ, ਬਠਿੰਡਾ ਵਿੱਚ ਮਨੋਰੋਗ ਮਾਹਰ' },
     ratio: '4/5',
     focal: '52% 35%',
   },

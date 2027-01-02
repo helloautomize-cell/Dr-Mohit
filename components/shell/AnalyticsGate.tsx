@@ -6,7 +6,7 @@
 // GA4 events. Renders nothing.
 import { useEffect } from 'react';
 import { useConsent } from '@/lib/consent';
-import { enableAnalytics, setAnalyticsConsent, trackEvent, eventForHref, GA_ID } from '@/lib/analytics';
+import { enableAnalytics, setAnalyticsConsent, trackEvent, eventForHref, GA_ID, pushHook, hookFor, withPageMessage } from '@/lib/analytics';
 
 export function AnalyticsGate() {
   const consent = useConsent();
@@ -21,8 +21,15 @@ export function AnalyticsGate() {
       const el = (e.target as Element | null)?.closest?.('a,[data-track]') as HTMLElement | null;
       if (!el) return;
       const explicit = el.dataset.track;
-      const name = explicit ?? eventForHref((el as HTMLAnchorElement).href ?? el.getAttribute('href'));
+      const href = (el as HTMLAnchorElement).href ?? el.getAttribute('href');
+      if (el instanceof HTMLAnchorElement && href) {
+        const prefilled = withPageMessage(href);
+        if (prefilled !== href) el.href = prefilled;
+      }
+      const name = explicit ?? eventForHref(href);
       if (!name) return;
+      const hook = hookFor(name);
+      if (hook) pushHook(hook);
       trackEvent(name as Parameters<typeof trackEvent>[0], {
         page_path: location.pathname,
         link_text: (el.textContent ?? '').trim().slice(0, 60),

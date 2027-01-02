@@ -148,6 +148,8 @@
     "guardianName": "Guardian name",
     "guardianNote": "A parent or guardian must book for patients under 18.",
     "consent": "I agree that Gupta Hospital may contact me about this appointment request.",
+    "privacyNote": "How we handle your details:",
+    "privacyLink": "Read our privacy policy",
     "submit": "Send on WhatsApp",
     "submitNote": "WhatsApp opens with your details written for you. Press Send in WhatsApp to finish.",
     "sentTitle": "Your message is ready in WhatsApp",

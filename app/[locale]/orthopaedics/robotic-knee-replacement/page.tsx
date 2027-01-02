@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { routing, type Locale } from '@/i18n/routing';
 import { RoboticKneePage } from '@/components/pages/RoboticKneePage';
-import { pageMeta, medicalWebPageLd, breadcrumbLd, ldGraph } from '@/lib/seo';
+import { pageMeta, medicalWebPageLd, breadcrumbLd, ldGraph, procedureLd } from '@/lib/seo';
 import { crumbTrail } from '@/lib/crumbs';
 import { JsonLd } from '@/components/JsonLd';
 
@@ -26,6 +26,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
       <JsonLd
         data={ldGraph(
           breadcrumbLd(crumbTrail(ROUTE, l), l),
+          procedureLd({ route: ROUTE, name: 'Robotic-assisted knee replacement', alternateName: ['VELYS robotic knee replacement'], procedureType: 'SurgicalProcedure', bodyLocation: 'Knee', specialty: 'Orthopedic' }),
           medicalWebPageLd({
             page: 'robotic-knee',
             route: ROUTE,

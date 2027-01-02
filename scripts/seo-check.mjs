@@ -10,7 +10,7 @@ import { writeFileSync } from 'node:fs';
 
 const BASE = process.env.BASE || 'http://localhost:3001';
 // Canonicals/hreflang always point at the production host even on localhost.
-const PROD = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://guptahospitalbathinda.com').replace(/\/$/, '');
+const PROD = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.guptahospitalbathinda.com').replace(/\/$/, '');
 
 // route → expected JSON-LD @types (beyond the sitewide Hospital emitted by the layout)
 const ROUTES = [

@@ -4,7 +4,7 @@ import { setRequestLocale, getTranslations } from 'next-intl/server';
 import { hasLocale } from 'next-intl';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
-import { alternates, breadcrumbLd, ldGraph } from '@/lib/seo';
+import { alternates, breadcrumbLd, ldGraph, enMeta, webPageLd } from '@/lib/seo';
 import { crumbTrail } from '@/lib/crumbs';
 import { JsonLd } from '@/components/JsonLd';
 import { routing, type Locale } from '@/i18n/routing';
@@ -32,6 +32,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title: pageTitle('plan-your-visit', locale as Locale),
     description: copy('plan-your-visit', 'A little planning makes the visit smoother', l),
     alternates: alternates('/plan-your-visit/', l),
+    ...enMeta('/plan-your-visit/', l),
   };
 }
 
@@ -171,7 +172,7 @@ export default async function PlanVisitPage({
           </div>
         </div>
       </section>
-      <JsonLd data={ldGraph(breadcrumbLd(crumbTrail('/plan-your-visit/', l), l))} />
+      <JsonLd data={ldGraph(breadcrumbLd(crumbTrail('/plan-your-visit/', l), l), webPageLd({ route: '/plan-your-visit/', locale: l, name: String(pageTitle('plan-your-visit', l)), type: 'WebPage' }))} />
     </>
   );
 }

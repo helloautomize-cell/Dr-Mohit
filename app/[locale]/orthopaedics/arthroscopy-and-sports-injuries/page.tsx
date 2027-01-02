@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 import { routing, type Locale } from '@/i18n/routing';
 import { ORTHO_SUBPAGES } from '@/lib/copy';
 import { orthoMeta, orthoMedicalWebPageLd } from '@/lib/ortho-seo';
-import { breadcrumbLd, ldGraph } from '@/lib/seo';
+import { breadcrumbLd, ldGraph, procedureLd } from '@/lib/seo';
 import { crumbTrail } from '@/lib/crumbs';
 import { JsonLd } from '@/components/JsonLd';
 import { SportsInjuriesPage } from '@/components/pages/SportsInjuriesPage';
@@ -28,6 +28,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
       <JsonLd
         data={ldGraph(
           breadcrumbLd(crumbTrail(ROUTE, l), l),
+          procedureLd({ route: ROUTE, name: 'Arthroscopy', alternateName: ['Keyhole joint surgery'], procedureType: 'SurgicalProcedure', specialty: 'Orthopedic' }),
           orthoMedicalWebPageLd(ORTHO_SUBPAGES.sports, ROUTE, 'Arthroscopy and Sports Injuries', 'Twisted knees, torn ligaments', l),
         )}
       />

@@ -2,7 +2,7 @@ import { setRequestLocale, getTranslations } from 'next-intl/server';
 import { hasLocale } from 'next-intl';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
-import { alternates, breadcrumbLd, faqLd, ldGraph } from '@/lib/seo';
+import { alternates, breadcrumbLd, faqLd, ldGraph, enMeta, webPageLd } from '@/lib/seo';
 import { crumbTrail } from '@/lib/crumbs';
 import { JsonLd } from '@/components/JsonLd';
 import { routing, type Locale } from '@/i18n/routing';
@@ -27,6 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title: pageTitle('contact', locale as Locale),
     description: copy('contact', 'Fill in the form and send it on WhatsApp', l),
     alternates: alternates('/contact/', l),
+    ...enMeta('/contact/', l),
   };
 }
 
@@ -215,6 +216,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
       <JsonLd
         data={ldGraph(
           breadcrumbLd(crumbTrail('/contact/', l), l),
+          webPageLd({ route: '/contact/', locale: l, name: String(pageTitle('contact', l)), type: 'ContactPage' }),
           faqLd(FAQ.map(([q, a]) => ({ q: c(q), a: c(a) }))),
         )}
       />

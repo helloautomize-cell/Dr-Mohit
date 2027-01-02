@@ -14,7 +14,7 @@ Label: Patient feedback
 
 # Patient Feedback
 
-Whether you came for an OPD visit, an operation or an emergency, we want to hear what went well and what did not. The management reads every response. It takes about a minute.
+You may have come for an OPD visit, an operation or an emergency. We want to hear what went well and what did not. The management reads every response. It takes about a minute.
 
 ## Your feedback {form}
 Name and phone are optional. Leave them if you would like us to call you back about a problem. The form opens WhatsApp with your answers filled in; press send there.

@@ -8,7 +8,7 @@ import type { Locale } from '@/i18n/routing';
 import { SITE } from './site-config';
 
 export const SITE_BASE = (
-  process.env.NEXT_PUBLIC_SITE_URL ?? 'https://guptahospitalbathinda.com'
+  process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.guptahospitalbathinda.com'
 ).replace(/\/$/, '');
 
 export const stripTags = (s: string) => s.replace(/<[^>]+>/g, '');
@@ -58,7 +58,7 @@ export function conditionLd({ id, name, alternateName }: { id: string; name: str
     '@type': 'MedicalCondition',
     '@id': `${SITE_BASE}/#${id}`,
     name,
-    alternateName,
+    ...(alternateName.length ? { alternateName } : {}),
   };
 }
 
@@ -68,22 +68,57 @@ export function metaDesc(s: string, max = 160): string {
   const t = stripTags(s).replace(/\s+/g, ' ').trim();
   if (t.length <= max) return t;
   const cut = t.slice(0, max);
-  const end = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '));
+  // A sentence end is ". " or "? ", but not the "Dr. " before a name.
+  let end = -1;
+  for (const m of cut.matchAll(/[.?] /g)) {
+    if (m.index !== undefined && !/\bDr$/.test(cut.slice(0, m.index))) end = m.index;
+  }
   if (end > 80) return cut.slice(0, end + 1);
   return cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:\s]+$/, '') + '…';
 }
 
-/** English search titles that lead with what patients search for (ortho first,
-    then eye care) and the town. Visible H1s are unchanged. */
-export const EN_TITLES: Record<string, string> = {
-  '/': 'Orthopaedic and Eye Hospital in Bathinda | Gupta Hospital',
-  '/orthopaedics/': 'Orthopaedics and Joint Replacement, Bathinda · Gupta Hospital',
-  '/eye-care/': 'Eye Hospital in Bathinda: Cataract and LASIK · Gupta Hospital',
-  '/doctors/': 'Doctors in Bathinda: Orthopaedics and Eye Care · Gupta Hospital',
-  '/about/': 'About Gupta Hospital, Bathinda (Since 1980)',
-  '/doctors/dr-mohit-gupta/': 'Dr. Mohit Gupta, Orthopaedic Surgeon, Bathinda · Gupta Hospital',
-  '/doctors/dr-parul-gupta/': 'Dr. Parul Gupta, Eye Surgeon, Bathinda · Gupta Hospital',
+/** English search titles and meta descriptions for the core pages: topic +
+    doctor or hospital + town, 50 to 60 and 140 to 160 characters, plain
+    words, facts from the pages only. Visible H1s are unchanged. */
+export const EN_META: Record<string, { title: string; description?: string }> = {
+  "/": { title: "Orthopaedic and Eye Hospital in Bathinda | Gupta Hospital", description: "Gupta Hospital, Bathinda, since 1980: robotic knee replacement with Dr. Mohit Gupta, cataract and LASIK with Dr. Parul Gupta, and de-addiction. Open 24 hours." },
+  "/orthopaedics/": { title: "Orthopaedics and Joint Replacement | Gupta Hospital Bathinda", description: "Dr. Mohit Gupta treats knee and hip arthritis, fractures, sports injuries and back pain at Gupta Hospital, Bathinda. Robotic knee replacement with VELYS." },
+  "/eye-care/": { title: "Eye Hospital in Bathinda: Cataract, LASIK | Gupta Hospital", description: "Dr. Parul Gupta treats cataract, glaucoma, retina, cornea and children's eye problems at Gupta Hospital, Bathinda. Phaco cataract surgery as day care." },
+  "/mental-health/": { title: "Psychiatrist and De-addiction in Bathinda | Gupta Hospital", description: "Dr. Amit Gupta treats stress, anxiety, depression, sleep problems and addiction at Gupta Hospital, Bathinda. Licensed de-addiction centre, private talks." },
+  "/doctors/": { title: "Doctors at Gupta Hospital, Bathinda: Bone, Eye and Mind", description: "Meet the doctors of Gupta Hospital, Bathinda: Dr. Mohit Gupta (orthopaedics), Dr. Parul Gupta (eye care) and Dr. Amit Gupta (psychiatry and de-addiction)." },
+  "/doctors/dr-mohit-gupta/": { title: "Dr. Mohit Gupta, Joint Replacement Surgeon in Bathinda", description: "Dr. Mohit Gupta (D.Ortho, MS Ortho, MCh Ortho), PMC reg. no. 43354, leads orthopaedics at Gupta Hospital, Bathinda. Robotic knee replacement with VELYS." },
+  "/doctors/dr-parul-gupta/": { title: "Dr. Parul Gupta, Eye Surgeon in Bathinda | Gupta Hospital", description: "Dr. Parul Gupta (MBBS, MS Ophthalmology), PMC reg. no. 36757, leads the eye department at Gupta Hospital, Bathinda. Phaco cataract surgery and LASIK." },
+  "/doctors/dr-amit-gupta/": { title: "Dr. Amit Gupta, Psychiatrist in Bathinda | Gupta Hospital", description: "Dr. Amit Gupta has treated stress, anxiety, depression, sleep problems and addiction since 2000. He runs the licensed de-addiction centre at Gupta Hospital." },
+  "/about/": { title: "About Gupta Hospital, Bathinda: A Family Hospital Since 1980", description: "Dr. Amrit Gupta opened a small orthopaedic clinic on Power House Road in 1980. Today Gupta Hospital gives bone, eye and mental health care in Bathinda." },
+  "/contact/": { title: "Book an Appointment at Gupta Hospital, Bathinda | Contact", description: "Book a visit at Gupta Hospital, Power House Road, Bathinda. Call +91 98787 52241 or send the form on WhatsApp and the team will call you back to confirm a time." },
+  "/media/": { title: "Gupta Hospital Bathinda in the News: Camps and Clippings", description: "Newspaper reports on Gupta Hospital, Bathinda, in Hindi, Punjabi and English: free eye and bone camps, the VELYS robotic knee launch and hospital news." },
+  "/plan-your-visit/": { title: "Plan Your Visit: Gupta Hospital, Power House Road, Bathinda", description: "How to reach Gupta Hospital on Power House Road, Bathinda, what to bring to your visit, and tips if you are travelling from another town. Open 24 hours." },
+  "/orthopaedics/knee-and-hip-replacement/": { title: "Knee and Hip Replacement in Bathinda | Dr. Mohit Gupta", description: "When arthritis has worn your knee or hip and medicines, exercise and injections do not help, Dr. Mohit Gupta can replace the joint at Gupta Hospital, Bathinda." },
+  "/orthopaedics/robotic-knee-replacement/": { title: "Robotic Knee Replacement in Bathinda | Dr. Mohit Gupta", description: "Dr. Mohit Gupta does robotic-assisted knee replacement with the Johnson & Johnson VELYS system at Gupta Hospital, Bathinda. See how it works and who it suits." },
+  "/orthopaedics/fractures-and-trauma/": { title: "Fracture and Trauma Care in Bathinda | Gupta Hospital", description: "Fractures from falls, sports or road accidents, treated by the orthopaedic team at Gupta Hospital, Bathinda, with plaster or surgery. Open 24 hours." },
+  "/orthopaedics/arthroscopy-and-sports-injuries/": { title: "Arthroscopy and Sports Injury Treatment in Bathinda", description: "Twisted knee, torn ligament or a shoulder that keeps slipping out? Dr. Mohit Gupta treats sports injuries with keyhole surgery (arthroscopy) in Bathinda." },
+  "/orthopaedics/back-pain-clinic/": { title: "Back Pain and Sciatica Clinic in Bathinda | Gupta Hospital", description: "Low back pain, sciatica or a stiff neck? The back pain clinic at Gupta Hospital, Bathinda, finds the cause and plans the right treatment with you." },
+  "/eye-care/cataract/": { title: "Cataract Surgery in Bathinda | Dr. Parul Gupta, Eye Surgeon", description: "Cloudy or dim vision? Dr. Parul Gupta does phaco cataract surgery as day care at Gupta Hospital, Bathinda. Lens choices, the surgery day and recovery." },
+  "/eye-care/glaucoma/": { title: "Glaucoma Check and Treatment in Bathinda | Gupta Hospital", description: "Glaucoma damages the eye nerve without pain. See who should get checked and how Dr. Parul Gupta treats it with drops, laser or surgery in Bathinda." },
+  "/eye-care/cornea/": { title: "Cornea Problems: Infection, Injury, Keratoconus | Bathinda", description: "Red, painful eye after an injury? Dr. Parul Gupta treats corneal ulcers, foreign bodies, keratoconus and dry eye at Gupta Hospital, Bathinda." },
+  "/eye-care/paediatric-ophthalmology/": { title: "Children's Eye Care in Bathinda: Squint and Lazy Eye", description: "Squint, lazy eye, a glasses number or a white reflex in photos? See when to get your child's eyes checked, and how Dr. Parul Gupta does it in Bathinda." },
+  "/insurance-and-tpa/": { title: "Insurance, TPA and Cashless Treatment | Gupta Hospital" },
+  "/careers/": { title: "Careers at Gupta Hospital, Bathinda: Nursing, OT, Lab Jobs" },
+  "/patient-feedback/": { title: "Patient Feedback: Tell Us About Your Visit | Gupta Hospital", description: "Tell us about your visit to Gupta Hospital, Bathinda. Rate your experience, our staff, cleanliness and waiting time, and tell us what we can do better." },
 };
+
+export const EN_TITLES: Record<string, string> = Object.fromEntries(
+  Object.entries(EN_META).map(([k, v]) => [k, v.title]),
+);
+
+/** English title + description override for a core route (empty for Punjabi
+    and for routes without an entry). */
+export function enMeta(route: string, locale: Locale): { title?: { absolute: string }; description?: string } {
+  if (locale !== "en") return {};
+  const m = EN_META[route.endsWith("/") ? route : `${route}/`];
+  if (!m) return {};
+  return { title: { absolute: m.title }, ...(m.description ? { description: m.description } : {}) };
+}
 
 /** Route metadata: localized h1 title + lede description + alternates. */
 export function pageMeta(
@@ -103,6 +138,7 @@ export function pageMeta(
       : stripTags(copy(page, h1Key, locale)),
     description: metaDesc(copy(page, ledeKey, locale)),
     alternates: alternates(route, locale),
+    ...enMeta(route, locale),
   };
 }
 
@@ -292,7 +328,7 @@ export function physicianLd({
   name: string;
   dept: string;
   route: string;
-  image: string;
+  image: string | { url: string; width: number; height: number; caption: string };
   credentials: string[];
   award?: string;
   jobTitle?: string;
@@ -312,7 +348,18 @@ export function physicianLd({
     ...(description ? { description } : {}),
     medicalSpecialty: dept,
     url: `${SITE_BASE}${route}`,
-    image,
+    image:
+      typeof image === 'string'
+        ? image
+        : {
+            '@type': 'ImageObject',
+            '@id': `${SITE_BASE}${route}#photo`,
+            url: image.url,
+            contentUrl: image.url,
+            width: image.width,
+            height: image.height,
+            caption: image.caption,
+          },
     mainEntityOfPage: { '@id': `${SITE_BASE}${route}#profile` },
     worksFor: { '@id': `${SITE_BASE}/#hospital` },
     hospitalAffiliation: { '@id': `${SITE_BASE}/#hospital` },
@@ -366,6 +413,7 @@ export function profilePageLd({ id, route, name, locale }: { id: string; route: 
     inLanguage: locale === 'pa' ? 'pa-IN' : 'en-IN',
     isPartOf: { '@id': `${SITE_BASE}/#website` },
     mainEntity: { '@id': `${SITE_BASE}/#${id}` },
+    primaryImageOfPage: { '@id': `${SITE_BASE}${route}#photo` },
     dateModified: LAST_REVIEWED,
   };
 }
@@ -451,5 +499,92 @@ export function itemListLd(
       name: it.name,
       url: it.url.startsWith('http') ? it.url : `${SITE_BASE}${it.url}`,
     })),
+  };
+}
+
+/** og:image / twitter:image for a doctor page: the official portrait. The
+    page's openGraph replaces the layout's, so the shared fields are repeated. */
+export function doctorOg(
+  photo: { src: string; width: number; height: number },
+  alt: string,
+  meta: { title: string; description: string; route: string; locale: Locale },
+) {
+  const images = [{ url: `${SITE_BASE}${photo.src}`, width: photo.width, height: photo.height, alt }];
+  const pa = meta.locale === 'pa';
+  return {
+    openGraph: {
+      type: 'profile' as const,
+      siteName: 'Gupta Hospital Bathinda',
+      locale: pa ? 'pa_IN' : 'en_IN',
+      alternateLocale: pa ? ['en_IN'] : ['pa_IN'],
+      url: `${pa ? '/pa' : ''}${meta.route}`,
+      title: meta.title,
+      description: meta.description,
+      images,
+    },
+    twitter: { card: 'summary_large_image' as const, title: meta.title, description: meta.description, images },
+  };
+}
+
+/** Plain WebPage node (or a subtype such as AboutPage / ContactPage) for
+    pages that are not medical pages, linked into the site graph. */
+export function webPageLd({
+  route,
+  locale,
+  name,
+  description,
+  type = 'WebPage',
+}: {
+  route: string;
+  locale: Locale;
+  name: string;
+  description?: string;
+  type?: 'WebPage' | 'AboutPage' | 'ContactPage' | 'CollectionPage';
+}) {
+  const url = `${SITE_BASE}${locale === 'pa' ? '/pa' : ''}${route}`;
+  return {
+    '@type': type,
+    '@id': `${url}#webpage`,
+    url,
+    name: stripTags(name),
+    ...(description ? { description: stripTags(description) } : {}),
+    inLanguage: locale === 'pa' ? 'pa-IN' : 'en-IN',
+    isPartOf: { '@id': `${SITE_BASE}/#website` },
+    about: { '@id': `${SITE_BASE}/#hospital` },
+    publisher: { '@id': `${SITE_BASE}/#hospital` },
+    ...(route === '/' ? { mainEntity: { '@id': `${SITE_BASE}/#hospital` } } : {}),
+  };
+}
+
+/** MedicalProcedure / MedicalTherapy node for a treatment page. Names follow
+    the page's own headings; the procedure is done at the hospital by the
+    named department. */
+export function procedureLd({
+  route,
+  name,
+  type = 'MedicalProcedure',
+  procedureType,
+  bodyLocation,
+  alternateName,
+  specialty,
+}: {
+  route: string;
+  name: string;
+  type?: 'MedicalProcedure' | 'MedicalTherapy';
+  procedureType?: 'SurgicalProcedure' | 'NoninvasiveProcedure' | 'PercutaneousProcedure';
+  bodyLocation?: string;
+  alternateName?: string[];
+  specialty: string;
+}) {
+  return {
+    '@type': type,
+    '@id': `${SITE_BASE}${route}#${name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-$/, '')}`,
+    name,
+    ...(alternateName?.length ? { alternateName } : {}),
+    ...(procedureType ? { procedureType: `https://schema.org/${procedureType}` } : {}),
+    ...(bodyLocation ? { bodyLocation } : {}),
+    relevantSpecialty: `https://schema.org/${specialty}`,
+    url: `${SITE_BASE}${route}`,
+    subjectOf: { '@id': `${SITE_BASE}${route}#webpage` },
   };
 }

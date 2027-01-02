@@ -4,17 +4,19 @@ import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { routing, type Locale } from '@/i18n/routing';
 import { DoctorProfile, type DoctorFacts } from '@/components/DoctorProfile';
-import { alternates, breadcrumbLd, ldGraph, physicianLd, profilePageLd, SITE_BASE, metaDesc, EN_TITLES } from '@/lib/seo';
+import { alternates, breadcrumbLd, ldGraph, physicianLd, profilePageLd, SITE_BASE, metaDesc, EN_TITLES, enMeta, doctorOg } from '@/lib/seo';
 import { crumbTrail } from '@/lib/crumbs';
 import { JsonLd } from '@/components/JsonLd';
 import { ReviewedAnswers } from '@/components/answers/PatientAnswers';
-import { slot } from '@/lib/image-slots';
+import { slot, DOCTOR_PHOTO } from '@/lib/image-slots';
 import { SITE } from '@/lib/site-config';
 
 const D: DoctorFacts = {
   "name": "Dr. Mohit Gupta",
   "dept": "Orthopaedics & joint replacement",
   "slot": "doctors.mohit",
+  "caption": "Dr. Mohit Gupta, orthopaedic and joint replacement surgeon",
+  "captionPa": "ਡਾ. ਮੋਹਿਤ ਗੁਪਤਾ, ਹੱਡੀਆਂ ਤੇ ਜੋੜ ਬਦਲਣ ਦੇ ਸਰਜਨ",
   "qualifications": [
     {
       "text": "D.Ortho, MS Ortho, MCh Ortho"
@@ -69,10 +71,16 @@ const ROUTE = '/doctors/dr-mohit-gupta/';
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const pa = locale === 'pa';
-  return {
-    title: !pa && EN_TITLES[ROUTE] ? { absolute: EN_TITLES[ROUTE] } : `${pa && D.namePa ? D.namePa : D.name} — ${pa && D.deptPa ? D.deptPa : D.dept}`,
+  const meta: Metadata = {
+    title: !pa && EN_TITLES[ROUTE] ? { absolute: EN_TITLES[ROUTE] } : `${pa && D.namePa ? D.namePa : D.name} · ${pa && D.deptPa ? D.deptPa : D.dept}`,
     description: metaDesc((pa && D.aboutPa ? D.aboutPa[0] : D.about[0]) ?? ''),
     alternates: alternates(ROUTE, locale as Locale),
+    ...enMeta(ROUTE, locale as Locale),
+  };
+  const t = typeof meta.title === 'object' && meta.title && 'absolute' in meta.title ? meta.title.absolute : String(meta.title ?? D.name);
+  return {
+    ...meta,
+    ...doctorOg(DOCTOR_PHOTO['dr-mohit-gupta'], slot('doctors.mohit').alt[pa ? 'pa' : 'en'], { title: t, description: String(meta.description ?? ''), route: ROUTE, locale: locale as Locale }),
   };
 }
 
@@ -93,7 +101,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
             name: D.name,
             dept: 'Orthopedic',
             route: ROUTE,
-            image: `${SITE_BASE}${slot('doctors.mohit').src}`,
+            image: { url: `${SITE_BASE}${DOCTOR_PHOTO['dr-mohit-gupta'].src}`, width: DOCTOR_PHOTO['dr-mohit-gupta'].width, height: DOCTOR_PHOTO['dr-mohit-gupta'].height, caption: D.caption! },
             credentials: D.qualifications.filter((q) => !q.confirmId).map((q) => q.text),
             jobTitle: 'Orthopaedic and joint replacement surgeon',
             description: 'Orthopaedic and joint replacement surgeon who leads the orthopaedics department at Gupta Hospital, Bathinda, including robotic-assisted knee replacement with the J&J VELYS system.',

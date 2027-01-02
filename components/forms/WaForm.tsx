@@ -9,6 +9,9 @@
 // message. The message uses the English labels (waDict) so the hospital team
 // always reads the same field names, whichever language the visitor used.
 import { useRef, useState } from 'react';
+import { useLocale } from 'next-intl';
+import { Link } from '@/i18n/navigation';
+import { pushHook } from '@/lib/analytics';
 import { formWhatsappUrl, validEmail, validPhone } from '@/lib/wa-form';
 
 export type WaField = {
@@ -40,6 +43,7 @@ export function WaForm({
   const [sent, setSent] = useState<string | null>(null);
   const formRef = useRef<HTMLFormElement>(null);
   const t = (k: string) => dict[k] ?? waDict[k] ?? k;
+  const locale = useLocale();
 
   const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -68,6 +72,7 @@ export function WaForm({
     }
     const url = formWhatsappUrl(waDict.heading ?? 'Gupta Hospital website', rows, waDict.note);
     setSent(url);
+    pushHook('form_submit', { form_type: 'whatsapp_form' });
     window.open(url, '_blank', 'noopener');
   };
 
@@ -160,7 +165,10 @@ export function WaForm({
           </label>
         );
       })}
-      <p className="fnote full">{t('privacy')}</p>
+      <p className="fnote full">
+        {t('privacy')}{' '}
+        <Link href="/privacy-policy/" prefetch={false}>{locale === 'pa' ? 'ਗੋਪਨੀਯਤਾ ਨੀਤੀ' : 'Privacy policy'}</Link>
+      </p>
       <div className="full">
         <button className="btn btn-brand" type="submit">
           <span>{t('submit')}</span>

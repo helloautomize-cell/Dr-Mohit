@@ -86,7 +86,10 @@ export default function middleware(req: NextRequest) {
   }
   const res = intl(req) as NextResponse;
   // Until launch approval, hard noindex on every host/route (phase-02 item 9).
-  if (!SITE_INDEXABLE) res.headers.set('X-Robots-Tag', 'noindex, nofollow');
+  // *.vercel.app deployment URLs are copies of the site: never index them,
+  // even on production deployments.
+  const host = (req.headers.get('host') ?? '').toLowerCase();
+  if (!SITE_INDEXABLE || host.endsWith('.vercel.app')) res.headers.set('X-Robots-Tag', 'noindex, nofollow');
   return res;
 }
 

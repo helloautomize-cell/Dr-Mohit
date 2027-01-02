@@ -266,7 +266,7 @@ ul.clean{list-style:none;margin:0;padding:0}
 .chipset{display:flex;flex-wrap:wrap;gap:8px}
 .chipset button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;cursor:pointer;font-size:.92rem;transition:all .25s}
 .chipset button:hover{border-color:var(--ink)}
-.chipset button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chipset button[aria-pressed="true"],.chipset button[aria-checked="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
 .chipset .chip{position:relative;cursor:pointer}
 .chipset .chip input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%;border:0;padding:0;margin:0}
 .chipset .chip>span{display:inline-block;border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font-size:.92rem;transition:all .25s;color:var(--ink)}
@@ -314,7 +314,7 @@ footer{border-top:1px solid var(--line);padding-block:72px calc(36px + env(safe-
 .svc>div:hover{background:linear-gradient(90deg,var(--sky),transparent 80%)}
 .step .n{color:var(--brand)}
 .prof .chips span{background:var(--sky);border-color:transparent;color:var(--brand-ink)}
-.chipset button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand)}
+.chipset button[aria-pressed="true"],.chipset button[aria-checked="true"]{background:var(--brand);border-color:var(--brand)}
 .fl input:focus,.fl select:focus,.fl textarea:focus{border-bottom-color:var(--brand)}
 nav.main a::after{background:var(--brand);height:2px}
 .lang button[aria-pressed="true"]{color:var(--brand);text-decoration-color:var(--leaf);text-decoration-thickness:2px}
@@ -1424,3 +1424,7 @@ body .btn-brand:hover{box-shadow:0 0 0 6px color-mix(in srgb,var(--brand) 16%,tr
 body .v2-btn .v2-ic{overflow:hidden}
 body .v2-btn:hover .v2-ic{transform:none;animation:dm-launch .6s cubic-bezier(.65,0,.35,1)}
 @media (prefers-reduced-motion:reduce){body .btn:hover .ar::after,body .btn-book:hover,body .v2-btn:hover .v2-ic{animation:none}}
+/* Doctor page portrait caption */
+.doc-fig{margin:0}
+.doc-cap{margin-top:14px;font-size:14px;line-height:1.4;color:var(--ink-600);text-align:center}
+.ico-tick::before{content:"\2713"}.ico-warn::before{content:"!"}

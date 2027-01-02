@@ -9,7 +9,7 @@ import HomeFx from '@/components/home/HomeFx';
 import { FirstVisit } from '@/components/home/FirstVisit';
 import { DoctorFinder } from '@/components/home/DoctorFinder';
 import { PressBoard, HOME_CLIPS } from '@/components/PressBoard';
-import { alternates, EN_TITLES, ldGraph, metaDesc, websiteLd } from '@/lib/seo';
+import { alternates, EN_TITLES, ldGraph, metaDesc, websiteLd, enMeta, webPageLd } from '@/lib/seo';
 import { JsonLd } from '@/components/JsonLd';
 import { V2Hero } from '@/components/home-v2/V2Hero';
 import { V2Statement } from '@/components/home-v2/V2Statement';
@@ -60,6 +60,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
         ? metaDesc(copy('home', 'One family of doctors on Power House Road', l))
         : 'Orthopaedic and eye hospital in Bathinda since 1980: robotic knee replacement with Dr. Mohit Gupta, cataract and LASIK with Dr. Parul Gupta.',
     alternates: alternates('/', l),
+    ...enMeta('/', l),
   };
 }
 
@@ -189,7 +190,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       <V2Visit />
       <HomeFx />
       <V2Fx />
-      <JsonLd data={ldGraph(websiteLd(l), await faqJsonLd(l))} />
+      <JsonLd data={ldGraph(websiteLd(l), webPageLd({ route: '/', locale: l, name: l === 'pa' ? 'ਬਠਿੰਡਾ ਵਿੱਚ ਹੱਡੀਆਂ ਅਤੇ ਅੱਖਾਂ ਦਾ ਹਸਪਤਾਲ | ਗੁਪਤਾ ਹਸਪਤਾਲ' : EN_TITLES['/']! }), await faqJsonLd(l))} />
     </div>
   );
 }

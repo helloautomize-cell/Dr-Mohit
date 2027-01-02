@@ -172,7 +172,7 @@ export function FitBoxes({
       <div className="fit rv">
         <div>
           <h3>
-            <i>✓</i>
+            <i className="ico-tick" aria-hidden="true" />
             <span>{yesTitle}</span>
           </h3>
           <ul>
@@ -183,7 +183,7 @@ export function FitBoxes({
         </div>
         <div className="n">
           <h3>
-            <i>!</i>
+            <i className="ico-warn" aria-hidden="true" />
             <span>{noTitle}</span>
           </h3>
           <ul>

@@ -108,7 +108,7 @@ export function bookingWaDict(f: BookingWaMsgs, deptName: Record<Dept, string>):
 }
 
 const waDomain = (): string =>
-  (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://guptahospitalbathinda.com')
+  (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.guptahospitalbathinda.com')
     .replace(/^https?:\/\//, '')
     .replace(/\/+$/, '');
 

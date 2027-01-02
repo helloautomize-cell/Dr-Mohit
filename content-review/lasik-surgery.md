@@ -15,7 +15,7 @@ Label: Eye care · LASIK
 
 # LASIK Surgery: Eligibility, Procedure and Recovery
 
-LASIK is a laser treatment that reshapes the front surface of the eye, the cornea, so that light focuses correctly without glasses or contact lenses. At Gupta Hospital, every LASIK journey starts with a detailed suitability check by Dr. Parul Gupta. Many people are good candidates. Some are not, and we will tell you plainly if that is the case.
+LASIK is a laser treatment that reshapes the front surface of the eye, the cornea, so that light focuses correctly without glasses or contact lenses. At Gupta Hospital, every LASIK treatment starts with a detailed check to see if it suits you by Dr. Parul Gupta. Many people are good candidates. Some are not, and we will tell you plainly if that is the case.
 
 ## Who LASIK is for {text}
 LASIK corrects the common "numbers" of the eye:

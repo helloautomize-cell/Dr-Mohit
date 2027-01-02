@@ -6,7 +6,7 @@
 //   URLS="/, /about/" node scripts/indexnow.mjs   # submit a subset
 const KEY = 'cacd21671a706b15234169aa66d41c34';
 const HOST = (
-  process.env.NEXT_PUBLIC_SITE_URL ?? 'https://guptahospitalbathinda.com'
+  process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.guptahospitalbathinda.com'
 ).replace(/^https?:\/\//, '').replace(/\/$/, '');
 
 const ROUTES = [

@@ -111,3 +111,35 @@ export function eventForHref(href: string | null): EventName | null {
   if (href.includes('/contact')) return 'book_click';
   return null;
 }
+
+/** Named conversion hooks for tag managers: click_call, click_whatsapp,
+    book_click, form_submit. Pushed to window.dataLayer with the page path
+    only (no form content). GA4 events above are unchanged. */
+export type HookName = 'click_call' | 'click_whatsapp' | 'book_click' | 'form_submit';
+export function pushHook(name: HookName, extra: { form_type?: string } = {}) {
+  if (typeof window === 'undefined') return;
+  const w = window as unknown as { dataLayer?: unknown[] };
+  w.dataLayer = w.dataLayer || [];
+  w.dataLayer.push({ event: name, page_path: location.pathname, ...extra });
+}
+
+const HOOK_FOR: Partial<Record<EventName, HookName>> = {
+  call_click: 'click_call',
+  whatsapp_click: 'click_whatsapp',
+  book_click: 'book_click',
+};
+export const hookFor = (name: string): HookName | undefined => HOOK_FOR[name as EventName];
+
+/** A bare wa.me link gets a short prefilled message naming the page, so the
+    hospital knows where the chat came from. Links that already carry a
+    message are left alone. */
+export function withPageMessage(href: string): string {
+  if (!/wa\.me\//.test(href) || /[?&]text=/.test(href)) return href;
+  const pa = location.pathname.startsWith('/pa/') || location.pathname === '/pa';
+  const h1 = (document.querySelector('h1')?.textContent ?? '').replace(/\s+/g, ' ').trim().slice(0, 80);
+  const page = h1 || document.title;
+  const msg = pa
+    ? `ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਗੁਪਤਾ ਹਸਪਤਾਲ, ਮੈਂ ਵੈੱਬਸਾਈਟ ਦੇ "${page}" ਪੰਨੇ ਤੋਂ ਲਿਖ ਰਿਹਾ/ਰਹੀ ਹਾਂ।`
+    : `Hello Gupta Hospital, I am writing from the "${page}" page of your website.`;
+  return `${href}${href.includes('?') ? '&' : '?'}text=${encodeURIComponent(msg)}`;
+}

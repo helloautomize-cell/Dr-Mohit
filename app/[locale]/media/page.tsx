@@ -2,7 +2,7 @@ import { setRequestLocale, getTranslations } from 'next-intl/server';
 import { hasLocale } from 'next-intl';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
-import { alternates, breadcrumbLd, ldGraph } from '@/lib/seo';
+import { alternates, breadcrumbLd, ldGraph, enMeta, webPageLd } from '@/lib/seo';
 import { crumbTrail } from '@/lib/crumbs';
 import { JsonLd } from '@/components/JsonLd';
 import { routing, type Locale } from '@/i18n/routing';
@@ -29,6 +29,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title: pageTitle('media', locale as Locale),
     description: copy('media', 'Coverage from local newspapers', l),
     alternates: alternates('/media/', l),
+    ...enMeta('/media/', l),
   };
 }
 
@@ -154,7 +155,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
           </div>
         </div>
       </section>
-      <JsonLd data={ldGraph(breadcrumbLd(crumbTrail('/media/', l), l))} />
+      <JsonLd data={ldGraph(breadcrumbLd(crumbTrail('/media/', l), l), webPageLd({ route: '/media/', locale: l, name: String(pageTitle('media', l)), type: 'CollectionPage' }))} />
     </>
   );
 }

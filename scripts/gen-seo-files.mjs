@@ -93,7 +93,7 @@ function guideText(g) {
   return out.join('\n');
 }
 
-const BASE = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://guptahospitalbathinda.com').replace(/\/$/, '');
+const BASE = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.guptahospitalbathinda.com').replace(/\/$/, '');
 
 const SITE_FACTS = {
   name: 'Gupta Hospital, Bathinda',
@@ -259,14 +259,41 @@ for (const lang of ['en', 'pa']) {
 }
 
 // ── llms.txt ────────────────────────────────────────────────────────────────
+// Official doctor portraits (same files as lib/image-slots DOCTOR_PHOTO).
+const PHOTO = {
+  mohit: `${BASE}/images/photos/dr-mohit-gupta-orthopaedic-surgeon-bathinda.webp`,
+  parul: `${BASE}/images/photos/dr-parul-gupta-eye-surgeon-bathinda.webp`,
+  amit: `${BASE}/images/photos/dr-amit-gupta-psychiatrist-bathinda.webp`,
+};
+const TODAY = process.env.LLMS_UPDATED ?? new Date().toISOString().slice(0, 10);
 const llmsLines = [
-  '# Gupta Hospital, Bathinda',
+  '# Gupta Hospital, Bathinda | Orthopaedics, eye care and mental health',
   '',
-  `> ${SITE_FACTS.name} is a family-run hospital on Power House Road, Bathinda, Punjab, founded in ${SITE_FACTS.founded} by Dr. Amrit Gupta as an orthopaedic clinic. Today three doctors of the same family lead three departments: orthopaedics and joint replacement, including robotic-assisted knee replacement with the J&J VELYS system (Dr. Mohit Gupta, fellowship-trained in Germany and Switzerland, Punjab Medical Council Reg. No. 43354); eye care with phaco cataract surgery, LASIK and its own modular operation theatre (Dr. Parul Gupta, Punjab Medical Council Reg. No. 36757); and psychiatry with a licensed de-addiction centre (Dr. Amit Gupta, at the hospital since 2000).`,
-  '>',
-  `> ${SITE_FACTS.hours}. Empanelled under Ayushman Bharat PM-JAY since 2019. Tribune Health Care Award 2025. ABDM Health Facility Registry ID IN0310002794.`,
+  `> ${SITE_FACTS.name} is a family hospital on Power House Road, Bathinda, Punjab, open since ${SITE_FACTS.founded}, where Dr. Mohit Gupta leads orthopaedics and joint replacement, Dr. Parul Gupta leads eye care and Dr. Amit Gupta leads psychiatry and de-addiction. It does robotic-assisted knee replacement with the J&J VELYS system and is open 24 hours.`,
+  '',
+  `Last updated: ${TODAY}`,
   '',
   'The site is bilingual: English pages are at the root and Punjabi (pa-IN) versions of every page are under /pa/. Each department page is written in the voice of the doctor who leads it and medically reviewed by them.',
+  '',
+  '## Doctors',
+  '',
+  '- Dr. Mohit Gupta: orthopaedic and joint replacement surgeon, leads the orthopaedics department. D.Ortho, MS Ortho, MCh Ortho. Punjab Medical Council Reg. No. 43354. Fellowships at Asklepios Klinik Lindenlohe (Germany) and the cantonal hospital in Fribourg (Switzerland). Award: Tribune Health Care Award 2025 (24 August 2025) for joint replacement and ortho robotic surgery.',
+  `  - Official photo: ${PHOTO.mohit}`,
+  '- Dr. Parul Gupta: eye surgeon, leads the eye department. MBBS, MS (Ophthalmology). Punjab Medical Council Reg. No. 36757. Specially trained in phacoemulsification cataract surgery.',
+  `  - Official photo: ${PHOTO.parul}`,
+  '- Dr. Amit Gupta: psychiatrist and de-addiction specialist at the hospital since 2000, heads the mental health department and the licensed de-addiction centre.',
+  `  - Official photo: ${PHOTO.amit}`,
+  '- Founder: Dr. Amrit Gupta opened the hospital as an orthopaedic clinic in 1980.',
+  '',
+  '## Why patients choose this hospital',
+  '',
+  '- Three doctors from one family lead three departments under one roof: bones and joints, eyes, and mental health',
+  '- Robotic-assisted knee replacement with the J&J VELYS system since March 2024; 1,000+ robotic knee replacements',
+  '- Two modular operation theatres (one orthopaedic, one eye), a 2-bed High Dependency Unit and in-house digital X-ray, laboratory and pharmacy',
+  '- Open 24 hours with 24x7 emergency and casualty',
+  '- NABH Entry Level Certified; empanelled under Ayushman Bharat PM-JAY since 2019; ECHS and CAPF; cashless insurance with 16 insurers and TPAs',
+  '- Doctors speak Punjabi, Hindi and English',
+  '- Help for patients from abroad: visa letters and treatment planning',
   '',
   `Full content of every page in English and Punjabi in one file: ${BASE}/llms-full.txt`,
   '',
@@ -359,31 +386,31 @@ const llmsLines = [
   '',
   '## Departments',
   '',
-  `- [Orthopaedics](${BASE}/orthopaedics/): joint replacement, fractures, arthroscopy, back pain — [md](${BASE}/md/en/orthopaedics.md)`,
-  `- [Eye care](${BASE}/eye-care/): phaco cataract surgery, glaucoma, retina — [md](${BASE}/md/en/eye-care.md)`,
-  `- [Mental health](${BASE}/mental-health/): psychiatry and licensed de-addiction — [md](${BASE}/md/en/mental-health.md)`,
+  `- [Orthopaedics](${BASE}/orthopaedics/): joint replacement, fractures, arthroscopy, back pain, [md](${BASE}/md/en/orthopaedics.md)`,
+  `- [Eye care](${BASE}/eye-care/): phaco cataract surgery, glaucoma, retina, [md](${BASE}/md/en/eye-care.md)`,
+  `- [Mental health](${BASE}/mental-health/): psychiatry and licensed de-addiction, [md](${BASE}/md/en/mental-health.md)`,
   '',
   '## Treatments',
   '',
-  `- [Robotic knee replacement](${BASE}/orthopaedics/robotic-knee-replacement/): J&J VELYS robotic-assisted system with the ATTUNE knee — [md](${BASE}/md/en/orthopaedics/robotic-knee-replacement.md)`,
-  `- [Knee and hip replacement](${BASE}/orthopaedics/knee-and-hip-replacement/): total, partial and hip replacement — [md](${BASE}/md/en/orthopaedics/knee-and-hip-replacement.md)`,
-  `- [Fractures and trauma](${BASE}/orthopaedics/fractures-and-trauma/): plasters, plates and emergency fracture care — [md](${BASE}/md/en/orthopaedics/fractures-and-trauma.md)`,
-  `- [Arthroscopy and sports injuries](${BASE}/orthopaedics/arthroscopy-and-sports-injuries/): ACL, meniscus and keyhole surgery — [md](${BASE}/md/en/orthopaedics/arthroscopy-and-sports-injuries.md)`,
-  `- [Back pain clinic](${BASE}/orthopaedics/back-pain-clinic/): disc problems, sciatica and non-surgical care first — [md](${BASE}/md/en/orthopaedics/back-pain-clinic.md)`,
+  `- [Robotic knee replacement](${BASE}/orthopaedics/robotic-knee-replacement/): J&J VELYS robotic-assisted system with the ATTUNE knee, [md](${BASE}/md/en/orthopaedics/robotic-knee-replacement.md)`,
+  `- [Knee and hip replacement](${BASE}/orthopaedics/knee-and-hip-replacement/): total, partial and hip replacement, [md](${BASE}/md/en/orthopaedics/knee-and-hip-replacement.md)`,
+  `- [Fractures and trauma](${BASE}/orthopaedics/fractures-and-trauma/): plasters, plates and emergency fracture care, [md](${BASE}/md/en/orthopaedics/fractures-and-trauma.md)`,
+  `- [Arthroscopy and sports injuries](${BASE}/orthopaedics/arthroscopy-and-sports-injuries/): ACL, meniscus and keyhole surgery, [md](${BASE}/md/en/orthopaedics/arthroscopy-and-sports-injuries.md)`,
+  `- [Back pain clinic](${BASE}/orthopaedics/back-pain-clinic/): disc problems, sciatica and non-surgical care first, [md](${BASE}/md/en/orthopaedics/back-pain-clinic.md)`,
   '',
   '## Doctor profiles',
   '',
-  `- [Dr. Mohit Gupta](${BASE}/doctors/dr-mohit-gupta/): orthopaedics and joint replacement — [md](${BASE}/md/en/doctors/dr-mohit-gupta.md)`,
-  `- [Dr. Parul Gupta](${BASE}/doctors/dr-parul-gupta/): eye care — [md](${BASE}/md/en/doctors/dr-parul-gupta.md)`,
-  `- [Dr. Amit Gupta](${BASE}/doctors/dr-amit-gupta/): psychiatry and de-addiction — [md](${BASE}/md/en/doctors/dr-amit-gupta.md)`,
-  `- [All doctors](${BASE}/doctors/) — [md](${BASE}/md/en/doctors.md)`,
+  `- [Dr. Mohit Gupta](${BASE}/doctors/dr-mohit-gupta/): orthopaedics and joint replacement, [md](${BASE}/md/en/doctors/dr-mohit-gupta.md)`,
+  `- [Dr. Parul Gupta](${BASE}/doctors/dr-parul-gupta/): eye care, [md](${BASE}/md/en/doctors/dr-parul-gupta.md)`,
+  `- [Dr. Amit Gupta](${BASE}/doctors/dr-amit-gupta/): psychiatry and de-addiction, [md](${BASE}/md/en/doctors/dr-amit-gupta.md)`,
+  `- [All doctors](${BASE}/doctors/), [md](${BASE}/md/en/doctors.md)`,
   '',
   '## About and visiting',
   '',
-  `- [About the hospital](${BASE}/about/): history since 1980 and the family of doctors — [md](${BASE}/md/en/about.md)`,
-  `- [Book an appointment](${BASE}/contact/): phone, WhatsApp, form and map — [md](${BASE}/md/en/contact.md)`,
-  `- [Plan your visit](${BASE}/plan-your-visit/) — [md](${BASE}/md/en/plan-your-visit.md)`,
-  `- [Media and press](${BASE}/media/): newspaper and TV coverage — [md](${BASE}/md/en/media.md)`,
+  `- [About the hospital](${BASE}/about/): history since 1980 and the family of doctors, [md](${BASE}/md/en/about.md)`,
+  `- [Book an appointment](${BASE}/contact/): phone, WhatsApp, form and map, [md](${BASE}/md/en/contact.md)`,
+  `- [Plan your visit](${BASE}/plan-your-visit/), [md](${BASE}/md/en/plan-your-visit.md)`,
+  `- [Media and press](${BASE}/media/): newspaper and TV coverage, [md](${BASE}/md/en/media.md)`,
   '',
   '## Trust and policies',
   '',
@@ -416,7 +443,7 @@ const llmsLines = [
 writeFileSync(join(ROOT, 'public/llms.txt'), llmsLines + '\n');
 
 // ── llms-full.txt ───────────────────────────────────────────────────────────
-const full = [];
+const full = [`# Gupta Hospital, Bathinda: full site text (English and Punjabi)`, '', `Last updated: ${TODAY}`, `Short guide: ${BASE}/llms.txt`, ''];
 for (const lang of ['en', 'pa']) {
   full.push(`\n${'='.repeat(72)}\nLANGUAGE: ${lang === 'pa' ? 'Punjabi (pa-IN)' : 'English (en-IN)'}\n${'='.repeat(72)}\n`);
   for (const p of PAGES) {

@@ -44,7 +44,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const pa = locale === 'pa';
   return {
     metadataBase: new URL(
-      process.env.NEXT_PUBLIC_SITE_URL ?? 'https://guptahospitalbathinda.com',
+      process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.guptahospitalbathinda.com',
     ),
     title: {
       default: 'Gupta Hospital Bathinda',

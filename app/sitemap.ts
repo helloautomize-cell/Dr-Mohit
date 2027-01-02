@@ -1,6 +1,19 @@
 import type { MetadataRoute } from 'next';
 import { ANSWERS, ANSWERS_PUBLISHED, answerRoute } from '@/lib/answers';
 import { GUIDES, GUIDE_ROUTE, guideRoute } from '@/lib/guide';
+import { DOCTOR_PHOTO } from '@/lib/image-slots';
+
+// image:image entries: each doctor's official portrait on their page, and key
+// hospital photos on the pages that show them.
+const IMAGES: Record<string, string[]> = {
+  '': ['/images/photos/home-hero-mohit.jpg', '/images/photos/building-front-2026.jpg'],
+  '/doctors/dr-mohit-gupta': [DOCTOR_PHOTO['dr-mohit-gupta'].src],
+  '/doctors/dr-parul-gupta': [DOCTOR_PHOTO['dr-parul-gupta'].src],
+  '/doctors/dr-amit-gupta': [DOCTOR_PHOTO['dr-amit-gupta'].src],
+  '/doctors': [DOCTOR_PHOTO['dr-mohit-gupta'].src, DOCTOR_PHOTO['dr-parul-gupta'].src, DOCTOR_PHOTO['dr-amit-gupta'].src],
+  '/about': ['/images/photos/building-front-2026.jpg', '/images/photos/reception-front-desk-2026.jpg', '/images/photos/operation-theatre-2026.jpg'],
+  '/orthopaedics/robotic-knee-replacement': ['/images/photos/robotic-hero-mohit-velys.jpg'],
+};
 
 // Styleguide, thank-you and legal pages are intentionally excluded (legal
 // pages carry noindex). Every entry ships xhtml:link hreflang alternates for
@@ -38,10 +51,10 @@ const ROUTES: { path: string; priority: number }[] = [
 
 // When the main pages last changed. Bump with real content edits; a lastmod
 // that is always "now" teaches Google to ignore it.
-const PAGES_UPDATED = '2026-12-28';
+const PAGES_UPDATED = '2027-01-02';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://guptahospitalbathinda.com').replace(
+  const base = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.guptahospitalbathinda.com').replace(
     /\/$/,
     '',
   );
@@ -49,20 +62,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const { path, priority } of ROUTES) {
     const en = `${base}${path}/`;
     const pa = `${base}/pa${path}/`;
-    out.push({
-      url: en,
-      lastModified: new Date(`${PAGES_UPDATED}T00:00:00Z`),
-      changeFrequency: 'monthly',
-      priority,
-      alternates: { languages: { en, pa, 'x-default': en } },
-    });
-    out.push({
-      url: pa,
-      lastModified: new Date(`${PAGES_UPDATED}T00:00:00Z`),
-      changeFrequency: 'monthly',
-      priority,
-      alternates: { languages: { en, pa, 'x-default': en } },
-    });
+    const images = (IMAGES[path] ?? []).map((src) => `${base}${src}`);
+    for (const url of [en, pa]) {
+      out.push({
+        url,
+        lastModified: new Date(`${PAGES_UPDATED}T00:00:00Z`),
+        changeFrequency: 'monthly',
+        priority,
+        alternates: { languages: { en, pa, 'x-default': en } },
+        ...(images.length ? { images } : {}),
+      });
+    }
   }
   // Patient answers: English only (the /pa/ copies are noindex).
   for (const path of ['/answers/', ...ANSWERS.map((a) => answerRoute(a.slug))]) {

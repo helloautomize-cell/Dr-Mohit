@@ -2,7 +2,7 @@ import { setRequestLocale, getTranslations } from 'next-intl/server';
 import { hasLocale } from 'next-intl';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
-import { alternates, breadcrumbLd, EN_TITLES, ldGraph, metaDesc } from '@/lib/seo';
+import { alternates, breadcrumbLd, EN_TITLES, ldGraph, metaDesc, enMeta, webPageLd } from '@/lib/seo';
 import { crumbTrail } from '@/lib/crumbs';
 import { JsonLd } from '@/components/JsonLd';
 import { routing, type Locale } from '@/i18n/routing';
@@ -29,6 +29,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title: l === 'en' ? { absolute: EN_TITLES['/about/']! } : pageTitle('about', locale as Locale),
     description: metaDesc(copy('about', 'In 1980 Dr. Amrit Gupta opened', l)),
     alternates: alternates('/about/', l),
+    ...enMeta('/about/', l),
   };
 }
 
@@ -254,7 +255,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
           </div>
         </div>
       </section>
-      <JsonLd data={ldGraph(breadcrumbLd(crumbTrail('/about/', l), l))} />
+      <JsonLd data={ldGraph(breadcrumbLd(crumbTrail('/about/', l), l), webPageLd({ route: '/about/', locale: l, name: String(pageTitle('about', l)), type: 'AboutPage', description: metaDesc(copy('about', 'In 1980 Dr. Amrit Gupta opened', l)) }))} />
     </>
   );
 }

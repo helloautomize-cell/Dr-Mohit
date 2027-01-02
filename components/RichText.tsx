@@ -25,6 +25,9 @@ export function rich(text: string, keyBase = 0): ReactNode {
   const node =
     tag === 'b' ? (
       <b key={m.index}>{rich(inner, 1)}</b>
+    ) : tag === 'i' && (inner === '✓' || inner === '!') ? (
+      // Icon badges in headings: drawn by CSS so no symbol sits in the text.
+      <i key={m.index} className={inner === '✓' ? 'ico-tick' : 'ico-warn'} aria-hidden="true" />
     ) : tag === 'i' ? (
       <i key={m.index}>{rich(inner, 1)}</i>
     ) : tag === 'small' ? (

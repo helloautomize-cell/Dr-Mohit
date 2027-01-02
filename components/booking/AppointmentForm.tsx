@@ -21,9 +21,10 @@ import {
 } from '@/lib/appointment';
 import { bookingWaDict, bookingWhatsappUrl, type BookingWaMsgs } from '@/lib/whatsapp';
 import { submitAppointment, type AppointmentState } from '@/app/actions/appointment';
-import { trackEvent } from '@/lib/analytics';
+import { pushHook, trackEvent } from '@/lib/analytics';
 import { SITE } from '@/lib/site-config';
 import { LIcon } from '@/components/icons';
+import { Link } from '@/i18n/navigation';
 
 const ERR_FIELD: Record<string, string> = {
   dept: 'f-dept-0',
@@ -121,6 +122,7 @@ function AppointmentForm({ depts, initDept = 'Orthopaedics', initReason = '', in
     const url = bookingWhatsappUrl(input, dict);
     trackEvent('whatsapp_click', { placement: 'booking_form', page_path: location.pathname });
     trackEvent('generate_lead', { form_type: 'booking_whatsapp' });
+    pushHook('form_submit', { form_type: 'booking_whatsapp' });
     setSentUrl(url);
     const opened = window.matchMedia('(pointer: coarse)').matches
       ? null
@@ -318,6 +320,10 @@ function AppointmentForm({ depts, initDept = 'Orthopaedics', initReason = '', in
           <input id="f-consent" name="consent" type="checkbox" {...aria('consent')} />
           <span>{t('consent')}</span>
         </label>
+        <span className="fnote">
+          {t('privacyNote')}{' '}
+          <Link href="/privacy-policy/" prefetch={false}>{t('privacyLink')}</Link>
+        </span>
         {err('consent') ? <span className="ferr">{err('consent')}</span> : null}
       </div>
 

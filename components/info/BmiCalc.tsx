@@ -65,7 +65,6 @@ export function BmiCalc({ dict }: { dict: Dict }) {
               key={u}
               role="radio"
               aria-checked={unit === u}
-              aria-pressed={unit === u}
               onClick={() => {
                 setUnit(u);
                 setRes(null);

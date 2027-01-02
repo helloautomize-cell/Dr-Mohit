@@ -4,10 +4,10 @@ import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { routing, type Locale } from '@/i18n/routing';
 import { DoctorProfile, type DoctorFacts } from '@/components/DoctorProfile';
-import { alternates, breadcrumbLd, ldGraph, physicianLd, profilePageLd, SITE_BASE, metaDesc, EN_TITLES } from '@/lib/seo';
+import { alternates, breadcrumbLd, ldGraph, physicianLd, profilePageLd, SITE_BASE, metaDesc, EN_TITLES, enMeta, doctorOg } from '@/lib/seo';
 import { crumbTrail } from '@/lib/crumbs';
 import { JsonLd } from '@/components/JsonLd';
-import { slot } from '@/lib/image-slots';
+import { slot, DOCTOR_PHOTO } from '@/lib/image-slots';
 
 const D: DoctorFacts = {
   "name": "Dr. Parul Gupta",
@@ -15,6 +15,8 @@ const D: DoctorFacts = {
   "dept": "Ophthalmology",
   "deptPa": "ਨੇਤਰ ਵਿਗਿਆਨ",
   "slot": "doctors.parul",
+  "caption": "Dr. Parul Gupta, eye surgeon (ophthalmologist)",
+  "captionPa": "ਡਾ. ਪਾਰੁਲ ਗੁਪਤਾ, ਅੱਖਾਂ ਦੀ ਸਰਜਨ",
   "qualifications": [
     {
       "text": "MBBS, MS (Ophthalmology)"
@@ -65,10 +67,16 @@ const ROUTE = '/doctors/dr-parul-gupta/';
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const pa = locale === 'pa';
-  return {
-    title: !pa && EN_TITLES[ROUTE] ? { absolute: EN_TITLES[ROUTE] } : `${pa && D.namePa ? D.namePa : D.name} — ${pa && D.deptPa ? D.deptPa : D.dept}`,
+  const meta: Metadata = {
+    title: !pa && EN_TITLES[ROUTE] ? { absolute: EN_TITLES[ROUTE] } : `${pa && D.namePa ? D.namePa : D.name} · ${pa && D.deptPa ? D.deptPa : D.dept}`,
     description: metaDesc((pa && D.aboutPa ? D.aboutPa[0] : D.about[0]) ?? ''),
     alternates: alternates(ROUTE, locale as Locale),
+    ...enMeta(ROUTE, locale as Locale),
+  };
+  const t = typeof meta.title === 'object' && meta.title && 'absolute' in meta.title ? meta.title.absolute : String(meta.title ?? D.name);
+  return {
+    ...meta,
+    ...doctorOg(DOCTOR_PHOTO['dr-parul-gupta'], slot('doctors.parul').alt[pa ? 'pa' : 'en'], { title: t, description: String(meta.description ?? ''), route: ROUTE, locale: locale as Locale }),
   };
 }
 
@@ -88,7 +96,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
             name: D.name,
             dept: 'Ophthalmologic',
             route: ROUTE,
-            image: `${SITE_BASE}${slot('doctors.parul').src}`,
+            image: { url: `${SITE_BASE}${DOCTOR_PHOTO['dr-parul-gupta'].src}`, width: DOCTOR_PHOTO['dr-parul-gupta'].width, height: DOCTOR_PHOTO['dr-parul-gupta'].height, caption: D.caption! },
             credentials: D.qualifications.filter((q) => !q.confirmId).map((q) => q.text),
             jobTitle: 'Eye surgeon (ophthalmologist)',
             description: 'Eye surgeon who leads the eye department at Gupta Hospital, Bathinda, with its own modular operation theatre. Specially trained in phacoemulsification cataract surgery.',
